@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z027",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3d4A69d9TgXAqKX9R",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020684,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 656,
+  "output_tokens_details": {
+   "thinking_tokens": 485
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 17,
+  "candidates": [
+   {
+    "x": 860,
+    "y": 525,
+    "major": 270,
+    "minor": 220,
+    "angle": 80,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "A sharp horseshoe ridge encloses a low floor open to the west and northwest, with radial ravines on its outer eastern and southern flanks.",
+    "against": "The hollow is only about 3.5 to 4.5 km across and breached on one side, which fits an eroded or sector-collapsed single cone better than a caldera."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":17,\"candidates\":[{\"x\":860,\"y\":525,\"major\":270,\"minor\":220,\"angle\":80,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"A sharp horseshoe ridge encloses a low floor open to the west and northwest, with radial ravines on its outer eastern and southern flanks.\",\"against\":\"The hollow is only about 3.5 to 4.5 km across and breached on one side, which fits an eroded or sector-collapsed single cone better than a caldera.\"}]}"
+}

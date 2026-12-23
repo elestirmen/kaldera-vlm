@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E046",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryfTtS1Z9R484Y1zd9",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019548,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 542,
+  "output_tokens_details": {
+   "thinking_tokens": 348
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 60,
+  "candidates": [
+   {
+    "x": 1015,
+    "y": 598,
+    "major": 265,
+    "minor": 205,
+    "angle": 120,
+    "score": 58,
+    "form": "depression",
+    "evidence": "A steep horseshoe rim about 11-14 km across encloses a deep summit basin with a dissected central hill mass, at the focus of radial ridges and valleys on a broad shield volcano.",
+    "against": "The basin is wide open to the northeast along a broad valley and its inner walls are gullied, so it could be an erosional amphitheatre cut by headward or glacial erosion into the shield summit."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":60,\"candidates\":[{\"x\":1015,\"y\":598,\"major\":265,\"minor\":205,\"angle\":120,\"score\":58,\"form\":\"depression\",\"evidence\":\"A steep horseshoe rim about 11-14 km across encloses a deep summit basin with a dissected central hill mass, at the focus of radial ridges and valleys on a broad shield volcano.\",\"against\":\"The basin is wide open to the northeast along a broad valley and its inner walls are gullied, so it could be an erosional amphitheatre cut by headward or glacial erosion into the shield summit.\"}]}"
+}

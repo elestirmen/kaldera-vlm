@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P129",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjgWogxFuBZWqSc3mD",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022908,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 878,
+  "output_tokens_details": {
+   "thinking_tokens": 515
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 1075,
+    "y": 672,
+    "major": 250,
+    "minor": 195,
+    "angle": 15,
+    "score": 64,
+    "form": "partial_ring",
+    "evidence": "A high ridge with a steep, arcuate southeast-facing inner side and long radial outer gullies truncates an old cone, enclosing a flat-floored upland about 8-10 km wide filled with small domes, cones and craters.",
+    "against": "The eastern and southern margins are not a continuous scarp and are defined mostly by younger cones, so the floor could be an inter-volcano saddle or a sector-collapse scar."
+   },
+   {
+    "x": 1428,
+    "y": 515,
+    "major": 170,
+    "minor": 145,
+    "angle": 0,
+    "score": 24,
+    "form": "depression",
+    "evidence": "A smoothly curved, north-facing headwall about 6 km across encloses a deeply cut basin on the volcanic ridge, with gentler slopes falling away to the south.",
+    "against": "It is wide open to the north and drained by deep headward-cutting valleys, which fits an erosional amphitheatre or flank landslide better than a closed collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":1075,\"y\":672,\"major\":250,\"minor\":195,\"angle\":15,\"score\":64,\"form\":\"partial_ring\",\"evidence\":\"A high ridge with a steep, arcuate southeast-facing inner side and long radial outer gullies truncates an old cone, enclosing a flat-floored upland about 8-10 km wide filled with small domes, cones and craters.\",\"against\":\"The eastern and southern margins are not a continuous scarp and are defined mostly by younger cones, so the floor could be an inter-volcano saddle or a sector-collapse scar.\"},{\"x\":1428,\"y\":515,\"major\":170,\"minor\":145,\"angle\":0,\"score\":24,\"form\":\"depression\",\"evidence\":\"A smoothly curved, north-facing headwall about 6 km across encloses a deeply cut basin on the volcanic ridge, with gentler slopes falling away to the south.\",\"against\":\"It is wide open to the north and drained by deep headward-cutting valleys, which fits an erosional amphitheatre or flank landslide better than a closed collapse.\"}]}"
+}

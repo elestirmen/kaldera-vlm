@@ -1,0 +1,34 @@
+{
+ "kol": "TC",
+ "kod": "P003",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXeuL5FjdfrUzFowMES",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020844,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 803,
+  "output_tokens_details": {
+   "thinking_tokens": 681
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Northern Michoacán highlands between the Zacapu basin and Lake Cuitzeo, with Cerro El Tzirate and the north end of Lake Pátzcuaro to the south (Michoacán–Guanajuato volcanic field)",
+  "country": "Mexico",
+  "latitude": 19.93,
+  "longitude": -101.48,
+  "confidence": 91
+ },
+ "ham": "{\"place\":\"Northern Michoacán highlands between the Zacapu basin and Lake Cuitzeo, with Cerro El Tzirate and the north end of Lake Pátzcuaro to the south (Michoacán–Guanajuato volcanic field)\",\"country\":\"Mexico\",\"latitude\":19.93,\"longitude\":-101.48,\"confidence\":91}"
+}

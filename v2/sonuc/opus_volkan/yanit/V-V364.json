@@ -1,0 +1,87 @@
+{
+ "kol": "V",
+ "kod": "V364",
+ "parti": "msgbatch_01KKgAFCzT8bBpbU4GBtQV8w",
+ "ileti": "msg_011CiH7aKfsM84eWdKNnU44C",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018106,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 425,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 492,
+    "y": 88,
+    "diameter": 175,
+    "type": "scoria_cone",
+    "score": 88,
+    "evidence": "Large symmetrical steep isolated cone with small summit, radial gullies"
+   },
+   {
+    "x": 793,
+    "y": 38,
+    "diameter": 88,
+    "type": "scoria_cone",
+    "score": 95,
+    "evidence": "Steep cone, breached summit crater, lobate lava flow attached"
+   },
+   {
+    "x": 514,
+    "y": 330,
+    "diameter": 108,
+    "type": "scoria_cone",
+    "score": 95,
+    "evidence": "Isolated steep cone with crater breached to the east"
+   },
+   {
+    "x": 89,
+    "y": 380,
+    "diameter": 88,
+    "type": "scoria_cone",
+    "score": 77,
+    "evidence": "Isolated smooth conical hill on gentle plain"
+   },
+   {
+    "x": 601,
+    "y": 655,
+    "diameter": 38,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Small steep knob on upland, possibly eroded vent"
+   },
+   {
+    "x": 870,
+    "y": 358,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Small rounded mound on lava plateau"
+   },
+   {
+    "x": 72,
+    "y": 20,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Rounded steep hill near window edge, no clear crater"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":492,\"y\":88,\"diameter\":175,\"type\":\"scoria_cone\",\"score\":88,\"evidence\":\"Large symmetrical steep isolated cone with small summit, radial gullies\"},{\"x\":793,\"y\":38,\"diameter\":88,\"type\":\"scoria_cone\",\"score\":95,\"evidence\":\"Steep cone, breached summit crater, lobate lava flow attached\"},{\"x\":514,\"y\":330,\"diameter\":108,\"type\":\"scoria_cone\",\"score\":95,\"evidence\":\"Isolated steep cone with crater breached to the east\"},{\"x\":89,\"y\":380,\"diameter\":88,\"type\":\"scoria_cone\",\"score\":77,\"evidence\":\"Isolated smooth conical hill on gentle plain\"},{\"x\":601,\"y\":655,\"diameter\":38,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Small steep knob on upland, possibly eroded vent\"},{\"x\":870,\"y\":358,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Small rounded mound on lava plateau\"},{\"x\":72,\"y\":20,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Rounded steep hill near window edge, no clear crater\"}]}"
+}

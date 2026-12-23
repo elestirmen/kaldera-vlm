@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P080",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkEhhXUfYgBDeEnD2",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022808,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 868,
+  "output_tokens_details": {
+   "thinking_tokens": 553
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 665,
+    "y": 915,
+    "major": 330,
+    "minor": 260,
+    "angle": 70,
+    "score": 12,
+    "form": "other",
+    "evidence": "High interior basins and a broad upland near the crest of a large massif are partly enclosed by ridges, with valleys and smooth aprons radiating outward.",
+    "against": "The hollows are separate trough-shaped valleys with moraine-like ridges, which fits glacial erosion of an uplifted or intrusive massif, and there is no continuous collapse rim."
+   },
+   {
+    "x": 1297,
+    "y": 1022,
+    "major": 150,
+    "minor": 135,
+    "angle": 70,
+    "score": 8,
+    "form": "dome_and_moat",
+    "evidence": "An isolated rounded hill is almost encircled by low ground and curving drainage beside a river junction.",
+    "against": "The feature is small, has no outer raised rim, and sits among north-south fold ridges where river incision around a resistant hill or small intrusion explains it."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":665,\"y\":915,\"major\":330,\"minor\":260,\"angle\":70,\"score\":12,\"form\":\"other\",\"evidence\":\"High interior basins and a broad upland near the crest of a large massif are partly enclosed by ridges, with valleys and smooth aprons radiating outward.\",\"against\":\"The hollows are separate trough-shaped valleys with moraine-like ridges, which fits glacial erosion of an uplifted or intrusive massif, and there is no continuous collapse rim.\"},{\"x\":1297,\"y\":1022,\"major\":150,\"minor\":135,\"angle\":70,\"score\":8,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated rounded hill is almost encircled by low ground and curving drainage beside a river junction.\",\"against\":\"The feature is small, has no outer raised rim, and sits among north-south fold ridges where river incision around a resistant hill or small intrusion explains it.\"}]}"
+}

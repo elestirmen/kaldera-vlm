@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z034",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3dZB1r6i9TpumarQk",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023614,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 949,
+  "output_tokens_details": {
+   "thinking_tokens": 620
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 46,
+  "candidates": [
+   {
+    "x": 655,
+    "y": 1010,
+    "major": 430,
+    "minor": 310,
+    "angle": 18,
+    "score": 45,
+    "form": "partial_ring",
+    "evidence": "A high arcuate crest with a steep, south-facing inner wall truncates a radially dissected volcanic flank, and it encloses a low basin with small hills or domes along its southern side.",
+    "against": "The hollow is open to the south and drained by a converging, deeply cut stream network, so it could be an erosional or sector-collapse amphitheatre on an old stratovolcano."
+   },
+   {
+    "x": 925,
+    "y": 1275,
+    "major": 350,
+    "minor": 320,
+    "angle": 20,
+    "score": 14,
+    "form": "dome_ring",
+    "evidence": "Several steep, isolated hills form a rough ring around a lower central area south of the main volcanic edifice.",
+    "against": "The hills are irregular in spacing and shape with no continuous inward-facing scarp or moat, so they are more likely separate eroded domes or volcanic remnants."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":46,\"candidates\":[{\"x\":655,\"y\":1010,\"major\":430,\"minor\":310,\"angle\":18,\"score\":45,\"form\":\"partial_ring\",\"evidence\":\"A high arcuate crest with a steep, south-facing inner wall truncates a radially dissected volcanic flank, and it encloses a low basin with small hills or domes along its southern side.\",\"against\":\"The hollow is open to the south and drained by a converging, deeply cut stream network, so it could be an erosional or sector-collapse amphitheatre on an old stratovolcano.\"},{\"x\":925,\"y\":1275,\"major\":350,\"minor\":320,\"angle\":20,\"score\":14,\"form\":\"dome_ring\",\"evidence\":\"Several steep, isolated hills form a rough ring around a lower central area south of the main volcanic edifice.\",\"against\":\"The hills are irregular in spacing and shape with no continuous inward-facing scarp or moat, so they are more likely separate eroded domes or volcanic remnants.\"}]}"
+}

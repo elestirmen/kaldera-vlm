@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P012",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3Edf6PRuEnKx2zs9",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021198,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 707,
+  "output_tokens_details": {
+   "thinking_tokens": 365
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 750,
+    "y": 505,
+    "major": 245,
+    "minor": 150,
+    "angle": 95,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "Nested arcuate ridges curve around the north, west and east of a low floor open to the south, with small isolated hills near (785,580) and (740,630) hinting at a closed ring.",
+    "against": "The concentric, sharp-crested ridges converge northward like the nose of a plunging fold, and long parallel hogbacks nearby show folded layered rocks."
+   },
+   {
+    "x": 735,
+    "y": 785,
+    "major": 390,
+    "minor": 240,
+    "angle": 95,
+    "score": 13,
+    "form": "depression",
+    "evidence": "An oval low basin is enclosed by high ground on the west, south and east, with a curved, inward-facing scarp at its southern end near (740,920).",
+    "against": "The bounding ranges are elongate, linear and separate, matching the regional north-northeast structural grain, so an eroded fold or tectonic basin is more likely; there is no central dome or outer flank."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":750,\"y\":505,\"major\":245,\"minor\":150,\"angle\":95,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"Nested arcuate ridges curve around the north, west and east of a low floor open to the south, with small isolated hills near (785,580) and (740,630) hinting at a closed ring.\",\"against\":\"The concentric, sharp-crested ridges converge northward like the nose of a plunging fold, and long parallel hogbacks nearby show folded layered rocks.\"},{\"x\":735,\"y\":785,\"major\":390,\"minor\":240,\"angle\":95,\"score\":13,\"form\":\"depression\",\"evidence\":\"An oval low basin is enclosed by high ground on the west, south and east, with a curved, inward-facing scarp at its southern end near (740,920).\",\"against\":\"The bounding ranges are elongate, linear and separate, matching the regional north-northeast structural grain, so an eroded fold or tectonic basin is more likely; there is no central dome or outer flank.\"}]}"
+}

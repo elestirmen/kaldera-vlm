@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E268",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryfGyQYK8dcGysnzim",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.032164,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1804,
+  "output_tokens_details": {
+   "thinking_tokens": 1462
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 595,
+    "y": 450,
+    "major": 620,
+    "minor": 430,
+    "angle": 48,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "Isolated rugged hill clusters to the northwest, north and southwest stand around a broad low basin with small interior knobs, and dissected uplands close its eastern side, suggesting an eroded ring of domes and margin remnants.",
+    "against": "The west side is open and buried by a flat plain, there is no continuous scarp, and river erosion with scattered residual hills could produce the same pattern."
+   },
+   {
+    "x": 1430,
+    "y": 715,
+    "major": 330,
+    "minor": 250,
+    "angle": 40,
+    "score": 14,
+    "form": "depression",
+    "evidence": "A smooth flat-floored high basin is bordered on the north and west by an arc of high ground with drainage falling away outside it.",
+    "against": "The bordering highs are irregular dissected ridges without a steep inner wall, the east side is cut by the window edge, and a sediment-filled tectonic or erosional basin fits well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":595,\"y\":450,\"major\":620,\"minor\":430,\"angle\":48,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"Isolated rugged hill clusters to the northwest, north and southwest stand around a broad low basin with small interior knobs, and dissected uplands close its eastern side, suggesting an eroded ring of domes and margin remnants.\",\"against\":\"The west side is open and buried by a flat plain, there is no continuous scarp, and river erosion with scattered residual hills could produce the same pattern.\"},{\"x\":1430,\"y\":715,\"major\":330,\"minor\":250,\"angle\":40,\"score\":14,\"form\":\"depression\",\"evidence\":\"A smooth flat-floored high basin is bordered on the north and west by an arc of high ground with drainage falling away outside it.\",\"against\":\"The bordering highs are irregular dissected ridges without a steep inner wall, the east side is cut by the window edge, and a sediment-filled tectonic or erosional basin fits well.\"}]}"
+}

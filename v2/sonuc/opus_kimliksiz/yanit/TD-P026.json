@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P026",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMvy4NwZXcXTCN62GW",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.12958,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 11677,
+  "output_tokens_details": {
+   "thinking_tokens": 11592
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Yuxian–Guangling basin (Huliu River valley), between the Sanggan River basin and the Taihang/Xiaowutai ranges",
+  "country": "China",
+  "latitude": 39.9,
+  "longitude": 114.4,
+  "confidence": 10
+ },
+ "ham": "{\"place\":\"Yuxian–Guangling basin (Huliu River valley), between the Sanggan River basin and the Taihang/Xiaowutai ranges\",\"country\":\"China\",\"latitude\":39.9,\"longitude\":114.4,\"confidence\":10}"
+}

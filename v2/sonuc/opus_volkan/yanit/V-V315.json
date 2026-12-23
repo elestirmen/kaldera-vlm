@@ -1,0 +1,71 @@
+{
+ "kol": "V",
+ "kod": "V315",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78ipvWC2hThEP2ZX3S",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019596,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 574,
+  "output_tokens_details": {
+   "thinking_tokens": 245
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 145,
+    "y": 788,
+    "diameter": 115,
+    "type": "scoria_cone",
+    "score": 62,
+    "evidence": "Isolated smooth rounded cone standing on lava-like mesa surface"
+   },
+   {
+    "x": 460,
+    "y": 25,
+    "diameter": 150,
+    "type": "scoria_cone",
+    "score": 45,
+    "evidence": "Steep isolated conical hill above smooth plateau, cut by edge"
+   },
+   {
+    "x": 158,
+    "y": 1172,
+    "diameter": 110,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Isolated steep conical peak with radial gullies, possibly eroded plug"
+   },
+   {
+    "x": 1500,
+    "y": 1435,
+    "diameter": 130,
+    "type": "scoria_cone",
+    "score": 32,
+    "evidence": "Steep isolated high with radial flanks, cut by edge"
+   },
+   {
+    "x": 290,
+    "y": 25,
+    "diameter": 170,
+    "type": "scoria_cone",
+    "score": 27,
+    "evidence": "Smooth broad mound rising above plateau beside steeper cone"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":145,\"y\":788,\"diameter\":115,\"type\":\"scoria_cone\",\"score\":62,\"evidence\":\"Isolated smooth rounded cone standing on lava-like mesa surface\"},{\"x\":460,\"y\":25,\"diameter\":150,\"type\":\"scoria_cone\",\"score\":45,\"evidence\":\"Steep isolated conical hill above smooth plateau, cut by edge\"},{\"x\":158,\"y\":1172,\"diameter\":110,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Isolated steep conical peak with radial gullies, possibly eroded plug\"},{\"x\":1500,\"y\":1435,\"diameter\":130,\"type\":\"scoria_cone\",\"score\":32,\"evidence\":\"Steep isolated high with radial flanks, cut by edge\"},{\"x\":290,\"y\":25,\"diameter\":170,\"type\":\"scoria_cone\",\"score\":27,\"evidence\":\"Smooth broad mound rising above plateau beside steeper cone\"}]}"
+}

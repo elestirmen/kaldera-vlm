@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y033",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzLBCVvUWiN6QDy6a",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020458,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 633,
+  "output_tokens_details": {
+   "thinking_tokens": 456
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 97,
+  "candidates": [
+   {
+    "x": 772,
+    "y": 838,
+    "major": 605,
+    "minor": 385,
+    "angle": -5,
+    "score": 97,
+    "form": "depression",
+    "evidence": "A continuous steep inward-facing scarp encloses a deep flat-floored basin about 11 by 7 km, with radial gullies on the gentle outer flanks and small domes on the floor.",
+    "against": "The western end is elongated and scalloped against the neighbouring stratovolcano, so collapse there may be mixed with landsliding or erosion."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":97,\"candidates\":[{\"x\":772,\"y\":838,\"major\":605,\"minor\":385,\"angle\":-5,\"score\":97,\"form\":\"depression\",\"evidence\":\"A continuous steep inward-facing scarp encloses a deep flat-floored basin about 11 by 7 km, with radial gullies on the gentle outer flanks and small domes on the floor.\",\"against\":\"The western end is elongated and scalloped against the neighbouring stratovolcano, so collapse there may be mixed with landsliding or erosion.\"}]}"
+}

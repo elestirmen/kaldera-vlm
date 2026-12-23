@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "K04",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjgiD7kiobjE19JncE",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025698,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1157,
+  "output_tokens_details": {
+   "thinking_tokens": 732
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 185,
+    "y": 1385,
+    "major": 240,
+    "minor": 200,
+    "angle": 40,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "High peaks to the north, west and south partly enclose a smoother elevated interior about 8 km across that drains east through a narrow valley.",
+    "against": "The ring is irregular and strongly dissected, with no clear inward scarp, so it may be an ordinary eroded volcanic massif."
+   },
+   {
+    "x": 235,
+    "y": 595,
+    "major": 260,
+    "minor": 190,
+    "angle": 5,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "An arcuate high crest on the west, south and east encloses north-draining valleys, which suggests a breached and eroded volcanic edifice.",
+    "against": "Several radiating ridges fill the interior and there is no distinct floor, so headward erosion of a tilted range or old volcano explains it."
+   },
+   {
+    "x": 900,
+    "y": 915,
+    "major": 330,
+    "minor": 270,
+    "angle": 10,
+    "score": 14,
+    "form": "arcuate_drainage",
+    "evidence": "A central high is partly encircled by curving drainage to the north and a low, moat-like depression to the west.",
+    "against": "The central high looks like a low shield or cone that deflects streams around its base, and no outer collapse rim is visible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":185,\"y\":1385,\"major\":240,\"minor\":200,\"angle\":40,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"High peaks to the north, west and south partly enclose a smoother elevated interior about 8 km across that drains east through a narrow valley.\",\"against\":\"The ring is irregular and strongly dissected, with no clear inward scarp, so it may be an ordinary eroded volcanic massif.\"},{\"x\":235,\"y\":595,\"major\":260,\"minor\":190,\"angle\":5,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"An arcuate high crest on the west, south and east encloses north-draining valleys, which suggests a breached and eroded volcanic edifice.\",\"against\":\"Several radiating ridges fill the interior and there is no distinct floor, so headward erosion of a tilted range or old volcano explains it.\"},{\"x\":900,\"y\":915,\"major\":330,\"minor\":270,\"angle\":10,\"score\":14,\"form\":\"arcuate_drainage\",\"evidence\":\"A central high is partly encircled by curving drainage to the north and a low, moat-like depression to the west.\",\"against\":\"The central high looks like a low shield or cone that deflects streams around its base, and no outer collapse rim is visible.\"}]}"
+}

@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E271",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYhopjT6KZ3KKdFYe",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020434,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 631,
+  "output_tokens_details": {
+   "thinking_tokens": 440
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 815,
+    "y": 590,
+    "major": 620,
+    "minor": 500,
+    "angle": 100,
+    "score": 16,
+    "form": "dome_and_moat",
+    "evidence": "A high central massif with roughly radial spurs is partly bordered on the west and southwest by lower dissected ground and curving valleys, with discontinuous outer hills beyond.",
+    "against": "The valleys do not form a continuous moat, the east side opens directly onto alluvial fans, and the relief fits an eroded pluton or uplifted fault block with ordinary radial drainage."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":815,\"y\":590,\"major\":620,\"minor\":500,\"angle\":100,\"score\":16,\"form\":\"dome_and_moat\",\"evidence\":\"A high central massif with roughly radial spurs is partly bordered on the west and southwest by lower dissected ground and curving valleys, with discontinuous outer hills beyond.\",\"against\":\"The valleys do not form a continuous moat, the east side opens directly onto alluvial fans, and the relief fits an eroded pluton or uplifted fault block with ordinary radial drainage.\"}]}"
+}

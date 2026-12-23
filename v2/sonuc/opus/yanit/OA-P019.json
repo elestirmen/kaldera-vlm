@@ -1,0 +1,43 @@
+{
+ "kol": "OA",
+ "kod": "P019",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjhkiUoXwwBzDa7ugE",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021108,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 698,
+  "output_tokens_details": {
+   "thinking_tokens": 522
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 865,
+    "y": 905,
+    "major": 390,
+    "minor": 330,
+    "angle": 20,
+    "score": 12,
+    "form": "arcuate_drainage",
+    "evidence": "A broad trunk valley curves around the west, north and north-east sides of a dissected upland, with an inner arcuate valley near its north-eastern flank.",
+    "against": "The valley looks like a through-going glacial or fluvial trough with angular bends, and there is no closed rim, inward-facing scarp or clear moat on the south side."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":865,\"y\":905,\"major\":390,\"minor\":330,\"angle\":20,\"score\":12,\"form\":\"arcuate_drainage\",\"evidence\":\"A broad trunk valley curves around the west, north and north-east sides of a dissected upland, with an inner arcuate valley near its north-eastern flank.\",\"against\":\"The valley looks like a through-going glacial or fluvial trough with angular bends, and there is no closed rim, inward-facing scarp or clear moat on the south side.\"}]}"
+}

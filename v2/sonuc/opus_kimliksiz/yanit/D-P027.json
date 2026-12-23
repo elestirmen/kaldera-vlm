@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "P027",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMw6zbiq5BWdr3JWQm",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023628,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 950,
+  "output_tokens_details": {
+   "thinking_tokens": 758
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 84,
+  "candidates": [
+   {
+    "x": 962,
+    "y": 850,
+    "major": 740,
+    "minor": 500,
+    "angle": 94,
+    "score": 84,
+    "form": "dome_and_moat",
+    "evidence": "Steep inward-facing scarps on the west, south and southeast enclose a flat low moat around clustered lobate lava domes and flows, with outer slopes draining away from the southern rim.",
+    "against": "The northern and northeastern rim is indistinct or buried by lavas, and the straight western scarp and nearby linear escarpments could reflect a fault-bounded tectonic basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":84,\"candidates\":[{\"x\":962,\"y\":850,\"major\":740,\"minor\":500,\"angle\":94,\"score\":84,\"form\":\"dome_and_moat\",\"evidence\":\"Steep inward-facing scarps on the west, south and southeast enclose a flat low moat around clustered lobate lava domes and flows, with outer slopes draining away from the southern rim.\",\"against\":\"The northern and northeastern rim is indistinct or buried by lavas, and the straight western scarp and nearby linear escarpments could reflect a fault-bounded tectonic basin.\"}]}"
+}

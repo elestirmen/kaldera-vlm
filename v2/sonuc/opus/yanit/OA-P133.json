@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P133",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3EPEtjbhbJF2sGtk",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022448,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 832,
+  "output_tokens_details": {
+   "thinking_tokens": 520
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 17,
+  "candidates": [
+   {
+    "x": 445,
+    "y": 765,
+    "major": 210,
+    "minor": 170,
+    "angle": 120,
+    "score": 14,
+    "form": "dome_ring",
+    "evidence": "A cluster of smooth, rounded high summits separated by shallow interior valleys stands beside a gently sloping plateau, resembling a dome group on a volcanic highland.",
+    "against": "There is no continuous rim, moat or closed collapse margin, and the southern edge looks like ordinary headward erosion of a high plateau."
+   },
+   {
+    "x": 815,
+    "y": 450,
+    "major": 155,
+    "minor": 130,
+    "angle": 0,
+    "score": 10,
+    "form": "partial_ring",
+    "evidence": "An arcuate group of hills curves around a small, lower interior that opens to the south, rising above smooth surrounding plains.",
+    "against": "The hills align with nearby straight, tilted northeast-trending ridges, so folded or faulted strata with an erosional embayment explain the shape better."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":17,\"candidates\":[{\"x\":445,\"y\":765,\"major\":210,\"minor\":170,\"angle\":120,\"score\":14,\"form\":\"dome_ring\",\"evidence\":\"A cluster of smooth, rounded high summits separated by shallow interior valleys stands beside a gently sloping plateau, resembling a dome group on a volcanic highland.\",\"against\":\"There is no continuous rim, moat or closed collapse margin, and the southern edge looks like ordinary headward erosion of a high plateau.\"},{\"x\":815,\"y\":450,\"major\":155,\"minor\":130,\"angle\":0,\"score\":10,\"form\":\"partial_ring\",\"evidence\":\"An arcuate group of hills curves around a small, lower interior that opens to the south, rising above smooth surrounding plains.\",\"against\":\"The hills align with nearby straight, tilted northeast-trending ridges, so folded or faulted strata with an erosional embayment explain the shape better.\"}]}"
+}

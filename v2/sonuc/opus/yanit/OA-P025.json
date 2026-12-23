@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P025",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3GrqASirXPFdMcbR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027228,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1310,
+  "output_tokens_details": {
+   "thinking_tokens": 980
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 705,
+    "y": 100,
+    "major": 260,
+    "minor": 170,
+    "angle": 20,
+    "score": 27,
+    "form": "depression",
+    "evidence": "The summit of the large radially drained volcano is a broad cluster of high peaks around a deep, steep-walled hollow that opens southeast into a single wide trunk valley, as in a breached summit caldera.",
+    "against": "Data gaps hide much of the floor and walls, and glacial or fluvial erosion or flank collapse of a stratovolcano summit could produce the same breached hollow."
+   },
+   {
+    "x": 1320,
+    "y": 400,
+    "major": 380,
+    "minor": 290,
+    "angle": 25,
+    "score": 8,
+    "form": "arcuate_drainage",
+    "evidence": "A curved valley and steep outward-facing scarp wrap the north and east sides of a raised, dissected block.",
+    "against": "The arc is open to the southwest, where the block slopes gently away without a rim, which fits river incision or landsliding along a plateau edge better than collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":705,\"y\":100,\"major\":260,\"minor\":170,\"angle\":20,\"score\":27,\"form\":\"depression\",\"evidence\":\"The summit of the large radially drained volcano is a broad cluster of high peaks around a deep, steep-walled hollow that opens southeast into a single wide trunk valley, as in a breached summit caldera.\",\"against\":\"Data gaps hide much of the floor and walls, and glacial or fluvial erosion or flank collapse of a stratovolcano summit could produce the same breached hollow.\"},{\"x\":1320,\"y\":400,\"major\":380,\"minor\":290,\"angle\":25,\"score\":8,\"form\":\"arcuate_drainage\",\"evidence\":\"A curved valley and steep outward-facing scarp wrap the north and east sides of a raised, dissected block.\",\"against\":\"The arc is open to the southwest, where the block slopes gently away without a rim, which fits river incision or landsliding along a plateau edge better than collapse.\"}]}"
+}

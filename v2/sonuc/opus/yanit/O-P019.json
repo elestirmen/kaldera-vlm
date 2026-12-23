@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P019",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkKfcwCPTBN6sPUyf",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020208,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 608,
+  "output_tokens_details": {
+   "thinking_tokens": 439
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 10,
+  "candidates": [
+   {
+    "x": 655,
+    "y": 915,
+    "major": 390,
+    "minor": 330,
+    "angle": 20,
+    "score": 8,
+    "form": "arcuate_drainage",
+    "evidence": "Deep valleys curve around the north and east sides of an isolated high massif, giving a partial annular drainage pattern about 14 km across.",
+    "against": "The valleys are straight-sided, glacially widened trunk segments that join the regional network, with no inward-facing scarp, closed ring or radial outer slope."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":10,\"candidates\":[{\"x\":655,\"y\":915,\"major\":390,\"minor\":330,\"angle\":20,\"score\":8,\"form\":\"arcuate_drainage\",\"evidence\":\"Deep valleys curve around the north and east sides of an isolated high massif, giving a partial annular drainage pattern about 14 km across.\",\"against\":\"The valleys are straight-sided, glacially widened trunk segments that join the regional network, with no inward-facing scarp, closed ring or radial outer slope.\"}]}"
+}

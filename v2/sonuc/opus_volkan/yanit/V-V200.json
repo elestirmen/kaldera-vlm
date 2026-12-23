@@ -1,0 +1,63 @@
+{
+ "kol": "V",
+ "kod": "V200",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78iPstMGMPXBJKrhvu",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020066,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 621,
+  "output_tokens_details": {
+   "thinking_tokens": 359
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 225,
+    "y": 395,
+    "diameter": 520,
+    "type": "composite_volcano",
+    "score": 32,
+    "evidence": "High conical peak, radial ridges, lobate flow-like eastern apron"
+   },
+   {
+    "x": 55,
+    "y": 635,
+    "diameter": 320,
+    "type": "lava_dome",
+    "score": 33,
+    "evidence": "Broad steep-sided high massif with rough, blocky surface"
+   },
+   {
+    "x": 1262,
+    "y": 1165,
+    "diameter": 270,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Isolated steep hill on plain, radial gullies, eroded summit"
+   },
+   {
+    "x": 130,
+    "y": 170,
+    "diameter": 260,
+    "type": "lava_dome",
+    "score": 20,
+    "evidence": "Steep high peak beside main edifice, strongly dissected flanks"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":225,\"y\":395,\"diameter\":520,\"type\":\"composite_volcano\",\"score\":32,\"evidence\":\"High conical peak, radial ridges, lobate flow-like eastern apron\"},{\"x\":55,\"y\":635,\"diameter\":320,\"type\":\"lava_dome\",\"score\":33,\"evidence\":\"Broad steep-sided high massif with rough, blocky surface\"},{\"x\":1262,\"y\":1165,\"diameter\":270,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Isolated steep hill on plain, radial gullies, eroded summit\"},{\"x\":130,\"y\":170,\"diameter\":260,\"type\":\"lava_dome\",\"score\":20,\"evidence\":\"Steep high peak beside main edifice, strongly dissected flanks\"}]}"
+}

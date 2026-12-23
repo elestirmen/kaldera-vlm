@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E103",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryesfPuyVNhrw533Mn",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.032858,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1873,
+  "output_tokens_details": {
+   "thinking_tokens": 1664
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 945,
+    "y": 660,
+    "major": 430,
+    "minor": 390,
+    "angle": 0,
+    "score": 48,
+    "form": "arcuate_drainage",
+    "evidence": "The highest crest curves around a deeply cut inner basin near (970,640) with converging headwater valleys, and valleys radiate outward from the arc on its west, south and east sides, as expected of resistant caldera fill or moat lavas around an eroded core.",
+    "against": "There is no closed rim or clear annular moat, and the basin opens north, so it could be an ordinary erosional amphitheatre in an uplifted fault-block range."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":945,\"y\":660,\"major\":430,\"minor\":390,\"angle\":0,\"score\":48,\"form\":\"arcuate_drainage\",\"evidence\":\"The highest crest curves around a deeply cut inner basin near (970,640) with converging headwater valleys, and valleys radiate outward from the arc on its west, south and east sides, as expected of resistant caldera fill or moat lavas around an eroded core.\",\"against\":\"There is no closed rim or clear annular moat, and the basin opens north, so it could be an ordinary erosional amphitheatre in an uplifted fault-block range.\"}]}"
+}

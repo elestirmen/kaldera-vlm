@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E218",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1s5KhFjref2g3hAUC",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.03041,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 1760,
+  "output_tokens_details": {
+   "thinking_tokens": 1645
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Redmond–Powell Butte area, Deschutes Basin, Central Oregon (Newberry Volcano, Three Sisters, Prineville and Lake Billy Chinook in the window; image appears mirrored/rotated)",
+  "country": "United States",
+  "latitude": 44.21,
+  "longitude": -121.04,
+  "confidence": 93
+ },
+ "ham": "{\"place\":\"Redmond–Powell Butte area, Deschutes Basin, Central Oregon (Newberry Volcano, Three Sisters, Prineville and Lake Billy Chinook in the window; image appears mirrored/rotated)\",\"country\":\"United States\",\"latitude\":44.21,\"longitude\":-121.04,\"confidence\":93}"
+}

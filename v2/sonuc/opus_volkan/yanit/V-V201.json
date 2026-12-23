@@ -1,0 +1,63 @@
+{
+ "kol": "V",
+ "kod": "V201",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78iNdsqV8kwGoYSJ6V",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021586,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 773,
+  "output_tokens_details": {
+   "thinking_tokens": 518
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 335,
+    "y": 430,
+    "diameter": 480,
+    "type": "composite_volcano",
+    "score": 32,
+    "evidence": "Conical peak, radial ridges, lobate flow-like eastern apron"
+   },
+   {
+    "x": 1350,
+    "y": 1190,
+    "diameter": 270,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Isolated steep eroded mound rising from smooth plain"
+   },
+   {
+    "x": 130,
+    "y": 670,
+    "diameter": 450,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Broad high massif with rough, hummocky, lobate surface"
+   },
+   {
+    "x": 240,
+    "y": 195,
+    "diameter": 300,
+    "type": "lava_dome",
+    "score": 20,
+    "evidence": "Steep peak with radiating spurs, strongly dissected"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":335,\"y\":430,\"diameter\":480,\"type\":\"composite_volcano\",\"score\":32,\"evidence\":\"Conical peak, radial ridges, lobate flow-like eastern apron\"},{\"x\":1350,\"y\":1190,\"diameter\":270,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Isolated steep eroded mound rising from smooth plain\"},{\"x\":130,\"y\":670,\"diameter\":450,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Broad high massif with rough, hummocky, lobate surface\"},{\"x\":240,\"y\":195,\"diameter\":300,\"type\":\"lava_dome\",\"score\":20,\"evidence\":\"Steep peak with radiating spurs, strongly dissected\"}]}"
+}

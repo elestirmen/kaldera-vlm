@@ -1,0 +1,191 @@
+{
+ "kol": "V",
+ "kod": "V203",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7Kq3nGG69r6zTQy3iX",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025476,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 1162,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1051,
+    "y": 642,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 95,
+    "evidence": "Steep cone with summit crater breached to south"
+   },
+   {
+    "x": 1408,
+    "y": 461,
+    "diameter": 62,
+    "type": "scoria_cone",
+    "score": 92,
+    "evidence": "Small steep horseshoe cone breached northward"
+   },
+   {
+    "x": 1419,
+    "y": 546,
+    "diameter": 80,
+    "type": "scoria_cone",
+    "score": 93,
+    "evidence": "Steep isolated cone with summit crater, aligned with others"
+   },
+   {
+    "x": 1448,
+    "y": 337,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 82,
+    "evidence": "Small steep isolated cone on vent alignment"
+   },
+   {
+    "x": 1464,
+    "y": 412,
+    "diameter": 72,
+    "type": "maar",
+    "score": 62,
+    "evidence": "Low arcuate rim around broad shallow crater"
+   },
+   {
+    "x": 1459,
+    "y": 757,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 88,
+    "evidence": "Small cone breached north, on north-south alignment"
+   },
+   {
+    "x": 1457,
+    "y": 864,
+    "diameter": 28,
+    "type": "scoria_cone",
+    "score": 62,
+    "evidence": "Tiny steep mound along cone alignment"
+   },
+   {
+    "x": 772,
+    "y": 632,
+    "diameter": 160,
+    "type": "maar",
+    "score": 88,
+    "evidence": "Large circular crater cut into surface, raised rim"
+   },
+   {
+    "x": 983,
+    "y": 774,
+    "diameter": 125,
+    "type": "scoria_cone",
+    "score": 85,
+    "evidence": "Steep cone with summit craters on western side"
+   },
+   {
+    "x": 1073,
+    "y": 872,
+    "diameter": 125,
+    "type": "lava_dome",
+    "score": 60,
+    "evidence": "Rounded steep-sided bulbous mound, smooth convex top"
+   },
+   {
+    "x": 1362,
+    "y": 1088,
+    "diameter": 165,
+    "type": "lava_dome",
+    "score": 68,
+    "evidence": "Bulbous lobate mound with steep rounded margin"
+   },
+   {
+    "x": 805,
+    "y": 165,
+    "diameter": 250,
+    "type": "lava_dome",
+    "score": 60,
+    "evidence": "Isolated steep conical massif with radial gullies on plain"
+   },
+   {
+    "x": 465,
+    "y": 1345,
+    "diameter": 310,
+    "type": "caldera",
+    "score": 40,
+    "evidence": "Arcuate high rim enclosing moat and central mound"
+   },
+   {
+    "x": 452,
+    "y": 1328,
+    "diameter": 85,
+    "type": "lava_dome",
+    "score": 30,
+    "evidence": "Rounded mound with concentric top inside arcuate depression"
+   },
+   {
+    "x": 835,
+    "y": 950,
+    "diameter": 330,
+    "type": "composite_volcano",
+    "score": 35,
+    "evidence": "Dissected high edifice with radiating ridges from summit"
+   },
+   {
+    "x": 1440,
+    "y": 1430,
+    "diameter": 330,
+    "type": "composite_volcano",
+    "score": 30,
+    "evidence": "High massif at window edge with radiating ridges"
+   },
+   {
+    "x": 400,
+    "y": 705,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 28,
+    "evidence": "Elongated steep-sided smooth mound above gentle slopes"
+   },
+   {
+    "x": 255,
+    "y": 830,
+    "diameter": 115,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Smooth lobate mound with steep southeastern margin"
+   },
+   {
+    "x": 143,
+    "y": 980,
+    "diameter": 80,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Small rounded mound standing above dissected slope"
+   },
+   {
+    "x": 345,
+    "y": 346,
+    "diameter": 27,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Tiny isolated rounded mound on plain edge"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1051,\"y\":642,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":95,\"evidence\":\"Steep cone with summit crater breached to south\"},{\"x\":1408,\"y\":461,\"diameter\":62,\"type\":\"scoria_cone\",\"score\":92,\"evidence\":\"Small steep horseshoe cone breached northward\"},{\"x\":1419,\"y\":546,\"diameter\":80,\"type\":\"scoria_cone\",\"score\":93,\"evidence\":\"Steep isolated cone with summit crater, aligned with others\"},{\"x\":1448,\"y\":337,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":82,\"evidence\":\"Small steep isolated cone on vent alignment\"},{\"x\":1464,\"y\":412,\"diameter\":72,\"type\":\"maar\",\"score\":62,\"evidence\":\"Low arcuate rim around broad shallow crater\"},{\"x\":1459,\"y\":757,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":88,\"evidence\":\"Small cone breached north, on north-south alignment\"},{\"x\":1457,\"y\":864,\"diameter\":28,\"type\":\"scoria_cone\",\"score\":62,\"evidence\":\"Tiny steep mound along cone alignment\"},{\"x\":772,\"y\":632,\"diameter\":160,\"type\":\"maar\",\"score\":88,\"evidence\":\"Large circular crater cut into surface, raised rim\"},{\"x\":983,\"y\":774,\"diameter\":125,\"type\":\"scoria_cone\",\"score\":85,\"evidence\":\"Steep cone with summit craters on western side\"},{\"x\":1073,\"y\":872,\"diameter\":125,\"type\":\"lava_dome\",\"score\":60,\"evidence\":\"Rounded steep-sided bulbous mound, smooth convex top\"},{\"x\":1362,\"y\":1088,\"diameter\":165,\"type\":\"lava_dome\",\"score\":68,\"evidence\":\"Bulbous lobate mound with steep rounded margin\"},{\"x\":805,\"y\":165,\"diameter\":250,\"type\":\"lava_dome\",\"score\":60,\"evidence\":\"Isolated steep conical massif with radial gullies on plain\"},{\"x\":465,\"y\":1345,\"diameter\":310,\"type\":\"caldera\",\"score\":40,\"evidence\":\"Arcuate high rim enclosing moat and central mound\"},{\"x\":452,\"y\":1328,\"diameter\":85,\"type\":\"lava_dome\",\"score\":30,\"evidence\":\"Rounded mound with concentric top inside arcuate depression\"},{\"x\":835,\"y\":950,\"diameter\":330,\"type\":\"composite_volcano\",\"score\":35,\"evidence\":\"Dissected high edifice with radiating ridges from summit\"},{\"x\":1440,\"y\":1430,\"diameter\":330,\"type\":\"composite_volcano\",\"score\":30,\"evidence\":\"High massif at window edge with radiating ridges\"},{\"x\":400,\"y\":705,\"diameter\":150,\"type\":\"lava_dome\",\"score\":28,\"evidence\":\"Elongated steep-sided smooth mound above gentle slopes\"},{\"x\":255,\"y\":830,\"diameter\":115,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Smooth lobate mound with steep southeastern margin\"},{\"x\":143,\"y\":980,\"diameter\":80,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Small rounded mound standing above dissected slope\"},{\"x\":345,\"y\":346,\"diameter\":27,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Tiny isolated rounded mound on plain edge\"}]}"
+}

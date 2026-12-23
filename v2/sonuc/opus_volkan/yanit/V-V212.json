@@ -1,0 +1,47 @@
+{
+ "kol": "V",
+ "kod": "V212",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78jHD4at761X9d1UNG",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.017386,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 353,
+  "output_tokens_details": {
+   "thinking_tokens": 205
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1288,
+    "y": 1324,
+    "diameter": 52,
+    "type": "scoria_cone",
+    "score": 62,
+    "evidence": "Isolated steep rounded cone rising from rough lava-like surface"
+   },
+   {
+    "x": 1320,
+    "y": 1374,
+    "diameter": 44,
+    "type": "scoria_cone",
+    "score": 46,
+    "evidence": "Smaller elongated mound aligned with adjacent cone, hummocky lava surroundings"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1288,\"y\":1324,\"diameter\":52,\"type\":\"scoria_cone\",\"score\":62,\"evidence\":\"Isolated steep rounded cone rising from rough lava-like surface\"},{\"x\":1320,\"y\":1374,\"diameter\":44,\"type\":\"scoria_cone\",\"score\":46,\"evidence\":\"Smaller elongated mound aligned with adjacent cone, hummocky lava surroundings\"}]}"
+}

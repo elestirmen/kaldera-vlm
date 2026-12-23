@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E202",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryf6ozPc76z5du9TKg",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020048,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 592,
+  "output_tokens_details": {
+   "thinking_tokens": 408
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 1155,
+    "y": 890,
+    "major": 330,
+    "minor": 270,
+    "angle": 35,
+    "score": 11,
+    "form": "arcuate_drainage",
+    "evidence": "Curved trunk valleys wrap the southwest, south and east sides of a high, partly flat-topped massif, giving a partial annular drainage pattern about 10 to 12 km across.",
+    "against": "The valleys are glacial troughs that belong to the regional branching network, the northern side is open, and there is no inward-facing scarp or matching outer rim."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":1155,\"y\":890,\"major\":330,\"minor\":270,\"angle\":35,\"score\":11,\"form\":\"arcuate_drainage\",\"evidence\":\"Curved trunk valleys wrap the southwest, south and east sides of a high, partly flat-topped massif, giving a partial annular drainage pattern about 10 to 12 km across.\",\"against\":\"The valleys are glacial troughs that belong to the regional branching network, the northern side is open, and there is no inward-facing scarp or matching outer rim.\"}]}"
+}

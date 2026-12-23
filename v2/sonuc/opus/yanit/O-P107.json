@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P107",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkfFf5NPUrJm4zxE2",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023098,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 897,
+  "output_tokens_details": {
+   "thinking_tokens": 578
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 925,
+    "y": 478,
+    "major": 150,
+    "minor": 125,
+    "angle": 70,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "An isolated volcanic edifice with smooth outer flanks and radial drainage has a steep arcuate west and south rim around a hummocky floor open to the northeast.",
+    "against": "The horseshoe shape, hummocky floor and roughly 5 km width fit a flank-collapse landslide scar better than a caldera."
+   },
+   {
+    "x": 1235,
+    "y": 1225,
+    "major": 330,
+    "minor": 270,
+    "angle": 10,
+    "score": 10,
+    "form": "partial_ring",
+    "evidence": "Lower dissected ground is partly enclosed by a curved high ridge on the west and isolated high peaks on the east, with valleys to the north and south.",
+    "against": "The rim is discontinuous and the drainage is mostly dendritic and runs through to the east, so ordinary fluvial erosion explains it."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":925,\"y\":478,\"major\":150,\"minor\":125,\"angle\":70,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"An isolated volcanic edifice with smooth outer flanks and radial drainage has a steep arcuate west and south rim around a hummocky floor open to the northeast.\",\"against\":\"The horseshoe shape, hummocky floor and roughly 5 km width fit a flank-collapse landslide scar better than a caldera.\"},{\"x\":1235,\"y\":1225,\"major\":330,\"minor\":270,\"angle\":10,\"score\":10,\"form\":\"partial_ring\",\"evidence\":\"Lower dissected ground is partly enclosed by a curved high ridge on the west and isolated high peaks on the east, with valleys to the north and south.\",\"against\":\"The rim is discontinuous and the drainage is mostly dendritic and runs through to the east, so ordinary fluvial erosion explains it.\"}]}"
+}

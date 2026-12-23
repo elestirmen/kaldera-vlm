@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P057",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkETWvTmTg42CzhqV",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021988,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 786,
+  "output_tokens_details": {
+   "thinking_tokens": 588
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 32,
+  "candidates": [
+   {
+    "x": 900,
+    "y": 205,
+    "major": 375,
+    "minor": 310,
+    "angle": 60,
+    "score": 30,
+    "form": "arcuate_drainage",
+    "evidence": "A broad oval massif with a smooth, domed southern upland is almost encircled by curving, deeply cut valleys on its north, east, south and southwest sides, resembling a resurgent block with an annular moat.",
+    "against": "The valleys look glacially widened and join the regional through-valley network, there is no clear outer rim or inward-facing scarp, and a resistant pluton could produce the same pattern."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":32,\"candidates\":[{\"x\":900,\"y\":205,\"major\":375,\"minor\":310,\"angle\":60,\"score\":30,\"form\":\"arcuate_drainage\",\"evidence\":\"A broad oval massif with a smooth, domed southern upland is almost encircled by curving, deeply cut valleys on its north, east, south and southwest sides, resembling a resurgent block with an annular moat.\",\"against\":\"The valleys look glacially widened and join the regional through-valley network, there is no clear outer rim or inward-facing scarp, and a resistant pluton could produce the same pattern.\"}]}"
+}

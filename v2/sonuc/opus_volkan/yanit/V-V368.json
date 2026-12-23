@@ -1,0 +1,95 @@
+{
+ "kol": "V",
+ "kod": "V368",
+ "parti": "msgbatch_01CSnsESQziop1TuDDYRvzX9",
+ "ileti": "msg_011CiH6hrR8TrtCo2DfaQQ2F",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023136,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 928,
+  "output_tokens_details": {
+   "thinking_tokens": 440
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 578,
+    "y": 268,
+    "diameter": 285,
+    "type": "lava_dome",
+    "score": 88,
+    "evidence": "Steep bulbous isolated massif, rough summit, encircling moat"
+   },
+   {
+    "x": 660,
+    "y": 95,
+    "diameter": 165,
+    "type": "lava_dome",
+    "score": 60,
+    "evidence": "Steep rounded mound with radial gullies adjoining main dome"
+   },
+   {
+    "x": 820,
+    "y": 405,
+    "diameter": 170,
+    "type": "lava_dome",
+    "score": 64,
+    "evidence": "Rough hummocky mound nested inside arcuate low rim"
+   },
+   {
+    "x": 765,
+    "y": 235,
+    "diameter": 180,
+    "type": "lava_dome",
+    "score": 42,
+    "evidence": "Steep crescent massif wrapping main dome, possible older dome"
+   },
+   {
+    "x": 828,
+    "y": 390,
+    "diameter": 250,
+    "type": "maar",
+    "score": 42,
+    "evidence": "Arcuate low rim surrounding central dome, possible tuff ring"
+   },
+   {
+    "x": 480,
+    "y": 465,
+    "diameter": 215,
+    "type": "maar",
+    "score": 33,
+    "evidence": "Gullied arcuate rim with inner depression, tuff ring remnant"
+   },
+   {
+    "x": 68,
+    "y": 1055,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Isolated steep rounded conical hill with radial gullies"
+   },
+   {
+    "x": 740,
+    "y": 0,
+    "diameter": 110,
+    "type": "maar",
+    "score": 20,
+    "evidence": "Curved rim at window edge beside dome complex"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":578,\"y\":268,\"diameter\":285,\"type\":\"lava_dome\",\"score\":88,\"evidence\":\"Steep bulbous isolated massif, rough summit, encircling moat\"},{\"x\":660,\"y\":95,\"diameter\":165,\"type\":\"lava_dome\",\"score\":60,\"evidence\":\"Steep rounded mound with radial gullies adjoining main dome\"},{\"x\":820,\"y\":405,\"diameter\":170,\"type\":\"lava_dome\",\"score\":64,\"evidence\":\"Rough hummocky mound nested inside arcuate low rim\"},{\"x\":765,\"y\":235,\"diameter\":180,\"type\":\"lava_dome\",\"score\":42,\"evidence\":\"Steep crescent massif wrapping main dome, possible older dome\"},{\"x\":828,\"y\":390,\"diameter\":250,\"type\":\"maar\",\"score\":42,\"evidence\":\"Arcuate low rim surrounding central dome, possible tuff ring\"},{\"x\":480,\"y\":465,\"diameter\":215,\"type\":\"maar\",\"score\":33,\"evidence\":\"Gullied arcuate rim with inner depression, tuff ring remnant\"},{\"x\":68,\"y\":1055,\"diameter\":150,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Isolated steep rounded conical hill with radial gullies\"},{\"x\":740,\"y\":0,\"diameter\":110,\"type\":\"maar\",\"score\":20,\"evidence\":\"Curved rim at window edge beside dome complex\"}]}"
+}

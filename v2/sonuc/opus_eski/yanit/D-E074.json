@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E074",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1qjxfhWZMPzP8HAZ4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.028148,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1402,
+  "output_tokens_details": {
+   "thinking_tokens": 1071
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 1185,
+    "y": 1335,
+    "major": 440,
+    "minor": 340,
+    "angle": 15,
+    "score": 22,
+    "form": "arcuate_drainage",
+    "evidence": "A broad, deeply dissected highland has a curved drainage line wrapping its northern and northwestern edge and closely spaced radial to subparallel canyons cutting its interior.",
+    "against": "The high crest is linear and range-parallel with a straight eastern edge, which fits a tilted fault block, and no closed rim or moat is visible."
+   },
+   {
+    "x": 555,
+    "y": 750,
+    "major": 390,
+    "minor": 300,
+    "angle": 70,
+    "score": 18,
+    "form": "partial_ring",
+    "evidence": "Irregular clusters of low hills on the north and west face the embayed flank of the main range across a lower, partly alluviated interior, giving a crude broken ring.",
+    "against": "The hills also line up as a north-northeast chain parallel to the main valley, so they may simply be fault-block ridges beside a tectonic basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":1185,\"y\":1335,\"major\":440,\"minor\":340,\"angle\":15,\"score\":22,\"form\":\"arcuate_drainage\",\"evidence\":\"A broad, deeply dissected highland has a curved drainage line wrapping its northern and northwestern edge and closely spaced radial to subparallel canyons cutting its interior.\",\"against\":\"The high crest is linear and range-parallel with a straight eastern edge, which fits a tilted fault block, and no closed rim or moat is visible.\"},{\"x\":555,\"y\":750,\"major\":390,\"minor\":300,\"angle\":70,\"score\":18,\"form\":\"partial_ring\",\"evidence\":\"Irregular clusters of low hills on the north and west face the embayed flank of the main range across a lower, partly alluviated interior, giving a crude broken ring.\",\"against\":\"The hills also line up as a north-northeast chain parallel to the main valley, so they may simply be fault-block ridges beside a tectonic basin.\"}]}"
+}

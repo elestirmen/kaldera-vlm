@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P091",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjiwQZwvahewAiTzFG",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.039678,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 2555,
+  "output_tokens_details": {
+   "thinking_tokens": 2217
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 870,
+    "y": 810,
+    "major": 800,
+    "minor": 540,
+    "angle": 75,
+    "score": 60,
+    "form": "partial_ring",
+    "evidence": "A broad, high, rugged interior with irregular low-relief basins is bounded on the right by a crest line, from which long, smooth, outward-dipping flanks and radial valleys descend, like the remnant outer slopes of a very large volcano.",
+    "against": "Glacial and river erosion has deeply cut the interior and left side, no continuous wall or closed basin survives, and the rim on the left is largely conjectural."
+   },
+   {
+    "x": 1070,
+    "y": 435,
+    "major": 310,
+    "minor": 270,
+    "angle": 35,
+    "score": 15,
+    "form": "arcuate_drainage",
+    "evidence": "Curved valleys wrap around the upper, left and lower sides of a high dissected massif, giving a partial annular drainage pattern.",
+    "against": "The valleys look like glacial troughs draining the flank of a larger edifice, and there is no matching arc on the right side."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":870,\"y\":810,\"major\":800,\"minor\":540,\"angle\":75,\"score\":60,\"form\":\"partial_ring\",\"evidence\":\"A broad, high, rugged interior with irregular low-relief basins is bounded on the right by a crest line, from which long, smooth, outward-dipping flanks and radial valleys descend, like the remnant outer slopes of a very large volcano.\",\"against\":\"Glacial and river erosion has deeply cut the interior and left side, no continuous wall or closed basin survives, and the rim on the left is largely conjectural.\"},{\"x\":1070,\"y\":435,\"major\":310,\"minor\":270,\"angle\":35,\"score\":15,\"form\":\"arcuate_drainage\",\"evidence\":\"Curved valleys wrap around the upper, left and lower sides of a high dissected massif, giving a partial annular drainage pattern.\",\"against\":\"The valleys look like glacial troughs draining the flank of a larger edifice, and there is no matching arc on the right side.\"}]}"
+}

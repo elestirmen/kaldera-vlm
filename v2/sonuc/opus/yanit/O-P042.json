@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P042",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkJRcegTdRFceHaa2",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021588,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 746,
+  "output_tokens_details": {
+   "thinking_tokens": 391
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 46,
+  "candidates": [
+   {
+    "x": 757,
+    "y": 903,
+    "major": 255,
+    "minor": 205,
+    "angle": 75,
+    "score": 46,
+    "form": "arcuate_drainage",
+    "evidence": "Nested concentric ridges and curved valleys surround a low dissected core about 8-10 km across, with a trunk valley bending around the west and south sides and an arcuate ridge on the east.",
+    "against": "The thin, regular concentric ridges could be eroded layered strata in a structural dome or basin, or a ring intrusion, and there is no clear collapse scarp or outward-sloping volcanic flank."
+   },
+   {
+    "x": 535,
+    "y": 335,
+    "major": 290,
+    "minor": 210,
+    "angle": 65,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "A curved outer ridge and a parallel deep arcuate valley wrap around the north and east sides of a high rugged massif.",
+    "against": "The long, narrow ridge parallel to the valley looks like tilted resistant strata or a fold wrapping an uplifted or intrusive massif, and the ring is missing to the southwest."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":46,\"candidates\":[{\"x\":757,\"y\":903,\"major\":255,\"minor\":205,\"angle\":75,\"score\":46,\"form\":\"arcuate_drainage\",\"evidence\":\"Nested concentric ridges and curved valleys surround a low dissected core about 8-10 km across, with a trunk valley bending around the west and south sides and an arcuate ridge on the east.\",\"against\":\"The thin, regular concentric ridges could be eroded layered strata in a structural dome or basin, or a ring intrusion, and there is no clear collapse scarp or outward-sloping volcanic flank.\"},{\"x\":535,\"y\":335,\"major\":290,\"minor\":210,\"angle\":65,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"A curved outer ridge and a parallel deep arcuate valley wrap around the north and east sides of a high rugged massif.\",\"against\":\"The long, narrow ridge parallel to the valley looks like tilted resistant strata or a fold wrapping an uplifted or intrusive massif, and the ring is missing to the southwest.\"}]}"
+}

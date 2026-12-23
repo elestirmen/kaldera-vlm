@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E261",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM3m3i7SQyzCfRWcJL",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025664,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1154,
+  "output_tokens_details": {
+   "thinking_tokens": 955
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 84,
+  "candidates": [
+   {
+    "x": 755,
+    "y": 715,
+    "major": 710,
+    "minor": 530,
+    "angle": 140,
+    "score": 84,
+    "form": "dome_and_moat",
+    "evidence": "An arcuate inward-facing scarp on the north and east encloses a low, dissected moat that wraps around a broad central highland, with gently outward-sloping plateaus and radial valleys beyond the rim and an arcuate ridge closing the south.",
+    "against": "The western margin is truncated by a straight range-front fault, and tilted fault blocks with headward erosion could produce part of the enclosed basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":84,\"candidates\":[{\"x\":755,\"y\":715,\"major\":710,\"minor\":530,\"angle\":140,\"score\":84,\"form\":\"dome_and_moat\",\"evidence\":\"An arcuate inward-facing scarp on the north and east encloses a low, dissected moat that wraps around a broad central highland, with gently outward-sloping plateaus and radial valleys beyond the rim and an arcuate ridge closing the south.\",\"against\":\"The western margin is truncated by a straight range-front fault, and tilted fault blocks with headward erosion could produce part of the enclosed basin.\"}]}"
+}

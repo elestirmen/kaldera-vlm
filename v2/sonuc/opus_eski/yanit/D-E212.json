@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E212",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM3rFjJTzgyBHvUx2K",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021928,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 780,
+  "output_tokens_details": {
+   "thinking_tokens": 595
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 74,
+  "candidates": [
+   {
+    "x": 540,
+    "y": 1155,
+    "major": 420,
+    "minor": 320,
+    "angle": 25,
+    "score": 74,
+    "form": "dome_and_moat",
+    "evidence": "A steep arcuate ridge on the southwest and south faces inward to a smooth, curved, partly filled moat, which wraps around a central cluster of steep dome-like hills and an inner basin.",
+    "against": "The northern and eastern rim is missing or cut by the river, and the smooth apron could be deposits from a smaller central volcano banked against older ridges."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":74,\"candidates\":[{\"x\":540,\"y\":1155,\"major\":420,\"minor\":320,\"angle\":25,\"score\":74,\"form\":\"dome_and_moat\",\"evidence\":\"A steep arcuate ridge on the southwest and south faces inward to a smooth, curved, partly filled moat, which wraps around a central cluster of steep dome-like hills and an inner basin.\",\"against\":\"The northern and eastern rim is missing or cut by the river, and the smooth apron could be deposits from a smaller central volcano banked against older ridges.\"}]}"
+}

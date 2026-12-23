@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z064",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXerkYabn7n8y23Rt9x",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021698,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 757,
+  "output_tokens_details": {
+   "thinking_tokens": 432
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 1345,
+    "y": 1300,
+    "major": 155,
+    "minor": 135,
+    "angle": 80,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "A horseshoe ridge with a steep inner scarp encloses a low floor open to the east, and its outer flanks carry radial drainage like a truncated older volcano.",
+    "against": "The enclosed basin is only about 4 to 5 km across and breached on the east, so it could be an eroded crater or a flank-collapse amphitheatre."
+   },
+   {
+    "x": 1445,
+    "y": 1075,
+    "major": 190,
+    "minor": 165,
+    "angle": 0,
+    "score": 18,
+    "form": "other",
+    "evidence": "The large composite edifice has a broad, irregular multi-peaked summit with steep scarps south of the main peak, which could be a collapse margin buried by younger domes and lavas.",
+    "against": "No continuous rim or moat is visible, and the relief fits a stratovolcano with twin summits and eroded gullies."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":1345,\"y\":1300,\"major\":155,\"minor\":135,\"angle\":80,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"A horseshoe ridge with a steep inner scarp encloses a low floor open to the east, and its outer flanks carry radial drainage like a truncated older volcano.\",\"against\":\"The enclosed basin is only about 4 to 5 km across and breached on the east, so it could be an eroded crater or a flank-collapse amphitheatre.\"},{\"x\":1445,\"y\":1075,\"major\":190,\"minor\":165,\"angle\":0,\"score\":18,\"form\":\"other\",\"evidence\":\"The large composite edifice has a broad, irregular multi-peaked summit with steep scarps south of the main peak, which could be a collapse margin buried by younger domes and lavas.\",\"against\":\"No continuous rim or moat is visible, and the relief fits a stratovolcano with twin summits and eroded gullies.\"}]}"
+}

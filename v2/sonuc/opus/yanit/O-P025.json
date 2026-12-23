@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P025",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkdmRnLivz7eASQuR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026768,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1264,
+  "output_tokens_details": {
+   "thinking_tokens": 926
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 33,
+  "candidates": [
+   {
+    "x": 915,
+    "y": 1285,
+    "major": 330,
+    "minor": 250,
+    "angle": 15,
+    "score": 30,
+    "form": "depression",
+    "evidence": "A low, finely dissected basin truncates the head of a westward-radiating volcanic flank at a steep inward-facing scarp near (770,1290), and scalloped scarps continue around its north side.",
+    "against": "The basin is open to the south and east along a deeply incised river, and its ragged margins fit headward erosion into weak basement at least as well as collapse."
+   },
+   {
+    "x": 805,
+    "y": 105,
+    "major": 210,
+    "minor": 145,
+    "angle": 160,
+    "score": 19,
+    "form": "depression",
+    "evidence": "The top of the large radially drained volcano holds a deep hollow enclosed by high ridges and breached to the west-southwest by one major valley.",
+    "against": "The hollow is narrow and valley-shaped with much missing data, so glacial or fluvial erosion or a flank-collapse amphitheatre is more likely than a caldera over 5 km wide."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":33,\"candidates\":[{\"x\":915,\"y\":1285,\"major\":330,\"minor\":250,\"angle\":15,\"score\":30,\"form\":\"depression\",\"evidence\":\"A low, finely dissected basin truncates the head of a westward-radiating volcanic flank at a steep inward-facing scarp near (770,1290), and scalloped scarps continue around its north side.\",\"against\":\"The basin is open to the south and east along a deeply incised river, and its ragged margins fit headward erosion into weak basement at least as well as collapse.\"},{\"x\":805,\"y\":105,\"major\":210,\"minor\":145,\"angle\":160,\"score\":19,\"form\":\"depression\",\"evidence\":\"The top of the large radially drained volcano holds a deep hollow enclosed by high ridges and breached to the west-southwest by one major valley.\",\"against\":\"The hollow is narrow and valley-shaped with much missing data, so glacial or fluvial erosion or a flank-collapse amphitheatre is more likely than a caldera over 5 km wide.\"}]}"
+}

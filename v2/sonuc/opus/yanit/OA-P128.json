@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P128",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCoNZN65sQoQcX2rMS",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025828,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1170,
+  "output_tokens_details": {
+   "thinking_tokens": 862
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 578,
+    "y": 1482,
+    "major": 140,
+    "minor": 132,
+    "angle": 90,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "A smooth, near-circular raised rim about 5 km across encloses a low flat floor, with the arc clearest on the west and north sides near young lava-like landforms.",
+    "against": "It is at the minimum caldera size, has a low rim cut by the window edge, and could be a large maar or tuff ring."
+   },
+   {
+    "x": 1330,
+    "y": 710,
+    "major": 250,
+    "minor": 205,
+    "angle": 10,
+    "score": 25,
+    "form": "partial_ring",
+    "evidence": "A high C-shaped ridge curves around a smooth low embayment about 8 km across, with steep inner walls and a breach to the west.",
+    "against": "The ridge is deeply dissected and the open side grades into a broad fan, which fits an erosional amphitheatre or a curved fold ridge."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":578,\"y\":1482,\"major\":140,\"minor\":132,\"angle\":90,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"A smooth, near-circular raised rim about 5 km across encloses a low flat floor, with the arc clearest on the west and north sides near young lava-like landforms.\",\"against\":\"It is at the minimum caldera size, has a low rim cut by the window edge, and could be a large maar or tuff ring.\"},{\"x\":1330,\"y\":710,\"major\":250,\"minor\":205,\"angle\":10,\"score\":25,\"form\":\"partial_ring\",\"evidence\":\"A high C-shaped ridge curves around a smooth low embayment about 8 km across, with steep inner walls and a breach to the west.\",\"against\":\"The ridge is deeply dissected and the open side grades into a broad fan, which fits an erosional amphitheatre or a curved fold ridge.\"}]}"
+}

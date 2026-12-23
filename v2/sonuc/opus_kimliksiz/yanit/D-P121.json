@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P121",
+ "parti": "msgbatch_0177QWSN3M2e6yGQDz2tCE2y",
+ "ileti": "msg_011CiGYXLAhpKin14VHkTp7e",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024574,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1045,
+  "output_tokens_details": {
+   "thinking_tokens": 672
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 485,
+    "y": 635,
+    "major": 370,
+    "minor": 300,
+    "angle": 85,
+    "score": 40,
+    "form": "depression",
+    "evidence": "A roughly equant basin about 20-25 km across has centripetal drainage meeting near its centre and leaving by a narrow northern gorge, with a steep scarp on the west and high ground to the south and east; the western upland slopes away from the rim like an outflow plateau.",
+    "against": "The western wall is nearly straight and the surrounding ranges are tilted fault blocks, so an erosional or fault-bounded basin captured by headward drainage is equally plausible."
+   },
+   {
+    "x": 805,
+    "y": 545,
+    "major": 500,
+    "minor": 350,
+    "angle": 15,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "A low interior flat is partly enclosed by a curved northern ridge, an arcuate western ridge and a high southern plateau with a small isolated cone or dome near its crest.",
+    "against": "The northern ridge is fairly linear and the southern plateau looks like a tilted block or lava upland, with no continuous inward-facing wall or clear moat."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":485,\"y\":635,\"major\":370,\"minor\":300,\"angle\":85,\"score\":40,\"form\":\"depression\",\"evidence\":\"A roughly equant basin about 20-25 km across has centripetal drainage meeting near its centre and leaving by a narrow northern gorge, with a steep scarp on the west and high ground to the south and east; the western upland slopes away from the rim like an outflow plateau.\",\"against\":\"The western wall is nearly straight and the surrounding ranges are tilted fault blocks, so an erosional or fault-bounded basin captured by headward drainage is equally plausible.\"},{\"x\":805,\"y\":545,\"major\":500,\"minor\":350,\"angle\":15,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"A low interior flat is partly enclosed by a curved northern ridge, an arcuate western ridge and a high southern plateau with a small isolated cone or dome near its crest.\",\"against\":\"The northern ridge is fairly linear and the southern plateau looks like a tilted block or lava upland, with no continuous inward-facing wall or clear moat.\"}]}"
+}

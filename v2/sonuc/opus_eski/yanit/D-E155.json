@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E155",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1ysrHNavEwjNxnwGp",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019768,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 564,
+  "output_tokens_details": {
+   "thinking_tokens": 376
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 785,
+    "y": 595,
+    "major": 390,
+    "minor": 290,
+    "angle": 15,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "The centre of a broad shield-like volcanic edifice is deeply hollowed, with inward-facing scarps on the north and northwest, isolated inner ridges and small domes along the south side.",
+    "against": "The low ground is a set of radiating U-shaped troughs meeting at a central high ridge, which fits glacial dissection of a shield summit better than a closed collapse ring."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":785,\"y\":595,\"major\":390,\"minor\":290,\"angle\":15,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"The centre of a broad shield-like volcanic edifice is deeply hollowed, with inward-facing scarps on the north and northwest, isolated inner ridges and small domes along the south side.\",\"against\":\"The low ground is a set of radiating U-shaped troughs meeting at a central high ridge, which fits glacial dissection of a shield summit better than a closed collapse ring.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P105",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjiR9xLu2qp1r7u7z1",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.028948,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1482,
+  "output_tokens_details": {
+   "thinking_tokens": 1160
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 1405,
+    "y": 425,
+    "major": 290,
+    "minor": 180,
+    "angle": -10,
+    "score": 58,
+    "form": "partial_ring",
+    "evidence": "A long, steep inward-facing scarp bounds a high, gently sloping floor on the south, with several younger cones clustered inside and the outer flanks draining away from the highland.",
+    "against": "The northern and western rim is dissected and hidden by cones, and the straight ENE scarp could be a fault rather than a collapse wall."
+   },
+   {
+    "x": 285,
+    "y": 1110,
+    "major": 205,
+    "minor": 175,
+    "angle": 115,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "A sharp horseshoe ridge crowns a large radially drained volcano and encloses a deep moat-like valley around a separate inner edifice, open to the southwest.",
+    "against": "The one-sided opening and deep valley also fit a sector collapse or erosional amphitheatre on a single stratovolcano."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":1405,\"y\":425,\"major\":290,\"minor\":180,\"angle\":-10,\"score\":58,\"form\":\"partial_ring\",\"evidence\":\"A long, steep inward-facing scarp bounds a high, gently sloping floor on the south, with several younger cones clustered inside and the outer flanks draining away from the highland.\",\"against\":\"The northern and western rim is dissected and hidden by cones, and the straight ENE scarp could be a fault rather than a collapse wall.\"},{\"x\":285,\"y\":1110,\"major\":205,\"minor\":175,\"angle\":115,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"A sharp horseshoe ridge crowns a large radially drained volcano and encloses a deep moat-like valley around a separate inner edifice, open to the southwest.\",\"against\":\"The one-sided opening and deep valley also fit a sector collapse or erosional amphitheatre on a single stratovolcano.\"}]}"
+}

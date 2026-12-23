@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E073",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryf2bNQPH16iGn3pXi",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024998,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1087,
+  "output_tokens_details": {
+   "thinking_tokens": 766
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 435,
+    "y": 345,
+    "major": 330,
+    "minor": 275,
+    "angle": 70,
+    "score": 35,
+    "form": "depression",
+    "evidence": "A flat-floored closed basin about 9 km across is cut steeply into a high plateau, with short scalloped inner walls and long drainages running away from its western rim.",
+    "against": "The outline is angular rather than circular, the eastern rim is broken into separate blocks, and a long straight fault trace lies just to the west, so a tectonic basin is plausible."
+   },
+   {
+    "x": 925,
+    "y": 1025,
+    "major": 310,
+    "minor": 240,
+    "angle": 60,
+    "score": 15,
+    "form": "depression",
+    "evidence": "A broad, flat, high-standing basin about 8 to 9 km across is partly enclosed by hills to the west, east and southeast.",
+    "against": "The margins are irregular and low with no continuous arcuate scarp, and linear north-south ridges and valleys nearby favour a fault-controlled basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":435,\"y\":345,\"major\":330,\"minor\":275,\"angle\":70,\"score\":35,\"form\":\"depression\",\"evidence\":\"A flat-floored closed basin about 9 km across is cut steeply into a high plateau, with short scalloped inner walls and long drainages running away from its western rim.\",\"against\":\"The outline is angular rather than circular, the eastern rim is broken into separate blocks, and a long straight fault trace lies just to the west, so a tectonic basin is plausible.\"},{\"x\":925,\"y\":1025,\"major\":310,\"minor\":240,\"angle\":60,\"score\":15,\"form\":\"depression\",\"evidence\":\"A broad, flat, high-standing basin about 8 to 9 km across is partly enclosed by hills to the west, east and southeast.\",\"against\":\"The margins are irregular and low with no continuous arcuate scarp, and linear north-south ridges and valleys nearby favour a fault-controlled basin.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P029",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkBjHgomAzV5QZWAC",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025508,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1138,
+  "output_tokens_details": {
+   "thinking_tokens": 782
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 93,
+  "candidates": [
+   {
+    "x": 485,
+    "y": 635,
+    "major": 650,
+    "minor": 440,
+    "angle": 103,
+    "score": 92,
+    "form": "dome_ring",
+    "evidence": "Two large clusters of steep-sided, lobate lava domes and flows fill a broad low, with a moat of flat basins and embayed scarps along the west, north and east margins cutting the older dissected plateau.",
+    "against": "The young dome massifs bury much of the floor and southern rim, and the eastern margin is breached by a broad valley, so the outline is only partly traceable."
+   },
+   {
+    "x": 0,
+    "y": 495,
+    "major": 440,
+    "minor": 400,
+    "angle": 90,
+    "score": 66,
+    "form": "depression",
+    "evidence": "A broad, flat-floored low at the left edge has terraced lowland around it, an arcuate scarp cutting the dissected plateau to the north, a dissected eastern margin and a small isolated dome inside.",
+    "against": "Only the eastern half lies in the window, and the eastern margin is irregular and overprinted by neighbouring domes, so a fault-bounded basin is possible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":93,\"candidates\":[{\"x\":485,\"y\":635,\"major\":650,\"minor\":440,\"angle\":103,\"score\":92,\"form\":\"dome_ring\",\"evidence\":\"Two large clusters of steep-sided, lobate lava domes and flows fill a broad low, with a moat of flat basins and embayed scarps along the west, north and east margins cutting the older dissected plateau.\",\"against\":\"The young dome massifs bury much of the floor and southern rim, and the eastern margin is breached by a broad valley, so the outline is only partly traceable.\"},{\"x\":0,\"y\":495,\"major\":440,\"minor\":400,\"angle\":90,\"score\":66,\"form\":\"depression\",\"evidence\":\"A broad, flat-floored low at the left edge has terraced lowland around it, an arcuate scarp cutting the dissected plateau to the north, a dissected eastern margin and a small isolated dome inside.\",\"against\":\"Only the eastern half lies in the window, and the eastern margin is irregular and overprinted by neighbouring domes, so a fault-bounded basin is possible.\"}]}"
+}

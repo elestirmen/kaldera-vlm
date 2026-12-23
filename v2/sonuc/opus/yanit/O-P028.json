@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P028",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkGwTP1qrDknLo5KW",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023198,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 907,
+  "output_tokens_details": {
+   "thinking_tokens": 589
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 28,
+  "candidates": [
+   {
+    "x": 905,
+    "y": 1095,
+    "major": 320,
+    "minor": 245,
+    "angle": 10,
+    "score": 25,
+    "form": "arcuate_drainage",
+    "evidence": "Curved ridges and concentric valleys wrap around the north and west of a dissected oval upland, with high peaks along its western margin.",
+    "against": "The ring is incomplete and deeply dissected, the southern and eastern margins are vague, and ordinary erosion or a pluton could produce the same arcs."
+   },
+   {
+    "x": 705,
+    "y": 1320,
+    "major": 290,
+    "minor": 230,
+    "angle": 20,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "A smooth, elevated basin is partly enclosed by high peaks to the west, north and southwest, resembling an eroded rim around a fill surface.",
+    "against": "The basin floor is small and open to the east and south, and the surrounding peaks look like irregular erosional divides rather than a continuous collapse scarp."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":28,\"candidates\":[{\"x\":905,\"y\":1095,\"major\":320,\"minor\":245,\"angle\":10,\"score\":25,\"form\":\"arcuate_drainage\",\"evidence\":\"Curved ridges and concentric valleys wrap around the north and west of a dissected oval upland, with high peaks along its western margin.\",\"against\":\"The ring is incomplete and deeply dissected, the southern and eastern margins are vague, and ordinary erosion or a pluton could produce the same arcs.\"},{\"x\":705,\"y\":1320,\"major\":290,\"minor\":230,\"angle\":20,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"A smooth, elevated basin is partly enclosed by high peaks to the west, north and southwest, resembling an eroded rim around a fill surface.\",\"against\":\"The basin floor is small and open to the east and south, and the surrounding peaks look like irregular erosional divides rather than a continuous collapse scarp.\"}]}"
+}

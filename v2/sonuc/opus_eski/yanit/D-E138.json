@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E138",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreD66pM4kDb2Syno6Q",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024368,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1024,
+  "output_tokens_details": {
+   "thinking_tokens": 663
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 1320,
+    "y": 1120,
+    "major": 370,
+    "minor": 310,
+    "angle": 80,
+    "score": 33,
+    "form": "partial_ring",
+    "evidence": "High peaks form an arc around a deeply dissected, south-draining interior, while smooth ramp-like flanks with radial valleys fall away to the north and west, as on an eroded volcano with a breached collapse.",
+    "against": "The interior is a set of steep converging valleys with no preserved floor or continuous inner scarp, so headward or glacial erosion of a high massif could explain it."
+   },
+   {
+    "x": 1430,
+    "y": 410,
+    "major": 330,
+    "minor": 250,
+    "angle": -10,
+    "score": 24,
+    "form": "dome_and_moat",
+    "evidence": "An isolated rounded dome near (1465, 435) sits in a curved low, with concentric arcuate ridges and benches to the north and northwest and a hill mass to the south.",
+    "against": "The arcs are low and continue into the regional ridge trend, so curved folds or a single lava dome with flows are equally plausible, and the eastern side is cut by the window edge."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":1320,\"y\":1120,\"major\":370,\"minor\":310,\"angle\":80,\"score\":33,\"form\":\"partial_ring\",\"evidence\":\"High peaks form an arc around a deeply dissected, south-draining interior, while smooth ramp-like flanks with radial valleys fall away to the north and west, as on an eroded volcano with a breached collapse.\",\"against\":\"The interior is a set of steep converging valleys with no preserved floor or continuous inner scarp, so headward or glacial erosion of a high massif could explain it.\"},{\"x\":1430,\"y\":410,\"major\":330,\"minor\":250,\"angle\":-10,\"score\":24,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated rounded dome near (1465, 435) sits in a curved low, with concentric arcuate ridges and benches to the north and northwest and a hill mass to the south.\",\"against\":\"The arcs are low and continue into the regional ridge trend, so curved folds or a single lava dome with flows are equally plausible, and the eastern side is cut by the window edge.\"}]}"
+}

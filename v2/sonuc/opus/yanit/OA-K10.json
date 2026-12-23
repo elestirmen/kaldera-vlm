@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "K10",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2oH5zCCYAQtET2PG",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025178,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1105,
+  "output_tokens_details": {
+   "thinking_tokens": 761
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 52,
+  "candidates": [
+   {
+    "x": 842,
+    "y": 712,
+    "major": 310,
+    "minor": 250,
+    "angle": 100,
+    "score": 50,
+    "form": "depression",
+    "evidence": "A flat-floored, roughly oval basin about 10-12 km across is enclosed by volcanic hills, lava domes and a dissected plateau, with a narrow drainage outlet to the east-northeast.",
+    "against": "The basin may simply be an alluviated low between coalescing volcanoes, since the southern side is made of outward volcano flanks and no continuous inward-facing scarp is visible."
+   },
+   {
+    "x": 610,
+    "y": 745,
+    "major": 250,
+    "minor": 185,
+    "angle": 15,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "A raised, low-relief fill surface with small domes sits below a steep south-facing arcuate ridge to the north and is edged by curved drainage on its west and south sides.",
+    "against": "The rim is incomplete and irregular, and the pattern could come from lava or ignimbrite ponding between eroded older volcanic hills."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":52,\"candidates\":[{\"x\":842,\"y\":712,\"major\":310,\"minor\":250,\"angle\":100,\"score\":50,\"form\":\"depression\",\"evidence\":\"A flat-floored, roughly oval basin about 10-12 km across is enclosed by volcanic hills, lava domes and a dissected plateau, with a narrow drainage outlet to the east-northeast.\",\"against\":\"The basin may simply be an alluviated low between coalescing volcanoes, since the southern side is made of outward volcano flanks and no continuous inward-facing scarp is visible.\"},{\"x\":610,\"y\":745,\"major\":250,\"minor\":185,\"angle\":15,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"A raised, low-relief fill surface with small domes sits below a steep south-facing arcuate ridge to the north and is edged by curved drainage on its west and south sides.\",\"against\":\"The rim is incomplete and irregular, and the pattern could come from lava or ignimbrite ponding between eroded older volcanic hills.\"}]}"
+}

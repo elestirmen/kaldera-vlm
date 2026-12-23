@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E077",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCY7V3waYqoQgrtsG",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021254,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 713,
+  "output_tokens_details": {
+   "thinking_tokens": 379
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 88,
+  "candidates": [
+   {
+    "x": 70,
+    "y": 1186,
+    "major": 124,
+    "minor": 104,
+    "angle": 65,
+    "score": 87,
+    "form": "dome_and_moat",
+    "evidence": "A near-circular steep-walled ring about 7 to 8 km across encloses an annular moat and a rugged central dome cluster, with outer flanks sloping away.",
+    "against": "The ring is low or breached on the west and southwest and is only modestly above the 5 km limit, so it could be a large breached cone with later domes."
+   },
+   {
+    "x": 516,
+    "y": 1028,
+    "major": 118,
+    "minor": 94,
+    "angle": 145,
+    "score": 72,
+    "form": "depression",
+    "evidence": "A smooth, flat-floored basin is bounded by a sharp arcuate southern and eastern rim with radially dissected outer flanks, while younger domes and cones cluster on its northern margin.",
+    "against": "The northern wall is missing or buried by younger edifices, so the hollow could be a large summit crater or a sector-collapse scar near the minimum size."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":88,\"candidates\":[{\"x\":70,\"y\":1186,\"major\":124,\"minor\":104,\"angle\":65,\"score\":87,\"form\":\"dome_and_moat\",\"evidence\":\"A near-circular steep-walled ring about 7 to 8 km across encloses an annular moat and a rugged central dome cluster, with outer flanks sloping away.\",\"against\":\"The ring is low or breached on the west and southwest and is only modestly above the 5 km limit, so it could be a large breached cone with later domes.\"},{\"x\":516,\"y\":1028,\"major\":118,\"minor\":94,\"angle\":145,\"score\":72,\"form\":\"depression\",\"evidence\":\"A smooth, flat-floored basin is bounded by a sharp arcuate southern and eastern rim with radially dissected outer flanks, while younger domes and cones cluster on its northern margin.\",\"against\":\"The northern wall is missing or buried by younger edifices, so the hollow could be a large summit crater or a sector-collapse scar near the minimum size.\"}]}"
+}

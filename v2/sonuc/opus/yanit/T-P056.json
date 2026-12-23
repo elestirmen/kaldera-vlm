@@ -1,0 +1,34 @@
+{
+ "kol": "T",
+ "kod": "P056",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3Kb2PUNDfeU6CSeX",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.028684,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 1587,
+  "output_tokens_details": {
+   "thinking_tokens": 1470
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Taupo Volcanic Zone: Waikato River hydro lakes (Whakamaru, Atiamuri, Ohakuri) and Maroa dome complex, between Lake Taupo and Rotorua, Waikato",
+  "country": "New Zealand",
+  "latitude": -38.42,
+  "longitude": 176.0,
+  "confidence": 96
+ },
+ "ham": "{\"place\":\"Taupo Volcanic Zone: Waikato River hydro lakes (Whakamaru, Atiamuri, Ohakuri) and Maroa dome complex, between Lake Taupo and Rotorua, Waikato\",\"country\":\"New Zealand\",\"latitude\":-38.42,\"longitude\":176.0,\"confidence\":96}"
+}

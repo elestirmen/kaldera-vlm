@@ -1,0 +1,31 @@
+﻿kume,grup,kol,n,auc,auc_alt,auc_ust,cift,cift_alt,cift_ust,p,isabet,sans
+bütün çiftler,G1,ozgun,12,0.99,0.958,1.0,1.0,1.0,1.0,0.0,,
+bütün çiftler,G1,kimliksiz,12,0.993,0.972,1.0,1.0,1.0,1.0,0.0,0.667,0.083
+bütün çiftler,G2,ozgun,25,0.964,0.916,1.0,1.0,1.0,1.0,0.0,,
+bütün çiftler,G2,kimliksiz,25,0.94,0.861,0.99,0.92,0.8,1.0,0.0,0.64,0.2
+bütün çiftler,G3,ozgun,12,0.812,0.708,0.938,0.917,0.792,1.0,0.006,,
+bütün çiftler,G3,kimliksiz,11,0.843,0.686,0.967,0.864,0.636,1.0,0.065,0.727,0.091
+bütün çiftler,G4,ozgun,18,0.764,0.583,0.907,0.611,0.389,0.833,0.481,,
+bütün çiftler,G4,kimliksiz,18,0.639,0.486,0.775,0.611,0.417,0.806,0.481,0.278,0.111
+bütün çiftler,Kuvaterner,ozgun,37,0.972,0.937,0.998,1.0,1.0,1.0,0.0,,
+bütün çiftler,Kuvaterner,kimliksiz,37,0.958,0.905,0.993,0.946,0.865,1.0,0.0,0.649,0.162
+bütün çiftler,Kuvaterner öncesi,ozgun,30,0.766,0.663,0.862,0.733,0.583,0.883,0.016,,
+bütün çiftler,Kuvaterner öncesi,kimliksiz,29,0.717,0.608,0.822,0.707,0.552,0.862,0.061,0.448,0.103
+kimliksizde tanınmayan,G3,ozgun,4,0.781,0.531,1.0,0.875,0.625,1.0,0.625,,
+kimliksizde tanınmayan,G3,kimliksiz,4,0.812,0.625,1.0,0.875,0.625,1.0,0.625,0.75,0.25
+kimliksizde tanınmayan,G4,ozgun,12,0.736,0.5,0.92,0.583,0.333,0.833,0.774,,
+kimliksizde tanınmayan,G4,kimliksiz,12,0.625,0.448,0.792,0.583,0.333,0.833,0.774,0.25,0.083
+kimliksizde tanınmayan,Kuvaterner öncesi,ozgun,16,0.729,0.543,0.875,0.656,0.406,0.875,0.454,,
+kimliksizde tanınmayan,Kuvaterner öncesi,kimliksiz,16,0.676,0.525,0.818,0.656,0.438,0.844,0.454,0.375,0.125
+kimliksizde tanınan,G1,ozgun,11,0.992,0.967,1.0,1.0,1.0,1.0,0.001,,
+kimliksizde tanınan,G1,kimliksiz,11,0.992,0.967,1.0,1.0,1.0,1.0,0.001,0.727,0.0
+kimliksizde tanınan,G2,ozgun,24,0.964,0.913,1.0,1.0,1.0,1.0,0.0,,
+kimliksizde tanınan,G2,kimliksiz,24,0.942,0.859,0.993,0.917,0.792,1.0,0.0,0.625,0.167
+kimliksizde tanınan,G3,ozgun,8,0.867,0.727,0.984,0.938,0.812,1.0,0.07,,
+kimliksizde tanınan,G3,kimliksiz,7,0.867,0.643,1.0,0.857,0.571,1.0,0.125,0.714,0.0
+kimliksizde tanınan,G4,ozgun,6,0.819,0.472,1.0,0.667,0.333,1.0,0.688,,
+kimliksizde tanınan,G4,kimliksiz,6,0.708,0.417,0.944,0.667,0.333,1.0,0.688,0.333,0.167
+kimliksizde tanınan,Kuvaterner,ozgun,35,0.972,0.934,0.999,1.0,1.0,1.0,0.0,,
+kimliksizde tanınan,Kuvaterner,kimliksiz,35,0.958,0.904,0.993,0.943,0.857,1.0,0.0,0.657,0.114
+kimliksizde tanınan,Kuvaterner öncesi,ozgun,14,0.819,0.686,0.934,0.821,0.607,1.0,0.057,,
+kimliksizde tanınan,Kuvaterner öncesi,kimliksiz,13,0.793,0.624,0.932,0.769,0.538,1.0,0.092,0.538,0.077

@@ -1,0 +1,34 @@
+{
+ "kol": "TC",
+ "kod": "P084",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3fM5GGCr9HJmUxxKW",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.029084,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 1627,
+  "output_tokens_details": {
+   "thinking_tokens": 1525
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Northern Coahuila desert basin (Ocampo municipality) south of Big Bend, between Mariscal Canyon/Sierra San Vicente and the Maderas del Carmen",
+  "country": "Mexico",
+  "latitude": 28.83,
+  "longitude": -102.93,
+  "confidence": 88
+ },
+ "ham": "{\"place\":\"Northern Coahuila desert basin (Ocampo municipality) south of Big Bend, between Mariscal Canyon/Sierra San Vicente and the Maderas del Carmen\",\"country\":\"Mexico\",\"latitude\":28.83,\"longitude\":-102.93,\"confidence\":88}"
+}

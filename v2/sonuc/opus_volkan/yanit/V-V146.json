@@ -1,0 +1,63 @@
+{
+ "kol": "V",
+ "kod": "V146",
+ "parti": "msgbatch_01CSnsESQziop1TuDDYRvzX9",
+ "ileti": "msg_011CiH6hrKvjvwWrH7v8uPHn",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018906,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 505,
+  "output_tokens_details": {
+   "thinking_tokens": 255
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 704,
+    "y": 571,
+    "diameter": 115,
+    "type": "scoria_cone",
+    "score": 77,
+    "evidence": "Isolated smooth circular steep cone with small summit notch"
+   },
+   {
+    "x": 1148,
+    "y": 76,
+    "diameter": 125,
+    "type": "lava_dome",
+    "score": 30,
+    "evidence": "Isolated steep rough mound rising from gentle plain"
+   },
+   {
+    "x": 655,
+    "y": 630,
+    "diameter": 300,
+    "type": "composite_volcano",
+    "score": 22,
+    "evidence": "Dissected high massif with radial ridges and surrounding apron"
+   },
+   {
+    "x": 1475,
+    "y": 1175,
+    "diameter": 260,
+    "type": "composite_volcano",
+    "score": 22,
+    "evidence": "High massif at edge with radiating ridges and slopes"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":704,\"y\":571,\"diameter\":115,\"type\":\"scoria_cone\",\"score\":77,\"evidence\":\"Isolated smooth circular steep cone with small summit notch\"},{\"x\":1148,\"y\":76,\"diameter\":125,\"type\":\"lava_dome\",\"score\":30,\"evidence\":\"Isolated steep rough mound rising from gentle plain\"},{\"x\":655,\"y\":630,\"diameter\":300,\"type\":\"composite_volcano\",\"score\":22,\"evidence\":\"Dissected high massif with radial ridges and surrounding apron\"},{\"x\":1475,\"y\":1175,\"diameter\":260,\"type\":\"composite_volcano\",\"score\":22,\"evidence\":\"High massif at edge with radiating ridges and slopes\"}]}"
+}

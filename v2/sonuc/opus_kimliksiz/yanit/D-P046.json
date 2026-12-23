@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "P046",
+ "parti": "msgbatch_01AjwpUmV1uJ6VL1wKVMr2gD",
+ "ileti": "msg_011CiGYEXmEwXg3KrZ21LpGu",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.049028,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 3490,
+  "output_tokens_details": {
+   "thinking_tokens": 3039
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 60,
+  "candidates": [
+   {
+    "x": 835,
+    "y": 700,
+    "major": 490,
+    "minor": 380,
+    "angle": 143,
+    "score": 56,
+    "form": "inverted_relief",
+    "evidence": "A compact, very high massif stands at the hub of radially diverging deep valleys, with smooth pale summits and curved headwater valleys, as expected of resistant thick caldera fill left in relief.",
+    "against": "No closed rim or continuous moat survives, and glacial and fluvial dissection of an uplifted range or pluton could give the same radial pattern."
+   },
+   {
+    "x": 1095,
+    "y": 905,
+    "major": 350,
+    "minor": 290,
+    "angle": 80,
+    "score": 33,
+    "form": "depression",
+    "evidence": "A broad upland bowl of subdued relief lies below a high northern crest, with streams converging inward to a single narrow outlet to the south.",
+    "against": "The bowl opens southward, and its converging valleys on tilted plateau surfaces may be an ordinary erosional headwater basin."
+   },
+   {
+    "x": 530,
+    "y": 410,
+    "major": 400,
+    "minor": 310,
+    "angle": 60,
+    "score": 20,
+    "form": "arcuate_drainage",
+    "evidence": "Two parallel curved valleys sweep around a lower, dissected area between higher ground to the northwest and southwest.",
+    "against": "The arcs are open, no matching rim closes the eastern side, and the bends may simply follow tilted strata or faults."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":60,\"candidates\":[{\"x\":835,\"y\":700,\"major\":490,\"minor\":380,\"angle\":143,\"score\":56,\"form\":\"inverted_relief\",\"evidence\":\"A compact, very high massif stands at the hub of radially diverging deep valleys, with smooth pale summits and curved headwater valleys, as expected of resistant thick caldera fill left in relief.\",\"against\":\"No closed rim or continuous moat survives, and glacial and fluvial dissection of an uplifted range or pluton could give the same radial pattern.\"},{\"x\":1095,\"y\":905,\"major\":350,\"minor\":290,\"angle\":80,\"score\":33,\"form\":\"depression\",\"evidence\":\"A broad upland bowl of subdued relief lies below a high northern crest, with streams converging inward to a single narrow outlet to the south.\",\"against\":\"The bowl opens southward, and its converging valleys on tilted plateau surfaces may be an ordinary erosional headwater basin.\"},{\"x\":530,\"y\":410,\"major\":400,\"minor\":310,\"angle\":60,\"score\":20,\"form\":\"arcuate_drainage\",\"evidence\":\"Two parallel curved valleys sweep around a lower, dissected area between higher ground to the northwest and southwest.\",\"against\":\"The arcs are open, no matching rim closes the eastern side, and the bends may simply follow tilted strata or faults.\"}]}"
+}

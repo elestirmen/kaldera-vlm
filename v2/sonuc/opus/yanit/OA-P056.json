@@ -1,0 +1,65 @@
+{
+ "kol": "OA",
+ "kod": "P056",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjhhjmNVzyrz4EJmWV",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.039448,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 2532,
+  "output_tokens_details": {
+   "thinking_tokens": 2100
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 72,
+  "candidates": [
+   {
+    "x": 770,
+    "y": 990,
+    "major": 800,
+    "minor": 680,
+    "angle": 70,
+    "score": 66,
+    "form": "dome_ring",
+    "evidence": "Steep lobate lava domes line the east side near x=1050 and cluster on the west side at x=480-790, enclosing a low, partly filled basin with a river curving around the north.",
+    "against": "The southern margin is indistinct, and the domes partly follow linear trends that could be fault-controlled vents."
+   },
+   {
+    "x": 630,
+    "y": 590,
+    "major": 420,
+    "minor": 340,
+    "angle": 20,
+    "score": 42,
+    "form": "depression",
+    "evidence": "A low, flat-floored basin with converging drainage and small central domes lies below the broken edge of a broad ignimbrite-like plateau, with domes to the east and south.",
+    "against": "The rim is discontinuous and the basin merges with river valleys, so erosion or rifting could explain it."
+   },
+   {
+    "x": 200,
+    "y": 300,
+    "major": 500,
+    "minor": 380,
+    "angle": 60,
+    "score": 27,
+    "form": "depression",
+    "evidence": "A broad low area with isolated domes lies between the plateau scarp on the east and a cluster of steep domes on the west.",
+    "against": "Linear ridges and parallel scarps cross the floor and suggest a fault-bounded graben rather than a closed collapse structure."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":72,\"candidates\":[{\"x\":770,\"y\":990,\"major\":800,\"minor\":680,\"angle\":70,\"score\":66,\"form\":\"dome_ring\",\"evidence\":\"Steep lobate lava domes line the east side near x=1050 and cluster on the west side at x=480-790, enclosing a low, partly filled basin with a river curving around the north.\",\"against\":\"The southern margin is indistinct, and the domes partly follow linear trends that could be fault-controlled vents.\"},{\"x\":630,\"y\":590,\"major\":420,\"minor\":340,\"angle\":20,\"score\":42,\"form\":\"depression\",\"evidence\":\"A low, flat-floored basin with converging drainage and small central domes lies below the broken edge of a broad ignimbrite-like plateau, with domes to the east and south.\",\"against\":\"The rim is discontinuous and the basin merges with river valleys, so erosion or rifting could explain it.\"},{\"x\":200,\"y\":300,\"major\":500,\"minor\":380,\"angle\":60,\"score\":27,\"form\":\"depression\",\"evidence\":\"A broad low area with isolated domes lies between the plateau scarp on the east and a cluster of steep domes on the west.\",\"against\":\"Linear ridges and parallel scarps cross the floor and suggest a fault-bounded graben rather than a closed collapse structure.\"}]}"
+}

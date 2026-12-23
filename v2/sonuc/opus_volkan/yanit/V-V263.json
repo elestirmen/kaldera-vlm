@@ -1,0 +1,95 @@
+{
+ "kol": "V",
+ "kod": "V263",
+ "parti": "msgbatch_01S3Cg2CoEzsqd1Hs2Rj3jZ8",
+ "ileti": "msg_011CiH8B6W5h7DegBrauNJgd",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022176,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 832,
+  "output_tokens_details": {
+   "thinking_tokens": 354
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1005,
+    "y": 403,
+    "diameter": 95,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Isolated steep rounded mound beside massif, no crater"
+   },
+   {
+    "x": 1142,
+    "y": 438,
+    "diameter": 130,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Rounded steep hill with central summit, radial slopes"
+   },
+   {
+    "x": 1168,
+    "y": 358,
+    "diameter": 115,
+    "type": "lava_dome",
+    "score": 31,
+    "evidence": "Discrete steep mound, eroded on southeast side"
+   },
+   {
+    "x": 980,
+    "y": 322,
+    "diameter": 85,
+    "type": "lava_dome",
+    "score": 29,
+    "evidence": "Compact steep conical summit adjoining main massif"
+   },
+   {
+    "x": 1036,
+    "y": 343,
+    "diameter": 80,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Small steep summit in clustered hills, somewhat ridge-like"
+   },
+   {
+    "x": 1098,
+    "y": 522,
+    "diameter": 85,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Low rounded mound at massif's southern edge"
+   },
+   {
+    "x": 880,
+    "y": 315,
+    "diameter": 210,
+    "type": "lava_dome",
+    "score": 28,
+    "evidence": "High bulky central massif, deeply dissected, surrounding apron"
+   },
+   {
+    "x": 820,
+    "y": 295,
+    "diameter": 50,
+    "type": "lava_dome",
+    "score": 22,
+    "evidence": "Small round steep knob inside eroded valley head"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1005,\"y\":403,\"diameter\":95,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Isolated steep rounded mound beside massif, no crater\"},{\"x\":1142,\"y\":438,\"diameter\":130,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Rounded steep hill with central summit, radial slopes\"},{\"x\":1168,\"y\":358,\"diameter\":115,\"type\":\"lava_dome\",\"score\":31,\"evidence\":\"Discrete steep mound, eroded on southeast side\"},{\"x\":980,\"y\":322,\"diameter\":85,\"type\":\"lava_dome\",\"score\":29,\"evidence\":\"Compact steep conical summit adjoining main massif\"},{\"x\":1036,\"y\":343,\"diameter\":80,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Small steep summit in clustered hills, somewhat ridge-like\"},{\"x\":1098,\"y\":522,\"diameter\":85,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Low rounded mound at massif's southern edge\"},{\"x\":880,\"y\":315,\"diameter\":210,\"type\":\"lava_dome\",\"score\":28,\"evidence\":\"High bulky central massif, deeply dissected, surrounding apron\"},{\"x\":820,\"y\":295,\"diameter\":50,\"type\":\"lava_dome\",\"score\":22,\"evidence\":\"Small round steep knob inside eroded valley head\"}]}"
+}

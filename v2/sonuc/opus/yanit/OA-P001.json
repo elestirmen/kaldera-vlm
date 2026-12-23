@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P001",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2cru5bJ5NRgT2Qts",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026948,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1282,
+  "output_tokens_details": {
+   "thinking_tokens": 947
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 95,
+  "candidates": [
+   {
+    "x": 645,
+    "y": 785,
+    "major": 760,
+    "minor": 690,
+    "angle": 10,
+    "score": 95,
+    "form": "dome_and_moat",
+    "evidence": "A broad, radially dissected central massif about 16 km wide is encircled by a low moat with annular drainage, facing inward plateau scarps to the north and an arcuate ridge wall to the south.",
+    "against": "The eastern rim is poorly expressed and the moat is partly filled and breached by canyons, so an eroded intrusive dome with ring drainage is a weaker alternative."
+   },
+   {
+    "x": 1038,
+    "y": 200,
+    "major": 310,
+    "minor": 250,
+    "angle": 15,
+    "score": 80,
+    "form": "dome_and_moat",
+    "evidence": "A steep central volcanic peak with an arcuate inner ridge sits in an annular lowland bounded on the west and south by a curved inward-facing scarp.",
+    "against": "The northern and eastern rim is low or buried, and the peak could be a simple composite cone beside fault scarps."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":95,\"candidates\":[{\"x\":645,\"y\":785,\"major\":760,\"minor\":690,\"angle\":10,\"score\":95,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, radially dissected central massif about 16 km wide is encircled by a low moat with annular drainage, facing inward plateau scarps to the north and an arcuate ridge wall to the south.\",\"against\":\"The eastern rim is poorly expressed and the moat is partly filled and breached by canyons, so an eroded intrusive dome with ring drainage is a weaker alternative.\"},{\"x\":1038,\"y\":200,\"major\":310,\"minor\":250,\"angle\":15,\"score\":80,\"form\":\"dome_and_moat\",\"evidence\":\"A steep central volcanic peak with an arcuate inner ridge sits in an annular lowland bounded on the west and south by a curved inward-facing scarp.\",\"against\":\"The northern and eastern rim is low or buried, and the peak could be a simple composite cone beside fault scarps.\"}]}"
+}

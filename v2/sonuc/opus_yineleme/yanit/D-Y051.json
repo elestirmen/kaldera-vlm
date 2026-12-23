@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y051",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqKWCghZprBGecvWhT",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020864,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 674,
+  "output_tokens_details": {
+   "thinking_tokens": 472
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 1275,
+    "y": 640,
+    "major": 410,
+    "minor": 330,
+    "angle": 15,
+    "score": 48,
+    "form": "depression",
+    "evidence": "A high arcuate crest runs from about (1050,630) over (1270,490) to (1470,680), with long radial valleys on its outer north flank and a lower, rugged interior whose streams converge and exit through a single southwest gorge.",
+    "against": "The southern rim is missing or buried by the adjoining high plateau, and the hollow could be an erosional amphitheatre cut into an uplifted or faulted volcanic massif."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":1275,\"y\":640,\"major\":410,\"minor\":330,\"angle\":15,\"score\":48,\"form\":\"depression\",\"evidence\":\"A high arcuate crest runs from about (1050,630) over (1270,490) to (1470,680), with long radial valleys on its outer north flank and a lower, rugged interior whose streams converge and exit through a single southwest gorge.\",\"against\":\"The southern rim is missing or buried by the adjoining high plateau, and the hollow could be an erosional amphitheatre cut into an uplifted or faulted volcanic massif.\"}]}"
+}

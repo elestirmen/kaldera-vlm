@@ -1,0 +1,95 @@
+{
+ "kol": "V",
+ "kod": "V247",
+ "parti": "msgbatch_011nAxGkHkMv6CuFwXupxfhB",
+ "ileti": "msg_011CiH7zx4Yb4DNqedxEkLYe",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021656,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 780,
+  "output_tokens_details": {
+   "thinking_tokens": 284
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1107,
+    "y": 97,
+    "diameter": 112,
+    "type": "maar",
+    "score": 77,
+    "evidence": "Closed circular crater with raised rim and deep smooth floor"
+   },
+   {
+    "x": 960,
+    "y": 97,
+    "diameter": 132,
+    "type": "maar",
+    "score": 70,
+    "evidence": "Near-circular flat-floored crater, low rim, breached south, radial outer slopes"
+   },
+   {
+    "x": 768,
+    "y": 392,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 40,
+    "evidence": "Small isolated steep cone with radial slopes, west-side notch"
+   },
+   {
+    "x": 895,
+    "y": 345,
+    "diameter": 80,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Small isolated rounded cone standing above smooth plain"
+   },
+   {
+    "x": 145,
+    "y": 440,
+    "diameter": 100,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Isolated small cone, concave summit open to north"
+   },
+   {
+    "x": 775,
+    "y": 1010,
+    "diameter": 145,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Isolated steep conical hill, radial gullies, dissected summit"
+   },
+   {
+    "x": 30,
+    "y": 1068,
+    "diameter": 190,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Large steep isolated rounded hill, cut by window edge"
+   },
+   {
+    "x": 1320,
+    "y": 70,
+    "diameter": 420,
+    "type": "composite_volcano",
+    "score": 22,
+    "evidence": "High massif with radiating ridges beside craters, partly outside window"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1107,\"y\":97,\"diameter\":112,\"type\":\"maar\",\"score\":77,\"evidence\":\"Closed circular crater with raised rim and deep smooth floor\"},{\"x\":960,\"y\":97,\"diameter\":132,\"type\":\"maar\",\"score\":70,\"evidence\":\"Near-circular flat-floored crater, low rim, breached south, radial outer slopes\"},{\"x\":768,\"y\":392,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":40,\"evidence\":\"Small isolated steep cone with radial slopes, west-side notch\"},{\"x\":895,\"y\":345,\"diameter\":80,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Small isolated rounded cone standing above smooth plain\"},{\"x\":145,\"y\":440,\"diameter\":100,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Isolated small cone, concave summit open to north\"},{\"x\":775,\"y\":1010,\"diameter\":145,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Isolated steep conical hill, radial gullies, dissected summit\"},{\"x\":30,\"y\":1068,\"diameter\":190,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Large steep isolated rounded hill, cut by window edge\"},{\"x\":1320,\"y\":70,\"diameter\":420,\"type\":\"composite_volcano\",\"score\":22,\"evidence\":\"High massif with radiating ridges beside craters, partly outside window\"}]}"
+}

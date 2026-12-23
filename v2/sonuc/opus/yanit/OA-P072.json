@@ -1,0 +1,65 @@
+{
+ "kol": "OA",
+ "kod": "P072",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCoQYJDdRV8bV52xit",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025418,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1129,
+  "output_tokens_details": {
+   "thinking_tokens": 666
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 745,
+    "y": 650,
+    "major": 400,
+    "minor": 290,
+    "angle": 5,
+    "score": 27,
+    "form": "other",
+    "evidence": "A broad, smooth, high plateau with younger cones sits at the centre of a deeply dissected radial edifice, between older truncated ridges and peaks to the west, north and south-east, as if it fills a former summit collapse.",
+    "against": "No continuous inward-facing scarp or annular moat is visible, and overlapping cones with eroded valley heads could produce the same plateau."
+   },
+   {
+    "x": 775,
+    "y": 500,
+    "major": 190,
+    "minor": 135,
+    "angle": 110,
+    "score": 17,
+    "form": "depression",
+    "evidence": "A deep basin with steep west and east walls is cut into the northern flank and drains through a narrower outlet to the north-east.",
+    "against": "Its branching valley floor, scalloped walls and downslope opening fit an erosional amphitheatre better, and its width is close to the 5 km minimum."
+   },
+   {
+    "x": 830,
+    "y": 785,
+    "major": 200,
+    "minor": 125,
+    "angle": 75,
+    "score": 14,
+    "form": "depression",
+    "evidence": "A steep, arcuate eastern wall encloses a deep hollow below the summit plateau, with a narrow outlet to the south.",
+    "against": "The hollow is elongated downslope and split by internal ridges, like the neighbouring radial canyons, which suggests headward erosion or flank failure."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":745,\"y\":650,\"major\":400,\"minor\":290,\"angle\":5,\"score\":27,\"form\":\"other\",\"evidence\":\"A broad, smooth, high plateau with younger cones sits at the centre of a deeply dissected radial edifice, between older truncated ridges and peaks to the west, north and south-east, as if it fills a former summit collapse.\",\"against\":\"No continuous inward-facing scarp or annular moat is visible, and overlapping cones with eroded valley heads could produce the same plateau.\"},{\"x\":775,\"y\":500,\"major\":190,\"minor\":135,\"angle\":110,\"score\":17,\"form\":\"depression\",\"evidence\":\"A deep basin with steep west and east walls is cut into the northern flank and drains through a narrower outlet to the north-east.\",\"against\":\"Its branching valley floor, scalloped walls and downslope opening fit an erosional amphitheatre better, and its width is close to the 5 km minimum.\"},{\"x\":830,\"y\":785,\"major\":200,\"minor\":125,\"angle\":75,\"score\":14,\"form\":\"depression\",\"evidence\":\"A steep, arcuate eastern wall encloses a deep hollow below the summit plateau, with a narrow outlet to the south.\",\"against\":\"The hollow is elongated downslope and split by internal ridges, like the neighbouring radial canyons, which suggests headward erosion or flank failure.\"}]}"
+}

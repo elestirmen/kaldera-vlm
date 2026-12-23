@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E272",
+ "parti": "msgbatch_01Jr3cjrhFwRoW58UTeFzmXd",
+ "ileti": "msg_011CiGsXqDQkFB4Tk8XN4nc2",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019298,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 517,
+  "output_tokens_details": {
+   "thinking_tokens": 318
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 80,
+  "candidates": [
+   {
+    "x": 1066,
+    "y": 1165,
+    "major": 275,
+    "minor": 245,
+    "angle": 35,
+    "score": 80,
+    "form": "depression",
+    "evidence": "A roughly 8 km wide basin is enclosed by a steep, arcuate inward-facing scarp on the west and northwest and by high ridges on the east and south, with long radial valleys running down the outer flanks to the north and east.",
+    "against": "The rim is breached to the north by a deep trunk valley and is scalloped, so erosional enlargement or flank collapse of a large volcano could account for part of the hollow."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":80,\"candidates\":[{\"x\":1066,\"y\":1165,\"major\":275,\"minor\":245,\"angle\":35,\"score\":80,\"form\":\"depression\",\"evidence\":\"A roughly 8 km wide basin is enclosed by a steep, arcuate inward-facing scarp on the west and northwest and by high ridges on the east and south, with long radial valleys running down the outer flanks to the north and east.\",\"against\":\"The rim is breached to the north by a deep trunk valley and is scalloped, so erosional enlargement or flank collapse of a large volcano could account for part of the hollow.\"}]}"
+}

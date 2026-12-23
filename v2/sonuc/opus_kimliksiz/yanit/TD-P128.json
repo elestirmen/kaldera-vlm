@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P128",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXesNW8QmQAov1eYZtJ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.10407,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 9126,
+  "output_tokens_details": {
+   "thinking_tokens": 9043
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Resurgent caldera and salar basins in the Altiplano-Puna volcanic complex (Sur Lípez region)",
+  "country": "Bolivia",
+  "latitude": -22.4,
+  "longitude": -67.3,
+  "confidence": 10
+ },
+ "ham": "{\"place\":\"Resurgent caldera and salar basins in the Altiplano-Puna volcanic complex (Sur Lípez region)\",\"country\":\"Bolivia\",\"latitude\":-22.4,\"longitude\":-67.3,\"confidence\":10}"
+}

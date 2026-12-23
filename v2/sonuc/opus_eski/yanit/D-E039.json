@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E039",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1qfjpZi4Q3UR3U4R7",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025028,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1090,
+  "output_tokens_details": {
+   "thinking_tokens": 741
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 40,
+  "candidates": [
+   {
+    "x": 615,
+    "y": 715,
+    "major": 310,
+    "minor": 270,
+    "angle": 70,
+    "score": 37,
+    "form": "partial_ring",
+    "evidence": "The summit massif of a large radially drained volcano has an arcuate western crest that curves around lower ground near (670,670), with an eastern cluster of high rounded summits that could be domes or rim remnants.",
+    "against": "The low ground is small and opens through deep valleys to the northeast and southeast, so glacial or fluvial erosion of a composite cone could explain it without collapse."
+   },
+   {
+    "x": 300,
+    "y": 665,
+    "major": 300,
+    "minor": 220,
+    "angle": 20,
+    "score": 16,
+    "form": "depression",
+    "evidence": "A low, hilly basin is enclosed by a steep inward-facing scarp on the north and a ridge on the west, with outer slopes dipping away to the north and southwest.",
+    "against": "The basin drains southwest through a deeply incised valley and its eastern side is simply the flank of the main volcano, which fits an erosional amphitheatre in an older edifice."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":40,\"candidates\":[{\"x\":615,\"y\":715,\"major\":310,\"minor\":270,\"angle\":70,\"score\":37,\"form\":\"partial_ring\",\"evidence\":\"The summit massif of a large radially drained volcano has an arcuate western crest that curves around lower ground near (670,670), with an eastern cluster of high rounded summits that could be domes or rim remnants.\",\"against\":\"The low ground is small and opens through deep valleys to the northeast and southeast, so glacial or fluvial erosion of a composite cone could explain it without collapse.\"},{\"x\":300,\"y\":665,\"major\":300,\"minor\":220,\"angle\":20,\"score\":16,\"form\":\"depression\",\"evidence\":\"A low, hilly basin is enclosed by a steep inward-facing scarp on the north and a ridge on the west, with outer slopes dipping away to the north and southwest.\",\"against\":\"The basin drains southwest through a deeply incised valley and its eastern side is simply the flank of the main volcano, which fits an erosional amphitheatre in an older edifice.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "K06",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCoP3sXpUW7Ak3Uu3f",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023318,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 919,
+  "output_tokens_details": {
+   "thinking_tokens": 573
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 1415,
+    "y": 975,
+    "major": 330,
+    "minor": 280,
+    "angle": 80,
+    "score": 33,
+    "form": "partial_ring",
+    "evidence": "High, steep ridges form a C-shaped arc from the north through the west to the southeast around a lower embayment open to the east, with outer slopes and drainage falling away to the west.",
+    "against": "The eastern half has no rim, and the branching, irregular ridges could be an erosional amphitheatre cut into a dissected volcanic or intrusive massif."
+   },
+   {
+    "x": 1090,
+    "y": 675,
+    "major": 290,
+    "minor": 240,
+    "angle": 25,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "The high southern massif, the western chain of peaks and scattered small hills to the north and east loosely enclose lower ground about 10 km across, while a radially gullied apron descends outward to the south.",
+    "against": "The interior drains freely northeast through wide gaps and the hills are discontinuous, so headward erosion of a large volcano or separate domes explains it equally well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":1415,\"y\":975,\"major\":330,\"minor\":280,\"angle\":80,\"score\":33,\"form\":\"partial_ring\",\"evidence\":\"High, steep ridges form a C-shaped arc from the north through the west to the southeast around a lower embayment open to the east, with outer slopes and drainage falling away to the west.\",\"against\":\"The eastern half has no rim, and the branching, irregular ridges could be an erosional amphitheatre cut into a dissected volcanic or intrusive massif.\"},{\"x\":1090,\"y\":675,\"major\":290,\"minor\":240,\"angle\":25,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"The high southern massif, the western chain of peaks and scattered small hills to the north and east loosely enclose lower ground about 10 km across, while a radially gullied apron descends outward to the south.\",\"against\":\"The interior drains freely northeast through wide gaps and the hills are discontinuous, so headward erosion of a large volcano or separate domes explains it equally well.\"}]}"
+}

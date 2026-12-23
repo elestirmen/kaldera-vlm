@@ -1,0 +1,63 @@
+{
+ "kol": "V",
+ "kod": "V218",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6suzU24cqBNeKuCs54",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019816,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 596,
+  "output_tokens_details": {
+   "thinking_tokens": 338
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 783,
+    "y": 195,
+    "diameter": 290,
+    "type": "lava_dome",
+    "score": 72,
+    "evidence": "Steep-sided lobate mass, rough surface, curved flow ridges, steep margins"
+   },
+   {
+    "x": 1103,
+    "y": 1127,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Isolated rounded steep cone rising from low plain edge"
+   },
+   {
+    "x": 500,
+    "y": 12,
+    "diameter": 210,
+    "type": "lava_dome",
+    "score": 30,
+    "evidence": "High smooth rounded steep summit, truncated by window edge"
+   },
+   {
+    "x": 1120,
+    "y": 733,
+    "diameter": 26,
+    "type": "scoria_cone",
+    "score": 20,
+    "evidence": "Tiny isolated mound on flat basin floor"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":783,\"y\":195,\"diameter\":290,\"type\":\"lava_dome\",\"score\":72,\"evidence\":\"Steep-sided lobate mass, rough surface, curved flow ridges, steep margins\"},{\"x\":1103,\"y\":1127,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Isolated rounded steep cone rising from low plain edge\"},{\"x\":500,\"y\":12,\"diameter\":210,\"type\":\"lava_dome\",\"score\":30,\"evidence\":\"High smooth rounded steep summit, truncated by window edge\"},{\"x\":1120,\"y\":733,\"diameter\":26,\"type\":\"scoria_cone\",\"score\":20,\"evidence\":\"Tiny isolated mound on flat basin floor\"}]}"
+}

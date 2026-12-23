@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E150",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZQEQkc9cDGgt9meK",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020394,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 627,
+  "output_tokens_details": {
+   "thinking_tokens": 429
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 805,
+    "y": 1035,
+    "major": 470,
+    "minor": 340,
+    "angle": -28,
+    "score": 21,
+    "form": "partial_ring",
+    "evidence": "Outward-radiating ridges and valleys on the north, west and southwest flanks rise to a crest with steep inward-facing scarps around a deeply cut, lower interior open to the southeast.",
+    "against": "The interior is a set of branching valleys and ridges draining outward with no closed floor, moat or continuous southern rim, so erosional amphitheatres cut into a dissected volcano explain it well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":805,\"y\":1035,\"major\":470,\"minor\":340,\"angle\":-28,\"score\":21,\"form\":\"partial_ring\",\"evidence\":\"Outward-radiating ridges and valleys on the north, west and southwest flanks rise to a crest with steep inward-facing scarps around a deeply cut, lower interior open to the southeast.\",\"against\":\"The interior is a set of branching valleys and ridges draining outward with no closed floor, moat or continuous southern rim, so erosional amphitheatres cut into a dissected volcano explain it well.\"}]}"
+}

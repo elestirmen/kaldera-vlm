@@ -1,0 +1,87 @@
+{
+ "kol": "V",
+ "kod": "V114",
+ "parti": "msgbatch_011nAxGkHkMv6CuFwXupxfhB",
+ "ileti": "msg_011CiH7zz7pvMi55DXKXe8iy",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021756,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 790,
+  "output_tokens_details": {
+   "thinking_tokens": 355
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 70,
+    "y": 205,
+    "diameter": 270,
+    "type": "lava_dome",
+    "score": 50,
+    "evidence": "Steep bulbous massif at head of rough lobate flows"
+   },
+   {
+    "x": 180,
+    "y": 1080,
+    "diameter": 115,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Isolated rough rounded mound within lobate flow field"
+   },
+   {
+    "x": 335,
+    "y": 1325,
+    "diameter": 230,
+    "type": "lava_dome",
+    "score": 38,
+    "evidence": "Steep rough mound with lobate, ridged surface"
+   },
+   {
+    "x": 214,
+    "y": 1268,
+    "diameter": 65,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Small smooth, steep rounded mound beside rough flows"
+   },
+   {
+    "x": 370,
+    "y": 790,
+    "diameter": 260,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Thick steep-fronted lobe with curved pressure ridges"
+   },
+   {
+    "x": 1065,
+    "y": 1365,
+    "diameter": 130,
+    "type": "scoria_cone",
+    "score": 24,
+    "evidence": "Isolated conical hill above gentle surrounding slopes"
+   },
+   {
+    "x": 1200,
+    "y": 1010,
+    "diameter": 120,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Isolated rounded hill on gentle apron, somewhat eroded"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":70,\"y\":205,\"diameter\":270,\"type\":\"lava_dome\",\"score\":50,\"evidence\":\"Steep bulbous massif at head of rough lobate flows\"},{\"x\":180,\"y\":1080,\"diameter\":115,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Isolated rough rounded mound within lobate flow field\"},{\"x\":335,\"y\":1325,\"diameter\":230,\"type\":\"lava_dome\",\"score\":38,\"evidence\":\"Steep rough mound with lobate, ridged surface\"},{\"x\":214,\"y\":1268,\"diameter\":65,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Small smooth, steep rounded mound beside rough flows\"},{\"x\":370,\"y\":790,\"diameter\":260,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Thick steep-fronted lobe with curved pressure ridges\"},{\"x\":1065,\"y\":1365,\"diameter\":130,\"type\":\"scoria_cone\",\"score\":24,\"evidence\":\"Isolated conical hill above gentle surrounding slopes\"},{\"x\":1200,\"y\":1010,\"diameter\":120,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Isolated rounded hill on gentle apron, somewhat eroded\"}]}"
+}

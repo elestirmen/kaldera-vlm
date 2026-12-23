@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E200",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYWuKd31ZL5bmBUA3",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021134,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 701,
+  "output_tokens_details": {
+   "thinking_tokens": 522
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 57,
+  "candidates": [
+   {
+    "x": 823,
+    "y": 387,
+    "major": 124,
+    "minor": 112,
+    "angle": 80,
+    "score": 56,
+    "form": "depression",
+    "evidence": "A nearly circular, narrow raised rim about 5 to 6 km across encloses a flat floor with a low central rise and an annular moat, next to a volcanic chain and plateau-like flows.",
+    "against": "It is close to the minimum size, with a thin, low, isolated rim and central rise that could equally be an impact crater or a large maar or tuff ring."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":57,\"candidates\":[{\"x\":823,\"y\":387,\"major\":124,\"minor\":112,\"angle\":80,\"score\":56,\"form\":\"depression\",\"evidence\":\"A nearly circular, narrow raised rim about 5 to 6 km across encloses a flat floor with a low central rise and an annular moat, next to a volcanic chain and plateau-like flows.\",\"against\":\"It is close to the minimum size, with a thin, low, isolated rim and central rise that could equally be an impact crater or a large maar or tuff ring.\"}]}"
+}

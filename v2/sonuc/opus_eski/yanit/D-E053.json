@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E053",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCSQZdbJe9W185YQh",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020564,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 644,
+  "output_tokens_details": {
+   "thinking_tokens": 450
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 27,
+  "candidates": [
+   {
+    "x": 590,
+    "y": 645,
+    "major": 480,
+    "minor": 390,
+    "angle": 20,
+    "score": 23,
+    "form": "dome_and_moat",
+    "evidence": "A high massif with radial drainage is partly wrapped by a flat-floored valley on the east and a curving valley and ridge on the south, resembling an eroded resurgent dome with a partial moat.",
+    "against": "The eastern valley is straight and elongate, parallel to neighbouring ridges, which suggests tilted fault blocks, and no matching moat or rim closes the north and west sides."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":27,\"candidates\":[{\"x\":590,\"y\":645,\"major\":480,\"minor\":390,\"angle\":20,\"score\":23,\"form\":\"dome_and_moat\",\"evidence\":\"A high massif with radial drainage is partly wrapped by a flat-floored valley on the east and a curving valley and ridge on the south, resembling an eroded resurgent dome with a partial moat.\",\"against\":\"The eastern valley is straight and elongate, parallel to neighbouring ridges, which suggests tilted fault blocks, and no matching moat or rim closes the north and west sides.\"}]}"
+}

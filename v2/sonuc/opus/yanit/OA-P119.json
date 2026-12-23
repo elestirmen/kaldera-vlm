@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P119",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3fg14VyLNXJuk72r",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023108,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 898,
+  "output_tokens_details": {
+   "thinking_tokens": 581
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 735,
+    "y": 845,
+    "major": 235,
+    "minor": 200,
+    "angle": 20,
+    "score": 27,
+    "form": "depression",
+    "evidence": "High crests curve around deeply cut, converging valley heads at the centre of a large radially drained massif, open to the south through a single trunk valley.",
+    "against": "The interior is dissected by branching V-shaped valleys with no flat floor or continuous scarp, so an erosional amphitheatre in an old volcanic cone explains it equally well."
+   },
+   {
+    "x": 570,
+    "y": 535,
+    "major": 330,
+    "minor": 240,
+    "angle": 75,
+    "score": 12,
+    "form": "depression",
+    "evidence": "A flat-floored basin about 10 km across is enclosed by hills to the north, a ridge to the west and the high massif to the south-east.",
+    "against": "The margins are irregular and formed by separate elongate ridges, which fits a sediment-filled tectonic or volcanically dammed basin better than a collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":735,\"y\":845,\"major\":235,\"minor\":200,\"angle\":20,\"score\":27,\"form\":\"depression\",\"evidence\":\"High crests curve around deeply cut, converging valley heads at the centre of a large radially drained massif, open to the south through a single trunk valley.\",\"against\":\"The interior is dissected by branching V-shaped valleys with no flat floor or continuous scarp, so an erosional amphitheatre in an old volcanic cone explains it equally well.\"},{\"x\":570,\"y\":535,\"major\":330,\"minor\":240,\"angle\":75,\"score\":12,\"form\":\"depression\",\"evidence\":\"A flat-floored basin about 10 km across is enclosed by hills to the north, a ridge to the west and the high massif to the south-east.\",\"against\":\"The margins are irregular and formed by separate elongate ridges, which fits a sediment-filled tectonic or volcanically dammed basin better than a collapse.\"}]}"
+}

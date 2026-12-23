@@ -1,0 +1,71 @@
+{
+ "kol": "V",
+ "kod": "V194",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78iNPWcgGyph7osMtf",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020726,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 687,
+  "output_tokens_details": {
+   "thinking_tokens": 368
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1240,
+    "y": 1185,
+    "diameter": 620,
+    "type": "composite_volcano",
+    "score": 42,
+    "evidence": "Isolated high conical edifice, radial ridges and drainage, smooth aprons"
+   },
+   {
+    "x": 850,
+    "y": 960,
+    "diameter": 420,
+    "type": "lava_dome",
+    "score": 34,
+    "evidence": "Broad rounded dissected massif with strongly radial drainage"
+   },
+   {
+    "x": 1070,
+    "y": 970,
+    "diameter": 240,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Rounded isolated mound encircled by curving drainage"
+   },
+   {
+    "x": 1146,
+    "y": 1102,
+    "diameter": 110,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small summit knob with crater-like pit; possibly quarry"
+   },
+   {
+    "x": 818,
+    "y": 598,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 20,
+    "evidence": "Small isolated rounded mound on gentle plain"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1240,\"y\":1185,\"diameter\":620,\"type\":\"composite_volcano\",\"score\":42,\"evidence\":\"Isolated high conical edifice, radial ridges and drainage, smooth aprons\"},{\"x\":850,\"y\":960,\"diameter\":420,\"type\":\"lava_dome\",\"score\":34,\"evidence\":\"Broad rounded dissected massif with strongly radial drainage\"},{\"x\":1070,\"y\":970,\"diameter\":240,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Rounded isolated mound encircled by curving drainage\"},{\"x\":1146,\"y\":1102,\"diameter\":110,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small summit knob with crater-like pit; possibly quarry\"},{\"x\":818,\"y\":598,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":20,\"evidence\":\"Small isolated rounded mound on gentle plain\"}]}"
+}

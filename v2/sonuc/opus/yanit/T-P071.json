@@ -1,0 +1,34 @@
+{
+ "kol": "T",
+ "kod": "P071",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3PJwxSpaoQSpmpcf",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.016204,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 339,
+  "output_tokens_details": {
+   "thinking_tokens": 257
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Los Humeros caldera and northern Serdán-Oriental basin (Puebla, with Alchichica maar to the south)",
+  "country": "Mexico",
+  "latitude": 19.656,
+  "longitude": -97.52,
+  "confidence": 97
+ },
+ "ham": "{\"place\":\"Los Humeros caldera and northern Serdán-Oriental basin (Puebla, with Alchichica maar to the south)\",\"country\":\"Mexico\",\"latitude\":19.656,\"longitude\":-97.52,\"confidence\":97}"
+}

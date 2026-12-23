@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E086",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCcpiQ7UigZ8nX1RZ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027348,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1322,
+  "output_tokens_details": {
+   "thinking_tokens": 1000
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 748,
+    "y": 895,
+    "major": 450,
+    "minor": 370,
+    "angle": 10,
+    "score": 42,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, radially dissected oval massif about 11 km wide is nearly encircled by low ground and curving valleys on its west, north and east sides, with dissected plateaus rising beyond.",
+    "against": "The outer wall is discontinuous and the valleys are angular in places, so this could be an eroded volcano or uplifted block skirted by rivers."
+   },
+   {
+    "x": 1375,
+    "y": 865,
+    "major": 230,
+    "minor": 185,
+    "angle": 35,
+    "score": 18,
+    "form": "partial_ring",
+    "evidence": "A narrow arcuate ridge curves around the north-east and east of a small basin, with an isolated hill on its western side.",
+    "against": "The arc covers less than half a ring and the southern side is open to headward erosion, so an erosional amphitheatre or curved structural ridge is likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":748,\"y\":895,\"major\":450,\"minor\":370,\"angle\":10,\"score\":42,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated, radially dissected oval massif about 11 km wide is nearly encircled by low ground and curving valleys on its west, north and east sides, with dissected plateaus rising beyond.\",\"against\":\"The outer wall is discontinuous and the valleys are angular in places, so this could be an eroded volcano or uplifted block skirted by rivers.\"},{\"x\":1375,\"y\":865,\"major\":230,\"minor\":185,\"angle\":35,\"score\":18,\"form\":\"partial_ring\",\"evidence\":\"A narrow arcuate ridge curves around the north-east and east of a small basin, with an isolated hill on its western side.\",\"against\":\"The arc covers less than half a ring and the southern side is open to headward erosion, so an erosional amphitheatre or curved structural ridge is likely.\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "P027",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjhCUhJ495UsDa8HQB",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024768,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1064,
+  "output_tokens_details": {
+   "thinking_tokens": 581
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 96,
+  "candidates": [
+   {
+    "x": 402,
+    "y": 987,
+    "major": 485,
+    "minor": 315,
+    "angle": 3,
+    "score": 95,
+    "form": "depression",
+    "evidence": "A continuous arcuate inward-facing scarp bounds the north, west and south of a flat-floored basin, which holds two large clustered volcanic domes with lobate flows and a low moat between them and the wall.",
+    "against": "The eastern rim is not exposed and appears buried by the eastern volcanic pile, so the extent there is inferred."
+   },
+   {
+    "x": 735,
+    "y": 245,
+    "major": 670,
+    "minor": 435,
+    "angle": 8,
+    "score": 80,
+    "form": "depression",
+    "evidence": "Steep, scalloped inward-facing cliffs on both the north and south sides cut high ground whose flanks slope gently away, enclosing a deep, broad basin across the rift grain.",
+    "against": "The floor is masked by missing data and the western side is low and open, so rift faulting or shoreline erosion could account for part of the margin."
+   },
+   {
+    "x": 610,
+    "y": 1375,
+    "major": 1010,
+    "minor": 620,
+    "angle": 5,
+    "score": 58,
+    "form": "partial_ring",
+    "evidence": "Large curved inward-facing scarps on the northeast, east and west surround a broad low flat floor with small cones, and the northeast wall cuts obliquely across the rift trend.",
+    "against": "The ring is broken in the north, runs out of the window to the south, and its embayed east and west walls may be rift fault scarps modified by erosion."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":96,\"candidates\":[{\"x\":402,\"y\":987,\"major\":485,\"minor\":315,\"angle\":3,\"score\":95,\"form\":\"depression\",\"evidence\":\"A continuous arcuate inward-facing scarp bounds the north, west and south of a flat-floored basin, which holds two large clustered volcanic domes with lobate flows and a low moat between them and the wall.\",\"against\":\"The eastern rim is not exposed and appears buried by the eastern volcanic pile, so the extent there is inferred.\"},{\"x\":735,\"y\":245,\"major\":670,\"minor\":435,\"angle\":8,\"score\":80,\"form\":\"depression\",\"evidence\":\"Steep, scalloped inward-facing cliffs on both the north and south sides cut high ground whose flanks slope gently away, enclosing a deep, broad basin across the rift grain.\",\"against\":\"The floor is masked by missing data and the western side is low and open, so rift faulting or shoreline erosion could account for part of the margin.\"},{\"x\":610,\"y\":1375,\"major\":1010,\"minor\":620,\"angle\":5,\"score\":58,\"form\":\"partial_ring\",\"evidence\":\"Large curved inward-facing scarps on the northeast, east and west surround a broad low flat floor with small cones, and the northeast wall cuts obliquely across the rift trend.\",\"against\":\"The ring is broken in the north, runs out of the window to the south, and its embayed east and west walls may be rift fault scarps modified by erosion.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E082",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWh9Pfht9m4eZjtbu",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025074,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1095,
+  "output_tokens_details": {
+   "thinking_tokens": 761
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 32,
+  "candidates": [
+   {
+    "x": 1266,
+    "y": 898,
+    "major": 145,
+    "minor": 120,
+    "angle": 30,
+    "score": 30,
+    "form": "partial_ring",
+    "evidence": "An arcuate ridge on the west and southwest and smaller hills on the east partly enclose a low basin about 6 to 8 km across, isolated on the outer volcanic apron.",
+    "against": "The ring is incomplete and low, open to the north and southeast, and could be older basement hills or an eroded cone partly buried by younger volcanic material."
+   },
+   {
+    "x": 722,
+    "y": 1015,
+    "major": 125,
+    "minor": 95,
+    "angle": 60,
+    "score": 23,
+    "form": "depression",
+    "evidence": "The summit of the large radially dissected volcano has a steep-walled hollow with a curved inner valley that drains southeast, possibly an eroded and breached collapse.",
+    "against": "Deep radial valleys converge on the summit, so glacial or fluvial headward erosion or a flank landslide explains the hollow without a closed caldera rim."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":32,\"candidates\":[{\"x\":1266,\"y\":898,\"major\":145,\"minor\":120,\"angle\":30,\"score\":30,\"form\":\"partial_ring\",\"evidence\":\"An arcuate ridge on the west and southwest and smaller hills on the east partly enclose a low basin about 6 to 8 km across, isolated on the outer volcanic apron.\",\"against\":\"The ring is incomplete and low, open to the north and southeast, and could be older basement hills or an eroded cone partly buried by younger volcanic material.\"},{\"x\":722,\"y\":1015,\"major\":125,\"minor\":95,\"angle\":60,\"score\":23,\"form\":\"depression\",\"evidence\":\"The summit of the large radially dissected volcano has a steep-walled hollow with a curved inner valley that drains southeast, possibly an eroded and breached collapse.\",\"against\":\"Deep radial valleys converge on the summit, so glacial or fluvial headward erosion or a flank landslide explains the hollow without a closed caldera rim.\"}]}"
+}

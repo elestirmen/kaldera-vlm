@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P056",
+ "parti": "msgbatch_01MMcZUjacYsu8t2xKcEDRG2",
+ "ileti": "msg_011CiGVBFRJ93h4NRUPPHb8Y",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024898,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1077,
+  "output_tokens_details": {
+   "thinking_tokens": 732
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 885,
+    "y": 965,
+    "major": 370,
+    "minor": 310,
+    "angle": 10,
+    "score": 49,
+    "form": "dome_ring",
+    "evidence": "Steep, lobate lava-dome-like hills form a crude ring about 13 km across around a smoother interior floor near (865,985), with an arcuate river bend outside the east margin.",
+    "against": "The domes fall partly into northeast-trending rows, the ring is open to the south, and there is no continuous inward-facing topographic wall, so this could be a fault-controlled dome field."
+   },
+   {
+    "x": 985,
+    "y": 320,
+    "major": 290,
+    "minor": 230,
+    "angle": 110,
+    "score": 15,
+    "form": "depression",
+    "evidence": "A scalloped, steep inward-facing scarp cuts the southern side of a broad radially drained volcanic shield and encloses low ground with a high ridge inside.",
+    "against": "The dendritic headwall, wide opening to the south and straight southwest scarp fit an erosional or fault-controlled amphitheatre better than a collapse ring."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":885,\"y\":965,\"major\":370,\"minor\":310,\"angle\":10,\"score\":49,\"form\":\"dome_ring\",\"evidence\":\"Steep, lobate lava-dome-like hills form a crude ring about 13 km across around a smoother interior floor near (865,985), with an arcuate river bend outside the east margin.\",\"against\":\"The domes fall partly into northeast-trending rows, the ring is open to the south, and there is no continuous inward-facing topographic wall, so this could be a fault-controlled dome field.\"},{\"x\":985,\"y\":320,\"major\":290,\"minor\":230,\"angle\":110,\"score\":15,\"form\":\"depression\",\"evidence\":\"A scalloped, steep inward-facing scarp cuts the southern side of a broad radially drained volcanic shield and encloses low ground with a high ridge inside.\",\"against\":\"The dendritic headwall, wide opening to the south and straight southwest scarp fit an erosional or fault-controlled amphitheatre better than a collapse ring.\"}]}"
+}

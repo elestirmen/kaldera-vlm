@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y062",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzDynReK4YQCFKFrf",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021228,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 710,
+  "output_tokens_details": {
+   "thinking_tokens": 531
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 950,
+    "y": 1270,
+    "major": 370,
+    "minor": 220,
+    "angle": 12,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "An isolated, compact highland has a curved high crest around a south-opening dissected interior, with rounded dome-like knobs on its southern edge and a low moat-like apron.",
+    "against": "The interior is drained by ordinary radial valleys and looks like an erosional amphitheatre in an isolated range, with no closed rim or clear collapse margin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":950,\"y\":1270,\"major\":370,\"minor\":220,\"angle\":12,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"An isolated, compact highland has a curved high crest around a south-opening dissected interior, with rounded dome-like knobs on its southern edge and a low moat-like apron.\",\"against\":\"The interior is drained by ordinary radial valleys and looks like an erosional amphitheatre in an isolated range, with no closed rim or clear collapse margin.\"}]}"
+}

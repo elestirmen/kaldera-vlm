@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P104",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkP8gGHiWPhgF4Scf",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023858,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 973,
+  "output_tokens_details": {
+   "thinking_tokens": 608
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 335,
+    "y": 505,
+    "major": 460,
+    "minor": 370,
+    "angle": 10,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "An incomplete arc of isolated hills and high ground runs from the northeast (480,340) through (545,430), (500,590) and (360,650) to the southern massif, enclosing a dissected basin whose drainage converges and exits north through one canyon system.",
+    "against": "The basin sits at the head of a deeply incised dendritic canyon, so headward erosion into a volcanic plateau explains the amphitheatre, and there is no continuous inner scarp or clear central dome."
+   },
+   {
+    "x": 95,
+    "y": 785,
+    "major": 240,
+    "minor": 180,
+    "angle": 125,
+    "score": 13,
+    "form": "other",
+    "evidence": "High, steep ridges in the western volcanic massif curve around deeply cut valley heads, which could be remnants of a breached summit collapse.",
+    "against": "The ridges are irregular and branching, with separate peaks and cirque-like or fluvial heads, which fits eroded composite cones better than a single collapse rim."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":335,\"y\":505,\"major\":460,\"minor\":370,\"angle\":10,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"An incomplete arc of isolated hills and high ground runs from the northeast (480,340) through (545,430), (500,590) and (360,650) to the southern massif, enclosing a dissected basin whose drainage converges and exits north through one canyon system.\",\"against\":\"The basin sits at the head of a deeply incised dendritic canyon, so headward erosion into a volcanic plateau explains the amphitheatre, and there is no continuous inner scarp or clear central dome.\"},{\"x\":95,\"y\":785,\"major\":240,\"minor\":180,\"angle\":125,\"score\":13,\"form\":\"other\",\"evidence\":\"High, steep ridges in the western volcanic massif curve around deeply cut valley heads, which could be remnants of a breached summit collapse.\",\"against\":\"The ridges are irregular and branching, with separate peaks and cirque-like or fluvial heads, which fits eroded composite cones better than a single collapse rim.\"}]}"
+}

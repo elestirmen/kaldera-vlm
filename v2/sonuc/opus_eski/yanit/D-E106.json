@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E106",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM3ywVk6K728tNzP4s",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019418,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 529,
+  "output_tokens_details": {
+   "thinking_tokens": 348
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 80,
+  "candidates": [
+   {
+    "x": 735,
+    "y": 372,
+    "major": 470,
+    "minor": 415,
+    "angle": 65,
+    "score": 80,
+    "form": "dome_and_moat",
+    "evidence": "A nearly circular, radially dissected dome about 12 km across is wrapped by a curved flat-floored valley on the north, west and southwest and by a narrower arcuate valley on the east.",
+    "against": "The southeastern moat is poorly closed where high ground joins the dome, and an eroded pluton or structural dome with annular drainage could look similar."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":80,\"candidates\":[{\"x\":735,\"y\":372,\"major\":470,\"minor\":415,\"angle\":65,\"score\":80,\"form\":\"dome_and_moat\",\"evidence\":\"A nearly circular, radially dissected dome about 12 km across is wrapped by a curved flat-floored valley on the north, west and southwest and by a narrower arcuate valley on the east.\",\"against\":\"The southeastern moat is poorly closed where high ground joins the dome, and an eroded pluton or structural dome with annular drainage could look similar.\"}]}"
+}

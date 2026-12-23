@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E286",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCZbn2KqXhv7CgaRF",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020538,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 641,
+  "output_tokens_details": {
+   "thinking_tokens": 425
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 12,
+  "candidates": [
+   {
+    "x": 1310,
+    "y": 755,
+    "major": 590,
+    "minor": 270,
+    "angle": 93,
+    "score": 10,
+    "form": "depression",
+    "evidence": "A broad, flat-floored closed basin about 18 by 8 km is enclosed by dissected uplands, drains through a narrow northern gorge, and has isolated hills at its southern margin.",
+    "against": "The basin is elongated and straight-sided, lies in line with the northern valley, and is fed by glacial troughs with moraine-like ridges, which fits a tectonic or glacial lake basin with no arcuate collapse scarp or outer volcanic flanks."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":12,\"candidates\":[{\"x\":1310,\"y\":755,\"major\":590,\"minor\":270,\"angle\":93,\"score\":10,\"form\":\"depression\",\"evidence\":\"A broad, flat-floored closed basin about 18 by 8 km is enclosed by dissected uplands, drains through a narrow northern gorge, and has isolated hills at its southern margin.\",\"against\":\"The basin is elongated and straight-sided, lies in line with the northern valley, and is fed by glacial troughs with moraine-like ridges, which fits a tectonic or glacial lake basin with no arcuate collapse scarp or outer volcanic flanks.\"}]}"
+}

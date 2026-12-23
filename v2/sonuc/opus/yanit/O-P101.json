@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P101",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkmCrXAQML6JRxgcN",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022078,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 795,
+  "output_tokens_details": {
+   "thinking_tokens": 493
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 1182,
+    "y": 905,
+    "major": 215,
+    "minor": 175,
+    "angle": 80,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "Low hills and narrow ridges enclose a small flat-floored basin on its north, west, south and east sides, giving a broken ring about 7 to 8 km across.",
+    "against": "The outline is angular and lies at the end of a linear fault-block range, so partly buried tilted blocks and alluvial fill explain it well."
+   },
+   {
+    "x": 330,
+    "y": 255,
+    "major": 215,
+    "minor": 175,
+    "angle": 75,
+    "score": 9,
+    "form": "partial_ring",
+    "evidence": "Uplands curve around a shallow interior low, with higher ground to the west, south and east and a canyon along the northern edge.",
+    "against": "The rim is irregular and made of dissected, north-trending plateau blocks, with no continuous inward scarp or central dome."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":1182,\"y\":905,\"major\":215,\"minor\":175,\"angle\":80,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"Low hills and narrow ridges enclose a small flat-floored basin on its north, west, south and east sides, giving a broken ring about 7 to 8 km across.\",\"against\":\"The outline is angular and lies at the end of a linear fault-block range, so partly buried tilted blocks and alluvial fill explain it well.\"},{\"x\":330,\"y\":255,\"major\":215,\"minor\":175,\"angle\":75,\"score\":9,\"form\":\"partial_ring\",\"evidence\":\"Uplands curve around a shallow interior low, with higher ground to the west, south and east and a canyon along the northern edge.\",\"against\":\"The rim is irregular and made of dissected, north-trending plateau blocks, with no continuous inward scarp or central dome.\"}]}"
+}

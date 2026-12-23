@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P114",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3W1T4d2U2Z1NfvkG",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023078,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 895,
+  "output_tokens_details": {
+   "thinking_tokens": 565
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 88,
+  "candidates": [
+   {
+    "x": 917,
+    "y": 1048,
+    "major": 128,
+    "minor": 98,
+    "angle": 5,
+    "score": 86,
+    "form": "partial_ring",
+    "evidence": "A sharp arcuate scarp faces inward around the upper side of a large isolated radial-drained volcano, with a bench-like moat separating it from a younger nested cone with a small crater.",
+    "against": "The rim is missing or buried on the lower side, and the structure is only about 5 km across, near the size threshold."
+   },
+   {
+    "x": 1500,
+    "y": 1035,
+    "major": 320,
+    "minor": 290,
+    "angle": 0,
+    "score": 75,
+    "form": "partial_ring",
+    "evidence": "A steep inward-facing scarp and curved ridge bound a low coastal area crowded with nested circular craters and tuff-ring-like rims, while a gentle volcanic apron slopes away outside.",
+    "against": "The structure is cut by the window edge and the water, so only one side of the ring is visible, and some arcs could be separate overlapping craters."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":88,\"candidates\":[{\"x\":917,\"y\":1048,\"major\":128,\"minor\":98,\"angle\":5,\"score\":86,\"form\":\"partial_ring\",\"evidence\":\"A sharp arcuate scarp faces inward around the upper side of a large isolated radial-drained volcano, with a bench-like moat separating it from a younger nested cone with a small crater.\",\"against\":\"The rim is missing or buried on the lower side, and the structure is only about 5 km across, near the size threshold.\"},{\"x\":1500,\"y\":1035,\"major\":320,\"minor\":290,\"angle\":0,\"score\":75,\"form\":\"partial_ring\",\"evidence\":\"A steep inward-facing scarp and curved ridge bound a low coastal area crowded with nested circular craters and tuff-ring-like rims, while a gentle volcanic apron slopes away outside.\",\"against\":\"The structure is cut by the window edge and the water, so only one side of the ring is visible, and some arcs could be separate overlapping craters.\"}]}"
+}

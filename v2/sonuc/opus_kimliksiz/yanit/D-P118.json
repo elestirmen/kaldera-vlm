@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "P118",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpmSxA2UnGTzmKipbn",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020348,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 622,
+  "output_tokens_details": {
+   "thinking_tokens": 429
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 95,
+  "candidates": [
+   {
+    "x": 945,
+    "y": 728,
+    "major": 590,
+    "minor": 440,
+    "angle": 82,
+    "score": 95,
+    "form": "depression",
+    "evidence": "A large flat-floored closed basin about 16 by 21 km is cut sharply into dissected mountains, with steep inward-facing walls on the west, north and east and a young radial-drained volcanic cone with lava flows on its southern floor.",
+    "against": "The straight western wall and angular plan could suggest a fault-bounded basin, and the southern rim is breached or buried by the cone and headward erosion."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":95,\"candidates\":[{\"x\":945,\"y\":728,\"major\":590,\"minor\":440,\"angle\":82,\"score\":95,\"form\":\"depression\",\"evidence\":\"A large flat-floored closed basin about 16 by 21 km is cut sharply into dissected mountains, with steep inward-facing walls on the west, north and east and a young radial-drained volcanic cone with lava flows on its southern floor.\",\"against\":\"The straight western wall and angular plan could suggest a fault-bounded basin, and the southern rim is breached or buried by the cone and headward erosion.\"}]}"
+}

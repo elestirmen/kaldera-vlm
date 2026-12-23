@@ -1,0 +1,79 @@
+{
+ "kol": "V",
+ "kod": "V106",
+ "parti": "msgbatch_01KKgAFCzT8bBpbU4GBtQV8w",
+ "ileti": "msg_011CiH7aJzBwWa2mk5Sp4tDt",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023332,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6851,
+  "output_tokens": 963,
+  "output_tokens_details": {
+   "thinking_tokens": 558
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1500,
+    "y": 1235,
+    "diameter": 310,
+    "type": "composite_volcano",
+    "score": 88,
+    "evidence": "High steep cone, radial flanks, satellite cones and lava flows"
+   },
+   {
+    "x": 1490,
+    "y": 1400,
+    "diameter": 260,
+    "type": "composite_volcano",
+    "score": 45,
+    "evidence": "Rugged, deeply dissected high massif adjoining younger cone southward"
+   },
+   {
+    "x": 75,
+    "y": 990,
+    "diameter": 330,
+    "type": "composite_volcano",
+    "score": 55,
+    "evidence": "High arcuate summit ridge, radial drainage across broad northeastern apron"
+   },
+   {
+    "x": 15,
+    "y": 995,
+    "diameter": 170,
+    "type": "caldera",
+    "score": 27,
+    "evidence": "Deep basin west of arcuate steep ridge, possibly breached"
+   },
+   {
+    "x": 320,
+    "y": 1220,
+    "diameter": 260,
+    "type": "composite_volcano",
+    "score": 32,
+    "evidence": "Isolated dissected massif with radiating ridges and smooth aprons"
+   },
+   {
+    "x": 170,
+    "y": 1250,
+    "diameter": 190,
+    "type": "composite_volcano",
+    "score": 24,
+    "evidence": "Arcuate eroded peaks around southwest-facing hollow, dissected edifice possible"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1500,\"y\":1235,\"diameter\":310,\"type\":\"composite_volcano\",\"score\":88,\"evidence\":\"High steep cone, radial flanks, satellite cones and lava flows\"},{\"x\":1490,\"y\":1400,\"diameter\":260,\"type\":\"composite_volcano\",\"score\":45,\"evidence\":\"Rugged, deeply dissected high massif adjoining younger cone southward\"},{\"x\":75,\"y\":990,\"diameter\":330,\"type\":\"composite_volcano\",\"score\":55,\"evidence\":\"High arcuate summit ridge, radial drainage across broad northeastern apron\"},{\"x\":15,\"y\":995,\"diameter\":170,\"type\":\"caldera\",\"score\":27,\"evidence\":\"Deep basin west of arcuate steep ridge, possibly breached\"},{\"x\":320,\"y\":1220,\"diameter\":260,\"type\":\"composite_volcano\",\"score\":32,\"evidence\":\"Isolated dissected massif with radiating ridges and smooth aprons\"},{\"x\":170,\"y\":1250,\"diameter\":190,\"type\":\"composite_volcano\",\"score\":24,\"evidence\":\"Arcuate eroded peaks around southwest-facing hollow, dissected edifice possible\"}]}"
+}

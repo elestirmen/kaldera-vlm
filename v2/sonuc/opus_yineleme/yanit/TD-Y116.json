@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y116",
+ "parti": "msgbatch_01TzSRKbD7JRixnacCi1GsjP",
+ "ileti": "msg_011CiGgYFwunz4wgr8tGPWxB",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.046954,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 3414,
+  "output_tokens_details": {
+   "thinking_tokens": 3328
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Southern foothills of the Jayawijaya Mountains near Dekai (Yahukimo), Highland Papua, New Guinea",
+  "country": "Indonesia",
+  "latitude": -4.75,
+  "longitude": 139.35,
+  "confidence": 35
+ },
+ "ham": "{\"place\":\"Southern foothills of the Jayawijaya Mountains near Dekai (Yahukimo), Highland Papua, New Guinea\",\"country\":\"Indonesia\",\"latitude\":-4.75,\"longitude\":139.35,\"confidence\":35}"
+}

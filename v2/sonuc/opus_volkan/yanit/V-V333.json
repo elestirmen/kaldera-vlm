@@ -1,0 +1,143 @@
+{
+ "kol": "V",
+ "kod": "V333",
+ "parti": "msgbatch_01CSnsESQziop1TuDDYRvzX9",
+ "ileti": "msg_011CiH6hrQPNFTxdcyrE71ZF",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.030832,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6851,
+  "output_tokens": 1713,
+  "output_tokens_details": {
+   "thinking_tokens": 870
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 520,
+    "y": 262,
+    "diameter": 285,
+    "type": "composite_volcano",
+    "score": 68,
+    "evidence": "Large high massif, radial valleys, summit domes, surrounding cones"
+   },
+   {
+    "x": 535,
+    "y": 448,
+    "diameter": 270,
+    "type": "caldera",
+    "score": 60,
+    "evidence": "Arcuate inner scarps, central domes, outward-draining flanks"
+   },
+   {
+    "x": 562,
+    "y": 477,
+    "diameter": 105,
+    "type": "dome_complex",
+    "score": 42,
+    "evidence": "Clustered steep domes inside probable collapse basin"
+   },
+   {
+    "x": 660,
+    "y": 215,
+    "diameter": 130,
+    "type": "composite_volcano",
+    "score": 30,
+    "evidence": "Steep dissected edifice adjoining larger volcanic massif"
+   },
+   {
+    "x": 150,
+    "y": 640,
+    "diameter": 180,
+    "type": "dome_complex",
+    "score": 45,
+    "evidence": "Overlapping lobate steep-fronted flows and domes"
+   },
+   {
+    "x": 1052,
+    "y": 1140,
+    "diameter": 240,
+    "type": "composite_volcano",
+    "score": 48,
+    "evidence": "Isolated circular massif with strong radial drainage"
+   },
+   {
+    "x": 1450,
+    "y": 415,
+    "diameter": 190,
+    "type": "composite_volcano",
+    "score": 48,
+    "evidence": "High peak with smooth broad flanks above plateau"
+   },
+   {
+    "x": 1095,
+    "y": 210,
+    "diameter": 190,
+    "type": "composite_volcano",
+    "score": 36,
+    "evidence": "Central peak on broad gently sloping shield-like apron"
+   },
+   {
+    "x": 822,
+    "y": 662,
+    "diameter": 120,
+    "type": "dome_complex",
+    "score": 32,
+    "evidence": "Compact steep massif with multiple summits, dissected flanks"
+   },
+   {
+    "x": 1110,
+    "y": 1490,
+    "diameter": 320,
+    "type": "composite_volcano",
+    "score": 42,
+    "evidence": "Broad cone with radial drainage, cut by edge"
+   },
+   {
+    "x": 1383,
+    "y": 1455,
+    "diameter": 150,
+    "type": "composite_volcano",
+    "score": 38,
+    "evidence": "Isolated conical hill with radial ridges and valleys"
+   },
+   {
+    "x": 1480,
+    "y": 222,
+    "diameter": 110,
+    "type": "dome_complex",
+    "score": 28,
+    "evidence": "Rounded steep lobate massif around depression at edge"
+   },
+   {
+    "x": 1465,
+    "y": 800,
+    "diameter": 300,
+    "type": "caldera",
+    "score": 22,
+    "evidence": "Curved high rim partly enclosing lower basin"
+   },
+   {
+    "x": 1205,
+    "y": 1112,
+    "diameter": 115,
+    "type": "composite_volcano",
+    "score": 20,
+    "evidence": "Small dissected massif with roughly radial drainage"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":520,\"y\":262,\"diameter\":285,\"type\":\"composite_volcano\",\"score\":68,\"evidence\":\"Large high massif, radial valleys, summit domes, surrounding cones\"},{\"x\":535,\"y\":448,\"diameter\":270,\"type\":\"caldera\",\"score\":60,\"evidence\":\"Arcuate inner scarps, central domes, outward-draining flanks\"},{\"x\":562,\"y\":477,\"diameter\":105,\"type\":\"dome_complex\",\"score\":42,\"evidence\":\"Clustered steep domes inside probable collapse basin\"},{\"x\":660,\"y\":215,\"diameter\":130,\"type\":\"composite_volcano\",\"score\":30,\"evidence\":\"Steep dissected edifice adjoining larger volcanic massif\"},{\"x\":150,\"y\":640,\"diameter\":180,\"type\":\"dome_complex\",\"score\":45,\"evidence\":\"Overlapping lobate steep-fronted flows and domes\"},{\"x\":1052,\"y\":1140,\"diameter\":240,\"type\":\"composite_volcano\",\"score\":48,\"evidence\":\"Isolated circular massif with strong radial drainage\"},{\"x\":1450,\"y\":415,\"diameter\":190,\"type\":\"composite_volcano\",\"score\":48,\"evidence\":\"High peak with smooth broad flanks above plateau\"},{\"x\":1095,\"y\":210,\"diameter\":190,\"type\":\"composite_volcano\",\"score\":36,\"evidence\":\"Central peak on broad gently sloping shield-like apron\"},{\"x\":822,\"y\":662,\"diameter\":120,\"type\":\"dome_complex\",\"score\":32,\"evidence\":\"Compact steep massif with multiple summits, dissected flanks\"},{\"x\":1110,\"y\":1490,\"diameter\":320,\"type\":\"composite_volcano\",\"score\":42,\"evidence\":\"Broad cone with radial drainage, cut by edge\"},{\"x\":1383,\"y\":1455,\"diameter\":150,\"type\":\"composite_volcano\",\"score\":38,\"evidence\":\"Isolated conical hill with radial ridges and valleys\"},{\"x\":1480,\"y\":222,\"diameter\":110,\"type\":\"dome_complex\",\"score\":28,\"evidence\":\"Rounded steep lobate massif around depression at edge\"},{\"x\":1465,\"y\":800,\"diameter\":300,\"type\":\"caldera\",\"score\":22,\"evidence\":\"Curved high rim partly enclosing lower basin\"},{\"x\":1205,\"y\":1112,\"diameter\":115,\"type\":\"composite_volcano\",\"score\":20,\"evidence\":\"Small dissected massif with roughly radial drainage\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P089",
+ "parti": "msgbatch_019GgxdyfWAzV1yPFwXKVgiw",
+ "ileti": "msg_011CiGZn1uPVtfwygPHHeqF4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022638,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 851,
+  "output_tokens_details": {
+   "thinking_tokens": 521
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 23,
+  "candidates": [
+   {
+    "x": 895,
+    "y": 1095,
+    "major": 230,
+    "minor": 200,
+    "angle": 60,
+    "score": 20,
+    "form": "arcuate_drainage",
+    "evidence": "A deeply incised valley curves around the north and east sides of a rugged upland block about 10 km across, suggesting partial annular drainage.",
+    "against": "The west and south sides lack a matching arc, the interior is dissected by ordinary branching valleys, and the curve may be a fault- or joint-controlled drainage bend."
+   },
+   {
+    "x": 925,
+    "y": 765,
+    "major": 150,
+    "minor": 120,
+    "angle": 20,
+    "score": 16,
+    "form": "dome_and_moat",
+    "evidence": "A small rounded, isolated hill stands within a low intermontane basin partly enclosed by higher ridges, resembling a dome with a moat.",
+    "against": "The hill is only about 2 km wide and off-centre, and the basin is irregular and open to through-going valleys, consistent with an erosional or fault-bounded lowland."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":23,\"candidates\":[{\"x\":895,\"y\":1095,\"major\":230,\"minor\":200,\"angle\":60,\"score\":20,\"form\":\"arcuate_drainage\",\"evidence\":\"A deeply incised valley curves around the north and east sides of a rugged upland block about 10 km across, suggesting partial annular drainage.\",\"against\":\"The west and south sides lack a matching arc, the interior is dissected by ordinary branching valleys, and the curve may be a fault- or joint-controlled drainage bend.\"},{\"x\":925,\"y\":765,\"major\":150,\"minor\":120,\"angle\":20,\"score\":16,\"form\":\"dome_and_moat\",\"evidence\":\"A small rounded, isolated hill stands within a low intermontane basin partly enclosed by higher ridges, resembling a dome with a moat.\",\"against\":\"The hill is only about 2 km wide and off-centre, and the basin is irregular and open to through-going valleys, consistent with an erosional or fault-bounded lowland.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y056",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqLLoZb4yKHJ463c7H",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023298,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 917,
+  "output_tokens_details": {
+   "thinking_tokens": 581
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 96,
+  "candidates": [
+   {
+    "x": 835,
+    "y": 798,
+    "major": 490,
+    "minor": 425,
+    "angle": 80,
+    "score": 95,
+    "form": "depression",
+    "evidence": "A broad flat-floored basin about 20 km across is enclosed by a steep inward-facing arcuate scarp on the north, west, south and southeast, with a cone on its floor and a large volcanic complex growing over its northeast side.",
+    "against": "The northeast and east rim is buried by younger volcanoes and the north wall is notched, so the full outline is partly inferred."
+   },
+   {
+    "x": 463,
+    "y": 573,
+    "major": 365,
+    "minor": 350,
+    "angle": 70,
+    "score": 92,
+    "form": "depression",
+    "evidence": "A smooth, continuous curved rim bounds the east and south sides of a crescent-shaped low that wraps around a large central volcano, as in a caldera with a post-collapse cone and moat.",
+    "against": "The north and west margins are covered by rough lava flows and neighbouring volcanoes, so only about half of the ring is exposed."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":96,\"candidates\":[{\"x\":835,\"y\":798,\"major\":490,\"minor\":425,\"angle\":80,\"score\":95,\"form\":\"depression\",\"evidence\":\"A broad flat-floored basin about 20 km across is enclosed by a steep inward-facing arcuate scarp on the north, west, south and southeast, with a cone on its floor and a large volcanic complex growing over its northeast side.\",\"against\":\"The northeast and east rim is buried by younger volcanoes and the north wall is notched, so the full outline is partly inferred.\"},{\"x\":463,\"y\":573,\"major\":365,\"minor\":350,\"angle\":70,\"score\":92,\"form\":\"depression\",\"evidence\":\"A smooth, continuous curved rim bounds the east and south sides of a crescent-shaped low that wraps around a large central volcano, as in a caldera with a post-collapse cone and moat.\",\"against\":\"The north and west margins are covered by rough lava flows and neighbouring volcanoes, so only about half of the ring is exposed.\"}]}"
+}

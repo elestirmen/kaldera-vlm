@@ -1,0 +1,10 @@
+﻿oneri,birim,x,y,D_km,dayanak,S,S_bolgede_p,S2,S2_bolgede_p,eski_kaldera>=,kontrol>=
+Nevşehir–Acıgöl,"Kavak, Zelve",645903.0,4266706.0,15.0,Froger ve ark. 1998; Le Pennec ve ark. 2005 Şekil 1,0.511,0.117,0.562,0.616,0.93,0.77
+Derinkuyu,"Sarımaden, Cemilköy, Gördeles, Kızılkaya",637724.0,4241016.0,28.0,Froger ve ark. 1998; Le Pennec 2000,0.333,0.46,0.711,0.239,0.47,0.23
+Çiftlik,"Kavak, Cemilköy, Kızılkaya",628990.0,4228160.0,12.0,Pasquarè ve ark. 1988; Hacıoğlu ve ark. 2023,0.567,0.064,0.689,0.27,0.7,0.23
+Güzelyurt,Gördeles,626500.0,4239300.0,9.0,Atıcı ve ark. 2024 (EGU24-632),0.406,0.396,0.881,0.033,0.0,0.03
+Misli,Kızılkaya,659000.0,4227000.0,15.0,"Schumacher ve Mues-Schumacher 1996; çap verilmedi, 15 km varsayıldı",0.117,0.903,0.362,0.901,1.0,1.0
+Genç Acıgöl,Acıgöl tüfleri,641247.0,4267130.0,10.5,Sunyé-Puchol ve ark. 2026,0.511,0.11,0.76,0.166,0.23,0.2
+Keçikalesi,-,597690.0,4213560.0,5.0,Uslular ve ark. 2021; 5 km alt sınırına yükseltildi,0.45,0.264,0.576,0.747,0.93,0.67
+M001,Codex A,621705.3951367781,4220458.434650456,5.0,ilk tarama,0.589,0.069,0.742,0.225,0.37,0.2
+M002,Codex A,691346.9387755102,4288040.816326531,5.0,ilk tarama,0.406,0.38,0.82,0.08,0.13,0.1

@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E186",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryftw7CTLNiUPiCe3C",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020438,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 631,
+  "output_tokens_details": {
+   "thinking_tokens": 434
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 840,
+    "y": 225,
+    "major": 230,
+    "minor": 190,
+    "angle": 20,
+    "score": 13,
+    "form": "arcuate_drainage",
+    "evidence": "A subdued, roughly rounded upland about 10 km across has finer texture than the adjacent ridges and is partly wrapped by curving valleys on its northwest and northeast sides.",
+    "against": "There is no continuous rim or closed moat, and the smoother texture and curved valleys fit a lithologic contrast, a small pluton or ordinary erosion at a fault-bounded basin edge."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":840,\"y\":225,\"major\":230,\"minor\":190,\"angle\":20,\"score\":13,\"form\":\"arcuate_drainage\",\"evidence\":\"A subdued, roughly rounded upland about 10 km across has finer texture than the adjacent ridges and is partly wrapped by curving valleys on its northwest and northeast sides.\",\"against\":\"There is no continuous rim or closed moat, and the smoother texture and curved valleys fit a lithologic contrast, a small pluton or ordinary erosion at a fault-bounded basin edge.\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E064",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCc5hQgLq7pnJYzYw",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023544,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 942,
+  "output_tokens_details": {
+   "thinking_tokens": 487
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 366,
+    "y": 893,
+    "major": 225,
+    "minor": 205,
+    "angle": 80,
+    "score": 64,
+    "form": "depression",
+    "evidence": "A high, hummocky basin about 8-9 km across is enclosed by a near-continuous arcuate crest on the north, east and south, with steep inner scarps and drainage escaping through a western breach.",
+    "against": "The western rim is dissected and open, so headward erosion between volcanic ridges could have produced or enlarged the basin."
+   },
+   {
+    "x": 722,
+    "y": 1345,
+    "major": 160,
+    "minor": 135,
+    "angle": 10,
+    "score": 36,
+    "form": "partial_ring",
+    "evidence": "An isolated volcanic edifice with radial outer gullies has a steep horseshoe inner wall around a flat, low floor, with a small remnant hill on the south side.",
+    "against": "The hollow is near the minimum size and widely open to the east and southeast, which fits a sector collapse or eroded crater of a single cone."
+   },
+   {
+    "x": 682,
+    "y": 602,
+    "major": 150,
+    "minor": 120,
+    "angle": 40,
+    "score": 29,
+    "form": "depression",
+    "evidence": "A steep arcuate headwall cuts the summit of a radially drained volcano and encloses a deep hollow that drains southeast.",
+    "against": "The small, open, valley-headed shape is well explained by an erosional amphitheatre or flank collapse rather than a caldera."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":366,\"y\":893,\"major\":225,\"minor\":205,\"angle\":80,\"score\":64,\"form\":\"depression\",\"evidence\":\"A high, hummocky basin about 8-9 km across is enclosed by a near-continuous arcuate crest on the north, east and south, with steep inner scarps and drainage escaping through a western breach.\",\"against\":\"The western rim is dissected and open, so headward erosion between volcanic ridges could have produced or enlarged the basin.\"},{\"x\":722,\"y\":1345,\"major\":160,\"minor\":135,\"angle\":10,\"score\":36,\"form\":\"partial_ring\",\"evidence\":\"An isolated volcanic edifice with radial outer gullies has a steep horseshoe inner wall around a flat, low floor, with a small remnant hill on the south side.\",\"against\":\"The hollow is near the minimum size and widely open to the east and southeast, which fits a sector collapse or eroded crater of a single cone.\"},{\"x\":682,\"y\":602,\"major\":150,\"minor\":120,\"angle\":40,\"score\":29,\"form\":\"depression\",\"evidence\":\"A steep arcuate headwall cuts the summit of a radially drained volcano and encloses a deep hollow that drains southeast.\",\"against\":\"The small, open, valley-headed shape is well explained by an erosional amphitheatre or flank collapse rather than a caldera.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y073",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzWM3wVZLRNJVpyXj",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026824,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1270,
+  "output_tokens_details": {
+   "thinking_tokens": 951
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 88,
+  "candidates": [
+   {
+    "x": 860,
+    "y": 660,
+    "major": 950,
+    "minor": 600,
+    "angle": 145,
+    "score": 87,
+    "form": "dome_and_moat",
+    "evidence": "A high, fractured and tilted central block is wrapped by a flat-floored moat, with steep inward-facing scarps to the north and west cutting gently outward-dipping, finely grooved plateau sheets.",
+    "against": "The south and southeast margin is hidden beneath younger cones, and the straight-sided central ridge could partly be a tectonic fault block beside a basin."
+   },
+   {
+    "x": 272,
+    "y": 981,
+    "major": 92,
+    "minor": 88,
+    "angle": 0,
+    "score": 38,
+    "form": "depression",
+    "evidence": "A nearly circular closed depression about 6 km across has a continuous raised rim and a flat floor, standing alone on a volcanic plateau.",
+    "against": "Its small size and simple narrow rim also fit a large explosion crater, tuff ring or impact crater."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":88,\"candidates\":[{\"x\":860,\"y\":660,\"major\":950,\"minor\":600,\"angle\":145,\"score\":87,\"form\":\"dome_and_moat\",\"evidence\":\"A high, fractured and tilted central block is wrapped by a flat-floored moat, with steep inward-facing scarps to the north and west cutting gently outward-dipping, finely grooved plateau sheets.\",\"against\":\"The south and southeast margin is hidden beneath younger cones, and the straight-sided central ridge could partly be a tectonic fault block beside a basin.\"},{\"x\":272,\"y\":981,\"major\":92,\"minor\":88,\"angle\":0,\"score\":38,\"form\":\"depression\",\"evidence\":\"A nearly circular closed depression about 6 km across has a continuous raised rim and a flat floor, standing alone on a volcanic plateau.\",\"against\":\"Its small size and simple narrow rim also fit a large explosion crater, tuff ring or impact crater.\"}]}"
+}

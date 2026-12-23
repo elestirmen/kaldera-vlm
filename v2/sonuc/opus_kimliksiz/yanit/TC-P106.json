@@ -1,0 +1,34 @@
+{
+ "kol": "TC",
+ "kod": "P106",
+ "parti": "msgbatch_019GgxdyfWAzV1yPFwXKVgiw",
+ "ileti": "msg_011CiGZn2ReV26bZSfSaaomS",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021124,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 831,
+  "output_tokens_details": {
+   "thinking_tokens": 737
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Aucanquilcha volcanic cluster (Cerro Aucanquilcha, near Ollagüe and the upper Loa River), Antofagasta Region",
+  "country": "Chile",
+  "latitude": -21.23,
+  "longitude": -68.51,
+  "confidence": 95
+ },
+ "ham": "{\"place\":\"Aucanquilcha volcanic cluster (Cerro Aucanquilcha, near Ollagüe and the upper Loa River), Antofagasta Region\",\"country\":\"Chile\",\"latitude\":-21.23,\"longitude\":-68.51,\"confidence\":95}"
+}

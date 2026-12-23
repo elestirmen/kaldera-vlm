@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E115",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1qCi8WYLLcm6V48UX",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026788,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1266,
+  "output_tokens_details": {
+   "thinking_tokens": 959
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 1285,
+    "y": 1150,
+    "major": 290,
+    "minor": 215,
+    "angle": 25,
+    "score": 22,
+    "form": "depression",
+    "evidence": "A closed low about 8-10 km across has a sharp arcuate southern rim, a steep western scarp, a flat floor and low hummocky hills inside.",
+    "against": "The rim continues into a long linear ridge and scarp system, and the north side is only a low step, which suggests a fault- or fold-bounded basin or an erosional hollow."
+   },
+   {
+    "x": 835,
+    "y": 345,
+    "major": 225,
+    "minor": 145,
+    "angle": -20,
+    "score": 10,
+    "form": "arcuate_drainage",
+    "evidence": "An elongate central high is almost encircled by deeply incised curved valleys on its south, east and north sides.",
+    "against": "The high is small and parallel to neighbouring ridges, so a river bend around a fold or tilted block explains the ring pattern well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":1285,\"y\":1150,\"major\":290,\"minor\":215,\"angle\":25,\"score\":22,\"form\":\"depression\",\"evidence\":\"A closed low about 8-10 km across has a sharp arcuate southern rim, a steep western scarp, a flat floor and low hummocky hills inside.\",\"against\":\"The rim continues into a long linear ridge and scarp system, and the north side is only a low step, which suggests a fault- or fold-bounded basin or an erosional hollow.\"},{\"x\":835,\"y\":345,\"major\":225,\"minor\":145,\"angle\":-20,\"score\":10,\"form\":\"arcuate_drainage\",\"evidence\":\"An elongate central high is almost encircled by deeply incised curved valleys on its south, east and north sides.\",\"against\":\"The high is small and parallel to neighbouring ridges, so a river bend around a fold or tilted block explains the ring pattern well.\"}]}"
+}

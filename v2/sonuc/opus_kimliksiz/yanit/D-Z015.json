@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z015",
+ "parti": "msgbatch_0177QWSN3M2e6yGQDz2tCE2y",
+ "ileti": "msg_011CiGYXLJ9AoxYd5Dc3ryKH",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023788,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 966,
+  "output_tokens_details": {
+   "thinking_tokens": 662
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 1085,
+    "y": 490,
+    "major": 310,
+    "minor": 270,
+    "angle": 15,
+    "score": 27,
+    "form": "dome_and_moat",
+    "evidence": "A high, lobate dome-like massif is partly wrapped on its east side by a curved low and an arcuate ridge, with steep outward drainage beyond.",
+    "against": "The ring is incomplete and small, and the low could be a gap between overlapping domes or an erosional amphitheatre open to the east."
+   },
+   {
+    "x": 875,
+    "y": 470,
+    "major": 520,
+    "minor": 420,
+    "angle": 10,
+    "score": 18,
+    "form": "partial_ring",
+    "evidence": "A broad, gently sloping upland interior is surrounded by scattered peaks and domes, with valleys draining outward to the north and south.",
+    "against": "There is no continuous inward-facing scarp or closed moat, so it may simply be a dissected volcanic highland between separate centres."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":1085,\"y\":490,\"major\":310,\"minor\":270,\"angle\":15,\"score\":27,\"form\":\"dome_and_moat\",\"evidence\":\"A high, lobate dome-like massif is partly wrapped on its east side by a curved low and an arcuate ridge, with steep outward drainage beyond.\",\"against\":\"The ring is incomplete and small, and the low could be a gap between overlapping domes or an erosional amphitheatre open to the east.\"},{\"x\":875,\"y\":470,\"major\":520,\"minor\":420,\"angle\":10,\"score\":18,\"form\":\"partial_ring\",\"evidence\":\"A broad, gently sloping upland interior is surrounded by scattered peaks and domes, with valleys draining outward to the north and south.\",\"against\":\"There is no continuous inward-facing scarp or closed moat, so it may simply be a dissected volcanic highland between separate centres.\"}]}"
+}

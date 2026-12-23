@@ -1,0 +1,109 @@
+﻿kod,ad,tur,D_km,w_km,puan,cizim,ortusme,hedef_puan,en_yuksek_oneri,herhangi_oneri,isabet,tanindi
+Z001,Nevşehir–Acıgöl,öneri,15.0,45.9,66,1,True,64,Genç Acıgöl,Genç Acıgöl,True,False
+Z002,Nevşehir–Acıgöl,öneri,15.0,56.7,66,1,False,0,Genç Acıgöl,Genç Acıgöl,False,False
+Z003,Nevşehir–Acıgöl,öneri,15.0,56.5,60,1,False,0,Genç Acıgöl,Genç Acıgöl,False,False
+Z004,Nevşehir–Acıgöl,öneri,15.0,48.8,60,2,False,0,Genç Acıgöl,Genç Acıgöl,False,True
+Z005,Derinkuyu,öneri,28.0,72.5,50,3,True,46,Güzelyurt,Güzelyurt; Çiftlik,True,False
+Z006,Derinkuyu,öneri,28.0,83.8,36,2,False,0,Güzelyurt,Güzelyurt; Çiftlik,False,True
+Z007,Derinkuyu,öneri,28.0,100.0,50,3,False,0,Çiftlik,Genç Acıgöl; Güzelyurt; Çiftlik,False,True
+Z008,Derinkuyu,öneri,28.0,100.0,42,3,False,0,,Güzelyurt; Çiftlik,False,False
+Z009,Çiftlik,öneri,12.0,41.5,36,2,True,31,,Güzelyurt,True,True
+Z010,Çiftlik,öneri,12.0,34.3,42,2,True,36,,,True,False
+Z011,Çiftlik,öneri,12.0,46.0,42,2,True,40,,M001,True,True
+Z012,Çiftlik,öneri,12.0,37.9,42,3,True,36,,M001,True,False
+Z013,Güzelyurt,öneri,9.0,32.6,46,2,True,42,,,True,False
+Z014,Güzelyurt,öneri,9.0,26.9,57,2,True,56,,,True,True
+Z015,Güzelyurt,öneri,9.0,28.9,30,2,True,27,,,True,False
+Z016,Güzelyurt,öneri,9.0,35.4,42,3,True,38,,Çiftlik,True,True
+Z017,Misli,öneri,15.0,40.5,24,1,False,0,,,False,True
+Z018,Misli,öneri,15.0,42.1,24,1,False,0,,,False,False
+Z019,Misli,öneri,15.0,47.7,27,3,False,0,,,False,False
+Z020,Misli,öneri,15.0,50.0,17,2,False,0,,,False,False
+Z021,Genç Acıgöl,öneri,10.5,39.8,66,1,True,64,,,True,True
+Z022,Genç Acıgöl,öneri,10.5,35.9,77,1,True,76,Nevşehir–Acıgöl,Nevşehir–Acıgöl,True,True
+Z023,Genç Acıgöl,öneri,10.5,35.0,80,1,True,78,Nevşehir–Acıgöl,Nevşehir–Acıgöl,True,True
+Z024,Genç Acıgöl,öneri,10.5,29.7,85,1,True,85,Nevşehir–Acıgöl,Nevşehir–Acıgöl,True,True
+Z025,Keçikalesi,öneri,5.0,24.0,30,1,True,28,,,True,False
+Z026,Keçikalesi,öneri,5.0,24.0,20,1,True,18,,,True,False
+Z027,Keçikalesi,öneri,5.0,24.0,17,1,True,14,,,True,True
+Z028,Keçikalesi,öneri,5.0,24.0,36,1,True,35,,,True,True
+Z029,M001,öneri,5.0,24.0,32,3,True,29,,,True,False
+Z030,M001,öneri,5.0,24.0,42,2,True,40,,,True,True
+Z031,M001,öneri,5.0,24.0,42,2,True,40,,,True,False
+Z032,M001,öneri,5.0,24.0,17,1,True,15,,,True,False
+Z033,M002,öneri,5.0,24.0,30,1,True,27,,,True,False
+Z034,M002,öneri,5.0,24.0,46,2,True,45,,,True,False
+Z035,M002,öneri,5.0,24.0,22,2,True,20,,,True,False
+Z036,M002,öneri,5.0,24.0,42,1,True,40,,,True,False
+Z037,Rastgele 1,rastgele,5.0,24.0,9,0,False,0,,,False,False
+Z038,Rastgele 1,rastgele,5.0,24.0,14,1,False,0,,,False,False
+Z039,Rastgele 1,rastgele,5.0,24.0,12,1,False,0,,,False,False
+Z040,Rastgele 1,rastgele,5.0,24.0,36,1,False,0,,,False,False
+Z041,Rastgele 2,rastgele,5.0,24.0,10,0,False,0,,,False,True
+Z042,Rastgele 2,rastgele,5.0,24.0,10,1,False,0,,,False,True
+Z043,Rastgele 2,rastgele,5.0,24.0,12,0,False,0,,,False,True
+Z044,Rastgele 2,rastgele,5.0,24.0,27,1,False,0,,,False,True
+Z045,Rastgele 3,rastgele,28.0,87.2,24,2,False,0,,,False,True
+Z046,Rastgele 3,rastgele,28.0,73.4,12,1,False,0,,,False,False
+Z047,Rastgele 3,rastgele,28.0,100.0,22,2,False,0,,,False,True
+Z048,Rastgele 3,rastgele,28.0,81.6,32,3,False,0,,,False,True
+Z049,Rastgele 4,rastgele,5.0,24.0,22,1,False,0,,,False,True
+Z050,Rastgele 4,rastgele,5.0,24.0,14,1,False,0,,,False,False
+Z051,Rastgele 4,rastgele,5.0,24.0,22,1,False,0,,,False,False
+Z052,Rastgele 4,rastgele,5.0,24.0,20,1,False,0,,,False,False
+Z053,Rastgele 5,rastgele,9.0,34.2,8,0,False,0,,,False,True
+Z054,Rastgele 5,rastgele,9.0,30.2,14,1,False,0,,,False,False
+Z055,Rastgele 5,rastgele,9.0,24.0,10,0,False,0,,,False,False
+Z056,Rastgele 5,rastgele,9.0,31.0,8,0,False,0,,,False,True
+Z057,Rastgele 6,rastgele,28.0,88.7,42,2,False,0,Çiftlik,Güzelyurt; Çiftlik,False,True
+Z058,Rastgele 6,rastgele,28.0,100.0,42,3,False,0,Çiftlik,Güzelyurt; Çiftlik,False,True
+Z059,Rastgele 6,rastgele,28.0,96.2,60,2,False,0,Çiftlik,Çiftlik,False,True
+Z060,Rastgele 6,rastgele,28.0,91.1,22,2,False,0,Güzelyurt,Güzelyurt,False,False
+Z061,Rastgele 7,rastgele,15.0,52.8,36,2,False,0,Keçikalesi,Keçikalesi,False,True
+Z062,Rastgele 7,rastgele,15.0,58.9,15,1,False,0,,,False,True
+Z063,Rastgele 7,rastgele,15.0,49.7,50,2,False,0,Keçikalesi,Keçikalesi,False,True
+Z064,Rastgele 7,rastgele,15.0,51.4,42,2,False,0,Keçikalesi,Keçikalesi,False,True
+Z065,Rastgele 8,rastgele,15.0,49.5,21,2,False,0,,,False,False
+Z066,Rastgele 8,rastgele,15.0,47.6,36,1,False,0,,,False,False
+Z067,Rastgele 8,rastgele,15.0,51.9,10,0,False,0,,,False,False
+Z068,Rastgele 8,rastgele,15.0,56.1,17,1,False,0,,,False,False
+Z069,Rastgele 9,rastgele,5.0,24.0,10,0,False,0,,,False,False
+Z070,Rastgele 9,rastgele,5.0,24.0,17,1,False,0,,,False,True
+Z071,Rastgele 9,rastgele,5.0,24.0,30,1,False,0,,,False,True
+Z072,Rastgele 9,rastgele,5.0,24.0,15,1,False,0,,,False,False
+Z073,Rastgele 10,rastgele,10.5,40.0,27,1,False,0,,,False,False
+Z074,Rastgele 10,rastgele,10.5,40.7,20,1,False,0,,,False,False
+Z075,Rastgele 10,rastgele,10.5,38.6,20,2,False,0,,,False,False
+Z076,Rastgele 10,rastgele,10.5,33.1,24,1,False,0,,,False,False
+Z077,Rastgele 11,rastgele,12.0,34.2,42,1,True,40,,,True,False
+Z078,Rastgele 11,rastgele,12.0,47.2,56,2,True,54,,Genç Acıgöl; Nevşehir–Acıgöl,True,False
+Z079,Rastgele 11,rastgele,12.0,37.8,62,2,True,20,Nevşehir–Acıgöl; Genç Acıgöl,Genç Acıgöl; Nevşehir–Acıgöl,True,False
+Z080,Rastgele 11,rastgele,12.0,32.1,30,2,True,24,,Güzelyurt,True,False
+Z081,Rastgele 12,rastgele,15.0,56.1,50,2,False,0,,,False,False
+Z082,Rastgele 12,rastgele,15.0,59.5,24,2,True,15,,,True,False
+Z083,Rastgele 12,rastgele,15.0,41.6,42,2,False,0,,,False,False
+Z084,Rastgele 12,rastgele,15.0,49.7,22,2,True,20,,,True,False
+Z085,Rastgele 13,rastgele,15.0,57.8,27,2,False,0,,Keçikalesi,False,True
+Z086,Rastgele 13,rastgele,15.0,54.6,42,1,False,0,,,False,True
+Z087,Rastgele 13,rastgele,15.0,54.8,34,1,False,0,,,False,True
+Z088,Rastgele 13,rastgele,15.0,54.3,36,3,False,0,Keçikalesi,Keçikalesi,False,True
+Z089,Rastgele 14,rastgele,15.0,48.2,36,2,False,0,Genç Acıgöl,Genç Acıgöl,False,False
+Z090,Rastgele 14,rastgele,15.0,53.2,46,2,False,0,,Genç Acıgöl; Nevşehir–Acıgöl,False,False
+Z091,Rastgele 14,rastgele,15.0,42.6,42,2,False,0,,,False,True
+Z092,Rastgele 14,rastgele,15.0,42.2,74,1,False,0,Nevşehir–Acıgöl; Genç Acıgöl,Genç Acıgöl; Nevşehir–Acıgöl,False,True
+Z093,Rastgele 15,rastgele,9.0,29.4,14,1,False,0,,,False,False
+Z094,Rastgele 15,rastgele,9.0,34.9,24,2,False,0,,,False,True
+Z095,Rastgele 15,rastgele,9.0,29.2,42,2,False,0,,,False,False
+Z096,Rastgele 15,rastgele,9.0,24.7,14,1,False,0,,,False,True
+Z097,Rastgele 16,rastgele,10.5,37.2,17,1,False,0,Keçikalesi,Keçikalesi,False,True
+Z098,Rastgele 16,rastgele,10.5,38.6,50,2,False,0,Keçikalesi,Keçikalesi,False,True
+Z099,Rastgele 16,rastgele,10.5,30.1,7,0,False,0,,,False,True
+Z100,Rastgele 16,rastgele,10.5,29.5,10,0,False,0,,,False,False
+Z101,Rastgele 17,rastgele,10.5,28.0,16,1,False,0,,,False,False
+Z102,Rastgele 17,rastgele,10.5,32.1,32,2,False,0,,,False,False
+Z103,Rastgele 17,rastgele,10.5,28.0,36,1,False,0,,,False,False
+Z104,Rastgele 17,rastgele,10.5,29.4,20,2,False,0,,,False,True
+Z105,Rastgele 18,rastgele,15.0,46.1,14,1,False,0,,,False,True
+Z106,Rastgele 18,rastgele,15.0,42.7,57,1,False,0,,,False,False
+Z107,Rastgele 18,rastgele,15.0,43.1,22,1,False,0,,,False,False
+Z108,Rastgele 18,rastgele,15.0,53.4,22,1,False,0,,,False,False

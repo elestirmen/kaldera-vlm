@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E099",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1rLBL4kgbxYDHZfCS",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023468,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 934,
+  "output_tokens_details": {
+   "thinking_tokens": 654
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 190,
+    "y": 1255,
+    "major": 360,
+    "minor": 250,
+    "angle": 15,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "Clustered rounded hills form a rough, broken ring around a small, smoother interior basin near the lower left edge.",
+    "against": "The hills are irregular and dissected with no continuous scarp or outward-dipping flanks, so ordinary erosion of a massif explains them well."
+   },
+   {
+    "x": 690,
+    "y": 605,
+    "major": 300,
+    "minor": 290,
+    "angle": 0,
+    "score": 9,
+    "form": "other",
+    "evidence": "An isolated, nearly circular volcanic edifice has strong radial valleys and a broad surrounding apron.",
+    "against": "The ridges converge on a central peak with no collapse rim, moat or annular drainage, which fits a single eroded cone."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":190,\"y\":1255,\"major\":360,\"minor\":250,\"angle\":15,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"Clustered rounded hills form a rough, broken ring around a small, smoother interior basin near the lower left edge.\",\"against\":\"The hills are irregular and dissected with no continuous scarp or outward-dipping flanks, so ordinary erosion of a massif explains them well.\"},{\"x\":690,\"y\":605,\"major\":300,\"minor\":290,\"angle\":0,\"score\":9,\"form\":\"other\",\"evidence\":\"An isolated, nearly circular volcanic edifice has strong radial valleys and a broad surrounding apron.\",\"against\":\"The ridges converge on a central peak with no collapse rim, moat or annular drainage, which fits a single eroded cone.\"}]}"
+}

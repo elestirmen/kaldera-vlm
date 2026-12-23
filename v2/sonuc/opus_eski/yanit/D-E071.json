@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E071",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM4SittqjfxtaKRdYV",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.031828,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1770,
+  "output_tokens_details": {
+   "thinking_tokens": 1301
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 46,
+  "candidates": [
+   {
+    "x": 605,
+    "y": 745,
+    "major": 350,
+    "minor": 310,
+    "angle": 80,
+    "score": 44,
+    "form": "dome_and_moat",
+    "evidence": "A flat-floored basin about 17 km across wraps around an isolated steep volcanic massif, with a curved hilly margin on the south and east and a narrow outlet gorge to the north.",
+    "against": "The straight northwest-facing scarp and tilted plateau on the west suggest a fault-bounded or volcano-dammed basin holding an ordinary cone."
+   },
+   {
+    "x": 1025,
+    "y": 215,
+    "major": 310,
+    "minor": 260,
+    "angle": 20,
+    "score": 32,
+    "form": "dome_and_moat",
+    "evidence": "A central cone stands inside a curved low moat, partly enclosed by ridges to the north and east and by dissected hills to the southeast.",
+    "against": "The southwest side is fully open and the enclosing ridges are discontinuous, so this may be a single cone built in a pre-existing valley."
+   },
+   {
+    "x": 1295,
+    "y": 1235,
+    "major": 220,
+    "minor": 190,
+    "angle": 20,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "A strongly curved ridge with a steep inner face encloses low, hummocky ground on the north and west, with hills continuing to the south.",
+    "against": "The hollow opens east onto the lowland and has no clear central dome, which also fits an erosional amphitheatre or landslide scar."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":46,\"candidates\":[{\"x\":605,\"y\":745,\"major\":350,\"minor\":310,\"angle\":80,\"score\":44,\"form\":\"dome_and_moat\",\"evidence\":\"A flat-floored basin about 17 km across wraps around an isolated steep volcanic massif, with a curved hilly margin on the south and east and a narrow outlet gorge to the north.\",\"against\":\"The straight northwest-facing scarp and tilted plateau on the west suggest a fault-bounded or volcano-dammed basin holding an ordinary cone.\"},{\"x\":1025,\"y\":215,\"major\":310,\"minor\":260,\"angle\":20,\"score\":32,\"form\":\"dome_and_moat\",\"evidence\":\"A central cone stands inside a curved low moat, partly enclosed by ridges to the north and east and by dissected hills to the southeast.\",\"against\":\"The southwest side is fully open and the enclosing ridges are discontinuous, so this may be a single cone built in a pre-existing valley.\"},{\"x\":1295,\"y\":1235,\"major\":220,\"minor\":190,\"angle\":20,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"A strongly curved ridge with a steep inner face encloses low, hummocky ground on the north and west, with hills continuing to the south.\",\"against\":\"The hollow opens east onto the lowland and has no clear central dome, which also fits an erosional amphitheatre or landslide scar.\"}]}"
+}

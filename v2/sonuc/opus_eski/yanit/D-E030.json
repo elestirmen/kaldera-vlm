@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E030",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCVP8RKFL3Mk2CynQ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023638,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 951,
+  "output_tokens_details": {
+   "thinking_tokens": 649
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 27,
+  "candidates": [
+   {
+    "x": 885,
+    "y": 825,
+    "major": 215,
+    "minor": 175,
+    "angle": 20,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "High ridges curve around the north, east and south of a deeply cut central basin in the middle massif, which drains west through a single breach.",
+    "against": "The basin is small and valley-like with radial outer drainage, so it fits an erosional amphitheatre or enlarged crater on an old stratovolcano."
+   },
+   {
+    "x": 790,
+    "y": 890,
+    "major": 410,
+    "minor": 310,
+    "angle": 10,
+    "score": 18,
+    "form": "dome_ring",
+    "evidence": "Isolated steep dome-like hills form a loose arc along the west and south sides of a raised central plateau beside the main massif.",
+    "against": "The hills are irregularly spaced with no continuous scarp or moat, and could be independent domes or erosional remnants on the flank of an old volcano."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":27,\"candidates\":[{\"x\":885,\"y\":825,\"major\":215,\"minor\":175,\"angle\":20,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"High ridges curve around the north, east and south of a deeply cut central basin in the middle massif, which drains west through a single breach.\",\"against\":\"The basin is small and valley-like with radial outer drainage, so it fits an erosional amphitheatre or enlarged crater on an old stratovolcano.\"},{\"x\":790,\"y\":890,\"major\":410,\"minor\":310,\"angle\":10,\"score\":18,\"form\":\"dome_ring\",\"evidence\":\"Isolated steep dome-like hills form a loose arc along the west and south sides of a raised central plateau beside the main massif.\",\"against\":\"The hills are irregularly spaced with no continuous scarp or moat, and could be independent domes or erosional remnants on the flank of an old volcano.\"}]}"
+}

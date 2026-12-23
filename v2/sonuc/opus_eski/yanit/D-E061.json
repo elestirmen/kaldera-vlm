@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E061",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryfR9zD9tFHABRDAaR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022668,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 854,
+  "output_tokens_details": {
+   "thinking_tokens": 540
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 56,
+  "candidates": [
+   {
+    "x": 742,
+    "y": 808,
+    "major": 225,
+    "minor": 180,
+    "angle": 88,
+    "score": 55,
+    "form": "depression",
+    "evidence": "A steep, smoothly curved horseshoe rim about 6-8 km across encloses a deep basin at the summit of a large, radially dissected volcanic cone.",
+    "against": "The basin is open to the north along one deep axial valley, so it could be a sector-collapse scar or an erosionally enlarged crater."
+   },
+   {
+    "x": 110,
+    "y": 935,
+    "major": 235,
+    "minor": 210,
+    "angle": 90,
+    "score": 42,
+    "form": "depression",
+    "evidence": "Facing arcuate scarps enclose a basin about 7-8 km wide at the head of a dissected volcanic edifice, with younger cones clustered on its southern margin.",
+    "against": "It drains north through a long trough and the rim is ragged and incomplete, consistent with an erosional amphitheatre or flank collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":56,\"candidates\":[{\"x\":742,\"y\":808,\"major\":225,\"minor\":180,\"angle\":88,\"score\":55,\"form\":\"depression\",\"evidence\":\"A steep, smoothly curved horseshoe rim about 6-8 km across encloses a deep basin at the summit of a large, radially dissected volcanic cone.\",\"against\":\"The basin is open to the north along one deep axial valley, so it could be a sector-collapse scar or an erosionally enlarged crater.\"},{\"x\":110,\"y\":935,\"major\":235,\"minor\":210,\"angle\":90,\"score\":42,\"form\":\"depression\",\"evidence\":\"Facing arcuate scarps enclose a basin about 7-8 km wide at the head of a dissected volcanic edifice, with younger cones clustered on its southern margin.\",\"against\":\"It drains north through a long trough and the rim is ragged and incomplete, consistent with an erosional amphitheatre or flank collapse.\"}]}"
+}

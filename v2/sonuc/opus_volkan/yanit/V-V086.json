@@ -1,0 +1,119 @@
+{
+ "kol": "V",
+ "kod": "V086",
+ "parti": "msgbatch_011nAxGkHkMv6CuFwXupxfhB",
+ "ileti": "msg_011CiH7zwgUcVf5efUKLKuuB",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024556,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 1070,
+  "output_tokens_details": {
+   "thinking_tokens": 375
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1228,
+    "y": 895,
+    "diameter": 115,
+    "type": "lava_dome",
+    "score": 66,
+    "evidence": "Isolated steep rounded mound rising from flat plain"
+   },
+   {
+    "x": 1220,
+    "y": 1115,
+    "diameter": 125,
+    "type": "lava_dome",
+    "score": 66,
+    "evidence": "Isolated smooth bulbous steep-sided mound, roughly circular base"
+   },
+   {
+    "x": 1214,
+    "y": 1240,
+    "diameter": 70,
+    "type": "lava_dome",
+    "score": 50,
+    "evidence": "Small isolated rounded mound aligned with neighbouring domes"
+   },
+   {
+    "x": 1050,
+    "y": 915,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 52,
+    "evidence": "Bulbous steep-fronted mound at foot of large edifice"
+   },
+   {
+    "x": 938,
+    "y": 905,
+    "diameter": 85,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Small rounded steep-sided knob at edifice foot"
+   },
+   {
+    "x": 1440,
+    "y": 1430,
+    "diameter": 290,
+    "type": "lava_dome",
+    "score": 68,
+    "evidence": "Flat-topped steep-margined mass with rough, ridged flow surface"
+   },
+   {
+    "x": 1420,
+    "y": 630,
+    "diameter": 330,
+    "type": "lava_dome",
+    "score": 58,
+    "evidence": "Thick rough lobate mass with steep bulbous margins"
+   },
+   {
+    "x": 740,
+    "y": 1290,
+    "diameter": 1150,
+    "type": "composite_volcano",
+    "score": 66,
+    "evidence": "Large high edifice, radial valleys, breached central amphitheatre, aprons"
+   },
+   {
+    "x": 1090,
+    "y": 1150,
+    "diameter": 160,
+    "type": "lava_dome",
+    "score": 28,
+    "evidence": "Rough steep-sided lobate mass on lower flank"
+   },
+   {
+    "x": 645,
+    "y": 890,
+    "diameter": 100,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Isolated rounded knob protruding from smooth flank apron"
+   },
+   {
+    "x": 15,
+    "y": 510,
+    "diameter": 130,
+    "type": "scoria_cone",
+    "score": 27,
+    "evidence": "Isolated steep hill on smooth slope, cut by edge"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1228,\"y\":895,\"diameter\":115,\"type\":\"lava_dome\",\"score\":66,\"evidence\":\"Isolated steep rounded mound rising from flat plain\"},{\"x\":1220,\"y\":1115,\"diameter\":125,\"type\":\"lava_dome\",\"score\":66,\"evidence\":\"Isolated smooth bulbous steep-sided mound, roughly circular base\"},{\"x\":1214,\"y\":1240,\"diameter\":70,\"type\":\"lava_dome\",\"score\":50,\"evidence\":\"Small isolated rounded mound aligned with neighbouring domes\"},{\"x\":1050,\"y\":915,\"diameter\":150,\"type\":\"lava_dome\",\"score\":52,\"evidence\":\"Bulbous steep-fronted mound at foot of large edifice\"},{\"x\":938,\"y\":905,\"diameter\":85,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Small rounded steep-sided knob at edifice foot\"},{\"x\":1440,\"y\":1430,\"diameter\":290,\"type\":\"lava_dome\",\"score\":68,\"evidence\":\"Flat-topped steep-margined mass with rough, ridged flow surface\"},{\"x\":1420,\"y\":630,\"diameter\":330,\"type\":\"lava_dome\",\"score\":58,\"evidence\":\"Thick rough lobate mass with steep bulbous margins\"},{\"x\":740,\"y\":1290,\"diameter\":1150,\"type\":\"composite_volcano\",\"score\":66,\"evidence\":\"Large high edifice, radial valleys, breached central amphitheatre, aprons\"},{\"x\":1090,\"y\":1150,\"diameter\":160,\"type\":\"lava_dome\",\"score\":28,\"evidence\":\"Rough steep-sided lobate mass on lower flank\"},{\"x\":645,\"y\":890,\"diameter\":100,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Isolated rounded knob protruding from smooth flank apron\"},{\"x\":15,\"y\":510,\"diameter\":130,\"type\":\"scoria_cone\",\"score\":27,\"evidence\":\"Isolated steep hill on smooth slope, cut by edge\"}]}"
+}

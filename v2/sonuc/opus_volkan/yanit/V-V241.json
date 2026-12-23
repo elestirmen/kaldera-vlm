@@ -1,0 +1,183 @@
+{
+ "kol": "V",
+ "kod": "V241",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7KonPNw5zF393ejon4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025236,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 1138,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 209,
+    "y": 362,
+    "diameter": 90,
+    "type": "scoria_cone",
+    "score": 85,
+    "evidence": "Isolated steep symmetric cone on gentle apron"
+   },
+   {
+    "x": 372,
+    "y": 315,
+    "diameter": 110,
+    "type": "scoria_cone",
+    "score": 77,
+    "evidence": "Steep cone with breached summit atop lobate lava platform"
+   },
+   {
+    "x": 350,
+    "y": 45,
+    "diameter": 150,
+    "type": "scoria_cone",
+    "score": 62,
+    "evidence": "Prominent steep mound with radial apron, smooth flanks"
+   },
+   {
+    "x": 374,
+    "y": 115,
+    "diameter": 60,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Small rounded mound attached to larger cone's south flank"
+   },
+   {
+    "x": 570,
+    "y": 1185,
+    "diameter": 130,
+    "type": "scoria_cone",
+    "score": 66,
+    "evidence": "Conical summit at centre of broad radial lava shield"
+   },
+   {
+    "x": 918,
+    "y": 1125,
+    "diameter": 130,
+    "type": "scoria_cone",
+    "score": 60,
+    "evidence": "Steep elongated cone with notched summit, aligned with neighbours"
+   },
+   {
+    "x": 880,
+    "y": 1235,
+    "diameter": 110,
+    "type": "scoria_cone",
+    "score": 45,
+    "evidence": "Steep mound on north-south aligned vent chain"
+   },
+   {
+    "x": 882,
+    "y": 1312,
+    "diameter": 100,
+    "type": "lava_dome",
+    "score": 33,
+    "evidence": "Rounded flat-topped bulbous mound at chain's southern end"
+   },
+   {
+    "x": 1424,
+    "y": 298,
+    "diameter": 80,
+    "type": "scoria_cone",
+    "score": 66,
+    "evidence": "Steep cone with small summit pit in cluster"
+   },
+   {
+    "x": 1470,
+    "y": 293,
+    "diameter": 50,
+    "type": "scoria_cone",
+    "score": 45,
+    "evidence": "Small steep peak adjoining clustered cones"
+   },
+   {
+    "x": 1428,
+    "y": 238,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 48,
+    "evidence": "Mound on northern side of clustered volcanic high"
+   },
+   {
+    "x": 1476,
+    "y": 345,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 56,
+    "evidence": "Small rounded cone on southeastern cluster flank"
+   },
+   {
+    "x": 1470,
+    "y": 393,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Smooth rounded mound at southern end of cluster"
+   },
+   {
+    "x": 1448,
+    "y": 165,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Small irregular mound north of cone cluster"
+   },
+   {
+    "x": 1232,
+    "y": 290,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 33,
+    "evidence": "Small isolated rough mound above gentle lava slope"
+   },
+   {
+    "x": 1371,
+    "y": 716,
+    "diameter": 24,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Tiny isolated conical knob on flat surface"
+   },
+   {
+    "x": 381,
+    "y": 1448,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 45,
+    "evidence": "Small conical peak on lobate, ridged lava plateau"
+   },
+   {
+    "x": 310,
+    "y": 1415,
+    "diameter": 260,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Broad steep-sided mound with concentric flow-like surface ridges"
+   },
+   {
+    "x": 345,
+    "y": 560,
+    "diameter": 180,
+    "type": "maar",
+    "score": 30,
+    "evidence": "Shallow circular depression partly enclosed by curved low rim"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":209,\"y\":362,\"diameter\":90,\"type\":\"scoria_cone\",\"score\":85,\"evidence\":\"Isolated steep symmetric cone on gentle apron\"},{\"x\":372,\"y\":315,\"diameter\":110,\"type\":\"scoria_cone\",\"score\":77,\"evidence\":\"Steep cone with breached summit atop lobate lava platform\"},{\"x\":350,\"y\":45,\"diameter\":150,\"type\":\"scoria_cone\",\"score\":62,\"evidence\":\"Prominent steep mound with radial apron, smooth flanks\"},{\"x\":374,\"y\":115,\"diameter\":60,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Small rounded mound attached to larger cone's south flank\"},{\"x\":570,\"y\":1185,\"diameter\":130,\"type\":\"scoria_cone\",\"score\":66,\"evidence\":\"Conical summit at centre of broad radial lava shield\"},{\"x\":918,\"y\":1125,\"diameter\":130,\"type\":\"scoria_cone\",\"score\":60,\"evidence\":\"Steep elongated cone with notched summit, aligned with neighbours\"},{\"x\":880,\"y\":1235,\"diameter\":110,\"type\":\"scoria_cone\",\"score\":45,\"evidence\":\"Steep mound on north-south aligned vent chain\"},{\"x\":882,\"y\":1312,\"diameter\":100,\"type\":\"lava_dome\",\"score\":33,\"evidence\":\"Rounded flat-topped bulbous mound at chain's southern end\"},{\"x\":1424,\"y\":298,\"diameter\":80,\"type\":\"scoria_cone\",\"score\":66,\"evidence\":\"Steep cone with small summit pit in cluster\"},{\"x\":1470,\"y\":293,\"diameter\":50,\"type\":\"scoria_cone\",\"score\":45,\"evidence\":\"Small steep peak adjoining clustered cones\"},{\"x\":1428,\"y\":238,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":48,\"evidence\":\"Mound on northern side of clustered volcanic high\"},{\"x\":1476,\"y\":345,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":56,\"evidence\":\"Small rounded cone on southeastern cluster flank\"},{\"x\":1470,\"y\":393,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Smooth rounded mound at southern end of cluster\"},{\"x\":1448,\"y\":165,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Small irregular mound north of cone cluster\"},{\"x\":1232,\"y\":290,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":33,\"evidence\":\"Small isolated rough mound above gentle lava slope\"},{\"x\":1371,\"y\":716,\"diameter\":24,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Tiny isolated conical knob on flat surface\"},{\"x\":381,\"y\":1448,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":45,\"evidence\":\"Small conical peak on lobate, ridged lava plateau\"},{\"x\":310,\"y\":1415,\"diameter\":260,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Broad steep-sided mound with concentric flow-like surface ridges\"},{\"x\":345,\"y\":560,\"diameter\":180,\"type\":\"maar\",\"score\":30,\"evidence\":\"Shallow circular depression partly enclosed by curved low rim\"}]}"
+}

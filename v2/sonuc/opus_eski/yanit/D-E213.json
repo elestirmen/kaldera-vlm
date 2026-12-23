@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E213",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYXtWG3BsqMu7EvKn",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021478,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 735,
+  "output_tokens_details": {
+   "thinking_tokens": 415
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 375,
+    "y": 1040,
+    "major": 150,
+    "minor": 120,
+    "angle": 60,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "A compact, isolated hill cluster has a crudely horseshoe-shaped crest around a slightly lower interior, with low ground wrapping its west and south sides.",
+    "against": "It lies in line with a northwest-trending chain of eroded range blocks, and its ring is irregular, small and explained by ordinary dissection."
+   },
+   {
+    "x": 625,
+    "y": 330,
+    "major": 390,
+    "minor": 300,
+    "angle": 60,
+    "score": 9,
+    "form": "arcuate_drainage",
+    "evidence": "Streams converge inward from a curved western ridge, a northern arcuate divide and eastern hills toward a single southern outlet.",
+    "against": "The smooth, finely gullied slopes look like dissected basin fill in an erosional headwater catchment, with no inward-facing collapse scarp or central dome."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":375,\"y\":1040,\"major\":150,\"minor\":120,\"angle\":60,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"A compact, isolated hill cluster has a crudely horseshoe-shaped crest around a slightly lower interior, with low ground wrapping its west and south sides.\",\"against\":\"It lies in line with a northwest-trending chain of eroded range blocks, and its ring is irregular, small and explained by ordinary dissection.\"},{\"x\":625,\"y\":330,\"major\":390,\"minor\":300,\"angle\":60,\"score\":9,\"form\":\"arcuate_drainage\",\"evidence\":\"Streams converge inward from a curved western ridge, a northern arcuate divide and eastern hills toward a single southern outlet.\",\"against\":\"The smooth, finely gullied slopes look like dissected basin fill in an erosional headwater catchment, with no inward-facing collapse scarp or central dome.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y022",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqLZTQTv43XtSUZ7ak",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023898,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 977,
+  "output_tokens_details": {
+   "thinking_tokens": 670
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 385,
+    "y": 1165,
+    "major": 400,
+    "minor": 310,
+    "angle": 75,
+    "score": 20,
+    "form": "depression",
+    "evidence": "A high, smooth-floored basin about 15 km across is partly enclosed by peaks to the west and north and a ridge to the east.",
+    "against": "The rim is irregular and cut by large data gaps, and the smooth floor looks like an icefield among glacially carved peaks rather than a collapse floor."
+   },
+   {
+    "x": 815,
+    "y": 1250,
+    "major": 400,
+    "minor": 330,
+    "angle": 20,
+    "score": 13,
+    "form": "arcuate_drainage",
+    "evidence": "Nested curved valleys and ridges wrap around the north and northeast of a dissected upland, with a further curved valley inside it.",
+    "against": "The arcs are open to the south and west and resemble glacial troughs following structure or deflected around the neighbouring cone, with no matching ring or dome."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":385,\"y\":1165,\"major\":400,\"minor\":310,\"angle\":75,\"score\":20,\"form\":\"depression\",\"evidence\":\"A high, smooth-floored basin about 15 km across is partly enclosed by peaks to the west and north and a ridge to the east.\",\"against\":\"The rim is irregular and cut by large data gaps, and the smooth floor looks like an icefield among glacially carved peaks rather than a collapse floor.\"},{\"x\":815,\"y\":1250,\"major\":400,\"minor\":330,\"angle\":20,\"score\":13,\"form\":\"arcuate_drainage\",\"evidence\":\"Nested curved valleys and ridges wrap around the north and northeast of a dissected upland, with a further curved valley inside it.\",\"against\":\"The arcs are open to the south and west and resemble glacial troughs following structure or deflected around the neighbouring cone, with no matching ring or dome.\"}]}"
+}

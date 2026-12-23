@@ -1,0 +1,34 @@
+{
+ "kol": "TA",
+ "kod": "P097",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpnyEHi3fHUvE1rKJY",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.074414,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 6160,
+  "output_tokens_details": {
+   "thinking_tokens": 6089
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Trans-Mexican Volcanic Belt highlands, Acambay–Amealco region",
+  "country": "Mexico",
+  "latitude": 20.0,
+  "longitude": -100.3,
+  "confidence": 5
+ },
+ "ham": "{\"place\":\"Trans-Mexican Volcanic Belt highlands, Acambay–Amealco region\",\"country\":\"Mexico\",\"latitude\":20.0,\"longitude\":-100.3,\"confidence\":5}"
+}

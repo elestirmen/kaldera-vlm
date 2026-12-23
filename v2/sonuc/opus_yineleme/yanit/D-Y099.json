@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "Y099",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzAWErTaDHnYu3675",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025344,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1122,
+  "output_tokens_details": {
+   "thinking_tokens": 693
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 88,
+  "candidates": [
+   {
+    "x": 501,
+    "y": 1158,
+    "major": 130,
+    "minor": 116,
+    "angle": 10,
+    "score": 85,
+    "form": "dome_ring",
+    "evidence": "A nearly closed, steep ring ridge about 8 km across encloses an annular moat and a cluster of central hills, with radially dissected outer flanks.",
+    "against": "The ring is low and breached to the south-west, so it could be an eroded single cone with a large crater."
+   },
+   {
+    "x": 15,
+    "y": 25,
+    "major": 370,
+    "minor": 340,
+    "angle": 135,
+    "score": 74,
+    "form": "partial_ring",
+    "evidence": "A long arcuate inward-facing scarp drops steeply to a low floor with irregular interior hills, while the outer flank slopes gently away with radial gullies.",
+    "against": "Only the south-eastern part of the rim is inside the window, so closure is unproven and a curved fault scarp is possible."
+   },
+   {
+    "x": 305,
+    "y": 734,
+    "major": 180,
+    "minor": 145,
+    "angle": 40,
+    "score": 64,
+    "form": "partial_ring",
+    "evidence": "A smooth, high crescent rim with a steep inner wall curves around a basin containing rugged inner hills on a broad volcanic edifice.",
+    "against": "The south-western side is open and dissected, which also fits a sector collapse or erosional amphitheatre."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":88,\"candidates\":[{\"x\":501,\"y\":1158,\"major\":130,\"minor\":116,\"angle\":10,\"score\":85,\"form\":\"dome_ring\",\"evidence\":\"A nearly closed, steep ring ridge about 8 km across encloses an annular moat and a cluster of central hills, with radially dissected outer flanks.\",\"against\":\"The ring is low and breached to the south-west, so it could be an eroded single cone with a large crater.\"},{\"x\":15,\"y\":25,\"major\":370,\"minor\":340,\"angle\":135,\"score\":74,\"form\":\"partial_ring\",\"evidence\":\"A long arcuate inward-facing scarp drops steeply to a low floor with irregular interior hills, while the outer flank slopes gently away with radial gullies.\",\"against\":\"Only the south-eastern part of the rim is inside the window, so closure is unproven and a curved fault scarp is possible.\"},{\"x\":305,\"y\":734,\"major\":180,\"minor\":145,\"angle\":40,\"score\":64,\"form\":\"partial_ring\",\"evidence\":\"A smooth, high crescent rim with a steep inner wall curves around a basin containing rugged inner hills on a broad volcanic edifice.\",\"against\":\"The south-western side is open and dissected, which also fits a sector collapse or erosional amphitheatre.\"}]}"
+}

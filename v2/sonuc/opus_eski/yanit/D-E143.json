@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E143",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1qHAykYYaVnDcfukS",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023848,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 972,
+  "output_tokens_details": {
+   "thinking_tokens": 651
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 900,
+    "y": 620,
+    "major": 400,
+    "minor": 300,
+    "angle": -30,
+    "score": 23,
+    "form": "arcuate_drainage",
+    "evidence": "A deep trunk valley curves around the north and east of a high, radially dissected oval massif, and tributary valleys nearly close the ring on the west and south.",
+    "against": "The valleys look like linked glacial or fluvial troughs with sharp, angular junctions, and there is no inward-facing rim or preserved volcanic fill."
+   },
+   {
+    "x": 435,
+    "y": 840,
+    "major": 380,
+    "minor": 270,
+    "angle": 15,
+    "score": 14,
+    "form": "arcuate_drainage",
+    "evidence": "A smoothly arched valley on the north and east and a curved valley on the southwest partly encircle a rugged central massif.",
+    "against": "The ring is open to the southeast, and the surrounding mountains have the same dissected ridge pattern, which fits ordinary drainage bends or a pluton."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":900,\"y\":620,\"major\":400,\"minor\":300,\"angle\":-30,\"score\":23,\"form\":\"arcuate_drainage\",\"evidence\":\"A deep trunk valley curves around the north and east of a high, radially dissected oval massif, and tributary valleys nearly close the ring on the west and south.\",\"against\":\"The valleys look like linked glacial or fluvial troughs with sharp, angular junctions, and there is no inward-facing rim or preserved volcanic fill.\"},{\"x\":435,\"y\":840,\"major\":380,\"minor\":270,\"angle\":15,\"score\":14,\"form\":\"arcuate_drainage\",\"evidence\":\"A smoothly arched valley on the north and east and a curved valley on the southwest partly encircle a rugged central massif.\",\"against\":\"The ring is open to the southeast, and the surrounding mountains have the same dissected ridge pattern, which fits ordinary drainage bends or a pluton.\"}]}"
+}

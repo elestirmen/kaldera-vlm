@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E078",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWrKPrKv9s4qUkHi2",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023118,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 899,
+  "output_tokens_details": {
+   "thinking_tokens": 568
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 268,
+    "y": 385,
+    "major": 240,
+    "minor": 180,
+    "angle": 70,
+    "score": 47,
+    "form": "partial_ring",
+    "evidence": "A curved high crest on the west and north encloses a lower dissected basin, while long, evenly spaced valleys radiate outward to the west, north and east like the flanks of a large eroded volcano.",
+    "against": "The basin is breached to the east and southeast and heavily dissected, so it could be an erosional amphitheatre cut into a volcano, with no clear southeastern rim."
+   },
+   {
+    "x": 835,
+    "y": 755,
+    "major": 165,
+    "minor": 125,
+    "angle": 75,
+    "score": 29,
+    "form": "depression",
+    "evidence": "A subdued high-level basin sits in the middle of a broad massif, with steep peaks on its west and south sides and valleys radiating outward from the massif.",
+    "against": "The rim is irregular and poorly closed to the north and east, and the basin may be only a high erosional surface or valley head in an uplifted block."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":268,\"y\":385,\"major\":240,\"minor\":180,\"angle\":70,\"score\":47,\"form\":\"partial_ring\",\"evidence\":\"A curved high crest on the west and north encloses a lower dissected basin, while long, evenly spaced valleys radiate outward to the west, north and east like the flanks of a large eroded volcano.\",\"against\":\"The basin is breached to the east and southeast and heavily dissected, so it could be an erosional amphitheatre cut into a volcano, with no clear southeastern rim.\"},{\"x\":835,\"y\":755,\"major\":165,\"minor\":125,\"angle\":75,\"score\":29,\"form\":\"depression\",\"evidence\":\"A subdued high-level basin sits in the middle of a broad massif, with steep peaks on its west and south sides and valleys radiating outward from the massif.\",\"against\":\"The rim is irregular and poorly closed to the north and east, and the basin may be only a high erosional surface or valley head in an uplifted block.\"}]}"
+}

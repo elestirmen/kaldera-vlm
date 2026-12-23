@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z085",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZtDwa6Zm9r2XnF1Aq",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024028,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 990,
+  "output_tokens_details": {
+   "thinking_tokens": 683
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 27,
+  "candidates": [
+   {
+    "x": 75,
+    "y": 990,
+    "major": 190,
+    "minor": 160,
+    "angle": 30,
+    "score": 24,
+    "form": "other",
+    "evidence": "The high, multi-peaked summit of a large stratovolcano has clustered domes and curved steep walls near the top, which could be an older summit collapse filled by younger cones and flows.",
+    "against": "No continuous rim or moat is visible, and the relief also fits overlapping summit cones, lava flows and glacial or gully erosion on a single edifice."
+   },
+   {
+    "x": 85,
+    "y": 1235,
+    "major": 150,
+    "minor": 130,
+    "angle": 120,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "A curved ridge with radial outer slopes encloses a hollow open to the northwest on a separate eroded volcanic edifice.",
+    "against": "The hollow is small and breached, so it is more likely an erosional or landslide amphitheatre in a single cone."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":27,\"candidates\":[{\"x\":75,\"y\":990,\"major\":190,\"minor\":160,\"angle\":30,\"score\":24,\"form\":\"other\",\"evidence\":\"The high, multi-peaked summit of a large stratovolcano has clustered domes and curved steep walls near the top, which could be an older summit collapse filled by younger cones and flows.\",\"against\":\"No continuous rim or moat is visible, and the relief also fits overlapping summit cones, lava flows and glacial or gully erosion on a single edifice.\"},{\"x\":85,\"y\":1235,\"major\":150,\"minor\":130,\"angle\":120,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"A curved ridge with radial outer slopes encloses a hollow open to the northwest on a separate eroded volcanic edifice.\",\"against\":\"The hollow is small and breached, so it is more likely an erosional or landslide amphitheatre in a single cone.\"}]}"
+}

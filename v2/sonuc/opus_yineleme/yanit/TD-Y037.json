@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y037",
+ "parti": "msgbatch_01TzSRKbD7JRixnacCi1GsjP",
+ "ileti": "msg_011CiGgYG2d5JKxn7vnWqS5j",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.129964,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 11715,
+  "output_tokens_details": {
+   "thinking_tokens": 11647
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Awash River valley, Main Ethiopian Rift / southern Afar margin",
+  "country": "Ethiopia",
+  "latitude": 9.6,
+  "longitude": 40.2,
+  "confidence": 5
+ },
+ "ham": "{\"place\":\"Awash River valley, Main Ethiopian Rift / southern Afar margin\",\"country\":\"Ethiopia\",\"latitude\":9.6,\"longitude\":40.2,\"confidence\":5}"
+}

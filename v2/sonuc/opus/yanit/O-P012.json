@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P012",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN3w3VKRyyzGz7WCmK",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018678,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 455,
+  "output_tokens_details": {
+   "thinking_tokens": 267
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 768,
+    "y": 497,
+    "major": 200,
+    "minor": 150,
+    "angle": 80,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "Nested arcuate ridges curve around the north, west and east sides of a small lowland about 6 to 8 km across, with scattered low hills near the southern margin.",
+    "against": "The arcs form a pointed, south-opening V with long straight limbs, matching a plunging fold nose among nearby parallel strike ridges, and no volcanic flanks or radial drainage are visible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":768,\"y\":497,\"major\":200,\"minor\":150,\"angle\":80,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"Nested arcuate ridges curve around the north, west and east sides of a small lowland about 6 to 8 km across, with scattered low hills near the southern margin.\",\"against\":\"The arcs form a pointed, south-opening V with long straight limbs, matching a plunging fold nose among nearby parallel strike ridges, and no volcanic flanks or radial drainage are visible.\"}]}"
+}

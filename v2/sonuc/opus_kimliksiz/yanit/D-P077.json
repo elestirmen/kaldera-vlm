@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "P077",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3etHin6XNmiUnpsft",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025384,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1126,
+  "output_tokens_details": {
+   "thinking_tokens": 628
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 97,
+  "candidates": [
+   {
+    "x": 690,
+    "y": 794,
+    "major": 236,
+    "minor": 208,
+    "angle": 90,
+    "score": 97,
+    "form": "depression",
+    "evidence": "A steep, nearly continuous inward-facing scarp encloses a flat floor about 7 to 8 km wide with a cluster of younger cones inside, at the summit of a broad radially drained edifice.",
+    "against": "The outline is somewhat squared, with a straight, low eastern wall, but its size and nested cones rule out a simple summit crater or erosional amphitheatre."
+   },
+   {
+    "x": 748,
+    "y": 785,
+    "major": 335,
+    "minor": 255,
+    "angle": 5,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "A high curved ridge east of the main floor, with inward-draining slopes, suggests an older, larger collapse margin breached to the northeast by a deep valley.",
+    "against": "The eastern basin slopes and drains out through a large valley, so it may be an erosional or sector-collapse amphitheatre rather than a separate caldera."
+   },
+   {
+    "x": 600,
+    "y": 1225,
+    "major": 320,
+    "minor": 290,
+    "angle": 90,
+    "score": 25,
+    "form": "partial_ring",
+    "evidence": "A smooth arcuate ridge, concave to the east with a short inner scarp and long dissected outer slopes, may be the western rim of an old edifice buried by younger deposits.",
+    "against": "Only the western arc is preserved and the interior opens to the east and southeast, so a fault scarp or eroded flank collapse is equally plausible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":97,\"candidates\":[{\"x\":690,\"y\":794,\"major\":236,\"minor\":208,\"angle\":90,\"score\":97,\"form\":\"depression\",\"evidence\":\"A steep, nearly continuous inward-facing scarp encloses a flat floor about 7 to 8 km wide with a cluster of younger cones inside, at the summit of a broad radially drained edifice.\",\"against\":\"The outline is somewhat squared, with a straight, low eastern wall, but its size and nested cones rule out a simple summit crater or erosional amphitheatre.\"},{\"x\":748,\"y\":785,\"major\":335,\"minor\":255,\"angle\":5,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"A high curved ridge east of the main floor, with inward-draining slopes, suggests an older, larger collapse margin breached to the northeast by a deep valley.\",\"against\":\"The eastern basin slopes and drains out through a large valley, so it may be an erosional or sector-collapse amphitheatre rather than a separate caldera.\"},{\"x\":600,\"y\":1225,\"major\":320,\"minor\":290,\"angle\":90,\"score\":25,\"form\":\"partial_ring\",\"evidence\":\"A smooth arcuate ridge, concave to the east with a short inner scarp and long dissected outer slopes, may be the western rim of an old edifice buried by younger deposits.\",\"against\":\"Only the western arc is preserved and the interior opens to the east and southeast, so a fault scarp or eroded flank collapse is equally plausible.\"}]}"
+}

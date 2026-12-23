@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z060",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwnsrYjsraKU14kW24",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023848,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 972,
+  "output_tokens_details": {
+   "thinking_tokens": 660
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 825,
+    "y": 1385,
+    "major": 255,
+    "minor": 215,
+    "angle": 35,
+    "score": 19,
+    "form": "dome_and_moat",
+    "evidence": "A broad, dissected volcanic massif has a pale central dome near (805,1390), partly encircled by valleys and higher rugged ridges to the north and east.",
+    "against": "Drainage is mostly radial and no continuous inward-facing scarp or closed moat is visible, so an eroded composite volcano or dome cluster fits as well."
+   },
+   {
+    "x": 1195,
+    "y": 1215,
+    "major": 165,
+    "minor": 105,
+    "angle": 35,
+    "score": 16,
+    "form": "partial_ring",
+    "evidence": "An eroded volcanic massif has a curved high southern ridge around an inner valley, with dissected flanks falling away to the north.",
+    "against": "The inner hollow is small and drained by valleys, which suggests an erosional amphitheatre in a single old volcano."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":825,\"y\":1385,\"major\":255,\"minor\":215,\"angle\":35,\"score\":19,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, dissected volcanic massif has a pale central dome near (805,1390), partly encircled by valleys and higher rugged ridges to the north and east.\",\"against\":\"Drainage is mostly radial and no continuous inward-facing scarp or closed moat is visible, so an eroded composite volcano or dome cluster fits as well.\"},{\"x\":1195,\"y\":1215,\"major\":165,\"minor\":105,\"angle\":35,\"score\":16,\"form\":\"partial_ring\",\"evidence\":\"An eroded volcanic massif has a curved high southern ridge around an inner valley, with dissected flanks falling away to the north.\",\"against\":\"The inner hollow is small and drained by valleys, which suggests an erosional amphitheatre in a single old volcano.\"}]}"
+}

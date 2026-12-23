@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E109",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYasCXtrdFRKsxvJc",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023318,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 919,
+  "output_tokens_details": {
+   "thinking_tokens": 592
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 905,
+    "y": 745,
+    "major": 350,
+    "minor": 290,
+    "angle": 20,
+    "score": 17,
+    "form": "arcuate_drainage",
+    "evidence": "A subdued, irregular upland about 11 km across is partly encircled by linked valleys on its north, east, south and west sides, with a small curved ridge and valley near its northern edge.",
+    "against": "The bounding valleys are uneven and join regional glacial and fluvial troughs, with no continuous inward-facing scarp or outward-dipping flanks."
+   },
+   {
+    "x": 195,
+    "y": 975,
+    "major": 205,
+    "minor": 165,
+    "angle": -15,
+    "score": 10,
+    "form": "dome_and_moat",
+    "evidence": "A compact massif is wrapped on its west, north and east sides by curved valleys that resemble a moat.",
+    "against": "The valleys have the same U-shaped form as neighbouring glacial troughs, and the southern side is an ordinary cirque-cut ridge that leaves the ring open."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":905,\"y\":745,\"major\":350,\"minor\":290,\"angle\":20,\"score\":17,\"form\":\"arcuate_drainage\",\"evidence\":\"A subdued, irregular upland about 11 km across is partly encircled by linked valleys on its north, east, south and west sides, with a small curved ridge and valley near its northern edge.\",\"against\":\"The bounding valleys are uneven and join regional glacial and fluvial troughs, with no continuous inward-facing scarp or outward-dipping flanks.\"},{\"x\":195,\"y\":975,\"major\":205,\"minor\":165,\"angle\":-15,\"score\":10,\"form\":\"dome_and_moat\",\"evidence\":\"A compact massif is wrapped on its west, north and east sides by curved valleys that resemble a moat.\",\"against\":\"The valleys have the same U-shaped form as neighbouring glacial troughs, and the southern side is an ordinary cirque-cut ridge that leaves the ring open.\"}]}"
+}

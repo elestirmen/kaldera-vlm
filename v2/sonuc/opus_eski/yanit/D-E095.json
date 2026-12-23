@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E095",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZ7N9XwbHRp9DB5hW",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025714,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1159,
+  "output_tokens_details": {
+   "thinking_tokens": 684
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 72,
+  "candidates": [
+   {
+    "x": 742,
+    "y": 858,
+    "major": 246,
+    "minor": 212,
+    "angle": 5,
+    "score": 70,
+    "form": "depression",
+    "evidence": "A flat-floored closed basin about 15 km wide is bounded on the north and east by a smooth, continuous arcuate ridge, sits among many volcanic cones, and receives converging gullies from the southwest plateau.",
+    "against": "The southwest side is a gentle dissected ramp with no scarp, so the basin could be a volcanically dammed or tilted-block depression."
+   },
+   {
+    "x": 1326,
+    "y": 396,
+    "major": 104,
+    "minor": 100,
+    "angle": 0,
+    "score": 42,
+    "form": "dome_and_moat",
+    "evidence": "A nearly circular low rim encloses an annular moat around a small central hill, with gentle outer slopes radiating away from it.",
+    "against": "It is only about 6 to 7 km across with a subdued rim, so it could be a large maar or tuff ring with a later cone, or an impact crater."
+   },
+   {
+    "x": 555,
+    "y": 1205,
+    "major": 430,
+    "minor": 250,
+    "angle": 8,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "A long curved scarp cuts the volcanic highland on the north and overlooks a broad, smooth, partly filled basin floor.",
+    "against": "The floor tilts and ends at a straight south-facing scarp with a linear western edge, which suggests a faulted block or sector-collapse amphitheatre."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":72,\"candidates\":[{\"x\":742,\"y\":858,\"major\":246,\"minor\":212,\"angle\":5,\"score\":70,\"form\":\"depression\",\"evidence\":\"A flat-floored closed basin about 15 km wide is bounded on the north and east by a smooth, continuous arcuate ridge, sits among many volcanic cones, and receives converging gullies from the southwest plateau.\",\"against\":\"The southwest side is a gentle dissected ramp with no scarp, so the basin could be a volcanically dammed or tilted-block depression.\"},{\"x\":1326,\"y\":396,\"major\":104,\"minor\":100,\"angle\":0,\"score\":42,\"form\":\"dome_and_moat\",\"evidence\":\"A nearly circular low rim encloses an annular moat around a small central hill, with gentle outer slopes radiating away from it.\",\"against\":\"It is only about 6 to 7 km across with a subdued rim, so it could be a large maar or tuff ring with a later cone, or an impact crater.\"},{\"x\":555,\"y\":1205,\"major\":430,\"minor\":250,\"angle\":8,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"A long curved scarp cuts the volcanic highland on the north and overlooks a broad, smooth, partly filled basin floor.\",\"against\":\"The floor tilts and ends at a straight south-facing scarp with a linear western edge, which suggests a faulted block or sector-collapse amphitheatre.\"}]}"
+}

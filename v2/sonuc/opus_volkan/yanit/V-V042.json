@@ -1,0 +1,55 @@
+{
+ "kol": "V",
+ "kod": "V042",
+ "parti": "msgbatch_01CSnsESQziop1TuDDYRvzX9",
+ "ileti": "msg_011CiH6hrPPookNZLn5pbPda",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019126,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 527,
+  "output_tokens_details": {
+   "thinking_tokens": 326
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 405,
+    "y": 685,
+    "diameter": 370,
+    "type": "caldera",
+    "score": 30,
+    "evidence": "Oval ridge-ringed basin, central peak, radial outer drainage, southern breach"
+   },
+   {
+    "x": 90,
+    "y": 75,
+    "diameter": 170,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Isolated steep mound with rough, blocky, lobate surface"
+   },
+   {
+    "x": 1455,
+    "y": 1252,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small isolated steep hill on smooth low ground, no crater"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":405,\"y\":685,\"diameter\":370,\"type\":\"caldera\",\"score\":30,\"evidence\":\"Oval ridge-ringed basin, central peak, radial outer drainage, southern breach\"},{\"x\":90,\"y\":75,\"diameter\":170,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Isolated steep mound with rough, blocky, lobate surface\"},{\"x\":1455,\"y\":1252,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small isolated steep hill on smooth low ground, no crater\"}]}"
+}

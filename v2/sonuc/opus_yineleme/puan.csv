@@ -1,0 +1,118 @@
+﻿saha,tur,grup,ma,ad,kaynak,kod,puan,isabet,hata_km,yer,guven
+Y008,V,yasli,31.9,Taftan,CCDB,Y001,42.0,False,3.5,"Taftan volcano (Kuh-e Taftan), Sistan and Baluchestan",14
+Y037,V,genc,0.01,"Sajama, Nevado del",CCDB,Y002,12.0,False,5.8,"Nevado Sajama, Sajama National Park, Oruro Department",88
+Y009,V,yasli,34.9,Isluga,CCDB,Y003,50.0,False,380.3,"Sud Lípez volcanic highlands, Cordillera de Lípez, Potosí",12
+Y062,P,genc,0.04,Poas,CCDB,Y004,42.0,False,0.1,"Poás Volcano and Barva Volcano area, with Laguna Hule and Río Cuarto maars, Cordillera Central (window appears rotated, roughly south-up)",94
+Y018,P,yasli,50.0,Bennett Lake,ek,Y005,14.0,False,13.5,"Boundary Ranges / Wheaton River–Primrose Lake area west of Bennett Lake, southern Yukon",66
+Y072,P,genc,0.0945,La Primavera,CCDB,Y006,84.0,True,568.1,"Acoculco caldera complex, Hidalgo–Puebla (tentative)",8
+Y061,V,genc,0.055,Maidu,CCDB,Y007,30.0,False,6083.3,"Nevado del Tolima, Cordillera Central",8
+Y011,C,yasli,4.1,Uwaigusa,CCDB,Y008,42.0,False,216.9,"Dissected volcanic mountains, possibly the Minamiaizu area, Fukushima Prefecture",4
+Y044,P,genc,0.00026,Ilopango,CCDB,Y009,93.0,True,1.1,Lake Ilopango caldera,82
+Y003,P,yasli,7.6,Negra Muerta,CCDB,Y010,24.0,True,1729.9,"Cordillera Pariacaca (Cordillera Central), Lima–Junín divide",14
+Y041,C,genc,0.092,The Barrier,CCDB,Y011,24.0,False,8473.3,"Serra das Matas foothills near Catunda and Monsenhor Tabosa, Ceará",8
+Y025,C,genc,0.0034,Aniakchak,CCDB,Y012,12.0,False,1735.7,"Koryak Highlands, glaciated mountain front with terminal moraine and outwash plain",10
+Y004,V,yasli,10.3,Shasta,CCDB,Y013,9.0,False,0.4,"Mount Shasta, Cascade Range, northern California",97
+Y015,V,yasli,9.8,Giluwe,ek,Y014,42.0,False,0.6,"Mount Giluwe, Southern Highlands (with Mount Hagen and Mount Ialibu; window appears flipped north-south)",93
+Y017,C,yasli,29.5,Crooked River,ek,Y015,9.0,False,8703.6,"Upper Yenisei valley, Tuva Basin (tentative guess)",4
+Y006,V,yasli,28.0,Antofalla,CCDB,Y016,77.0,False,6248.9,"Michoacán–Guanajuato volcanic field, Trans-Mexican Volcanic Belt",12
+Y016,V,yasli,60.0,Alid,ek,Y017,50.0,False,0.7,"Alid volcano and the head of the Gulf of Zula, northern Danakil Depression, with the Eritrean escarpment (window appears mirrored and rotated)",82
+Y023,P,genc,0.25,Gademota,CCDB,Y018,56.0,True,1.5,"Gademotta caldera rim and Ziway–Butajira area, west of Lake Ziway and Aluto volcano, Main Ethiopian Rift",88
+Y044,V,genc,0.00026,Dacht-i-Navar Group,CCDB,Y019,50.0,True,2672.6,"North Anatolian Fault zone, volcanic highlands and fault valley in northeastern Anatolia",4
+Y014,C,yasli,9.5,Little Walker,ek,Y020,7.0,False,0.5,"Northern Sierra Nevada crest north-west of Donner Pass (Tahoe National Forest, between Lake Spaulding, Jackson Meadows Reservoir, Independence Lake and Donner Lake), California",92
+Y017,V,yasli,29.5,Goat Rocks,ek,Y021,30.0,True,0.1,"Goat Rocks / White Pass area between Mount Rainier and Mount Adams, Cascade Range, Washington (window appears mirrored and rotated)",95
+Y010,V,yasli,28.5,Redoubt,CCDB,Y022,22.0,False,13575.5,"Michinmahuida volcano area, Chaitén, northern Patagonian Andes",12
+Y014,V,yasli,9.5,Spectrum Range,ek,Y023,10.0,False,7018.4,"Azas volcanic plateau, Todzha, East Sayan (Tuva)",14
+Y041,V,genc,0.092,"Eburru, Ol Doinyo",CCDB,Y024,42.0,False,4455.2,"Young multi-crater volcano beside a lake, possibly the Lake Van volcanic region (Süphan area), Eastern Anatolia",3
+Y057,P,genc,0.0026,Witori,CCDB,Y025,96.0,True,1.8,"Pago volcano in Witori caldera, Cape Hoskins area, West New Britain",58
+Y053,P,genc,1.3,Henrys Fork (Yellowstone II),CCDB,Y026,88.0,True,13377.9,"Large volcanic caldera basin drained by a river gorge, possibly in the Ethiopian Highlands / upper Awash region",3
+Y005,V,yasli,23.0,Kendang,CCDB,Y027,36.0,False,2.9,"Papandayan–Malabar–Cikuray volcanic highlands south of the Bandung Basin, near Garut and Pangalengan, West Java (window appears mirrored east-west)",94
+Y054,C,genc,0.052,Maninjau,CCDB,Y028,12.0,False,5520.9,"Musa River valley and Owen Stanley Range front, Oro Province",9
+Y018,C,yasli,50.0,Bennett Lake,ek,Y029,12.0,False,0.4,"Boundary Ranges west of the southern Taku Arm of Tagish Lake, northern Coast Mountains near Skagway/Atlin, British Columbia",80
+Y012,C,yasli,4.5,Wheelwright,CCDB,Y030,22.0,False,13652.7,"Murat River gorge and Muş basin area, Eastern Anatolia",5
+Y073,P,genc,0.07,Krafla,CCDB,Y031,50.0,True,225.9,"Hlöðufell area, tuya and lava-field terrain south of Langjökull, Western Volcanic Zone",12
+Y025,P,genc,0.0034,Aniakchak,CCDB,Y032,98.0,True,4.5,"Aniakchak Caldera, Alaska Peninsula (Aniakchak National Monument), Alaska",93
+Y037,P,genc,0.01,Coatepeque,CCDB,Y033,97.0,True,1.9,Coatepeque Caldera and Santa Ana (Ilamatepec) Volcano,98
+Y007,V,yasli,27.4,Geysir,CCDB,Y034,9.0,False,0.7,"Laugarvatn–Skjaldbreiður highlands, between Þingvallavatn and Langjökull, southwest Iceland (image appears flipped, south at top)",94
+Y034,P,genc,0.24,Amatitlan,CCDB,Y035,84.0,False,0.2,"Lake Amatitlán caldera, Pacaya and Agua volcanoes (window appears mirrored east-west)",95
+Y044,C,genc,0.00026,Ilopango,CCDB,Y036,17.0,False,6.6,Lake Güija and the Asunción Mita volcanic area (Guatemala–El Salvador border),38
+Y053,C,genc,1.3,Henrys Fork (Yellowstone II),CCDB,Y037,12.0,False,13494.5,"Awash River valley, Main Ethiopian Rift / southern Afar margin",5
+Y006,C,yasli,28.0,Bursum,CCDB,Y038,17.0,False,928.5,"Basin and Range terrain, central Nevada (Toiyabe-Toquima-Monitor Range region)",6
+Y007,P,yasli,27.4,Mount Withington,CCDB,Y039,24.0,True,1072.5,"Cortez Mountains and Pine Valley area, northern Nevada (Basin and Range)",3
+Y004,C,yasli,10.3,Aguas Calientes,CCDB,Y040,20.0,False,17723.4,"Qilian Shan ranges and intermontane basin, northern Qinghai (tentative)",6
+Y037,C,genc,0.01,Coatepeque,CCDB,Y041,18.0,False,13.4,"Southern Comayagua Valley (upper Humuya River basin, near La Paz and Villa de San Antonio)",42
+Y015,P,yasli,9.8,Los Colorados,ek,Y042,50.0,False,6229.7,"Cuitzeo - Acámbaro - Acambay graben area, Trans-Mexican Volcanic Belt (Michoacán/Guanajuato)",12
+Y009,P,yasli,34.9,Emory,CCDB,Y043,22.0,False,12807.5,"Sar Cheshmeh copper mine region, Kerman Province",4
+Y062,C,genc,0.04,Poas,CCDB,Y044,14.0,False,16831.3,"South coast foothills and coastal plain, Manufahi region (tentative guess)",4
+Y061,P,genc,0.055,Hakone II,CCDB,Y045,97.0,True,0.2,"Hakone caldera (Hakone volcano, Lake Ashi, Manazuru Peninsula), Kanagawa/Shizuoka",96
+Y011,P,yasli,4.1,Uwaigusa,CCDB,Y046,80.0,False,0.6,"Lake Numazawa (Numazawa caldera) and Tadami River valley, between Mishima/Kaneyama and Nishiaizu, Fukushima Prefecture",88
+Y009,C,yasli,34.9,Emory,CCDB,Y047,34.0,False,1.3,"Mount Baldy, White Mountains, with the Springerville volcanic field, Arizona",88
+Y010,C,yasli,28.5,San Juan,CCDB,Y048,36.0,False,2723.4,"Stikine Plateau and Cassiar Mountains region, northern British Columbia",4
+Y051,P,genc,0.515,Incapillo,CCDB,Y049,93.0,True,4.3,"Incapillo caldera and dome complex (Corona del Inca), La Rioja, southern Puna",42
+Y072,C,genc,0.0945,La Primavera,CCDB,Y050,62.0,False,22.3,"Zamora - La Piedad area, Michoacán-Guanajuato volcanic field, Trans-Mexican Volcanic Belt",12
+Y055,V,genc,0.07,"Hule, Cerro de",CCDB,Y051,50.0,False,12006.1,"Palandöken Mountains, volcanic highlands south-west of Erzurum (near Çat)",12
+Y033,C,genc,0.0024775,Pululahua,CCDB,Y052,14.0,False,18144.2,"Karataun River canyon and Barupu tuff plateau, upper Karama basin, east of Gandang Dewata, Sulawesi",42
+Y041,P,genc,0.092,The Barrier,CCDB,Y053,88.0,True,5.8,"The Barrier volcanic complex (Kakorinya caldera), between southern Lake Turkana and Lake Logipi, Suguta Valley",96
+Y013,P,yasli,6.6,Coranzuli,ek,Y054,36.0,True,1621.8,Northern Patagonian Andean foothills (Neuquén / southern Mendoza volcanic plateau region),6
+Y017,P,yasli,29.5,Crooked River,ek,Y055,60.0,False,10544.6,"Volcanic plateau and upper Murat River basin, Eastern Anatolia (tentative guess)",4
+Y012,P,yasli,4.5,Wheelwright,CCDB,Y056,96.0,True,10.3,"Wheelwright and Laguna Amarga calderas, Central Andes volcanic zone",8
+Y021,C,genc,0.3,Bolsena,CCDB,Y057,50.0,False,8492.0,"Muling River valley near Jixi, Heilongjiang",7
+Y063,V,genc,1.12,Yokodake,CCDB,Y058,22.0,False,1.1,"Yatsugatake Mountains (Mount Tateshina and Saku Basin area, Nagano)",95
+Y007,C,yasli,27.4,Mount Withington,CCDB,Y059,22.0,False,955.2,"Nazas River valley, Durango (tentative guess)",3
+Y016,C,yasli,60.0,Carrizalillo,ek,Y060,36.0,False,45.8,"Huasco River valley and Andean foothills southeast of Vallenar, Atacama Region",42
+Y060,P,genc,0.084,Atitlan,CCDB,Y061,96.0,False,0.1,"Lake Atitlán and the Pacific slope of the Guatemalan volcanic arc (Atitlán, Tolimán and San Pedro volcanoes; window appears mirrored north-south)",95
+Y021,V,genc,0.3,Lava Mountains Volcanic Field,CCDB,Y062,14.0,False,10502.4,"Gobi Altai / Gobi Tien Shan ranges and basins, southern Mongolia",7
+Y001,C,yasli,4.0,La Pacana,CCDB,Y063,30.0,False,6657.9,Comarca Lagunera (Laguna District) basin near Torreón,7
+Y003,C,yasli,7.6,Negra Muerta,CCDB,Y064,42.0,False,4.8,"Quebrada de Humahuaca near Volcán and Tumbaya (Río Grande valley and southern Sierra de Tilcara), Jujuy Province",82
+Y063,P,genc,1.12,Valles,CCDB,Y065,97.0,True,2.1,"Valles Caldera, Jemez Mountains, New Mexico (window appears rotated, with east at the top)",95
+Y051,V,genc,0.515,Colachi,CCDB,Y066,42.0,False,14816.6,"Volcanic highlands northwest of Maly Semyachik volcano, Eastern Volcanic Belt, Kamchatka",36
+Y072,V,genc,0.0945,Namarunu,CCDB,Y067,10.0,False,1216.6,"Hanle Plain, Afar Depression (Dikhil region)",12
+Y018,V,yasli,50.0,Lastarria,ek,Y068,85.0,False,198.9,"Puna volcanic highlands east of Cordón de Puntas Negras, north of Salar del Rincón (Chile-Argentina border)",32
+Y016,P,yasli,60.0,Carrizalillo,ek,Y069,30.0,False,23.2,"Copiapó River valley and Quebrada Paipote, Andean foothills east of Copiapó, Atacama Region (window appears transposed, with east at the top)",85
+Y010,P,yasli,28.5,San Juan,CCDB,Y070,84.0,False,0.2,"San Juan Mountains between Ouray and Silverton, Colorado (window appears mirrored east-west)",95
+Y023,C,genc,0.25,Gademota,CCDB,Y071,9.0,False,195.8,"Ethiopian Highlands, plateau and gorges west of the Choke Mountains (Gojjam)",7
+Y063,C,genc,1.12,Valles,CCDB,Y072,,,0.8,"La Plata Mountains, between Durango and Mancos, southwestern Colorado (view appears mirrored and rotated)",93
+Y001,P,yasli,4.0,La Pacana,CCDB,Y073,88.0,True,0.7,"La Pacana caldera, Altiplano-Puna volcanic complex, east of Salar de Atacama (window appears rotated from north-up)",93
+Y023,V,genc,0.25,Taranaki,CCDB,Y074,6.0,False,0.4,"Mount Taranaki (Egmont), with the Pouakai and Kaitake ranges, Taranaki",97
+Y061,C,genc,0.055,Hakone II,CCDB,Y075,8.0,False,1.8,"Lake Suwa and the northern Ina Valley (Tenryu River, Mt. Moriya area), Nagano Prefecture; the image appears mirrored east-west",90
+Y027,P,genc,0.063,Silali,CCDB,Y076,98.0,True,4.4,"Silali volcano caldera, northern Kenya Rift",72
+Y062,V,genc,0.04,Ticsani,CCDB,Y077,62.0,False,1.2,"Ticsani volcano, Moquegua",42
+Y001,V,yasli,4.0,Sabalan,CCDB,Y078,66.0,False,7.3,Mount Sabalan volcanic massif,5
+Y053,V,genc,1.3,Manda Hararo,CCDB,Y079,96.0,False,183.7,Southern Afar Rift near Gewane and Yangudi (Awash valley),14
+Y014,P,yasli,9.5,Little Walker,ek,Y080,27.0,False,8353.0,"North Muya Range (Severo-Muysky) and upper reaches of the Upper Angara, Baikal Rift Zone, Buryatia",50
+Y021,P,genc,0.3,Bolsena,CCDB,Y081,97.0,True,0.3,"Lake Bolsena and Latera caldera (Vulsini volcanic district), Lazio",97
+Y011,V,yasli,4.1,Tobaru,CCDB,Y082,57.0,False,869.8,"Mount Malindang western flank, Zamboanga Peninsula, Mindanao",12
+Y008,C,yasli,31.9,Socorro,CCDB,Y083,14.0,False,10851.0,"Gobi-Altai foreland basins, southern Mongolia (uncertain guess)",3
+Y054,V,genc,0.052,Malabar,CCDB,Y084,50.0,False,1.8,"Pangalengan highlands south of Bandung (Malabar, Patuha and Papandayan volcanoes, Situ Cileunca), West Java; window appears transposed, with north to the right",92
+Y057,V,genc,0.0026,Kookooligit Mountains,CCDB,Y085,6.0,False,10883.4,"Harrat es-Sawad (Shuqra volcanic field), Gulf of Aden coast",10
+Y013,C,yasli,6.6,Coranzuli,ek,Y086,14.0,False,13179.2,"Volcanic plateau margin above the Aras valley, Kars-Kağızman region (tentative)",5
+Y050,P,genc,0.00369,Dorobu,CCDB,Y087,12.0,False,2.7,"Upper Kinugawa valley north of Mount Nyoho and the Nikko volcanoes (Kuriyama area, Nikko, Tochigi Prefecture)",95
+Y002,C,yasli,8.45,Vilama,CCDB,Y088,77.0,False,13462.5,"Takab–Qezel Owzan highlands, northwestern Iran (tentative guess)",4
+Y033,V,genc,0.0024775,Douglas,CCDB,Y089,9.0,False,17031.8,"Courbet Peninsula (Mont Crozier area), Kerguelen Islands",42
+Y055,C,genc,0.07,Natib,CCDB,Y090,9.0,False,13996.4,"Coahuayana river plain and Sierra Madre del Sur foothills, Michoacán–Colima border",50
+Y033,P,genc,0.0024775,Pululahua,CCDB,Y091,88.0,False,5.3,"Pululahua caldera and Guayllabamba River gorge, north of Quito (San Antonio de Pichincha)",93
+Y025,V,genc,0.0034,Taylor Butte,CCDB,Y092,10.0,False,8626.4,"Cordillera del Barroso volcanic highlands, Tacna",8
+Y004,P,yasli,10.3,Aguas Calientes,CCDB,Y093,36.0,False,41.7,"Cerro Tuzgle area, Puna plateau, Jujuy/Salta",6
+Y057,C,genc,0.0026,Witori,CCDB,Y094,7.0,False,3125.5,"Tago River lower valley and Diwata Mountains foothills, Surigao del Sur, Mindanao",22
+Y060,V,genc,0.084,Tacora,CCDB,Y095,36.0,False,13463.5,"Syunik-Karabakh volcanic highland, Lesser Caucasus",6
+Y013,V,yasli,6.6,Copa-Ocana,ek,Y096,24.0,True,103.0,"Volcanic massif and salar basins of the Altiplano, Ollagüe–Lípez region (Western Cordillera)",6
+Y050,C,genc,0.00369,Dorobu,CCDB,Y097,5.0,False,1.3,"Northern Iide Mountains (Tainai River, Oishi Dam and Arakawa valley at Sekikawa), Niigata–Yamagata border",77
+Y002,V,yasli,8.45,Irruputuncu,CCDB,Y098,34.0,False,59.7,"Central Andes volcanic zone, Collahuasi–Ollagüe area of the western Altiplano",12
+Y015,C,yasli,9.8,Los Colorados,ek,Y099,88.0,False,453.9,"Southern margin of Salar de Uyuni, Lípez volcanic highlands",12
+Y054,P,genc,0.052,Maninjau,CCDB,Y100,97.0,False,0.4,"Lake Maninjau caldera with Singgalang, Tandikat and Marapi volcanoes, near Bukittinggi, West Sumatra (window appears mirrored and rotated)",96
+Y002,P,yasli,8.45,Vilama,CCDB,Y101,77.0,False,940.4,"Volcanic highlands of the Western Cordillera, southern Peruvian Andes (Arequipa region)",7
+Y027,V,genc,0.063,Big Cave,CCDB,Y102,9.0,False,14139.4,"Awash River valley, northern Main Ethiopian Rift (faulted volcanic rift floor)",8
+Y012,V,yasli,4.5,Gankyoji,CCDB,Y103,24.0,False,1.5,"Mount Hakusan and the Ryohaku Mountains (window appears rotated 180°, south up), with the Shogawa valley, Hirugano plateau and Ono basin",93
+Y050,V,genc,0.00369,Socompa,CCDB,Y104,72.0,False,14928.1,"Ichinsky volcano (Ichinskaya Sopka), Sredinny Range, Kamchatka",77
+Y073,C,genc,0.07,Krafla,CCDB,Y105,4.0,False,2620.8,"Drumlinised terrain south of Ungava Bay (Rivière à la Baleine / George River region), Nunavik, Quebec",9
+Y008,P,yasli,31.9,Socorro,CCDB,Y106,20.0,False,1.3,"Magdalena Mountains and Rio Grande valley near Socorro, New Mexico (window appears mirrored north-south)",93
+Y006,P,yasli,28.0,Bursum,CCDB,Y107,42.0,True,11337.0,Eastern Anatolian volcanic plateau (Erzurum-Bingöl highlands),4
+Y005,P,yasli,23.0,Monroe Peak,CCDB,Y108,22.0,True,10987.6,Fault-bounded basins and tilted volcanic plateaus of Eastern Anatolia (Varto–Muş area),3
+Y005,C,yasli,23.0,Monroe Peak,CCDB,Y109,7.0,False,9494.2,"Las Lajas–Zapala area, Neuquén Basin fold belt and Andean foothills, Neuquén Province",9
+Y060,C,genc,0.084,Atitlan,CCDB,Y110,3.0,False,12464.6,"Zagros-Taurus fold belt foothills, Kurdistan Region (tentative)",4
+Y055,P,genc,0.07,Natib,CCDB,Y111,74.0,True,0.9,"Mount Natib volcano and caldera, Bataan Peninsula, Luzon (view appears mirrored east-west)",82
+Y034,V,genc,0.24,Ialibu,CCDB,Y112,27.0,False,4.1,"Mount Ialibu and Mount Giluwe, Southern Highlands / Western Highlands (window appears mirrored east-west)",82
+Y003,V,yasli,7.6,Hood,CCDB,Y113,6.0,False,0.4,"Mount Hood, Oregon (Cascade Range)",93
+Y073,V,genc,0.07,"Yayantique, Cerro",CCDB,Y114,24.0,False,18379.9,"Volcanic intermontane lake basin, possibly the Lake Kerinci area, Sumatra",3
+Y027,C,genc,0.063,Silali,CCDB,Y115,20.0,False,3691.8,"Isolated mesa on the Namib escarpment margin (Losberg, NamibRand area)",8
+Y034,C,genc,0.24,Amatitlan,CCDB,Y116,3.0,False,14378.4,"Southern foothills of the Jayawijaya Mountains near Dekai (Yahukimo), Highland Papua, New Guinea",35
+Y051,C,genc,0.515,Incapillo,CCDB,Y117,30.0,False,529.4,"Laguna Hedionda - Laguna Cañapa volcanic area, Sur Lípez, Potosí altiplano",22

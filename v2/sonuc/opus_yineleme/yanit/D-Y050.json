@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y050",
+ "parti": "msgbatch_01Em7cUTqxhhB19EJDZE5m2F",
+ "ileti": "msg_011CiGhc6KTDTcGp1s39tdnG",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021118,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 699,
+  "output_tokens_details": {
+   "thinking_tokens": 460
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 624,
+    "y": 492,
+    "major": 236,
+    "minor": 208,
+    "angle": 15,
+    "score": 62,
+    "form": "dome_and_moat",
+    "evidence": "A broad rounded dome near (600,490) is wrapped on the southwest, south and southeast by a curved, inward-facing ridge from about (520,530) through (635,585) to (735,510), with a narrow moat between them and a breach at (670,570).",
+    "against": "The enclosing ridge is somewhat V-shaped and only about 5 to 6 km across, and the northern rim is missing or buried by the adjacent cone, so it could be a sector-collapse scar or an erosional amphitheatre filled by a younger dome."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":624,\"y\":492,\"major\":236,\"minor\":208,\"angle\":15,\"score\":62,\"form\":\"dome_and_moat\",\"evidence\":\"A broad rounded dome near (600,490) is wrapped on the southwest, south and southeast by a curved, inward-facing ridge from about (520,530) through (635,585) to (735,510), with a narrow moat between them and a breach at (670,570).\",\"against\":\"The enclosing ridge is somewhat V-shaped and only about 5 to 6 km across, and the northern rim is missing or buried by the adjacent cone, so it could be a sector-collapse scar or an erosional amphitheatre filled by a younger dome.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P042",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwnkfShbLXdiYEGYva",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024718,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1059,
+  "output_tokens_details": {
+   "thinking_tokens": 729
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 953,
+    "y": 1093,
+    "major": 175,
+    "minor": 145,
+    "angle": 60,
+    "score": 30,
+    "form": "dome_ring",
+    "evidence": "Concentric arcuate ridges and valleys surround a small central high, with a curved outer drainage on the east and a raised western rim, about 8 to 9 km across.",
+    "against": "The nested low-relief rings within dissected crystalline-looking upland fit an eroded ring pluton as well or better, with no collapse scarp, outflow sheet or basin fill visible."
+   },
+   {
+    "x": 575,
+    "y": 330,
+    "major": 170,
+    "minor": 135,
+    "angle": 10,
+    "score": 14,
+    "form": "dome_and_moat",
+    "evidence": "A rounded central hill is partly encircled by a curved low and an arcuate northern slope, with drainage bending around its southern side.",
+    "against": "The moat is discontinuous and merges with regional linear valleys, so differential erosion of a small pluton or joint-controlled drainage is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":953,\"y\":1093,\"major\":175,\"minor\":145,\"angle\":60,\"score\":30,\"form\":\"dome_ring\",\"evidence\":\"Concentric arcuate ridges and valleys surround a small central high, with a curved outer drainage on the east and a raised western rim, about 8 to 9 km across.\",\"against\":\"The nested low-relief rings within dissected crystalline-looking upland fit an eroded ring pluton as well or better, with no collapse scarp, outflow sheet or basin fill visible.\"},{\"x\":575,\"y\":330,\"major\":170,\"minor\":135,\"angle\":10,\"score\":14,\"form\":\"dome_and_moat\",\"evidence\":\"A rounded central hill is partly encircled by a curved low and an arcuate northern slope, with drainage bending around its southern side.\",\"against\":\"The moat is discontinuous and merges with regional linear valleys, so differential erosion of a small pluton or joint-controlled drainage is more likely.\"}]}"
+}

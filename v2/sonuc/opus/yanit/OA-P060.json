@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P060",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3kPJKQFuiba2qq52",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023238,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 911,
+  "output_tokens_details": {
+   "thinking_tokens": 583
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 1172,
+    "y": 402,
+    "major": 300,
+    "minor": 215,
+    "angle": 8,
+    "score": 49,
+    "form": "dome_and_moat",
+    "evidence": "An isolated cluster of central hills is surrounded by a low moat, with an arcuate ridge to the north that is steep on its inner side and a matching curved ridge to the south, while streams bend around the outside.",
+    "against": "The western and eastern margins are open, and the two subparallel ridges could be tilted fault blocks or folds beside an unrelated volcanic hill group."
+   },
+   {
+    "x": 125,
+    "y": 1235,
+    "major": 210,
+    "minor": 170,
+    "angle": 70,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "High, knobbly hills curve around the western and southern sides of a small, relatively low upland basin with internal drainage convergence.",
+    "against": "The ring is irregular and dissected, has no clear inner scarp, and may simply be clustered volcanic domes with erosional valley heads."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":1172,\"y\":402,\"major\":300,\"minor\":215,\"angle\":8,\"score\":49,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated cluster of central hills is surrounded by a low moat, with an arcuate ridge to the north that is steep on its inner side and a matching curved ridge to the south, while streams bend around the outside.\",\"against\":\"The western and eastern margins are open, and the two subparallel ridges could be tilted fault blocks or folds beside an unrelated volcanic hill group.\"},{\"x\":125,\"y\":1235,\"major\":210,\"minor\":170,\"angle\":70,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"High, knobbly hills curve around the western and southern sides of a small, relatively low upland basin with internal drainage convergence.\",\"against\":\"The ring is irregular and dissected, has no clear inner scarp, and may simply be clustered volcanic domes with erosional valley heads.\"}]}"
+}

@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z023",
+ "parti": "msgbatch_0177QWSN3M2e6yGQDz2tCE2y",
+ "ileti": "msg_011CiGYXLRaij593z7nkcGkj",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022004,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 788,
+  "output_tokens_details": {
+   "thinking_tokens": 560
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 80,
+  "candidates": [
+   {
+    "x": 1070,
+    "y": 590,
+    "major": 450,
+    "minor": 370,
+    "angle": 40,
+    "score": 78,
+    "form": "partial_ring",
+    "evidence": "A low, flat-floored basin about 9-10 km wide is bounded by an arcuate inward-facing scarp on the west and a truncated mountain front on the northeast; it holds a steep central dome complex, a marginal lava dome and small craters, and dissected ignimbrite-like slopes drain radially away to the west and southwest.",
+    "against": "The southern and southeastern rim is low or buried, and the northeastern edge could be a fault or erosional mountain front, so the closure is incomplete."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":80,\"candidates\":[{\"x\":1070,\"y\":590,\"major\":450,\"minor\":370,\"angle\":40,\"score\":78,\"form\":\"partial_ring\",\"evidence\":\"A low, flat-floored basin about 9-10 km wide is bounded by an arcuate inward-facing scarp on the west and a truncated mountain front on the northeast; it holds a steep central dome complex, a marginal lava dome and small craters, and dissected ignimbrite-like slopes drain radially away to the west and southwest.\",\"against\":\"The southern and southeastern rim is low or buried, and the northeastern edge could be a fault or erosional mountain front, so the closure is incomplete.\"}]}"
+}

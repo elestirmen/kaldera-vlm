@@ -1,0 +1,95 @@
+{
+ "kol": "V",
+ "kod": "V228",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7Ko9SLY3QZawaoMyBL",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021776,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 792,
+  "output_tokens_details": {
+   "thinking_tokens": 286
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 860,
+    "y": 1040,
+    "diameter": 1300,
+    "type": "composite_volcano",
+    "score": 60,
+    "evidence": "Large summit, radial valleys on broad northern apron, eroded south"
+   },
+   {
+    "x": 1155,
+    "y": 925,
+    "diameter": 170,
+    "type": "lava_dome",
+    "score": 34,
+    "evidence": "Smooth bulbous mound bounded by curved marginal grooves"
+   },
+   {
+    "x": 1370,
+    "y": 850,
+    "diameter": 330,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Broad smooth steep-sided mound, little dissected, on edifice flank"
+   },
+   {
+    "x": 1370,
+    "y": 580,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Isolated rounded mound with rough surface on lower flank"
+   },
+   {
+    "x": 1400,
+    "y": 315,
+    "diameter": 170,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Rounded isolated high with steep side on lower flank"
+   },
+   {
+    "x": 1335,
+    "y": 450,
+    "diameter": 130,
+    "type": "lava_dome",
+    "score": 22,
+    "evidence": "Small elongated steep mound rising above smooth slope"
+   },
+   {
+    "x": 205,
+    "y": 1280,
+    "diameter": 560,
+    "type": "composite_volcano",
+    "score": 30,
+    "evidence": "Radial ridges from single summit, deeply eroded eastern side"
+   },
+   {
+    "x": 1130,
+    "y": 1400,
+    "diameter": 650,
+    "type": "composite_volcano",
+    "score": 25,
+    "evidence": "High summit with radiating ridges and smooth eastern slopes"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":860,\"y\":1040,\"diameter\":1300,\"type\":\"composite_volcano\",\"score\":60,\"evidence\":\"Large summit, radial valleys on broad northern apron, eroded south\"},{\"x\":1155,\"y\":925,\"diameter\":170,\"type\":\"lava_dome\",\"score\":34,\"evidence\":\"Smooth bulbous mound bounded by curved marginal grooves\"},{\"x\":1370,\"y\":850,\"diameter\":330,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Broad smooth steep-sided mound, little dissected, on edifice flank\"},{\"x\":1370,\"y\":580,\"diameter\":150,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Isolated rounded mound with rough surface on lower flank\"},{\"x\":1400,\"y\":315,\"diameter\":170,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Rounded isolated high with steep side on lower flank\"},{\"x\":1335,\"y\":450,\"diameter\":130,\"type\":\"lava_dome\",\"score\":22,\"evidence\":\"Small elongated steep mound rising above smooth slope\"},{\"x\":205,\"y\":1280,\"diameter\":560,\"type\":\"composite_volcano\",\"score\":30,\"evidence\":\"Radial ridges from single summit, deeply eroded eastern side\"},{\"x\":1130,\"y\":1400,\"diameter\":650,\"type\":\"composite_volcano\",\"score\":25,\"evidence\":\"High summit with radiating ridges and smooth eastern slopes\"}]}"
+}

@@ -1,0 +1,34 @@
+{
+ "kol": "T",
+ "kod": "V282",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78iZYoHRRCtf49Qy9G",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.031296,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6418,
+  "output_tokens": 1846,
+  "output_tokens_details": {
+   "thinking_tokens": 1780
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Desert basin near Coaldale Junction, Nevada (Basin and Range)",
+  "country": "United States",
+  "latitude": 38.03,
+  "longitude": -117.89,
+  "confidence": 3
+ },
+ "ham": "{\"place\":\"Desert basin near Coaldale Junction, Nevada (Basin and Range)\",\"country\":\"United States\",\"latitude\":38.03,\"longitude\":-117.89,\"confidence\":3}"
+}

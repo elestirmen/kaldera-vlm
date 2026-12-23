@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y026",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNz4JZ9ZMfLKrhJy37",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023918,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 979,
+  "output_tokens_details": {
+   "thinking_tokens": 623
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 88,
+  "candidates": [
+   {
+    "x": 695,
+    "y": 912,
+    "major": 890,
+    "minor": 765,
+    "angle": 0,
+    "score": 88,
+    "form": "depression",
+    "evidence": "A broad flat floor with small central cones and domes is enclosed on the north and west by a long arcuate, steep inward-facing scarp, whose gently sloping outer flanks carry dense radial gullies like an ignimbrite or volcano apron.",
+    "against": "The southern and eastern margins are poorly defined, partly covered by lobate high plateaus and cut by a river gorge, so a tectonic basin with cuesta-like ridges is possible."
+   },
+   {
+    "x": 1315,
+    "y": 742,
+    "major": 175,
+    "minor": 165,
+    "angle": 60,
+    "score": 22,
+    "form": "arcuate_drainage",
+    "evidence": "Incised streams form an almost complete ring about 5.5 km across around a slightly raised, dissected interior.",
+    "against": "There is no raised rim, collapse scarp or outward-dipping flank, so it may be a small dome, an intrusion or streams diverted around a lava or sediment mound."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":88,\"candidates\":[{\"x\":695,\"y\":912,\"major\":890,\"minor\":765,\"angle\":0,\"score\":88,\"form\":\"depression\",\"evidence\":\"A broad flat floor with small central cones and domes is enclosed on the north and west by a long arcuate, steep inward-facing scarp, whose gently sloping outer flanks carry dense radial gullies like an ignimbrite or volcano apron.\",\"against\":\"The southern and eastern margins are poorly defined, partly covered by lobate high plateaus and cut by a river gorge, so a tectonic basin with cuesta-like ridges is possible.\"},{\"x\":1315,\"y\":742,\"major\":175,\"minor\":165,\"angle\":60,\"score\":22,\"form\":\"arcuate_drainage\",\"evidence\":\"Incised streams form an almost complete ring about 5.5 km across around a slightly raised, dissected interior.\",\"against\":\"There is no raised rim, collapse scarp or outward-dipping flank, so it may be a small dome, an intrusion or streams diverted around a lava or sediment mound.\"}]}"
+}

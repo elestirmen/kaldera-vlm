@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E007",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryeuu68NrbfcbQA6vy",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019298,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 517,
+  "output_tokens_details": {
+   "thinking_tokens": 339
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 17,
+  "candidates": [
+   {
+    "x": 735,
+    "y": 1238,
+    "major": 200,
+    "minor": 160,
+    "angle": 5,
+    "score": 16,
+    "form": "partial_ring",
+    "evidence": "An isolated massif has separate western, southern and eastern highs around a lower centre with small knobs, and drainage radiates from its outer flanks.",
+    "against": "The whole massif is only about 6 to 7 km wide and the inner low about 3 km, which fits an eroded cone or dome cluster with a breached crater better than a collapse caldera."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":17,\"candidates\":[{\"x\":735,\"y\":1238,\"major\":200,\"minor\":160,\"angle\":5,\"score\":16,\"form\":\"partial_ring\",\"evidence\":\"An isolated massif has separate western, southern and eastern highs around a lower centre with small knobs, and drainage radiates from its outer flanks.\",\"against\":\"The whole massif is only about 6 to 7 km wide and the inner low about 3 km, which fits an eroded cone or dome cluster with a breached crater better than a collapse caldera.\"}]}"
+}

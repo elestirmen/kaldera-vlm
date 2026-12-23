@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E208",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoaVqk9r87Jdqk7gXd",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023698,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 957,
+  "output_tokens_details": {
+   "thinking_tokens": 621
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 32,
+  "candidates": [
+   {
+    "x": 1005,
+    "y": 790,
+    "major": 430,
+    "minor": 350,
+    "angle": 10,
+    "score": 29,
+    "form": "partial_ring",
+    "evidence": "A smooth, low, flat-floored basin about 10-12 km wide is partly encircled by separate steep hill clusters to the west, north, south and east, resembling an eroded rim or ring of domes.",
+    "against": "The ring has wide gaps to the northeast and southeast, no continuous inward-facing scarp or outward-dipping flanks, and could be alluvium filling the space between unrelated hills."
+   },
+   {
+    "x": 65,
+    "y": 1300,
+    "major": 200,
+    "minor": 180,
+    "angle": 0,
+    "score": 15,
+    "form": "depression",
+    "evidence": "A compact, radially dissected massif has a low, dark central hollow enclosed by ridges on most sides and drained through a gap to the southwest.",
+    "against": "The massif is only about 5 km across and its hollow is smaller, so an erosionally breached single volcanic cone explains it well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":32,\"candidates\":[{\"x\":1005,\"y\":790,\"major\":430,\"minor\":350,\"angle\":10,\"score\":29,\"form\":\"partial_ring\",\"evidence\":\"A smooth, low, flat-floored basin about 10-12 km wide is partly encircled by separate steep hill clusters to the west, north, south and east, resembling an eroded rim or ring of domes.\",\"against\":\"The ring has wide gaps to the northeast and southeast, no continuous inward-facing scarp or outward-dipping flanks, and could be alluvium filling the space between unrelated hills.\"},{\"x\":65,\"y\":1300,\"major\":200,\"minor\":180,\"angle\":0,\"score\":15,\"form\":\"depression\",\"evidence\":\"A compact, radially dissected massif has a low, dark central hollow enclosed by ridges on most sides and drained through a gap to the southwest.\",\"against\":\"The massif is only about 5 km across and its hollow is smaller, so an erosionally breached single volcanic cone explains it well.\"}]}"
+}

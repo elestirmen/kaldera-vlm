@@ -1,0 +1,151 @@
+{
+ "kol": "V",
+ "kod": "V141",
+ "parti": "msgbatch_011nAxGkHkMv6CuFwXupxfhB",
+ "ileti": "msg_011CiH7zxjUftDLTCBjjaDJM",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023066,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 921,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1230,
+    "y": 850,
+    "diameter": 850,
+    "type": "composite_volcano",
+    "score": 88,
+    "evidence": "Large edifice with radial ridges and valleys, breached summit"
+   },
+   {
+    "x": 1330,
+    "y": 830,
+    "diameter": 440,
+    "type": "caldera",
+    "score": 66,
+    "evidence": "Steep arcuate inner scarp enclosing low dissected hummocky floor"
+   },
+   {
+    "x": 912,
+    "y": 372,
+    "diameter": 145,
+    "type": "lava_dome",
+    "score": 77,
+    "evidence": "Steep isolated rounded mound with small summit ridge"
+   },
+   {
+    "x": 1000,
+    "y": 492,
+    "diameter": 125,
+    "type": "lava_dome",
+    "score": 70,
+    "evidence": "Steep conical mound aligned with neighbouring vents"
+   },
+   {
+    "x": 1026,
+    "y": 408,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 66,
+    "evidence": "Small round cone with summit knob and moat-like rim"
+   },
+   {
+    "x": 965,
+    "y": 272,
+    "diameter": 70,
+    "type": "scoria_cone",
+    "score": 62,
+    "evidence": "Small isolated steep cone on flank, aligned with others"
+   },
+   {
+    "x": 598,
+    "y": 372,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 72,
+    "evidence": "Circular low cone with distinct closed summit crater"
+   },
+   {
+    "x": 657,
+    "y": 428,
+    "diameter": 100,
+    "type": "scoria_cone",
+    "score": 62,
+    "evidence": "Small cone with peak adjoining cratered cone"
+   },
+   {
+    "x": 1240,
+    "y": 1150,
+    "diameter": 160,
+    "type": "lava_dome",
+    "score": 60,
+    "evidence": "Steep elongated bulbous mound at flank foot, lobate apron"
+   },
+   {
+    "x": 1332,
+    "y": 1127,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 50,
+    "evidence": "Small round mound with sharp central pit, possibly quarried"
+   },
+   {
+    "x": 1430,
+    "y": 765,
+    "diameter": 140,
+    "type": "lava_dome",
+    "score": 42,
+    "evidence": "Rounded high mound inside breached collapse amphitheatre"
+   },
+   {
+    "x": 1085,
+    "y": 1475,
+    "diameter": 170,
+    "type": "scoria_cone",
+    "score": 45,
+    "evidence": "Arcuate horseshoe ridge, breached southward, cut by window edge"
+   },
+   {
+    "x": 515,
+    "y": 925,
+    "diameter": 310,
+    "type": "lava_dome",
+    "score": 40,
+    "evidence": "Broad isolated flat-topped mound with steep gullied margins"
+   },
+   {
+    "x": 1435,
+    "y": 1150,
+    "diameter": 110,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Smooth rounded mound near flank foot, near other vents"
+   },
+   {
+    "x": 1122,
+    "y": 480,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 27,
+    "evidence": "Small knob on upper flank near vent cluster"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1230,\"y\":850,\"diameter\":850,\"type\":\"composite_volcano\",\"score\":88,\"evidence\":\"Large edifice with radial ridges and valleys, breached summit\"},{\"x\":1330,\"y\":830,\"diameter\":440,\"type\":\"caldera\",\"score\":66,\"evidence\":\"Steep arcuate inner scarp enclosing low dissected hummocky floor\"},{\"x\":912,\"y\":372,\"diameter\":145,\"type\":\"lava_dome\",\"score\":77,\"evidence\":\"Steep isolated rounded mound with small summit ridge\"},{\"x\":1000,\"y\":492,\"diameter\":125,\"type\":\"lava_dome\",\"score\":70,\"evidence\":\"Steep conical mound aligned with neighbouring vents\"},{\"x\":1026,\"y\":408,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":66,\"evidence\":\"Small round cone with summit knob and moat-like rim\"},{\"x\":965,\"y\":272,\"diameter\":70,\"type\":\"scoria_cone\",\"score\":62,\"evidence\":\"Small isolated steep cone on flank, aligned with others\"},{\"x\":598,\"y\":372,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":72,\"evidence\":\"Circular low cone with distinct closed summit crater\"},{\"x\":657,\"y\":428,\"diameter\":100,\"type\":\"scoria_cone\",\"score\":62,\"evidence\":\"Small cone with peak adjoining cratered cone\"},{\"x\":1240,\"y\":1150,\"diameter\":160,\"type\":\"lava_dome\",\"score\":60,\"evidence\":\"Steep elongated bulbous mound at flank foot, lobate apron\"},{\"x\":1332,\"y\":1127,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":50,\"evidence\":\"Small round mound with sharp central pit, possibly quarried\"},{\"x\":1430,\"y\":765,\"diameter\":140,\"type\":\"lava_dome\",\"score\":42,\"evidence\":\"Rounded high mound inside breached collapse amphitheatre\"},{\"x\":1085,\"y\":1475,\"diameter\":170,\"type\":\"scoria_cone\",\"score\":45,\"evidence\":\"Arcuate horseshoe ridge, breached southward, cut by window edge\"},{\"x\":515,\"y\":925,\"diameter\":310,\"type\":\"lava_dome\",\"score\":40,\"evidence\":\"Broad isolated flat-topped mound with steep gullied margins\"},{\"x\":1435,\"y\":1150,\"diameter\":110,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Smooth rounded mound near flank foot, near other vents\"},{\"x\":1122,\"y\":480,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":27,\"evidence\":\"Small knob on upper flank near vent cluster\"}]}"
+}

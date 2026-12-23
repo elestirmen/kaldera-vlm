@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z104",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwoDSoDT9DmHakbiuc",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022128,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 800,
+  "output_tokens_details": {
+   "thinking_tokens": 466
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 120,
+    "y": 885,
+    "major": 510,
+    "minor": 430,
+    "angle": 80,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "A chain of steep peaks curves from the northwest massif through the high ridge near (290,980) to the southwest hills, enclosing lower ground open to the west.",
+    "against": "The hills are irregular, branching ridges with no continuous inward-facing scarp, central dome or closed moat, so eroded fault blocks or inselbergs fit equally well."
+   },
+   {
+    "x": 775,
+    "y": 400,
+    "major": 390,
+    "minor": 300,
+    "angle": 165,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "The high curved ridge on the south and east, together with small hills to the northwest and northeast, partly surrounds a low embayment north of the main massif.",
+    "against": "The embayment slopes smoothly and drains openly northwest as a piedmont, and the ridge looks like a linear, tilted or erosional range rather than a collapse rim."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":120,\"y\":885,\"major\":510,\"minor\":430,\"angle\":80,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"A chain of steep peaks curves from the northwest massif through the high ridge near (290,980) to the southwest hills, enclosing lower ground open to the west.\",\"against\":\"The hills are irregular, branching ridges with no continuous inward-facing scarp, central dome or closed moat, so eroded fault blocks or inselbergs fit equally well.\"},{\"x\":775,\"y\":400,\"major\":390,\"minor\":300,\"angle\":165,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"The high curved ridge on the south and east, together with small hills to the northwest and northeast, partly surrounds a low embayment north of the main massif.\",\"against\":\"The embayment slopes smoothly and drains openly northwest as a piedmont, and the ridge looks like a linear, tilted or erosional range rather than a collapse rim.\"}]}"
+}

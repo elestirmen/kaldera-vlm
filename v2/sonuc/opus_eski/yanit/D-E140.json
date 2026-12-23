@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E140",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1zJuJSfjCZePMNih8",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025418,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1129,
+  "output_tokens_details": {
+   "thinking_tokens": 812
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 1205,
+    "y": 1150,
+    "major": 540,
+    "minor": 430,
+    "angle": 15,
+    "score": 27,
+    "form": "depression",
+    "evidence": "A high bowl about 15-19 km across has smooth inner slopes and streams converging on one northeast outlet, with higher ridges to the west, south and east.",
+    "against": "The southern tributaries are straight and parallel on tilted surfaces, and the rim is irregular, so a tilted fault block or an erosional headwater basin fits as well."
+   },
+   {
+    "x": 375,
+    "y": 480,
+    "major": 440,
+    "minor": 360,
+    "angle": 60,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "A small flat basin and dissected hills sit beside a broad resistant plateau, with partly curved drainage around the upland that could mark old volcanic fill.",
+    "against": "There is no continuous arcuate scarp or clear moat, and the main bounding river is straight and probably fault-controlled."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":1205,\"y\":1150,\"major\":540,\"minor\":430,\"angle\":15,\"score\":27,\"form\":\"depression\",\"evidence\":\"A high bowl about 15-19 km across has smooth inner slopes and streams converging on one northeast outlet, with higher ridges to the west, south and east.\",\"against\":\"The southern tributaries are straight and parallel on tilted surfaces, and the rim is irregular, so a tilted fault block or an erosional headwater basin fits as well.\"},{\"x\":375,\"y\":480,\"major\":440,\"minor\":360,\"angle\":60,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"A small flat basin and dissected hills sit beside a broad resistant plateau, with partly curved drainage around the upland that could mark old volcanic fill.\",\"against\":\"There is no continuous arcuate scarp or clear moat, and the main bounding river is straight and probably fault-controlled.\"}]}"
+}

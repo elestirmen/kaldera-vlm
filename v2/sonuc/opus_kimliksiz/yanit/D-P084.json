@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "P084",
+ "parti": "msgbatch_019GgxdyfWAzV1yPFwXKVgiw",
+ "ileti": "msg_011CiGZn2qhB8nypWP8NNoAp",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024834,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1071,
+  "output_tokens_details": {
+   "thinking_tokens": 557
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 58,
+  "candidates": [
+   {
+    "x": 905,
+    "y": 348,
+    "major": 172,
+    "minor": 130,
+    "angle": -15,
+    "score": 52,
+    "form": "partial_ring",
+    "evidence": "An isolated, roughly circular ring of dissected hills about 9-11 km across rises from a flat plain, with arcuate northern and eastern segments around a lower interior and a high western-central mass.",
+    "against": "The ring is broken and has no clear outward-dipping volcanic flanks, so it could be an eroded pluton, ring intrusion or breached dome."
+   },
+   {
+    "x": 775,
+    "y": 1070,
+    "major": 330,
+    "minor": 250,
+    "angle": -15,
+    "score": 42,
+    "form": "dome_and_moat",
+    "evidence": "A high, radially dissected central massif is partly enclosed by a curved western ridge and an eastern ridge, with deep arcuate valleys between them resembling an eroded resurgent dome and moat.",
+    "against": "Deep fluvial dissection of an uplifted range or pluton could create the same amphitheatres, and the northern margin follows a straight range front."
+   },
+   {
+    "x": 492,
+    "y": 1200,
+    "major": 215,
+    "minor": 180,
+    "angle": 60,
+    "score": 30,
+    "form": "dome_and_moat",
+    "evidence": "A broad, radially drained cone is bordered by curved low ground and arcuate raised segments to the south and southeast, suggesting a cone grown inside an older collapse rim.",
+    "against": "The form is mostly that of a single eroded volcano with radial drainage, and the outer rim is discontinuous and may be only plateau edges cut by rivers."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":58,\"candidates\":[{\"x\":905,\"y\":348,\"major\":172,\"minor\":130,\"angle\":-15,\"score\":52,\"form\":\"partial_ring\",\"evidence\":\"An isolated, roughly circular ring of dissected hills about 9-11 km across rises from a flat plain, with arcuate northern and eastern segments around a lower interior and a high western-central mass.\",\"against\":\"The ring is broken and has no clear outward-dipping volcanic flanks, so it could be an eroded pluton, ring intrusion or breached dome.\"},{\"x\":775,\"y\":1070,\"major\":330,\"minor\":250,\"angle\":-15,\"score\":42,\"form\":\"dome_and_moat\",\"evidence\":\"A high, radially dissected central massif is partly enclosed by a curved western ridge and an eastern ridge, with deep arcuate valleys between them resembling an eroded resurgent dome and moat.\",\"against\":\"Deep fluvial dissection of an uplifted range or pluton could create the same amphitheatres, and the northern margin follows a straight range front.\"},{\"x\":492,\"y\":1200,\"major\":215,\"minor\":180,\"angle\":60,\"score\":30,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, radially drained cone is bordered by curved low ground and arcuate raised segments to the south and southeast, suggesting a cone grown inside an older collapse rim.\",\"against\":\"The form is mostly that of a single eroded volcano with radial drainage, and the outer rim is discontinuous and may be only plateau edges cut by rivers.\"}]}"
+}

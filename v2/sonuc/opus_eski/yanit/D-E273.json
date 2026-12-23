@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E273",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1rWLoJAvm1vaJeJCU",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025768,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1164,
+  "output_tokens_details": {
+   "thinking_tokens": 979
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 32,
+  "candidates": [
+   {
+    "x": 702,
+    "y": 965,
+    "major": 175,
+    "minor": 150,
+    "angle": 80,
+    "score": 30,
+    "form": "dome_and_moat",
+    "evidence": "A dissected dome about 5 km across is wrapped on its west side by a curved valley below an arcuate plateau scarp, with small circular craters and a flat basin along its east and south-east margin.",
+    "against": "The eastern and southern rim is missing, and the western scarp and valley could be ordinary headward erosion into the plateau edge beside small maar-like craters."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":32,\"candidates\":[{\"x\":702,\"y\":965,\"major\":175,\"minor\":150,\"angle\":80,\"score\":30,\"form\":\"dome_and_moat\",\"evidence\":\"A dissected dome about 5 km across is wrapped on its west side by a curved valley below an arcuate plateau scarp, with small circular craters and a flat basin along its east and south-east margin.\",\"against\":\"The eastern and southern rim is missing, and the western scarp and valley could be ordinary headward erosion into the plateau edge beside small maar-like craters.\"}]}"
+}

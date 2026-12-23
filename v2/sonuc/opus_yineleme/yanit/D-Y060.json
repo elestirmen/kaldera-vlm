@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "Y060",
+ "parti": "msgbatch_01TzSRKbD7JRixnacCi1GsjP",
+ "ileti": "msg_011CiGgYFzPf5DkXq88fJ5Nd",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023294,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 917,
+  "output_tokens_details": {
+   "thinking_tokens": 448
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 1215,
+    "y": 665,
+    "major": 350,
+    "minor": 310,
+    "angle": 80,
+    "score": 33,
+    "form": "arcuate_drainage",
+    "evidence": "A high dissected massif with partly radial streams is wrapped on its north and east by a smoothly curved deep trunk canyon, with a tributary canyon on the west, resembling a dome and moat.",
+    "against": "The canyons belong to a regional dendritic network, there is no outer rim scarp, and the southern side of the ring is open."
+   },
+   {
+    "x": 305,
+    "y": 640,
+    "major": 235,
+    "minor": 190,
+    "angle": 10,
+    "score": 29,
+    "form": "partial_ring",
+    "evidence": "A low-relief, finely dissected basin is enclosed by a curved belt of hills on the south, east and northeast, forming a subcircular outline about 13 to 15 km across.",
+    "against": "The ring is low and irregular, breached to the west, and could be an erosional basin in weak rock or a fault-bounded basin among tilted blocks."
+   },
+   {
+    "x": 1065,
+    "y": 1010,
+    "major": 270,
+    "minor": 220,
+    "angle": 120,
+    "score": 17,
+    "form": "depression",
+    "evidence": "A high, subdued basin is bordered by raised ground on the west and northeast and drains through a single deep canyon to the east.",
+    "against": "It may simply be a remnant plateau surface not yet reached by headward canyon erosion, with no continuous inward-facing scarp."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":1215,\"y\":665,\"major\":350,\"minor\":310,\"angle\":80,\"score\":33,\"form\":\"arcuate_drainage\",\"evidence\":\"A high dissected massif with partly radial streams is wrapped on its north and east by a smoothly curved deep trunk canyon, with a tributary canyon on the west, resembling a dome and moat.\",\"against\":\"The canyons belong to a regional dendritic network, there is no outer rim scarp, and the southern side of the ring is open.\"},{\"x\":305,\"y\":640,\"major\":235,\"minor\":190,\"angle\":10,\"score\":29,\"form\":\"partial_ring\",\"evidence\":\"A low-relief, finely dissected basin is enclosed by a curved belt of hills on the south, east and northeast, forming a subcircular outline about 13 to 15 km across.\",\"against\":\"The ring is low and irregular, breached to the west, and could be an erosional basin in weak rock or a fault-bounded basin among tilted blocks.\"},{\"x\":1065,\"y\":1010,\"major\":270,\"minor\":220,\"angle\":120,\"score\":17,\"form\":\"depression\",\"evidence\":\"A high, subdued basin is bordered by raised ground on the west and northeast and drains through a single deep canyon to the east.\",\"against\":\"It may simply be a remnant plateau surface not yet reached by headward canyon erosion, with no continuous inward-facing scarp.\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "OA",
+ "kod": "P017",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjhDiqViHMfG56WP1L",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024488,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1036,
+  "output_tokens_details": {
+   "thinking_tokens": 507
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 625,
+    "y": 975,
+    "major": 270,
+    "minor": 190,
+    "angle": 20,
+    "score": 29,
+    "form": "dome_and_moat",
+    "evidence": "An elongated high at about (600,970) is partly wrapped by curved deep valleys and faces inward scarps of a broad massif whose smooth northern flanks carry radial drainage, like an eroded volcano with a collapsed or excavated centre.",
+    "against": "The valleys connect to outward-draining trunk streams and the rim is discontinuous, so headward erosion of a volcanic shield could explain the hollow without collapse."
+   },
+   {
+    "x": 1290,
+    "y": 1110,
+    "major": 270,
+    "minor": 210,
+    "angle": 30,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "A curved ridge from about (1180,1050) through (1300,1025) to (1430,1150) encloses a low, dissected basin on its north and east sides.",
+    "against": "The ridge is sharp-crested and branching, with no outward-dipping volcanic flanks, and the basin opens into ordinary valleys, which favours an erosional amphitheatre."
+   },
+   {
+    "x": 155,
+    "y": 865,
+    "major": 290,
+    "minor": 290,
+    "angle": 0,
+    "score": 9,
+    "form": "arcuate_drainage",
+    "evidence": "A large trunk valley bends around the eastern side of a high massif from about (220,730) through (290,850) to (200,1010), with roughly radial tributaries.",
+    "against": "The massif is a high, deeply incised alpine range with no rim or moat on the west, so a drainage bend around an uplifted block or pluton is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":625,\"y\":975,\"major\":270,\"minor\":190,\"angle\":20,\"score\":29,\"form\":\"dome_and_moat\",\"evidence\":\"An elongated high at about (600,970) is partly wrapped by curved deep valleys and faces inward scarps of a broad massif whose smooth northern flanks carry radial drainage, like an eroded volcano with a collapsed or excavated centre.\",\"against\":\"The valleys connect to outward-draining trunk streams and the rim is discontinuous, so headward erosion of a volcanic shield could explain the hollow without collapse.\"},{\"x\":1290,\"y\":1110,\"major\":270,\"minor\":210,\"angle\":30,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"A curved ridge from about (1180,1050) through (1300,1025) to (1430,1150) encloses a low, dissected basin on its north and east sides.\",\"against\":\"The ridge is sharp-crested and branching, with no outward-dipping volcanic flanks, and the basin opens into ordinary valleys, which favours an erosional amphitheatre.\"},{\"x\":155,\"y\":865,\"major\":290,\"minor\":290,\"angle\":0,\"score\":9,\"form\":\"arcuate_drainage\",\"evidence\":\"A large trunk valley bends around the eastern side of a high massif from about (220,730) through (290,850) to (200,1010), with roughly radial tributaries.\",\"against\":\"The massif is a high, deeply incised alpine range with no rim or moat on the west, so a drainage bend around an uplifted block or pluton is more likely.\"}]}"
+}

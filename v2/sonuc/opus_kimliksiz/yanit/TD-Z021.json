@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Z021",
+ "parti": "msgbatch_01PrG6x9tUZ8apCTLkvB5kES",
+ "ileti": "msg_011CiGaFwp7CaW6yfdHZGNks",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.086224,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 7341,
+  "output_tokens_details": {
+   "thinking_tokens": 7251
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Erdaş Dağı and the Acıgöl–Göllüdağ volcanic area, Cappadocia (Nevşehir–Niğde)",
+  "country": "Turkey",
+  "latitude": 38.44,
+  "longitude": 34.7,
+  "confidence": 66
+ },
+ "ham": "{\"place\":\"Erdaş Dağı and the Acıgöl–Göllüdağ volcanic area, Cappadocia (Nevşehir–Niğde)\",\"country\":\"Turkey\",\"latitude\":38.44,\"longitude\":34.7,\"confidence\":66}"
+}

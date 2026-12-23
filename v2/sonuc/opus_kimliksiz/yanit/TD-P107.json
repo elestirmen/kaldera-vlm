@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P107",
+ "parti": "msgbatch_01AjwpUmV1uJ6VL1wKVMr2gD",
+ "ileti": "msg_011CiGYEXZajWbpw3fwUrGPA",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.04821,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 3540,
+  "output_tokens_details": {
+   "thinking_tokens": 3427
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Mogami River gorge between the Nagai Basin and Asahi town, with the Asahi Mountains to the west and Mt. Shirataka to the east, Yamagata Prefecture (window appears mirrored and rotated)",
+  "country": "Japan",
+  "latitude": 38.197,
+  "longitude": 140.067,
+  "confidence": 88
+ },
+ "ham": "{\"place\":\"Mogami River gorge between the Nagai Basin and Asahi town, with the Asahi Mountains to the west and Mt. Shirataka to the east, Yamagata Prefecture (window appears mirrored and rotated)\",\"country\":\"Japan\",\"latitude\":38.197,\"longitude\":140.067,\"confidence\":88}"
+}

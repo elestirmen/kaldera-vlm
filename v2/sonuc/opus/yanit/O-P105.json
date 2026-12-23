@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "P105",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN3sKyq96CP5iGDXG1",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026598,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1247,
+  "output_tokens_details": {
+   "thinking_tokens": 795
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 46,
+  "candidates": [
+   {
+    "x": 1218,
+    "y": 1115,
+    "major": 235,
+    "minor": 165,
+    "angle": 65,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "A sharp horseshoe rim at the head of a large radially drained cone encloses a lower interior with a separate dissected hill mass and a curved moat-like valley on its east side.",
+    "against": "The enclosure is open to the south and elongated, so sector collapse or an erosional amphitheatre could explain it equally well."
+   },
+   {
+    "x": 935,
+    "y": 480,
+    "major": 240,
+    "minor": 200,
+    "angle": 40,
+    "score": 30,
+    "form": "partial_ring",
+    "evidence": "A smooth arcuate ridge bounds the north-east and east of a roughly 9 km wide low basin with gently sloping, weakly dissected fill.",
+    "against": "The south-west side has no matching rim, and nearby curved strike ridges suggest folded sedimentary strata."
+   },
+   {
+    "x": 745,
+    "y": 1015,
+    "major": 135,
+    "minor": 115,
+    "angle": 0,
+    "score": 27,
+    "form": "depression",
+    "evidence": "A steep arcuate scarp on the north and west wraps around a small flat-floored, subcircular low about 5 km across, within a field of volcanic cones.",
+    "against": "It is at the minimum caldera size, and its south-east side is open to the river, so it may be a breached cone or an erosional embayment."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":46,\"candidates\":[{\"x\":1218,\"y\":1115,\"major\":235,\"minor\":165,\"angle\":65,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"A sharp horseshoe rim at the head of a large radially drained cone encloses a lower interior with a separate dissected hill mass and a curved moat-like valley on its east side.\",\"against\":\"The enclosure is open to the south and elongated, so sector collapse or an erosional amphitheatre could explain it equally well.\"},{\"x\":935,\"y\":480,\"major\":240,\"minor\":200,\"angle\":40,\"score\":30,\"form\":\"partial_ring\",\"evidence\":\"A smooth arcuate ridge bounds the north-east and east of a roughly 9 km wide low basin with gently sloping, weakly dissected fill.\",\"against\":\"The south-west side has no matching rim, and nearby curved strike ridges suggest folded sedimentary strata.\"},{\"x\":745,\"y\":1015,\"major\":135,\"minor\":115,\"angle\":0,\"score\":27,\"form\":\"depression\",\"evidence\":\"A steep arcuate scarp on the north and west wraps around a small flat-floored, subcircular low about 5 km across, within a field of volcanic cones.\",\"against\":\"It is at the minimum caldera size, and its south-east side is open to the river, so it may be a breached cone or an erosional embayment.\"}]}"
+}

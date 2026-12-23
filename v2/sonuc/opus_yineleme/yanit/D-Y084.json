@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "Y084",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqLcRx8hSK3br4xLQs",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.034858,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 2073,
+  "output_tokens_details": {
+   "thinking_tokens": 1602
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 905,
+    "y": 598,
+    "major": 165,
+    "minor": 130,
+    "angle": 55,
+    "score": 48,
+    "form": "partial_ring",
+    "evidence": "The summit of a broad, radially drained volcano holds a steep-walled hollow ringed by sharp arcuate ridges, with a dome-like mass on its northwest side and a breach to the southeast.",
+    "against": "The hollow is only about 4 to 5 km across and opens downslope, so it could be a sector-collapse scar or an erosionally enlarged crater."
+   },
+   {
+    "x": 595,
+    "y": 205,
+    "major": 205,
+    "minor": 150,
+    "angle": 20,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "A curved summit crest with steep radial southern flanks faces a gentler, smoother upland to the north, resembling a surviving southern rim with later volcanic fill.",
+    "against": "No northern wall or closed moat is visible, and the asymmetry could come from overlapping cones, flank collapse or uneven erosion."
+   },
+   {
+    "x": 345,
+    "y": 565,
+    "major": 165,
+    "minor": 145,
+    "angle": 90,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "An arcuate ridge curves around the north and west of a lower dissected hollow on an old, deeply eroded volcanic edifice.",
+    "against": "The eastern rim is missing and the hollow drains freely outward, which fits an erosional amphitheatre in an old cone."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":905,\"y\":598,\"major\":165,\"minor\":130,\"angle\":55,\"score\":48,\"form\":\"partial_ring\",\"evidence\":\"The summit of a broad, radially drained volcano holds a steep-walled hollow ringed by sharp arcuate ridges, with a dome-like mass on its northwest side and a breach to the southeast.\",\"against\":\"The hollow is only about 4 to 5 km across and opens downslope, so it could be a sector-collapse scar or an erosionally enlarged crater.\"},{\"x\":595,\"y\":205,\"major\":205,\"minor\":150,\"angle\":20,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"A curved summit crest with steep radial southern flanks faces a gentler, smoother upland to the north, resembling a surviving southern rim with later volcanic fill.\",\"against\":\"No northern wall or closed moat is visible, and the asymmetry could come from overlapping cones, flank collapse or uneven erosion.\"},{\"x\":345,\"y\":565,\"major\":165,\"minor\":145,\"angle\":90,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"An arcuate ridge curves around the north and west of a lower dissected hollow on an old, deeply eroded volcanic edifice.\",\"against\":\"The eastern rim is missing and the hollow drains freely outward, which fits an erosional amphitheatre in an old cone.\"}]}"
+}

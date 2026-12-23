@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "P028",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXeuMp9EPRd4jTc4rqD",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023888,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 976,
+  "output_tokens_details": {
+   "thinking_tokens": 522
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 1268,
+    "y": 640,
+    "major": 310,
+    "minor": 230,
+    "angle": 80,
+    "score": 34,
+    "form": "partial_ring",
+    "evidence": "High peaks to the north and southeast and a lower western ridge partly enclose a smooth, gently sloping upland floor about 8 to 11 km across, which drains out through an eastern breach.",
+    "against": "The rim is discontinuous, and the smooth floor could be lava or debris aprons between separate volcanic edifices, with erosional amphitheatres cut into their flanks."
+   },
+   {
+    "x": 617,
+    "y": 215,
+    "major": 225,
+    "minor": 200,
+    "angle": 110,
+    "score": 15,
+    "form": "arcuate_drainage",
+    "evidence": "A compact, radially dissected high massif is nearly encircled by curving deep valleys on its north, east and south sides.",
+    "against": "There is no outer inward-facing scarp or ring of hills, so an eroded single volcano or pluton explains it equally well."
+   },
+   {
+    "x": 775,
+    "y": 1350,
+    "major": 310,
+    "minor": 180,
+    "angle": 95,
+    "score": 12,
+    "form": "inverted_relief",
+    "evidence": "An elevated smooth plateau is bounded on the north and west by curved, concentric ridges, resembling resistant fill left standing high.",
+    "against": "The long parallel ridges on the western side continue along strike, which favours a plunging fold in layered rocks."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":1268,\"y\":640,\"major\":310,\"minor\":230,\"angle\":80,\"score\":34,\"form\":\"partial_ring\",\"evidence\":\"High peaks to the north and southeast and a lower western ridge partly enclose a smooth, gently sloping upland floor about 8 to 11 km across, which drains out through an eastern breach.\",\"against\":\"The rim is discontinuous, and the smooth floor could be lava or debris aprons between separate volcanic edifices, with erosional amphitheatres cut into their flanks.\"},{\"x\":617,\"y\":215,\"major\":225,\"minor\":200,\"angle\":110,\"score\":15,\"form\":\"arcuate_drainage\",\"evidence\":\"A compact, radially dissected high massif is nearly encircled by curving deep valleys on its north, east and south sides.\",\"against\":\"There is no outer inward-facing scarp or ring of hills, so an eroded single volcano or pluton explains it equally well.\"},{\"x\":775,\"y\":1350,\"major\":310,\"minor\":180,\"angle\":95,\"score\":12,\"form\":\"inverted_relief\",\"evidence\":\"An elevated smooth plateau is bounded on the north and west by curved, concentric ridges, resembling resistant fill left standing high.\",\"against\":\"The long parallel ridges on the western side continue along strike, which favours a plunging fold in layered rocks.\"}]}"
+}

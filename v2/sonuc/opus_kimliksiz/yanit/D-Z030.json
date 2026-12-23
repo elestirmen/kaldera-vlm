@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z030",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXes5e5UX5iG6Yqh6dp",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024154,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1003,
+  "output_tokens_details": {
+   "thinking_tokens": 666
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 650,
+    "y": 587,
+    "major": 330,
+    "minor": 270,
+    "angle": 60,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "A smooth, continuous arcuate ridge with a steep inner wall curves around the north, east and southeast of a low interior, while ridges and valleys radiate outward from it across the outer flank.",
+    "against": "The basin is only about 5 km across, opens northwest through a drainage outlet and has a dissected, irregular west side, so it may be an erosionally enlarged summit crater."
+   },
+   {
+    "x": 1015,
+    "y": 1195,
+    "major": 350,
+    "minor": 270,
+    "angle": 25,
+    "score": 18,
+    "form": "depression",
+    "evidence": "A deep basin near the summit of a large radially drained edifice is enclosed by high curving divides on the north, east and south and drains west through a single outlet.",
+    "against": "Branching headwater valleys, scalloped walls and the lack of a flat floor or smooth ring scarp favour an erosional amphitheatre."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":650,\"y\":587,\"major\":330,\"minor\":270,\"angle\":60,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"A smooth, continuous arcuate ridge with a steep inner wall curves around the north, east and southeast of a low interior, while ridges and valleys radiate outward from it across the outer flank.\",\"against\":\"The basin is only about 5 km across, opens northwest through a drainage outlet and has a dissected, irregular west side, so it may be an erosionally enlarged summit crater.\"},{\"x\":1015,\"y\":1195,\"major\":350,\"minor\":270,\"angle\":25,\"score\":18,\"form\":\"depression\",\"evidence\":\"A deep basin near the summit of a large radially drained edifice is enclosed by high curving divides on the north, east and south and drains west through a single outlet.\",\"against\":\"Branching headwater valleys, scalloped walls and the lack of a flat floor or smooth ring scarp favour an erosional amphitheatre.\"}]}"
+}

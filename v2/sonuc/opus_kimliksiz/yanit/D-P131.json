@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "P131",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMwDgx59KsDTyEsGA4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.017888,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 376,
+  "output_tokens_details": {
+   "thinking_tokens": 207
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 9,
+  "candidates": [
+   {
+    "x": 635,
+    "y": 455,
+    "major": 270,
+    "minor": 220,
+    "angle": 15,
+    "score": 8,
+    "form": "partial_ring",
+    "evidence": "Faint concentric low arcs and curved drainage surround a subdued centre near the middle of the plain, with the clearest arc on the east side.",
+    "against": "Relief is very low and the arcs merge with neighbouring linear strike ridges, which fits an eroded fold dome or plunging fold better than a collapse structure."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":9,\"candidates\":[{\"x\":635,\"y\":455,\"major\":270,\"minor\":220,\"angle\":15,\"score\":8,\"form\":\"partial_ring\",\"evidence\":\"Faint concentric low arcs and curved drainage surround a subdued centre near the middle of the plain, with the clearest arc on the east side.\",\"against\":\"Relief is very low and the arcs merge with neighbouring linear strike ridges, which fits an eroded fold dome or plunging fold better than a collapse structure.\"}]}"
+}

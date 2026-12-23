@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y005",
+ "parti": "msgbatch_01TzSRKbD7JRixnacCi1GsjP",
+ "ileti": "msg_011CiGgYGCHuhiqzhi1vG3wj",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.068074,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 5526,
+  "output_tokens_details": {
+   "thinking_tokens": 5446
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Boundary Ranges / Wheaton River–Primrose Lake area west of Bennett Lake, southern Yukon",
+  "country": "Canada",
+  "latitude": 60.17,
+  "longitude": -135.47,
+  "confidence": 66
+ },
+ "ham": "{\"place\":\"Boundary Ranges / Wheaton River–Primrose Lake area west of Bennett Lake, southern Yukon\",\"country\":\"Canada\",\"latitude\":60.17,\"longitude\":-135.47,\"confidence\":66}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E042",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCQBAkwKrKAFB2nJh",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024784,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1066,
+  "output_tokens_details": {
+   "thinking_tokens": 566
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 708,
+    "y": 958,
+    "major": 235,
+    "minor": 205,
+    "angle": 70,
+    "score": 50,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, dissected central upland near (705,980) is surrounded by a low moat to the north and east, with curved drainage closing the southern side and higher volcanic terrain to the north.",
+    "against": "The outer wall is subdued and discontinuous, especially to the west and south, so this could be an eroded volcanic centre or tilted fault blocks within an ordinary basin."
+   },
+   {
+    "x": 715,
+    "y": 1355,
+    "major": 230,
+    "minor": 170,
+    "angle": 30,
+    "score": 20,
+    "form": "depression",
+    "evidence": "A deep, steep-walled hollow lies in the core of a large radially dissected massif, with high ridges curving around its northern side and an opening to the southeast.",
+    "against": "Deep headward valleys cut the massif on all sides, so an erosional or glacial amphitheatre in a stratovolcano is more likely than collapse."
+   },
+   {
+    "x": 545,
+    "y": 440,
+    "major": 290,
+    "minor": 195,
+    "angle": 95,
+    "score": 15,
+    "form": "arcuate_drainage",
+    "evidence": "An oval, gently domed plateau is bounded by curved valleys on its west, south and east sides, with a cluster of small dome-like hills at its northern end.",
+    "against": "The side valleys are nearly straight and continue northward like graben faults, and the surface looks like a south-sloping dissected fan or volcanic apron with no collapse rim."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":708,\"y\":958,\"major\":235,\"minor\":205,\"angle\":70,\"score\":50,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated, dissected central upland near (705,980) is surrounded by a low moat to the north and east, with curved drainage closing the southern side and higher volcanic terrain to the north.\",\"against\":\"The outer wall is subdued and discontinuous, especially to the west and south, so this could be an eroded volcanic centre or tilted fault blocks within an ordinary basin.\"},{\"x\":715,\"y\":1355,\"major\":230,\"minor\":170,\"angle\":30,\"score\":20,\"form\":\"depression\",\"evidence\":\"A deep, steep-walled hollow lies in the core of a large radially dissected massif, with high ridges curving around its northern side and an opening to the southeast.\",\"against\":\"Deep headward valleys cut the massif on all sides, so an erosional or glacial amphitheatre in a stratovolcano is more likely than collapse.\"},{\"x\":545,\"y\":440,\"major\":290,\"minor\":195,\"angle\":95,\"score\":15,\"form\":\"arcuate_drainage\",\"evidence\":\"An oval, gently domed plateau is bounded by curved valleys on its west, south and east sides, with a cluster of small dome-like hills at its northern end.\",\"against\":\"The side valleys are nearly straight and continue northward like graben faults, and the surface looks like a south-sloping dissected fan or volcanic apron with no collapse rim.\"}]}"
+}

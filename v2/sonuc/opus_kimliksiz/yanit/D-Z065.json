@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z065",
+ "parti": "msgbatch_01AjwpUmV1uJ6VL1wKVMr2gD",
+ "ileti": "msg_011CiGYEXhXHSKR6HwBdSnHW",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025778,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1165,
+  "output_tokens_details": {
+   "thinking_tokens": 835
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 21,
+  "candidates": [
+   {
+    "x": 852,
+    "y": 1480,
+    "major": 190,
+    "minor": 160,
+    "angle": 75,
+    "score": 18,
+    "form": "depression",
+    "evidence": "A steep-walled, scalloped depression is cut into the volcanic plateau at the south edge, with a flat floor and an isolated elongated central ridge resembling a resurgent block.",
+    "against": "The walls are gullied and branching, valleys lead into it, and it is narrow and cut off by the window edge, so an erosional canyon head or small graben is equally plausible."
+   },
+   {
+    "x": 890,
+    "y": 430,
+    "major": 620,
+    "minor": 540,
+    "angle": 25,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "An arcuate belt of low hills curves around the north and northeast of a smooth low basin, with drainage following its outer side.",
+    "against": "The hills slope gently inward with no inner collapse scarp, and the straight north-south ridges inside suggest tilted, faulted plateau or a sedimentary basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":21,\"candidates\":[{\"x\":852,\"y\":1480,\"major\":190,\"minor\":160,\"angle\":75,\"score\":18,\"form\":\"depression\",\"evidence\":\"A steep-walled, scalloped depression is cut into the volcanic plateau at the south edge, with a flat floor and an isolated elongated central ridge resembling a resurgent block.\",\"against\":\"The walls are gullied and branching, valleys lead into it, and it is narrow and cut off by the window edge, so an erosional canyon head or small graben is equally plausible.\"},{\"x\":890,\"y\":430,\"major\":620,\"minor\":540,\"angle\":25,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"An arcuate belt of low hills curves around the north and northeast of a smooth low basin, with drainage following its outer side.\",\"against\":\"The hills slope gently inward with no inner collapse scarp, and the straight north-south ridges inside suggest tilted, faulted plateau or a sedimentary basin.\"}]}"
+}

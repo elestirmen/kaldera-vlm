@@ -1,0 +1,43 @@
+{
+ "kol": "OA",
+ "kod": "P092",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2adX5uWrJwCGbQ6b",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021788,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 766,
+  "output_tokens_details": {
+   "thinking_tokens": 587
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 17,
+  "candidates": [
+   {
+    "x": 545,
+    "y": 695,
+    "major": 330,
+    "minor": 265,
+    "angle": 70,
+    "score": 16,
+    "form": "partial_ring",
+    "evidence": "A curved, steep west-facing scarp bounds a low, dissected basin on its north and east sides, with long gentle slopes descending outward to the east.",
+    "against": "The basin is open to through-going rivers on the west and has dendritic drainage with no moat or dome, which fits an erosional amphitheatre cut into tilted strata or a breached fold."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":17,\"candidates\":[{\"x\":545,\"y\":695,\"major\":330,\"minor\":265,\"angle\":70,\"score\":16,\"form\":\"partial_ring\",\"evidence\":\"A curved, steep west-facing scarp bounds a low, dissected basin on its north and east sides, with long gentle slopes descending outward to the east.\",\"against\":\"The basin is open to through-going rivers on the west and has dendritic drainage with no moat or dome, which fits an erosional amphitheatre cut into tilted strata or a breached fold.\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "P073",
+ "parti": "msgbatch_01V3Fcw5cWzn9AzqqJQQT3Bv",
+ "ileti": "msg_011CiGZ5KpktkomxAKLsPLXU",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.028884,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1476,
+  "output_tokens_details": {
+   "thinking_tokens": 967
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 125,
+    "y": 1115,
+    "major": 270,
+    "minor": 225,
+    "angle": 60,
+    "score": 60,
+    "form": "partial_ring",
+    "evidence": "An arcuate high ridge on the north and east, with peaks to the west and south, encloses a dissected interior with central highs, and a broad, smooth, radially gullied sheet fans outward to the north and northeast like outflow ignimbrite.",
+    "against": "The interior is cut by through-going valleys and glacial-looking cirques, so the ring could be a cluster of eroded stratovolcanoes with a coalesced apron."
+   },
+   {
+    "x": 865,
+    "y": 1290,
+    "major": 410,
+    "minor": 300,
+    "angle": 80,
+    "score": 30,
+    "form": "dome_and_moat",
+    "evidence": "A smooth elongated dome with radial flutes and a transverse scarp rises from low, flat ground holding lakes on its west, south and northeast sides, resembling a resurgent dome in a moat.",
+    "against": "No continuous outer wall is visible, especially to the east, so it may be a tilted or uplifted ignimbrite block or a shield between tectonic basins."
+   },
+   {
+    "x": 1315,
+    "y": 205,
+    "major": 240,
+    "minor": 170,
+    "angle": 15,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "A curved high ridge on the north and east partly encloses a higher, gently sloping interior open to the south and southwest.",
+    "against": "The arc is incomplete with no clear southern rim or moat, and headward erosion of an old volcanic massif could produce the same shape."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":125,\"y\":1115,\"major\":270,\"minor\":225,\"angle\":60,\"score\":60,\"form\":\"partial_ring\",\"evidence\":\"An arcuate high ridge on the north and east, with peaks to the west and south, encloses a dissected interior with central highs, and a broad, smooth, radially gullied sheet fans outward to the north and northeast like outflow ignimbrite.\",\"against\":\"The interior is cut by through-going valleys and glacial-looking cirques, so the ring could be a cluster of eroded stratovolcanoes with a coalesced apron.\"},{\"x\":865,\"y\":1290,\"major\":410,\"minor\":300,\"angle\":80,\"score\":30,\"form\":\"dome_and_moat\",\"evidence\":\"A smooth elongated dome with radial flutes and a transverse scarp rises from low, flat ground holding lakes on its west, south and northeast sides, resembling a resurgent dome in a moat.\",\"against\":\"No continuous outer wall is visible, especially to the east, so it may be a tilted or uplifted ignimbrite block or a shield between tectonic basins.\"},{\"x\":1315,\"y\":205,\"major\":240,\"minor\":170,\"angle\":15,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"A curved high ridge on the north and east partly encloses a higher, gently sloping interior open to the south and southwest.\",\"against\":\"The arc is incomplete with no clear southern rim or moat, and headward erosion of an old volcanic massif could produce the same shape.\"}]}"
+}

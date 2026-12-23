@@ -1,0 +1,79 @@
+{
+ "kol": "V",
+ "kod": "V348",
+ "parti": "msgbatch_01SEeFxiJcD9GXtAdBicsBz8",
+ "ileti": "msg_011CiH7naszqpcxvVEtb6GKZ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020556,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 670,
+  "output_tokens_details": {
+   "thinking_tokens": 302
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1438,
+    "y": 862,
+    "diameter": 135,
+    "type": "scoria_cone",
+    "score": 45,
+    "evidence": "Isolated steep hill, arcuate crest, breached toward southeast"
+   },
+   {
+    "x": 870,
+    "y": 772,
+    "diameter": 85,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Steep-sided, smooth flat-topped bulbous mound"
+   },
+   {
+    "x": 812,
+    "y": 782,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Small steep conical knob beside flat-topped mound"
+   },
+   {
+    "x": 771,
+    "y": 714,
+    "diameter": 48,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Small isolated conical knob at ridge end"
+   },
+   {
+    "x": 565,
+    "y": 578,
+    "diameter": 125,
+    "type": "lava_dome",
+    "score": 24,
+    "evidence": "Isolated smooth steep elongated mound above gentle apron"
+   },
+   {
+    "x": 415,
+    "y": 955,
+    "diameter": 130,
+    "type": "scoria_cone",
+    "score": 24,
+    "evidence": "Low rounded summit mound on broad lobate plateau"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1438,\"y\":862,\"diameter\":135,\"type\":\"scoria_cone\",\"score\":45,\"evidence\":\"Isolated steep hill, arcuate crest, breached toward southeast\"},{\"x\":870,\"y\":772,\"diameter\":85,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Steep-sided, smooth flat-topped bulbous mound\"},{\"x\":812,\"y\":782,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Small steep conical knob beside flat-topped mound\"},{\"x\":771,\"y\":714,\"diameter\":48,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Small isolated conical knob at ridge end\"},{\"x\":565,\"y\":578,\"diameter\":125,\"type\":\"lava_dome\",\"score\":24,\"evidence\":\"Isolated smooth steep elongated mound above gentle apron\"},{\"x\":415,\"y\":955,\"diameter\":130,\"type\":\"scoria_cone\",\"score\":24,\"evidence\":\"Low rounded summit mound on broad lobate plateau\"}]}"
+}

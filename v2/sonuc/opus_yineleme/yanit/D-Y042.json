@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "Y042",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNz91pyse2xBb2RGcH",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027904,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1378,
+  "output_tokens_details": {
+   "thinking_tokens": 922
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 1022,
+    "y": 453,
+    "major": 250,
+    "minor": 195,
+    "angle": 75,
+    "score": 48,
+    "form": "depression",
+    "evidence": "A flat-floored, roughly oval basin about 12-16 km across sits high in a volcanic massif, bounded to the west and north by a continuous arcuate ridge and flanked by large cones.",
+    "against": "The eastern side is a gently sloping dissected plateau rather than an inward-facing wall, so the basin could be volcanically dammed or fault-bounded."
+   },
+   {
+    "x": 620,
+    "y": 572,
+    "major": 205,
+    "minor": 155,
+    "angle": 10,
+    "score": 24,
+    "form": "depression",
+    "evidence": "A deep flat-floored basin has steep, curved northern and eastern walls cut into volcanic-looking highland.",
+    "against": "It opens west into a long linear trough and has a straight southern margin, which favours a graben or erosional basin."
+   },
+   {
+    "x": 410,
+    "y": 510,
+    "major": 230,
+    "minor": 175,
+    "angle": 65,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "Strongly radial ridges and valleys surround a small central low, forming an arcuate crest that resembles a deeply eroded volcano with an enlarged summit depression.",
+    "against": "The central hollow is small and breached, so it fits an erosional amphitheatre in a single old cone better than a collapse of 5 km or more."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":1022,\"y\":453,\"major\":250,\"minor\":195,\"angle\":75,\"score\":48,\"form\":\"depression\",\"evidence\":\"A flat-floored, roughly oval basin about 12-16 km across sits high in a volcanic massif, bounded to the west and north by a continuous arcuate ridge and flanked by large cones.\",\"against\":\"The eastern side is a gently sloping dissected plateau rather than an inward-facing wall, so the basin could be volcanically dammed or fault-bounded.\"},{\"x\":620,\"y\":572,\"major\":205,\"minor\":155,\"angle\":10,\"score\":24,\"form\":\"depression\",\"evidence\":\"A deep flat-floored basin has steep, curved northern and eastern walls cut into volcanic-looking highland.\",\"against\":\"It opens west into a long linear trough and has a straight southern margin, which favours a graben or erosional basin.\"},{\"x\":410,\"y\":510,\"major\":230,\"minor\":175,\"angle\":65,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"Strongly radial ridges and valleys surround a small central low, forming an arcuate crest that resembles a deeply eroded volcano with an enlarged summit depression.\",\"against\":\"The central hollow is small and breached, so it fits an erosional amphitheatre in a single old cone better than a collapse of 5 km or more.\"}]}"
+}

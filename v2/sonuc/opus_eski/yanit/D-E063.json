@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E063",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1svfjcz9oHuCojKtu",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023508,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 938,
+  "output_tokens_details": {
+   "thinking_tokens": 628
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 775,
+    "y": 835,
+    "major": 255,
+    "minor": 220,
+    "angle": 80,
+    "score": 20,
+    "form": "dome_ring",
+    "evidence": "Several smooth, rounded domes at the north, northeast, east and south-southeast sit around the margin of a deeply dissected central massif about 5 km across.",
+    "against": "The massif is a high, radially drained cone with no enclosing scarp, moat or collapse floor, so a stratovolcano with flank domes explains it better."
+   },
+   {
+    "x": 315,
+    "y": 985,
+    "major": 270,
+    "minor": 230,
+    "angle": 0,
+    "score": 9,
+    "form": "partial_ring",
+    "evidence": "High ground curves around the west, north and east of a lower, hummocky area with small hills inside, opening to the south.",
+    "against": "The scalloped edges and south-flowing gullies fit headward erosion of a volcanic highland, and there is no continuous rim or outward-dipping flank."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":775,\"y\":835,\"major\":255,\"minor\":220,\"angle\":80,\"score\":20,\"form\":\"dome_ring\",\"evidence\":\"Several smooth, rounded domes at the north, northeast, east and south-southeast sit around the margin of a deeply dissected central massif about 5 km across.\",\"against\":\"The massif is a high, radially drained cone with no enclosing scarp, moat or collapse floor, so a stratovolcano with flank domes explains it better.\"},{\"x\":315,\"y\":985,\"major\":270,\"minor\":230,\"angle\":0,\"score\":9,\"form\":\"partial_ring\",\"evidence\":\"High ground curves around the west, north and east of a lower, hummocky area with small hills inside, opening to the south.\",\"against\":\"The scalloped edges and south-flowing gullies fit headward erosion of a volcanic highland, and there is no continuous rim or outward-dipping flank.\"}]}"
+}

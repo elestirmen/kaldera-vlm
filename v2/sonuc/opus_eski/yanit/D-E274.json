@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E274",
+ "parti": "msgbatch_01Jr3cjrhFwRoW58UTeFzmXd",
+ "ileti": "msg_011CiGsXoGaXmBDVrX2oSGpB",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.028484,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1436,
+  "output_tokens_details": {
+   "thinking_tokens": 999
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 815,
+    "y": 915,
+    "major": 500,
+    "minor": 370,
+    "angle": 5,
+    "score": 48,
+    "form": "arcuate_drainage",
+    "evidence": "A smoothly curved valley and concentric ridges wrap the east and south-east sides, continuing as a low moat around the south and south-west of a high dissected central massif.",
+    "against": "The northern margin is poorly defined, and the layered curved ridges could be folded or domed strata around an intrusion or uplift."
+   },
+   {
+    "x": 654,
+    "y": 440,
+    "major": 145,
+    "minor": 120,
+    "angle": 10,
+    "score": 27,
+    "form": "dome_and_moat",
+    "evidence": "A compact, near-circular upland with a raised rim and lower interior is bounded on the south and west by a smoothly curved scarp and drainage.",
+    "against": "It is small and merges with the plateau to the east, so it may be an eroded pluton or a resistant block cut by a river bend."
+   },
+   {
+    "x": 535,
+    "y": 540,
+    "major": 310,
+    "minor": 250,
+    "angle": 20,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "A low basin with central dissected hills is partly enclosed by curved ridges on the west, south-west and south and by high ground on the east.",
+    "against": "The north side is open, and the bounding ridges resemble tilted or folded strata around an erosional basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":815,\"y\":915,\"major\":500,\"minor\":370,\"angle\":5,\"score\":48,\"form\":\"arcuate_drainage\",\"evidence\":\"A smoothly curved valley and concentric ridges wrap the east and south-east sides, continuing as a low moat around the south and south-west of a high dissected central massif.\",\"against\":\"The northern margin is poorly defined, and the layered curved ridges could be folded or domed strata around an intrusion or uplift.\"},{\"x\":654,\"y\":440,\"major\":145,\"minor\":120,\"angle\":10,\"score\":27,\"form\":\"dome_and_moat\",\"evidence\":\"A compact, near-circular upland with a raised rim and lower interior is bounded on the south and west by a smoothly curved scarp and drainage.\",\"against\":\"It is small and merges with the plateau to the east, so it may be an eroded pluton or a resistant block cut by a river bend.\"},{\"x\":535,\"y\":540,\"major\":310,\"minor\":250,\"angle\":20,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"A low basin with central dissected hills is partly enclosed by curved ridges on the west, south-west and south and by high ground on the east.\",\"against\":\"The north side is open, and the bounding ridges resemble tilted or folded strata around an erosional basin.\"}]}"
+}

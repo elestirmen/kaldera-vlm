@@ -1,0 +1,23 @@
+{
+ "partiler": [
+  {
+   "durum": "bitti",
+   "zaman": "2026-12-22T19:32:37",
+   "isler": [
+    "V-W005",
+    "V-W007",
+    "V-W008",
+    "V-W003",
+    "V-W001",
+    "V-W009",
+    "V-W010",
+    "V-W006",
+    "V-W004",
+    "V-W002"
+   ],
+   "id": "msgbatch_01XdnGQ9unnSGgPp6FDryxhL",
+   "hata": {}
+  }
+ ],
+ "istem": "a4144c81f52a8d77838d15e0062c333d613758e0fad613197c9c350df7475576"
+}

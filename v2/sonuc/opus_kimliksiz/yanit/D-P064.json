@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P064",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXev9SXqb5hdJB5fYww",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022988,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 886,
+  "output_tokens_details": {
+   "thinking_tokens": 551
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 15,
+  "candidates": [
+   {
+    "x": 645,
+    "y": 985,
+    "major": 430,
+    "minor": 310,
+    "angle": 110,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "A steep-sided, roughly oval highland has high crests on its west, south and northeast sides around a subdued, lower interior near (600,1030).",
+    "against": "The sharp massif edges, joint-like dissection and similar neighbouring massif to the southwest fit an uplifted, eroded pluton better, and there is no continuous inward-facing scarp or moat."
+   },
+   {
+    "x": 570,
+    "y": 390,
+    "major": 400,
+    "minor": 290,
+    "angle": 10,
+    "score": 10,
+    "form": "arcuate_drainage",
+    "evidence": "A high arcuate divide on the north, with long outward-draining valleys, and a curved ridge on the south enclose lower, dissected ground.",
+    "against": "The southern ridge looks like a folded or tilted resistant layer, and the interior is an ordinary branching erosional catchment with no central dome or closed ring."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":15,\"candidates\":[{\"x\":645,\"y\":985,\"major\":430,\"minor\":310,\"angle\":110,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"A steep-sided, roughly oval highland has high crests on its west, south and northeast sides around a subdued, lower interior near (600,1030).\",\"against\":\"The sharp massif edges, joint-like dissection and similar neighbouring massif to the southwest fit an uplifted, eroded pluton better, and there is no continuous inward-facing scarp or moat.\"},{\"x\":570,\"y\":390,\"major\":400,\"minor\":290,\"angle\":10,\"score\":10,\"form\":\"arcuate_drainage\",\"evidence\":\"A high arcuate divide on the north, with long outward-draining valleys, and a curved ridge on the south enclose lower, dissected ground.\",\"against\":\"The southern ridge looks like a folded or tilted resistant layer, and the interior is an ordinary branching erosional catchment with no central dome or closed ring.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "K10",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2ommURdX2iTU3qki",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025548,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1142,
+  "output_tokens_details": {
+   "thinking_tokens": 789
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 640,
+    "y": 610,
+    "major": 480,
+    "minor": 370,
+    "angle": 95,
+    "score": 48,
+    "form": "partial_ring",
+    "evidence": "A flat-floored basin and an adjoining fault-sliced volcanic highland to the north are enclosed by lava domes and steep hills on the east and volcanic massifs on the south, with drainage leaving through a western gap.",
+    "against": "The basin could simply be ponded between separate volcanoes or be a fault-controlled graben, since no continuous inward-facing scarp is visible."
+   },
+   {
+    "x": 600,
+    "y": 465,
+    "major": 360,
+    "minor": 340,
+    "angle": 0,
+    "score": 27,
+    "form": "dome_and_moat",
+    "evidence": "A broad, roughly circular upland cut by parallel north-south fault blocks carries a large lava dome on its west side and domes and cones on its east side, with radial outer drainage, resembling an uplifted caldera interior.",
+    "against": "It may be only a faulted dome and lava complex, as no clear encircling moat or topographic rim surrounds it."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":640,\"y\":610,\"major\":480,\"minor\":370,\"angle\":95,\"score\":48,\"form\":\"partial_ring\",\"evidence\":\"A flat-floored basin and an adjoining fault-sliced volcanic highland to the north are enclosed by lava domes and steep hills on the east and volcanic massifs on the south, with drainage leaving through a western gap.\",\"against\":\"The basin could simply be ponded between separate volcanoes or be a fault-controlled graben, since no continuous inward-facing scarp is visible.\"},{\"x\":600,\"y\":465,\"major\":360,\"minor\":340,\"angle\":0,\"score\":27,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, roughly circular upland cut by parallel north-south fault blocks carries a large lava dome on its west side and domes and cones on its east side, with radial outer drainage, resembling an uplifted caldera interior.\",\"against\":\"It may be only a faulted dome and lava complex, as no clear encircling moat or topographic rim surrounds it.\"}]}"
+}

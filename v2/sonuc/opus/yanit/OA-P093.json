@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P093",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCoLaJgzqVURRmt1rx",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022178,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 805,
+  "output_tokens_details": {
+   "thinking_tokens": 471
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 32,
+  "candidates": [
+   {
+    "x": 656,
+    "y": 302,
+    "major": 185,
+    "minor": 145,
+    "angle": 80,
+    "score": 32,
+    "form": "depression",
+    "evidence": "A flat-floored, roughly oval basin about 4 km wide is enclosed on the north and east by a high arcuate ridge with a steep inner face and drainage running outward down its eastern flank.",
+    "against": "The western side is formed by the ends of folded ridges and a similar flat plain lies just to the north, so it may be a tectonic, karst or sediment-filled intermontane basin, and it is near the minimum size."
+   },
+   {
+    "x": 490,
+    "y": 880,
+    "major": 330,
+    "minor": 260,
+    "angle": 110,
+    "score": 9,
+    "form": "arcuate_drainage",
+    "evidence": "A horseshoe of high ground wraps around converging south-flowing valleys, with the highest crests on the north and west.",
+    "against": "The interior is a normal branching valley network with no floor, moat or inward scarp, which fits an erosional headwater amphitheatre."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":32,\"candidates\":[{\"x\":656,\"y\":302,\"major\":185,\"minor\":145,\"angle\":80,\"score\":32,\"form\":\"depression\",\"evidence\":\"A flat-floored, roughly oval basin about 4 km wide is enclosed on the north and east by a high arcuate ridge with a steep inner face and drainage running outward down its eastern flank.\",\"against\":\"The western side is formed by the ends of folded ridges and a similar flat plain lies just to the north, so it may be a tectonic, karst or sediment-filled intermontane basin, and it is near the minimum size.\"},{\"x\":490,\"y\":880,\"major\":330,\"minor\":260,\"angle\":110,\"score\":9,\"form\":\"arcuate_drainage\",\"evidence\":\"A horseshoe of high ground wraps around converging south-flowing valleys, with the highest crests on the north and west.\",\"against\":\"The interior is a normal branching valley network with no floor, moat or inward scarp, which fits an erosional headwater amphitheatre.\"}]}"
+}

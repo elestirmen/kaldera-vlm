@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E058",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZAqnKBCZ2QM3Ngfk",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.057854,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 4504,
+  "output_tokens_details": {
+   "thinking_tokens": 4409
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Miño volcano and Aucanquilcha volcanic cluster, upper Loa River, south of the Collahuasi mines (window appears rotated and mirrored)",
+  "country": "Chile",
+  "latitude": -21.19,
+  "longitude": -68.59,
+  "confidence": 88
+ },
+ "ham": "{\"place\":\"Miño volcano and Aucanquilcha volcanic cluster, upper Loa River, south of the Collahuasi mines (window appears rotated and mirrored)\",\"country\":\"Chile\",\"latitude\":-21.19,\"longitude\":-68.59,\"confidence\":88}"
+}

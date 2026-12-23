@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y054",
+ "parti": "msgbatch_01L4xdkqLpJWnrumFbRsQ7N2",
+ "ileti": "msg_011CiGh5tUyZ9LVguzJb1PK5",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.099824,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 8701,
+  "output_tokens_details": {
+   "thinking_tokens": 8622
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Northern Patagonian Andean foothills (Neuquén / southern Mendoza volcanic plateau region)",
+  "country": "Argentina",
+  "latitude": -37.2,
+  "longitude": -70.1,
+  "confidence": 6
+ },
+ "ham": "{\"place\":\"Northern Patagonian Andean foothills (Neuquén / southern Mendoza volcanic plateau region)\",\"country\":\"Argentina\",\"latitude\":-37.2,\"longitude\":-70.1,\"confidence\":6}"
+}

@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z107",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwoJepcBba2RoRTHCH",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022368,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 824,
+  "output_tokens_details": {
+   "thinking_tokens": 660
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 1425,
+    "y": 705,
+    "major": 265,
+    "minor": 220,
+    "angle": 70,
+    "score": 20,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, dissected high massif is partly encircled by a low moat, with a steep arcuate plateau scarp facing it on the north and northwest.",
+    "against": "The scarp may be only the eroded edge of lava flows banked around an older volcano, and no matching rim is visible to the south or east."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":1425,\"y\":705,\"major\":265,\"minor\":220,\"angle\":70,\"score\":20,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated, dissected high massif is partly encircled by a low moat, with a steep arcuate plateau scarp facing it on the north and northwest.\",\"against\":\"The scarp may be only the eroded edge of lava flows banked around an older volcano, and no matching rim is visible to the south or east.\"}]}"
+}

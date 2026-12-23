@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E024",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYXts3cg5L83StWAV",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025314,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1119,
+  "output_tokens_details": {
+   "thinking_tokens": 819
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 595,
+    "y": 675,
+    "major": 330,
+    "minor": 220,
+    "angle": 5,
+    "score": 18,
+    "form": "partial_ring",
+    "evidence": "Separate hill clusters loosely enclose a low, smooth-floored area, with a curved valley along its western side near x 440.",
+    "against": "The ring is irregular and cut by through-going north-flowing drainage, so it may simply be a dissected pediment with residual hills."
+   },
+   {
+    "x": 1220,
+    "y": 1235,
+    "major": 250,
+    "minor": 200,
+    "angle": 0,
+    "score": 12,
+    "form": "dome_and_moat",
+    "evidence": "A rounded, dissected upland is bounded by a curved ridge to the north and by valleys that bend around its western and eastern sides.",
+    "against": "It merges with the main range crest and has no closed moat or inward-facing scarp, so differential erosion of an uplifted block or pluton is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":595,\"y\":675,\"major\":330,\"minor\":220,\"angle\":5,\"score\":18,\"form\":\"partial_ring\",\"evidence\":\"Separate hill clusters loosely enclose a low, smooth-floored area, with a curved valley along its western side near x 440.\",\"against\":\"The ring is irregular and cut by through-going north-flowing drainage, so it may simply be a dissected pediment with residual hills.\"},{\"x\":1220,\"y\":1235,\"major\":250,\"minor\":200,\"angle\":0,\"score\":12,\"form\":\"dome_and_moat\",\"evidence\":\"A rounded, dissected upland is bounded by a curved ridge to the north and by valleys that bend around its western and eastern sides.\",\"against\":\"It merges with the main range crest and has no closed moat or inward-facing scarp, so differential erosion of an uplifted block or pluton is more likely.\"}]}"
+}

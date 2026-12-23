@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P051",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjhutqPa4fggWmjNxS",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020978,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 685,
+  "output_tokens_details": {
+   "thinking_tokens": 350
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 1225,
+    "y": 1375,
+    "major": 290,
+    "minor": 250,
+    "angle": 60,
+    "score": 27,
+    "form": "arcuate_drainage",
+    "evidence": "A curved ridge and parallel inner valley sweep from about (1140,1290) over the north to (1335,1370), partly wrapping a high central massif near (1255,1400) like a moat around a dome.",
+    "against": "The south and west sides are open to long parallel ridges and valleys with no closing rim, so ordinary erosion of a tilted or intruded range could produce the arc."
+   },
+   {
+    "x": 1050,
+    "y": 985,
+    "major": 145,
+    "minor": 125,
+    "angle": 100,
+    "score": 10,
+    "form": "partial_ring",
+    "evidence": "An isolated upland has a horseshoe of higher ground around a small central drainage basin that opens to the south-west.",
+    "against": "It is only about 5 to 6 km across, and the hollow looks like a normal stream-cut headwater basin in a dissected fault block, with no moat or dome."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":1225,\"y\":1375,\"major\":290,\"minor\":250,\"angle\":60,\"score\":27,\"form\":\"arcuate_drainage\",\"evidence\":\"A curved ridge and parallel inner valley sweep from about (1140,1290) over the north to (1335,1370), partly wrapping a high central massif near (1255,1400) like a moat around a dome.\",\"against\":\"The south and west sides are open to long parallel ridges and valleys with no closing rim, so ordinary erosion of a tilted or intruded range could produce the arc.\"},{\"x\":1050,\"y\":985,\"major\":145,\"minor\":125,\"angle\":100,\"score\":10,\"form\":\"partial_ring\",\"evidence\":\"An isolated upland has a horseshoe of higher ground around a small central drainage basin that opens to the south-west.\",\"against\":\"It is only about 5 to 6 km across, and the hollow looks like a normal stream-cut headwater basin in a dissected fault block, with no moat or dome.\"}]}"
+}

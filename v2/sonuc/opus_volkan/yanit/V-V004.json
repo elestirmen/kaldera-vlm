@@ -1,0 +1,79 @@
+{
+ "kol": "V",
+ "kod": "V004",
+ "parti": "msgbatch_01KKgAFCzT8bBpbU4GBtQV8w",
+ "ileti": "msg_011CiH7aK8NcnFPYuw2L4PBj",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021026,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 717,
+  "output_tokens_details": {
+   "thinking_tokens": 320
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1158,
+    "y": 780,
+    "diameter": 150,
+    "type": "scoria_cone",
+    "score": 60,
+    "evidence": "Isolated, symmetric steep cone with smooth flanks and circular base"
+   },
+   {
+    "x": 442,
+    "y": 330,
+    "diameter": 175,
+    "type": "scoria_cone",
+    "score": 52,
+    "evidence": "Large steep rounded cone, smooth flanks, radial drainage apron"
+   },
+   {
+    "x": 385,
+    "y": 425,
+    "diameter": 115,
+    "type": "scoria_cone",
+    "score": 32,
+    "evidence": "Steep smooth mound overlapping southwest side of larger cone"
+   },
+   {
+    "x": 250,
+    "y": 315,
+    "diameter": 150,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Smooth steep elongated mound beside larger cone, radial drainage"
+   },
+   {
+    "x": 622,
+    "y": 550,
+    "diameter": 105,
+    "type": "scoria_cone",
+    "score": 28,
+    "evidence": "Western lobe of aligned coalesced steep smooth mounds"
+   },
+   {
+    "x": 745,
+    "y": 580,
+    "diameter": 135,
+    "type": "scoria_cone",
+    "score": 33,
+    "evidence": "Rounded steep eastern lobe of coalesced mounds, smooth flanks"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1158,\"y\":780,\"diameter\":150,\"type\":\"scoria_cone\",\"score\":60,\"evidence\":\"Isolated, symmetric steep cone with smooth flanks and circular base\"},{\"x\":442,\"y\":330,\"diameter\":175,\"type\":\"scoria_cone\",\"score\":52,\"evidence\":\"Large steep rounded cone, smooth flanks, radial drainage apron\"},{\"x\":385,\"y\":425,\"diameter\":115,\"type\":\"scoria_cone\",\"score\":32,\"evidence\":\"Steep smooth mound overlapping southwest side of larger cone\"},{\"x\":250,\"y\":315,\"diameter\":150,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Smooth steep elongated mound beside larger cone, radial drainage\"},{\"x\":622,\"y\":550,\"diameter\":105,\"type\":\"scoria_cone\",\"score\":28,\"evidence\":\"Western lobe of aligned coalesced steep smooth mounds\"},{\"x\":745,\"y\":580,\"diameter\":135,\"type\":\"scoria_cone\",\"score\":33,\"evidence\":\"Rounded steep eastern lobe of coalesced mounds, smooth flanks\"}]}"
+}

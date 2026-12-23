@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z011",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXevtqNXAjtRRM8txh5",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026324,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1220,
+  "output_tokens_details": {
+   "thinking_tokens": 883
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 705,
+    "y": 965,
+    "major": 530,
+    "minor": 450,
+    "angle": 100,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "A flat-floored basin and low hummocky ground are enclosed by an incomplete ring of hills and dome-like edifices on the west, south and east, with drainage running outward down the dissected western flank.",
+    "against": "The northern margin is only the foot of separate eroded volcanoes, no continuous inward-facing scarp is visible, and the flat floor could be sediment ponded between volcanoes."
+   },
+   {
+    "x": 625,
+    "y": 465,
+    "major": 250,
+    "minor": 220,
+    "angle": 40,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "Curved sharp ridges partly enclose a deep central hollow within a radially drained volcanic edifice that opens to the southwest.",
+    "against": "The hollow is small, valley-shaped and drains through a breach, which fits an erosional amphitheatre or merged cone craters better than collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":705,\"y\":965,\"major\":530,\"minor\":450,\"angle\":100,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"A flat-floored basin and low hummocky ground are enclosed by an incomplete ring of hills and dome-like edifices on the west, south and east, with drainage running outward down the dissected western flank.\",\"against\":\"The northern margin is only the foot of separate eroded volcanoes, no continuous inward-facing scarp is visible, and the flat floor could be sediment ponded between volcanoes.\"},{\"x\":625,\"y\":465,\"major\":250,\"minor\":220,\"angle\":40,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"Curved sharp ridges partly enclose a deep central hollow within a radially drained volcanic edifice that opens to the southwest.\",\"against\":\"The hollow is small, valley-shaped and drains through a breach, which fits an erosional amphitheatre or merged cone craters better than collapse.\"}]}"
+}

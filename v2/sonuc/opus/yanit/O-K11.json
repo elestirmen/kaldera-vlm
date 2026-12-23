@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "K11",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3Nowf3aZEnybkrUw",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026908,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1278,
+  "output_tokens_details": {
+   "thinking_tokens": 956
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 905,
+    "y": 1130,
+    "major": 380,
+    "minor": 330,
+    "angle": 0,
+    "score": 48,
+    "form": "partial_ring",
+    "evidence": "A low basin with interior domes and cones is bounded by an inward-facing scarp on the east near (1060,1080) and a low rim on the north, with finely gullied slopes draining outward to the north and east.",
+    "against": "The western rim is only scattered hills, and the high southern massif may be an independent volcano or tilted block that simply ponds the basin."
+   },
+   {
+    "x": 945,
+    "y": 1400,
+    "major": 290,
+    "minor": 240,
+    "angle": 10,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "The high massif ends southward in a steep arcuate scarp with long gullied slopes behind it, facing a flat low floor that holds young cones and a lava flow.",
+    "against": "The southern half has no rim, so the scarp could equally be a fault, a flank collapse or an erosional headwall."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":905,\"y\":1130,\"major\":380,\"minor\":330,\"angle\":0,\"score\":48,\"form\":\"partial_ring\",\"evidence\":\"A low basin with interior domes and cones is bounded by an inward-facing scarp on the east near (1060,1080) and a low rim on the north, with finely gullied slopes draining outward to the north and east.\",\"against\":\"The western rim is only scattered hills, and the high southern massif may be an independent volcano or tilted block that simply ponds the basin.\"},{\"x\":945,\"y\":1400,\"major\":290,\"minor\":240,\"angle\":10,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"The high massif ends southward in a steep arcuate scarp with long gullied slopes behind it, facing a flat low floor that holds young cones and a lava flow.\",\"against\":\"The southern half has no rim, so the scarp could equally be a fault, a flank collapse or an erosional headwall.\"}]}"
+}

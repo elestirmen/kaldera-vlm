@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "P134",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZsDfzeM6CF2n2gR3S",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026288,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1216,
+  "output_tokens_details": {
+   "thinking_tokens": 1031
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 72,
+  "candidates": [
+   {
+    "x": 520,
+    "y": 270,
+    "major": 1120,
+    "minor": 800,
+    "angle": 12,
+    "score": 70,
+    "form": "depression",
+    "evidence": "A broad low basin with a lake and hummocky volcanic fill is enclosed by steep inward-facing highland fronts to the south, west and northeast, with a large young cone built on its southeastern margin.",
+    "against": "The northern wall lies at or beyond the window edge, and glacial scour or a fault-bounded basin could explain the low ground and the streamlined lake arms."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":72,\"candidates\":[{\"x\":520,\"y\":270,\"major\":1120,\"minor\":800,\"angle\":12,\"score\":70,\"form\":\"depression\",\"evidence\":\"A broad low basin with a lake and hummocky volcanic fill is enclosed by steep inward-facing highland fronts to the south, west and northeast, with a large young cone built on its southeastern margin.\",\"against\":\"The northern wall lies at or beyond the window edge, and glacial scour or a fault-bounded basin could explain the low ground and the streamlined lake arms.\"}]}"
+}

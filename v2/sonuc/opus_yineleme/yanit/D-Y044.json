@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y044",
+ "parti": "msgbatch_01L4xdkqLpJWnrumFbRsQ7N2",
+ "ileti": "msg_011CiGh5tbvAUgpohaRqBiMV",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021354,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 723,
+  "output_tokens_details": {
+   "thinking_tokens": 548
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 945,
+    "y": 600,
+    "major": 290,
+    "minor": 220,
+    "angle": 80,
+    "score": 11,
+    "form": "arcuate_drainage",
+    "evidence": "Deeply incised valleys curve around the west, south and east sides of a compact dissected upland, forming a partial annular drainage pattern about 4 to 5.5 km across.",
+    "against": "There is no continuous outer rim or fill surface, the size is marginal, and the pattern fits incised river bends in folded or faulted strata."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":945,\"y\":600,\"major\":290,\"minor\":220,\"angle\":80,\"score\":11,\"form\":\"arcuate_drainage\",\"evidence\":\"Deeply incised valleys curve around the west, south and east sides of a compact dissected upland, forming a partial annular drainage pattern about 4 to 5.5 km across.\",\"against\":\"There is no continuous outer rim or fill surface, the size is marginal, and the pattern fits incised river bends in folded or faulted strata.\"}]}"
+}

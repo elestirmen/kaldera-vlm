@@ -1,0 +1,43 @@
+{
+ "kol": "OA",
+ "kod": "P033",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjiJTZpM59j7cBKHuv",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021638,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 751,
+  "output_tokens_details": {
+   "thinking_tokens": 558
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 1045,
+    "y": 400,
+    "major": 320,
+    "minor": 260,
+    "angle": 100,
+    "score": 16,
+    "form": "partial_ring",
+    "evidence": "A curved high rim on the south (near 1000,500 to 1110,530) and east (near 1190,330) partly encloses a lower, irregular, smooth-floored area that opens north to the main river.",
+    "against": "The western side has no clear rim and the floor slopes steadily north, so an erosional or landslide amphitheatre in a volcanic plateau or glaciated upland fits equally well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":1045,\"y\":400,\"major\":320,\"minor\":260,\"angle\":100,\"score\":16,\"form\":\"partial_ring\",\"evidence\":\"A curved high rim on the south (near 1000,500 to 1110,530) and east (near 1190,330) partly encloses a lower, irregular, smooth-floored area that opens north to the main river.\",\"against\":\"The western side has no clear rim and the floor slopes steadily north, so an erosional or landslide amphitheatre in a volcanic plateau or glaciated upland fits equally well.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z031",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpntmbJU8F9UZoEgwE",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022154,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 803,
+  "output_tokens_details": {
+   "thinking_tokens": 453
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 664,
+    "y": 895,
+    "major": 350,
+    "minor": 255,
+    "angle": 105,
+    "score": 40,
+    "form": "depression",
+    "evidence": "A deep central basin inside a radially dissected volcanic edifice is enclosed by a sharp arcuate crest on the south and west and high ridges to the north, draining through a single breach on the east.",
+    "against": "The basin is only about 4 to 5.5 km across, has a dendritic valley floor and one narrow outlet, so it may be an erosionally enlarged crater or a sector-collapse amphitheatre."
+   },
+   {
+    "x": 660,
+    "y": 605,
+    "major": 330,
+    "minor": 190,
+    "angle": 80,
+    "score": 17,
+    "form": "depression",
+    "evidence": "A steep-walled hollow at the head of the northern massif is bounded by curved crests on the west, south and east, with radial outer flanks beyond them.",
+    "against": "It is narrow, opens widely to the north along a deep gorge and is under 5 km across for most of its width, which fits an erosional amphitheatre or flank collapse better."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":664,\"y\":895,\"major\":350,\"minor\":255,\"angle\":105,\"score\":40,\"form\":\"depression\",\"evidence\":\"A deep central basin inside a radially dissected volcanic edifice is enclosed by a sharp arcuate crest on the south and west and high ridges to the north, draining through a single breach on the east.\",\"against\":\"The basin is only about 4 to 5.5 km across, has a dendritic valley floor and one narrow outlet, so it may be an erosionally enlarged crater or a sector-collapse amphitheatre.\"},{\"x\":660,\"y\":605,\"major\":330,\"minor\":190,\"angle\":80,\"score\":17,\"form\":\"depression\",\"evidence\":\"A steep-walled hollow at the head of the northern massif is bounded by curved crests on the west, south and east, with radial outer flanks beyond them.\",\"against\":\"It is narrow, opens widely to the north along a deep gorge and is under 5 km across for most of its width, which fits an erosional amphitheatre or flank collapse better.\"}]}"
+}

@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P091",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN3x2vuwavF4iKhhCW",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023058,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 893,
+  "output_tokens_details": {
+   "thinking_tokens": 714
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 650,
+    "y": 800,
+    "major": 800,
+    "minor": 510,
+    "angle": 105,
+    "score": 64,
+    "form": "partial_ring",
+    "evidence": "Long, gently outward-dipping western flanks end at a scalloped crest facing a broad, hummocky high interior, with arcuate valley heads along the north and south margins.",
+    "against": "The eastern margin is deeply dissected and partly missing, the interior is high rather than a clear basin, and glacial erosion could explain much of the scalloped crest."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":650,\"y\":800,\"major\":800,\"minor\":510,\"angle\":105,\"score\":64,\"form\":\"partial_ring\",\"evidence\":\"Long, gently outward-dipping western flanks end at a scalloped crest facing a broad, hummocky high interior, with arcuate valley heads along the north and south margins.\",\"against\":\"The eastern margin is deeply dissected and partly missing, the interior is high rather than a clear basin, and glacial erosion could explain much of the scalloped crest.\"}]}"
+}

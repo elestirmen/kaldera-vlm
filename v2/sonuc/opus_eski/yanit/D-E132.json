@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E132",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryfzdg53fVyET9zM4n",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020938,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 681,
+  "output_tokens_details": {
+   "thinking_tokens": 324
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 605,
+    "y": 765,
+    "major": 370,
+    "minor": 310,
+    "angle": 60,
+    "score": 15,
+    "form": "partial_ring",
+    "evidence": "A broad west-draining basin with small interior hills is partly enclosed by the central massif to the east, the curved ridge near (480,940) to the south and the north-south spur near (460,830) to the west.",
+    "against": "The enclosing ridges are irregular divides cut by headward valleys, with no continuous inward scarp, so an erosional amphitheatre on the flank of a dissected shield volcano is more likely."
+   },
+   {
+    "x": 825,
+    "y": 665,
+    "major": 270,
+    "minor": 230,
+    "angle": 30,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "High summit ridges form a rough horseshoe around a central low that opens east near (920,670), at the hub of a strongly radial drainage pattern.",
+    "against": "The low is a narrow set of valley heads between radiating ridges, with no flat floor or arcuate wall, which fits glacial or fluvial dissection of a single volcanic summit."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":605,\"y\":765,\"major\":370,\"minor\":310,\"angle\":60,\"score\":15,\"form\":\"partial_ring\",\"evidence\":\"A broad west-draining basin with small interior hills is partly enclosed by the central massif to the east, the curved ridge near (480,940) to the south and the north-south spur near (460,830) to the west.\",\"against\":\"The enclosing ridges are irregular divides cut by headward valleys, with no continuous inward scarp, so an erosional amphitheatre on the flank of a dissected shield volcano is more likely.\"},{\"x\":825,\"y\":665,\"major\":270,\"minor\":230,\"angle\":30,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"High summit ridges form a rough horseshoe around a central low that opens east near (920,670), at the hub of a strongly radial drainage pattern.\",\"against\":\"The low is a narrow set of valley heads between radiating ridges, with no flat floor or arcuate wall, which fits glacial or fluvial dissection of a single volcanic summit.\"}]}"
+}

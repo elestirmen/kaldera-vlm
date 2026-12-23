@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P088",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN3yXT1R42G2BS3BXT",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022628,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 850,
+  "output_tokens_details": {
+   "thinking_tokens": 522
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 566,
+    "y": 1018,
+    "major": 155,
+    "minor": 120,
+    "angle": -35,
+    "score": 19,
+    "form": "partial_ring",
+    "evidence": "A small, smooth-floored oval basin is enclosed by a high western ridge and a curved line of hills on its south and east sides, with a narrow opening to the northeast.",
+    "against": "It is barely 5-6 km across, sits at a range front beside a linear fault-bounded valley, and could be an erosional or fault-block embayment with no dome or radial outer flanks."
+   },
+   {
+    "x": 350,
+    "y": 1010,
+    "major": 400,
+    "minor": 290,
+    "angle": 80,
+    "score": 12,
+    "form": "inverted_relief",
+    "evidence": "A high dissected plateau with curved interior drainage is partly bounded by an incised valley and an outer ridge on its east side.",
+    "against": "The long parallel ridges and valleys and the inclined plateau surface fit tilted or folded layered rocks better than a closed collapse ring."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":566,\"y\":1018,\"major\":155,\"minor\":120,\"angle\":-35,\"score\":19,\"form\":\"partial_ring\",\"evidence\":\"A small, smooth-floored oval basin is enclosed by a high western ridge and a curved line of hills on its south and east sides, with a narrow opening to the northeast.\",\"against\":\"It is barely 5-6 km across, sits at a range front beside a linear fault-bounded valley, and could be an erosional or fault-block embayment with no dome or radial outer flanks.\"},{\"x\":350,\"y\":1010,\"major\":400,\"minor\":290,\"angle\":80,\"score\":12,\"form\":\"inverted_relief\",\"evidence\":\"A high dissected plateau with curved interior drainage is partly bounded by an incised valley and an outer ridge on its east side.\",\"against\":\"The long parallel ridges and valleys and the inclined plateau surface fit tilted or folded layered rocks better than a closed collapse ring.\"}]}"
+}

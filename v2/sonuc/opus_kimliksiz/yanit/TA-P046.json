@@ -1,0 +1,34 @@
+{
+ "kol": "TA",
+ "kod": "P046",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpnd9N2QKKhZfRbLjD",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.051434,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 3862,
+  "output_tokens_details": {
+   "thinking_tokens": 3768
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Tushar Mountains and Beaver Basin, with the Mineral Mountains and Cove Fort volcanic field, Utah (image appears mirrored east-west)",
+  "country": "United States",
+  "latitude": 38.43,
+  "longitude": -112.54,
+  "confidence": 93
+ },
+ "ham": "{\"place\":\"Tushar Mountains and Beaver Basin, with the Mineral Mountains and Cove Fort volcanic field, Utah (image appears mirrored east-west)\",\"country\":\"United States\",\"latitude\":38.43,\"longitude\":-112.54,\"confidence\":93}"
+}

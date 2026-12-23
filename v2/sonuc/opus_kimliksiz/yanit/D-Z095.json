@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z095",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZrfgHcF5S1r2dDXti",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023178,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 905,
+  "output_tokens_details": {
+   "thinking_tokens": 588
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 465,
+    "y": 1005,
+    "major": 440,
+    "minor": 370,
+    "angle": -35,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "A high arcuate ridge with a steep, concave southeast-facing scarp and long radially drained outer slopes to the northwest partly encloses a lower, hilly basin with scattered interior knobs.",
+    "against": "The southeast half has no clear rim and drains freely outward, so an erosional amphitheatre or sector collapse of a single volcano could explain the scarp."
+   },
+   {
+    "x": 790,
+    "y": 440,
+    "major": 400,
+    "minor": 330,
+    "angle": 60,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "High peaks and ridges on the west and south partly surround a rough, lower area that opens to the east and northeast.",
+    "against": "The peaks look like separate eroded edifices or domes, with no continuous inward-facing scarp, moat or annular drainage."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":465,\"y\":1005,\"major\":440,\"minor\":370,\"angle\":-35,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"A high arcuate ridge with a steep, concave southeast-facing scarp and long radially drained outer slopes to the northwest partly encloses a lower, hilly basin with scattered interior knobs.\",\"against\":\"The southeast half has no clear rim and drains freely outward, so an erosional amphitheatre or sector collapse of a single volcano could explain the scarp.\"},{\"x\":790,\"y\":440,\"major\":400,\"minor\":330,\"angle\":60,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"High peaks and ridges on the west and south partly surround a rough, lower area that opens to the east and northeast.\",\"against\":\"The peaks look like separate eroded edifices or domes, with no continuous inward-facing scarp, moat or annular drainage.\"}]}"
+}

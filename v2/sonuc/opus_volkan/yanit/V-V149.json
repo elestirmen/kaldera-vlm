@@ -1,0 +1,63 @@
+{
+ "kol": "V",
+ "kod": "V149",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7Ko6TV64SyD543E5Qt",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021086,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 723,
+  "output_tokens_details": {
+   "thinking_tokens": 462
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 305,
+    "y": 325,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 50,
+    "evidence": "Isolated steep, smooth bulbous mound rising above surrounding apron"
+   },
+   {
+    "x": 288,
+    "y": 855,
+    "diameter": 200,
+    "type": "scoria_cone",
+    "score": 36,
+    "evidence": "Smooth summit mound above lobate, lava-like capped plateau"
+   },
+   {
+    "x": 345,
+    "y": 805,
+    "diameter": 70,
+    "type": "scoria_cone",
+    "score": 27,
+    "evidence": "Small knob with possible crater on smooth plateau summit"
+   },
+   {
+    "x": 932,
+    "y": 204,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Isolated small conical hill, smooth flanks, above dissected slope"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":305,\"y\":325,\"diameter\":150,\"type\":\"lava_dome\",\"score\":50,\"evidence\":\"Isolated steep, smooth bulbous mound rising above surrounding apron\"},{\"x\":288,\"y\":855,\"diameter\":200,\"type\":\"scoria_cone\",\"score\":36,\"evidence\":\"Smooth summit mound above lobate, lava-like capped plateau\"},{\"x\":345,\"y\":805,\"diameter\":70,\"type\":\"scoria_cone\",\"score\":27,\"evidence\":\"Small knob with possible crater on smooth plateau summit\"},{\"x\":932,\"y\":204,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Isolated small conical hill, smooth flanks, above dissected slope\"}]}"
+}

@@ -1,0 +1,34 @@
+{
+ "kol": "TC",
+ "kod": "P073",
+ "parti": "msgbatch_0177QWSN3M2e6yGQDz2tCE2y",
+ "ileti": "msg_011CiGYXLCSgMY6925GsFrdL",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.089394,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 7658,
+  "output_tokens_details": {
+   "thinking_tokens": 7585
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Northern Neuquén Andes volcanic plateau (Domuyo–Tromen area)",
+  "country": "Argentina",
+  "latitude": -36.9,
+  "longitude": -70.3,
+  "confidence": 6
+ },
+ "ham": "{\"place\":\"Northern Neuquén Andes volcanic plateau (Domuyo–Tromen area)\",\"country\":\"Argentina\",\"latitude\":-36.9,\"longitude\":-70.3,\"confidence\":6}"
+}

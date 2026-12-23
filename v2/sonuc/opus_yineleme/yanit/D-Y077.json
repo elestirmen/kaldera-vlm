@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y077",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqKdtcEJdinBFH1VhY",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023974,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 985,
+  "output_tokens_details": {
+   "thinking_tokens": 622
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 705,
+    "y": 603,
+    "major": 375,
+    "minor": 310,
+    "angle": 105,
+    "score": 62,
+    "form": "partial_ring",
+    "evidence": "A steep, scalloped arcuate scarp wraps the west, north-west and south of a low floor about 6-7 km across, a lower east rim faces it, and a lava dome or coulee and further domes sit inside and on the southern margin.",
+    "against": "The structure is open to the north-east and only just exceeds 5 km, so it could be a sector-collapse or erosional amphitheatre on a dome-building volcano."
+   },
+   {
+    "x": 565,
+    "y": 930,
+    "major": 410,
+    "minor": 330,
+    "angle": 15,
+    "score": 27,
+    "form": "depression",
+    "evidence": "A smooth-floored high basin is partly enclosed by a curved scarp on the north-west, dissected volcanic ridges on the west and south, and a line of steep lava domes on the east.",
+    "against": "The rim is discontinuous and its walls belong to separate volcanic edifices with glacial-looking valleys, so the basin may simply be an inter-volcano low."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":705,\"y\":603,\"major\":375,\"minor\":310,\"angle\":105,\"score\":62,\"form\":\"partial_ring\",\"evidence\":\"A steep, scalloped arcuate scarp wraps the west, north-west and south of a low floor about 6-7 km across, a lower east rim faces it, and a lava dome or coulee and further domes sit inside and on the southern margin.\",\"against\":\"The structure is open to the north-east and only just exceeds 5 km, so it could be a sector-collapse or erosional amphitheatre on a dome-building volcano.\"},{\"x\":565,\"y\":930,\"major\":410,\"minor\":330,\"angle\":15,\"score\":27,\"form\":\"depression\",\"evidence\":\"A smooth-floored high basin is partly enclosed by a curved scarp on the north-west, dissected volcanic ridges on the west and south, and a line of steep lava domes on the east.\",\"against\":\"The rim is discontinuous and its walls belong to separate volcanic edifices with glacial-looking valleys, so the basin may simply be an inter-volcano low.\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E167",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWnbgXWJprH9T15PV",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.029814,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1569,
+  "output_tokens_details": {
+   "thinking_tokens": 1111
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 398,
+    "y": 805,
+    "major": 250,
+    "minor": 205,
+    "angle": 80,
+    "score": 33,
+    "form": "depression",
+    "evidence": "A smooth-floored, roughly equant basin about 8-10 km across is enclosed by a curved northern ridge, a steep high eastern wall and a lower western rim.",
+    "against": "The western and southern rim is low and irregular, and the smooth floor could be a piedmont or erosional basin beside a dissected massif."
+   },
+   {
+    "x": 855,
+    "y": 1160,
+    "major": 325,
+    "minor": 225,
+    "angle": -14,
+    "score": 29,
+    "form": "dome_and_moat",
+    "evidence": "An isolated elliptical upland with a distinct drainage texture is wrapped by curved valleys on its north, west and south sides, like a resurgent dome with a moat.",
+    "against": "There is no clear outer rim beyond the valleys, and the smooth oval block could be a pluton or a tilted resistant block."
+   },
+   {
+    "x": 370,
+    "y": 335,
+    "major": 350,
+    "minor": 290,
+    "angle": 15,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "An arcuate ridge along the north and northeast, with a short western ridge, partly encloses a slightly lower interior about 13 km across.",
+    "against": "The interior is only weakly depressed, the southern margin is diffuse, and the arc may be an ordinary dissected plateau edge."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":398,\"y\":805,\"major\":250,\"minor\":205,\"angle\":80,\"score\":33,\"form\":\"depression\",\"evidence\":\"A smooth-floored, roughly equant basin about 8-10 km across is enclosed by a curved northern ridge, a steep high eastern wall and a lower western rim.\",\"against\":\"The western and southern rim is low and irregular, and the smooth floor could be a piedmont or erosional basin beside a dissected massif.\"},{\"x\":855,\"y\":1160,\"major\":325,\"minor\":225,\"angle\":-14,\"score\":29,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated elliptical upland with a distinct drainage texture is wrapped by curved valleys on its north, west and south sides, like a resurgent dome with a moat.\",\"against\":\"There is no clear outer rim beyond the valleys, and the smooth oval block could be a pluton or a tilted resistant block.\"},{\"x\":370,\"y\":335,\"major\":350,\"minor\":290,\"angle\":15,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"An arcuate ridge along the north and northeast, with a short western ridge, partly encloses a slightly lower interior about 13 km across.\",\"against\":\"The interior is only weakly depressed, the southern margin is diffuse, and the arc may be an ordinary dissected plateau edge.\"}]}"
+}

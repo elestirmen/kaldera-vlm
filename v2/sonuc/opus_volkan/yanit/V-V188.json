@@ -1,0 +1,63 @@
+{
+ "kol": "V",
+ "kod": "V188",
+ "parti": "msgbatch_01S3Cg2CoEzsqd1Hs2Rj3jZ8",
+ "ileti": "msg_011CiH8B61p5hHGNCvuB5Nzd",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021192,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6851,
+  "output_tokens": 749,
+  "output_tokens_details": {
+   "thinking_tokens": 470
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 685,
+    "y": 1318,
+    "diameter": 340,
+    "type": "composite_volcano",
+    "score": 92,
+    "evidence": "High steep cone, radial drainage, summit crater, surrounding lava flow lobes"
+   },
+   {
+    "x": 655,
+    "y": 1435,
+    "diameter": 350,
+    "type": "composite_volcano",
+    "score": 82,
+    "evidence": "High dissected massif adjoining younger cone, radial ridges and flows"
+   },
+   {
+    "x": 492,
+    "y": 1185,
+    "diameter": 235,
+    "type": "composite_volcano",
+    "score": 62,
+    "evidence": "Dissected radial outer flanks around breached horseshoe-shaped summit amphitheatre"
+   },
+   {
+    "x": 126,
+    "y": 682,
+    "diameter": 140,
+    "type": "dome_complex",
+    "score": 36,
+    "evidence": "Isolated cluster of steep overlapping hills rising from plain"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":685,\"y\":1318,\"diameter\":340,\"type\":\"composite_volcano\",\"score\":92,\"evidence\":\"High steep cone, radial drainage, summit crater, surrounding lava flow lobes\"},{\"x\":655,\"y\":1435,\"diameter\":350,\"type\":\"composite_volcano\",\"score\":82,\"evidence\":\"High dissected massif adjoining younger cone, radial ridges and flows\"},{\"x\":492,\"y\":1185,\"diameter\":235,\"type\":\"composite_volcano\",\"score\":62,\"evidence\":\"Dissected radial outer flanks around breached horseshoe-shaped summit amphitheatre\"},{\"x\":126,\"y\":682,\"diameter\":140,\"type\":\"dome_complex\",\"score\":36,\"evidence\":\"Isolated cluster of steep overlapping hills rising from plain\"}]}"
+}

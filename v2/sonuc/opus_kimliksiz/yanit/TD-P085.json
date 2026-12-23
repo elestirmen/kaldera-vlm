@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P085",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMw7FDzzfucVYzEzQ9",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.086674,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 7386,
+  "output_tokens_details": {
+   "thinking_tokens": 7328
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Gobi Altai ranges and intermontane basins",
+  "country": "Mongolia",
+  "latitude": 44.6,
+  "longitude": 101.5,
+  "confidence": 6
+ },
+ "ham": "{\"place\":\"Gobi Altai ranges and intermontane basins\",\"country\":\"Mongolia\",\"latitude\":44.6,\"longitude\":101.5,\"confidence\":6}"
+}

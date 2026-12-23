@@ -1,0 +1,103 @@
+{
+ "kol": "V",
+ "kod": "V374",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7Ko4yUGUqxyPNM3KPi",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024376,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 1052,
+  "output_tokens_details": {
+   "thinking_tokens": 484
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 292,
+    "y": 648,
+    "diameter": 310,
+    "type": "composite_volcano",
+    "score": 50,
+    "evidence": "Broad conical edifice, central summit, radial drainage and lobate flanks"
+   },
+   {
+    "x": 515,
+    "y": 385,
+    "diameter": 230,
+    "type": "lava_dome",
+    "score": 46,
+    "evidence": "Steep-sided bulbous mound with concentric, lobate surface ridges"
+   },
+   {
+    "x": 549,
+    "y": 461,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Small rounded summit knob on lobate volcanic mound"
+   },
+   {
+    "x": 865,
+    "y": 232,
+    "diameter": 135,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Isolated steep-sided mound with rough, peaked summit"
+   },
+   {
+    "x": 772,
+    "y": 80,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 30,
+    "evidence": "Bulbous raised mound with rough surface and steep margin"
+   },
+   {
+    "x": 640,
+    "y": 1125,
+    "diameter": 220,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Steep-sided bulbous mound, off-centre summit, lobate margins"
+   },
+   {
+    "x": 228,
+    "y": 992,
+    "diameter": 130,
+    "type": "lava_dome",
+    "score": 30,
+    "evidence": "Rounded peak rising smoothly above plateau, western ridge end"
+   },
+   {
+    "x": 350,
+    "y": 955,
+    "diameter": 170,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Smooth rounded mound with lobate eastern edge"
+   },
+   {
+    "x": 688,
+    "y": 510,
+    "diameter": 220,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Flat-topped steep-sided mound; may be erosional mesa"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":292,\"y\":648,\"diameter\":310,\"type\":\"composite_volcano\",\"score\":50,\"evidence\":\"Broad conical edifice, central summit, radial drainage and lobate flanks\"},{\"x\":515,\"y\":385,\"diameter\":230,\"type\":\"lava_dome\",\"score\":46,\"evidence\":\"Steep-sided bulbous mound with concentric, lobate surface ridges\"},{\"x\":549,\"y\":461,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Small rounded summit knob on lobate volcanic mound\"},{\"x\":865,\"y\":232,\"diameter\":135,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Isolated steep-sided mound with rough, peaked summit\"},{\"x\":772,\"y\":80,\"diameter\":150,\"type\":\"lava_dome\",\"score\":30,\"evidence\":\"Bulbous raised mound with rough surface and steep margin\"},{\"x\":640,\"y\":1125,\"diameter\":220,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Steep-sided bulbous mound, off-centre summit, lobate margins\"},{\"x\":228,\"y\":992,\"diameter\":130,\"type\":\"lava_dome\",\"score\":30,\"evidence\":\"Rounded peak rising smoothly above plateau, western ridge end\"},{\"x\":350,\"y\":955,\"diameter\":170,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Smooth rounded mound with lobate eastern edge\"},{\"x\":688,\"y\":510,\"diameter\":220,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Flat-topped steep-sided mound; may be erosional mesa\"}]}"
+}

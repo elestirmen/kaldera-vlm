@@ -1,0 +1,103 @@
+{
+ "kol": "V",
+ "kod": "V239",
+ "parti": "msgbatch_01KKgAFCzT8bBpbU4GBtQV8w",
+ "ileti": "msg_011CiH7aK9cjTzMXKvB6GqFK",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022386,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 853,
+  "output_tokens_details": {
+   "thinking_tokens": 292
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1290,
+    "y": 720,
+    "diameter": 1300,
+    "type": "composite_volcano",
+    "score": 60,
+    "evidence": "Large dissected edifice, radial valleys, broad smooth lower apron"
+   },
+   {
+    "x": 1060,
+    "y": 208,
+    "diameter": 125,
+    "type": "lava_dome",
+    "score": 50,
+    "evidence": "Isolated rounded steep-sided mound on lower flank"
+   },
+   {
+    "x": 832,
+    "y": 207,
+    "diameter": 120,
+    "type": "lava_dome",
+    "score": 42,
+    "evidence": "Isolated steep mound, gullied, rising from flat ground"
+   },
+   {
+    "x": 1180,
+    "y": 217,
+    "diameter": 62,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Small rounded isolated mound aligned with neighbouring mounds"
+   },
+   {
+    "x": 1370,
+    "y": 45,
+    "diameter": 250,
+    "type": "lava_dome",
+    "score": 30,
+    "evidence": "Flat-topped rough surface with steep lobate margin"
+   },
+   {
+    "x": 440,
+    "y": 1420,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 28,
+    "evidence": "Smooth isolated mound protruding through gentle apron"
+   },
+   {
+    "x": 1070,
+    "y": 1445,
+    "diameter": 230,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Steep isolated hill with radial gullies at edifice foot"
+   },
+   {
+    "x": 1235,
+    "y": 670,
+    "diameter": 290,
+    "type": "caldera",
+    "score": 27,
+    "evidence": "Summit amphitheatre with steep headwalls, breached; possibly erosional"
+   },
+   {
+    "x": 835,
+    "y": 785,
+    "diameter": 100,
+    "type": "lava_dome",
+    "score": 20,
+    "evidence": "Rounded mound on flank with steep eastern side"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1290,\"y\":720,\"diameter\":1300,\"type\":\"composite_volcano\",\"score\":60,\"evidence\":\"Large dissected edifice, radial valleys, broad smooth lower apron\"},{\"x\":1060,\"y\":208,\"diameter\":125,\"type\":\"lava_dome\",\"score\":50,\"evidence\":\"Isolated rounded steep-sided mound on lower flank\"},{\"x\":832,\"y\":207,\"diameter\":120,\"type\":\"lava_dome\",\"score\":42,\"evidence\":\"Isolated steep mound, gullied, rising from flat ground\"},{\"x\":1180,\"y\":217,\"diameter\":62,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Small rounded isolated mound aligned with neighbouring mounds\"},{\"x\":1370,\"y\":45,\"diameter\":250,\"type\":\"lava_dome\",\"score\":30,\"evidence\":\"Flat-topped rough surface with steep lobate margin\"},{\"x\":440,\"y\":1420,\"diameter\":150,\"type\":\"lava_dome\",\"score\":28,\"evidence\":\"Smooth isolated mound protruding through gentle apron\"},{\"x\":1070,\"y\":1445,\"diameter\":230,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Steep isolated hill with radial gullies at edifice foot\"},{\"x\":1235,\"y\":670,\"diameter\":290,\"type\":\"caldera\",\"score\":27,\"evidence\":\"Summit amphitheatre with steep headwalls, breached; possibly erosional\"},{\"x\":835,\"y\":785,\"diameter\":100,\"type\":\"lava_dome\",\"score\":20,\"evidence\":\"Rounded mound on flank with steep eastern side\"}]}"
+}

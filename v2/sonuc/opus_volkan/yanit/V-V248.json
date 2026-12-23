@@ -1,0 +1,87 @@
+{
+ "kol": "V",
+ "kod": "V248",
+ "parti": "msgbatch_01CSnsESQziop1TuDDYRvzX9",
+ "ileti": "msg_011CiH6hrYKqHfzxZtJWsYrG",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020906,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 705,
+  "output_tokens_details": {
+   "thinking_tokens": 266
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1050,
+    "y": 690,
+    "diameter": 400,
+    "type": "lava_dome",
+    "score": 50,
+    "evidence": "Isolated steep massif with bulbous lobate margins, rough summit surface"
+   },
+   {
+    "x": 1088,
+    "y": 722,
+    "diameter": 110,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Steep compact summit knob rising above broader lobate massif"
+   },
+   {
+    "x": 705,
+    "y": 1170,
+    "diameter": 250,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Isolated broad mound, radial drainage, elongated summit notch"
+   },
+   {
+    "x": 755,
+    "y": 260,
+    "diameter": 40,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Small isolated knob on smooth gently sloping surface"
+   },
+   {
+    "x": 965,
+    "y": 535,
+    "diameter": 130,
+    "type": "lava_dome",
+    "score": 22,
+    "evidence": "Rounded rough lobe with steep margin on massif edge"
+   },
+   {
+    "x": 925,
+    "y": 850,
+    "diameter": 140,
+    "type": "lava_dome",
+    "score": 23,
+    "evidence": "Bulbous steep-fronted lobe at southwest massif margin"
+   },
+   {
+    "x": 1025,
+    "y": 830,
+    "diameter": 120,
+    "type": "lava_dome",
+    "score": 22,
+    "evidence": "Rounded high mound adjoining southern massif lobes"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1050,\"y\":690,\"diameter\":400,\"type\":\"lava_dome\",\"score\":50,\"evidence\":\"Isolated steep massif with bulbous lobate margins, rough summit surface\"},{\"x\":1088,\"y\":722,\"diameter\":110,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Steep compact summit knob rising above broader lobate massif\"},{\"x\":705,\"y\":1170,\"diameter\":250,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Isolated broad mound, radial drainage, elongated summit notch\"},{\"x\":755,\"y\":260,\"diameter\":40,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Small isolated knob on smooth gently sloping surface\"},{\"x\":965,\"y\":535,\"diameter\":130,\"type\":\"lava_dome\",\"score\":22,\"evidence\":\"Rounded rough lobe with steep margin on massif edge\"},{\"x\":925,\"y\":850,\"diameter\":140,\"type\":\"lava_dome\",\"score\":23,\"evidence\":\"Bulbous steep-fronted lobe at southwest massif margin\"},{\"x\":1025,\"y\":830,\"diameter\":120,\"type\":\"lava_dome\",\"score\":22,\"evidence\":\"Rounded high mound adjoining southern massif lobes\"}]}"
+}

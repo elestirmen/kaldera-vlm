@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "Y016",
+ "parti": "msgbatch_01Em7cUTqxhhB19EJDZE5m2F",
+ "ileti": "msg_011CiGhc6W7cdAZ17yxoooZP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025044,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1092,
+  "output_tokens_details": {
+   "thinking_tokens": 635
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 77,
+  "candidates": [
+   {
+    "x": 1450,
+    "y": 440,
+    "major": 114,
+    "minor": 104,
+    "angle": 10,
+    "score": 74,
+    "form": "dome_and_moat",
+    "evidence": "A near-circular raised rim, strongest in the south and east, encloses a curved moat and a cluster of central cones or domes about 7 km across.",
+    "against": "The rim is low and poorly expressed in the northwest, and the size is close to that of a large tuff ring or maar with nested cones."
+   },
+   {
+    "x": 1318,
+    "y": 892,
+    "major": 118,
+    "minor": 98,
+    "angle": -60,
+    "score": 68,
+    "form": "depression",
+    "evidence": "A smooth, flat elevated floor is bounded by a steep arcuate eastern and southern wall on a broad volcanic edifice with radially dissected outer flanks.",
+    "against": "The western side is open and occupied by small hills, so it could be a breached summit crater or sector-collapse scar only slightly above 5 km wide."
+   },
+   {
+    "x": 1055,
+    "y": 1482,
+    "major": 170,
+    "minor": 130,
+    "angle": 15,
+    "score": 30,
+    "form": "partial_ring",
+    "evidence": "An arcuate steep inner scarp faces south into a low basin, while smooth, gently radiating slopes descend outward to the north and east.",
+    "against": "Only the northern arc is visible at the window edge, and it could be a fault scarp or erosional amphitheatre beside the main valley."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":77,\"candidates\":[{\"x\":1450,\"y\":440,\"major\":114,\"minor\":104,\"angle\":10,\"score\":74,\"form\":\"dome_and_moat\",\"evidence\":\"A near-circular raised rim, strongest in the south and east, encloses a curved moat and a cluster of central cones or domes about 7 km across.\",\"against\":\"The rim is low and poorly expressed in the northwest, and the size is close to that of a large tuff ring or maar with nested cones.\"},{\"x\":1318,\"y\":892,\"major\":118,\"minor\":98,\"angle\":-60,\"score\":68,\"form\":\"depression\",\"evidence\":\"A smooth, flat elevated floor is bounded by a steep arcuate eastern and southern wall on a broad volcanic edifice with radially dissected outer flanks.\",\"against\":\"The western side is open and occupied by small hills, so it could be a breached summit crater or sector-collapse scar only slightly above 5 km wide.\"},{\"x\":1055,\"y\":1482,\"major\":170,\"minor\":130,\"angle\":15,\"score\":30,\"form\":\"partial_ring\",\"evidence\":\"An arcuate steep inner scarp faces south into a low basin, while smooth, gently radiating slopes descend outward to the north and east.\",\"against\":\"Only the northern arc is visible at the window edge, and it could be a fault scarp or erosional amphitheatre beside the main valley.\"}]}"
+}

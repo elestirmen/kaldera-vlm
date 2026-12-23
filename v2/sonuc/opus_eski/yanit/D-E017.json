@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E017",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYXQ63kyzCBJoUX4G",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025878,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1175,
+  "output_tokens_details": {
+   "thinking_tokens": 839
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 455,
+    "y": 880,
+    "major": 500,
+    "minor": 400,
+    "angle": 120,
+    "score": 38,
+    "form": "depression",
+    "evidence": "A closed, flat-floored low about 7-9 km across receives centripetal drainage from all sides, with a curved, dissected southern and eastern margin.",
+    "against": "There is no continuous steep inner scarp; the north and west sides rise gently, so a tectonic basin or a low ponded between volcanic piles is plausible."
+   },
+   {
+    "x": 1000,
+    "y": 990,
+    "major": 1000,
+    "minor": 740,
+    "angle": 115,
+    "score": 20,
+    "form": "dome_and_moat",
+    "evidence": "A broad elliptical upland with radial gullies and a rounded eastern edge is partly encircled by low ground, resembling a resurgent dome with a moat.",
+    "against": "Lobate flow-like ridges fan north from a summit ridge, which fits a volcanic shield or thick lava and ignimbrite apron, and no outer caldera wall is visible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":455,\"y\":880,\"major\":500,\"minor\":400,\"angle\":120,\"score\":38,\"form\":\"depression\",\"evidence\":\"A closed, flat-floored low about 7-9 km across receives centripetal drainage from all sides, with a curved, dissected southern and eastern margin.\",\"against\":\"There is no continuous steep inner scarp; the north and west sides rise gently, so a tectonic basin or a low ponded between volcanic piles is plausible.\"},{\"x\":1000,\"y\":990,\"major\":1000,\"minor\":740,\"angle\":115,\"score\":20,\"form\":\"dome_and_moat\",\"evidence\":\"A broad elliptical upland with radial gullies and a rounded eastern edge is partly encircled by low ground, resembling a resurgent dome with a moat.\",\"against\":\"Lobate flow-like ridges fan north from a summit ridge, which fits a volcanic shield or thick lava and ignimbrite apron, and no outer caldera wall is visible.\"}]}"
+}

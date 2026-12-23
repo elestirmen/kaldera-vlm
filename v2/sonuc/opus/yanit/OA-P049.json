@@ -1,0 +1,65 @@
+{
+ "kol": "OA",
+ "kod": "P049",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2Z9FCqxUxGpmP2k5",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.029198,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1507,
+  "output_tokens_details": {
+   "thinking_tokens": 1044
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 77,
+  "candidates": [
+   {
+    "x": 1066,
+    "y": 1030,
+    "major": 275,
+    "minor": 195,
+    "angle": 72,
+    "score": 74,
+    "form": "depression",
+    "evidence": "A flat-floored basin about 11 by 7 km is bounded on the north and east by a steep, scalloped arcuate wall, with dissected slopes draining outward to the southeast.",
+    "against": "The west side has no matching wall and is overlapped by a large volcano, so the flat floor could be a volcano-dammed or fault-bounded lake basin."
+   },
+   {
+    "x": 475,
+    "y": 1210,
+    "major": 225,
+    "minor": 190,
+    "angle": 100,
+    "score": 52,
+    "form": "partial_ring",
+    "evidence": "A steep central cone sits inside a curved western ridge and northern rim remnants, separated from them by a narrow, flat-floored arcuate moat.",
+    "against": "The rim is missing on the east and south, so the ridge may be a sector-collapse scar or an older neighbouring edifice."
+   },
+   {
+    "x": 795,
+    "y": 1055,
+    "major": 190,
+    "minor": 150,
+    "angle": 70,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "High ridges on the north, east and south of a large volcano enclose a deeply cut interior that opens to the west.",
+    "against": "The west-facing breach and deep radial valleys fit an erosional amphitheatre or flank collapse on a single stratovolcano, and missing data hides the summit."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":77,\"candidates\":[{\"x\":1066,\"y\":1030,\"major\":275,\"minor\":195,\"angle\":72,\"score\":74,\"form\":\"depression\",\"evidence\":\"A flat-floored basin about 11 by 7 km is bounded on the north and east by a steep, scalloped arcuate wall, with dissected slopes draining outward to the southeast.\",\"against\":\"The west side has no matching wall and is overlapped by a large volcano, so the flat floor could be a volcano-dammed or fault-bounded lake basin.\"},{\"x\":475,\"y\":1210,\"major\":225,\"minor\":190,\"angle\":100,\"score\":52,\"form\":\"partial_ring\",\"evidence\":\"A steep central cone sits inside a curved western ridge and northern rim remnants, separated from them by a narrow, flat-floored arcuate moat.\",\"against\":\"The rim is missing on the east and south, so the ridge may be a sector-collapse scar or an older neighbouring edifice.\"},{\"x\":795,\"y\":1055,\"major\":190,\"minor\":150,\"angle\":70,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"High ridges on the north, east and south of a large volcano enclose a deeply cut interior that opens to the west.\",\"against\":\"The west-facing breach and deep radial valleys fit an erosional amphitheatre or flank collapse on a single stratovolcano, and missing data hides the summit.\"}]}"
+}

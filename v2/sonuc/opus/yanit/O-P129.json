@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "P129",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkP8k5haif2q4zJd4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023188,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 906,
+  "output_tokens_details": {
+   "thinking_tokens": 430
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 56,
+  "candidates": [
+   {
+    "x": 458,
+    "y": 672,
+    "major": 265,
+    "minor": 205,
+    "angle": 45,
+    "score": 55,
+    "form": "partial_ring",
+    "evidence": "A long, sharp arcuate ridge on the northeast has radial outer flanks and a truncated, steep southwest face, and it overlooks a high plateau filled with small younger cones and craters.",
+    "against": "The southern and western margins are buried or indistinct, so the ridge could be a sector-collapse or fault scarp beside a cluster of overlapping cones."
+   },
+   {
+    "x": 85,
+    "y": 520,
+    "major": 170,
+    "minor": 140,
+    "angle": 90,
+    "score": 22,
+    "form": "depression",
+    "evidence": "A smooth, curved southern headwall encloses a steep-sided basin about 5 to 6 km across that drains north through deep gorges on a volcanic highland.",
+    "against": "It is open to the north and deeply cut by headward-eroding valleys, which fits an erosional amphitheatre or flank landslide scar."
+   },
+   {
+    "x": 1215,
+    "y": 570,
+    "major": 230,
+    "minor": 170,
+    "angle": 15,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "Curved ridges and an arcuate valley wrap around an elliptical group of dissected hills, with a lower zone around them.",
+    "against": "The neighbouring ridges are elongated and parallel, suggesting folded strata or an eroded intrusion, and no volcanic outer flanks are preserved."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":56,\"candidates\":[{\"x\":458,\"y\":672,\"major\":265,\"minor\":205,\"angle\":45,\"score\":55,\"form\":\"partial_ring\",\"evidence\":\"A long, sharp arcuate ridge on the northeast has radial outer flanks and a truncated, steep southwest face, and it overlooks a high plateau filled with small younger cones and craters.\",\"against\":\"The southern and western margins are buried or indistinct, so the ridge could be a sector-collapse or fault scarp beside a cluster of overlapping cones.\"},{\"x\":85,\"y\":520,\"major\":170,\"minor\":140,\"angle\":90,\"score\":22,\"form\":\"depression\",\"evidence\":\"A smooth, curved southern headwall encloses a steep-sided basin about 5 to 6 km across that drains north through deep gorges on a volcanic highland.\",\"against\":\"It is open to the north and deeply cut by headward-eroding valleys, which fits an erosional amphitheatre or flank landslide scar.\"},{\"x\":1215,\"y\":570,\"major\":230,\"minor\":170,\"angle\":15,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"Curved ridges and an arcuate valley wrap around an elliptical group of dissected hills, with a lower zone around them.\",\"against\":\"The neighbouring ridges are elongated and parallel, suggesting folded strata or an eroded intrusion, and no volcanic outer flanks are preserved.\"}]}"
+}

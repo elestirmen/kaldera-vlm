@@ -1,0 +1,207 @@
+{
+ "kol": "V",
+ "kod": "V354",
+ "parti": "msgbatch_01SEeFxiJcD9GXtAdBicsBz8",
+ "ileti": "msg_011CiH7namYv6DGG6RxiEhLk",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027096,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 1324,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 912,
+    "y": 392,
+    "diameter": 125,
+    "type": "scoria_cone",
+    "score": 88,
+    "evidence": "Steep isolated symmetric cone with surrounding lobate lava apron"
+   },
+   {
+    "x": 863,
+    "y": 133,
+    "diameter": 105,
+    "type": "scoria_cone",
+    "score": 75,
+    "evidence": "Isolated steep cone, breached southern side, lava field nearby"
+   },
+   {
+    "x": 385,
+    "y": 545,
+    "diameter": 285,
+    "type": "maar",
+    "score": 66,
+    "evidence": "Broad flat-floored crater cut into plain with raised eastern rim"
+   },
+   {
+    "x": 716,
+    "y": 538,
+    "diameter": 48,
+    "type": "scoria_cone",
+    "score": 50,
+    "evidence": "Small isolated steep mound on plain near lava flows"
+   },
+   {
+    "x": 1085,
+    "y": 326,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 45,
+    "evidence": "Small mound aligned with adjacent vent chain"
+   },
+   {
+    "x": 1160,
+    "y": 311,
+    "diameter": 58,
+    "type": "scoria_cone",
+    "score": 48,
+    "evidence": "Steep mound at western end of aligned chain"
+   },
+   {
+    "x": 1208,
+    "y": 322,
+    "diameter": 52,
+    "type": "scoria_cone",
+    "score": 48,
+    "evidence": "Rounded steep mound within aligned vent chain"
+   },
+   {
+    "x": 1264,
+    "y": 328,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 50,
+    "evidence": "Irregular breached cone with lobate apron, end of chain"
+   },
+   {
+    "x": 1243,
+    "y": 284,
+    "diameter": 26,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Tiny knob beside aligned cone chain"
+   },
+   {
+    "x": 597,
+    "y": 1093,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 55,
+    "evidence": "Small rounded cone in cluster on broad low shield"
+   },
+   {
+    "x": 617,
+    "y": 1120,
+    "diameter": 48,
+    "type": "scoria_cone",
+    "score": 56,
+    "evidence": "Small cone with distinct summit pit, clustered vents"
+   },
+   {
+    "x": 673,
+    "y": 1148,
+    "diameter": 46,
+    "type": "scoria_cone",
+    "score": 52,
+    "evidence": "Rounded small cone in cluster atop low shield"
+   },
+   {
+    "x": 634,
+    "y": 1162,
+    "diameter": 38,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Low small mound on southern side of cluster"
+   },
+   {
+    "x": 788,
+    "y": 1217,
+    "diameter": 50,
+    "type": "scoria_cone",
+    "score": 32,
+    "evidence": "Low isolated mound with central pit, possibly quarried"
+   },
+   {
+    "x": 1336,
+    "y": 1063,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 48,
+    "evidence": "Small rounded cone at northeast end of aligned ridge"
+   },
+   {
+    "x": 1300,
+    "y": 1125,
+    "diameter": 70,
+    "type": "scoria_cone",
+    "score": 46,
+    "evidence": "Steep peak with small summit depression along vent alignment"
+   },
+   {
+    "x": 1279,
+    "y": 1167,
+    "diameter": 70,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Steep coalesced peak on aligned ridge, radial apron"
+   },
+   {
+    "x": 1271,
+    "y": 1203,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Steep overlapping peak along northeast-trending vent alignment"
+   },
+   {
+    "x": 1264,
+    "y": 1248,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Southern mound continuing the aligned cone ridge"
+   },
+   {
+    "x": 1230,
+    "y": 1188,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 32,
+    "evidence": "Dissected mound flanking main aligned ridge to west"
+   },
+   {
+    "x": 1500,
+    "y": 430,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Steep isolated mound partly cut by window edge"
+   },
+   {
+    "x": 473,
+    "y": 1138,
+    "diameter": 48,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Low isolated rounded mound near cone cluster"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":912,\"y\":392,\"diameter\":125,\"type\":\"scoria_cone\",\"score\":88,\"evidence\":\"Steep isolated symmetric cone with surrounding lobate lava apron\"},{\"x\":863,\"y\":133,\"diameter\":105,\"type\":\"scoria_cone\",\"score\":75,\"evidence\":\"Isolated steep cone, breached southern side, lava field nearby\"},{\"x\":385,\"y\":545,\"diameter\":285,\"type\":\"maar\",\"score\":66,\"evidence\":\"Broad flat-floored crater cut into plain with raised eastern rim\"},{\"x\":716,\"y\":538,\"diameter\":48,\"type\":\"scoria_cone\",\"score\":50,\"evidence\":\"Small isolated steep mound on plain near lava flows\"},{\"x\":1085,\"y\":326,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":45,\"evidence\":\"Small mound aligned with adjacent vent chain\"},{\"x\":1160,\"y\":311,\"diameter\":58,\"type\":\"scoria_cone\",\"score\":48,\"evidence\":\"Steep mound at western end of aligned chain\"},{\"x\":1208,\"y\":322,\"diameter\":52,\"type\":\"scoria_cone\",\"score\":48,\"evidence\":\"Rounded steep mound within aligned vent chain\"},{\"x\":1264,\"y\":328,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":50,\"evidence\":\"Irregular breached cone with lobate apron, end of chain\"},{\"x\":1243,\"y\":284,\"diameter\":26,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Tiny knob beside aligned cone chain\"},{\"x\":597,\"y\":1093,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":55,\"evidence\":\"Small rounded cone in cluster on broad low shield\"},{\"x\":617,\"y\":1120,\"diameter\":48,\"type\":\"scoria_cone\",\"score\":56,\"evidence\":\"Small cone with distinct summit pit, clustered vents\"},{\"x\":673,\"y\":1148,\"diameter\":46,\"type\":\"scoria_cone\",\"score\":52,\"evidence\":\"Rounded small cone in cluster atop low shield\"},{\"x\":634,\"y\":1162,\"diameter\":38,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Low small mound on southern side of cluster\"},{\"x\":788,\"y\":1217,\"diameter\":50,\"type\":\"scoria_cone\",\"score\":32,\"evidence\":\"Low isolated mound with central pit, possibly quarried\"},{\"x\":1336,\"y\":1063,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":48,\"evidence\":\"Small rounded cone at northeast end of aligned ridge\"},{\"x\":1300,\"y\":1125,\"diameter\":70,\"type\":\"scoria_cone\",\"score\":46,\"evidence\":\"Steep peak with small summit depression along vent alignment\"},{\"x\":1279,\"y\":1167,\"diameter\":70,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Steep coalesced peak on aligned ridge, radial apron\"},{\"x\":1271,\"y\":1203,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Steep overlapping peak along northeast-trending vent alignment\"},{\"x\":1264,\"y\":1248,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Southern mound continuing the aligned cone ridge\"},{\"x\":1230,\"y\":1188,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":32,\"evidence\":\"Dissected mound flanking main aligned ridge to west\"},{\"x\":1500,\"y\":430,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Steep isolated mound partly cut by window edge\"},{\"x\":473,\"y\":1138,\"diameter\":48,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Low isolated rounded mound near cone cluster\"}]}"
+}

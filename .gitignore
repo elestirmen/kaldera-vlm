@@ -1,0 +1,10 @@
+.env
+.env.*
+*.key
+__pycache__/
+.venv/
+/results/
+/data/
+/v2/veri/
+/v2/web/
+/v2/cikti/

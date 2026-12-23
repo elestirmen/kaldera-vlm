@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y085",
+ "parti": "msgbatch_01Em7cUTqxhhB19EJDZE5m2F",
+ "ileti": "msg_011CiGhc6YLrtnvYoTeR5VLm",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.0921,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 7929,
+  "output_tokens_details": {
+   "thinking_tokens": 7857
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Harrat es-Sawad (Shuqra volcanic field), Gulf of Aden coast",
+  "country": "Yemen",
+  "latitude": 13.55,
+  "longitude": 46.1,
+  "confidence": 10
+ },
+ "ham": "{\"place\":\"Harrat es-Sawad (Shuqra volcanic field), Gulf of Aden coast\",\"country\":\"Yemen\",\"latitude\":13.55,\"longitude\":46.1,\"confidence\":10}"
+}

@@ -1,0 +1,29 @@
+{
+ "kol": "D",
+ "kod": "P001",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3dCLprgoY7BMM2cE4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025058,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1093,
+  "output_tokens_details": {
+   "thinking_tokens": 650
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": null,
+ "ham": "{\"window_score\":93,\"candidates\":[{\"x\":752,\"y\":782,\"major\":455,\"minor\":400,\"angle\":5,\"score\":93,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, radially dissected central massif with an axial trough stands inside a nearly continuous low moat, followed by curving drainage to the north, east and south and faced by inward-facing scarps to the south and southeast.\",\"against\":\"The western wall is poorly defined and dissected, and the central massif could partly be an erosional or fault-bounded upland.\"},{\"x\":328,\"y\":590,\"major\":200,\"minor\":180,\"angle\":0,\"score\":66,\"form\":\"dome_and_moat\",\"evidence\":\"A steep central peak is partly enclosed by an arcuate ridge on its east side and a smooth curved moat, with a broad volcanic plateau around it.\",\"against\":\"The outer rim is subdued and breached on the south, so it could be a single eroded volcanic cone with a small summit collapse.\"},{\"x\":410,\"y\":815,\"major\":150,\"minor\":190,\"angle\":0,\"score\":20,\"form\":\"arcuate_drainage\",\"evidence\":\"An isolated smooth oval dome is wrapped by curved channels on its west and east sides.\",\"against\":\"There is no enclosing topographic wall, and the drainage may simply divert around a small uplift or fault block.\"}]}",
+ "gecersiz": "AssertionError()"
+}

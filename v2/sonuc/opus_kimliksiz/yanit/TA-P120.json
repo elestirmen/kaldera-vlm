@@ -1,0 +1,34 @@
+{
+ "kol": "TA",
+ "kod": "P120",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMw32hpS5fEFBMjd5e",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.088614,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 7580,
+  "output_tokens_details": {
+   "thinking_tokens": 7521
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Kerdous inlier, western Anti-Atlas",
+  "country": "Morocco",
+  "latitude": 29.8,
+  "longitude": -8.9,
+  "confidence": 4
+ },
+ "ham": "{\"place\":\"Kerdous inlier, western Anti-Atlas\",\"country\":\"Morocco\",\"latitude\":29.8,\"longitude\":-8.9,\"confidence\":4}"
+}

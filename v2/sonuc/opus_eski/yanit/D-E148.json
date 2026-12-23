@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E148",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM3sjzwJ6rnYhmidPx",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020628,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 650,
+  "output_tokens_details": {
+   "thinking_tokens": 438
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 803,
+    "y": 805,
+    "major": 285,
+    "minor": 235,
+    "angle": 90,
+    "score": 35,
+    "form": "partial_ring",
+    "evidence": "A steep, smoothly curved horseshoe crest encloses a deep basin open to the north, at the hub of radiating, gently sloping ridges that resemble remnants of a dissected volcanic edifice.",
+    "against": "The crest-to-crest width is only about 4 km, and the basin is drained by a branching headwater valley like its neighbours, so an erosional amphitheatre cut into a volcano or plateau remnant is more likely than collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":803,\"y\":805,\"major\":285,\"minor\":235,\"angle\":90,\"score\":35,\"form\":\"partial_ring\",\"evidence\":\"A steep, smoothly curved horseshoe crest encloses a deep basin open to the north, at the hub of radiating, gently sloping ridges that resemble remnants of a dissected volcanic edifice.\",\"against\":\"The crest-to-crest width is only about 4 km, and the basin is drained by a branching headwater valley like its neighbours, so an erosional amphitheatre cut into a volcano or plateau remnant is more likely than collapse.\"}]}"
+}

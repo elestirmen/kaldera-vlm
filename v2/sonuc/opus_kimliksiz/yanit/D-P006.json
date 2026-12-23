@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P006",
+ "parti": "msgbatch_01V3Fcw5cWzn9AzqqJQQT3Bv",
+ "ileti": "msg_011CiGZ5KvxWyPjmstvHhX4E",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023764,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 964,
+  "output_tokens_details": {
+   "thinking_tokens": 600
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 32,
+  "candidates": [
+   {
+    "x": 205,
+    "y": 1385,
+    "major": 330,
+    "minor": 290,
+    "angle": 100,
+    "score": 30,
+    "form": "partial_ring",
+    "evidence": "A deep, rounded basin with curved inner valleys and an arcuate ridge near (265,1350) is enclosed by high massif walls on the west, south and east, suggesting a ring-fractured, eroded collapse centre.",
+    "against": "The massif is deeply dissected, so the basin may be an erosional amphitheatre or eroded intrusive ring complex, and its size is close to the 5 km minimum."
+   },
+   {
+    "x": 505,
+    "y": 585,
+    "major": 320,
+    "minor": 270,
+    "angle": 100,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "A low curved scarp on the north and east, near (620,520) to (560,650), faces a dissected high at (435,640) across a smooth low area, resembling part of a subdued ring.",
+    "against": "The arc is low and incomplete, and it could be a lava-flow margin or eroded layered rock beside an ordinary isolated volcanic or intrusive hill."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":32,\"candidates\":[{\"x\":205,\"y\":1385,\"major\":330,\"minor\":290,\"angle\":100,\"score\":30,\"form\":\"partial_ring\",\"evidence\":\"A deep, rounded basin with curved inner valleys and an arcuate ridge near (265,1350) is enclosed by high massif walls on the west, south and east, suggesting a ring-fractured, eroded collapse centre.\",\"against\":\"The massif is deeply dissected, so the basin may be an erosional amphitheatre or eroded intrusive ring complex, and its size is close to the 5 km minimum.\"},{\"x\":505,\"y\":585,\"major\":320,\"minor\":270,\"angle\":100,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"A low curved scarp on the north and east, near (620,520) to (560,650), faces a dissected high at (435,640) across a smooth low area, resembling part of a subdued ring.\",\"against\":\"The arc is low and incomplete, and it could be a lava-flow margin or eroded layered rock beside an ordinary isolated volcanic or intrusive hill.\"}]}"
+}

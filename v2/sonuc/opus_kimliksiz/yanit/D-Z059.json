@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z059",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpmtk6Svu3wyrFbNz9",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026008,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1188,
+  "output_tokens_details": {
+   "thinking_tokens": 839
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 60,
+  "candidates": [
+   {
+    "x": 105,
+    "y": 1135,
+    "major": 245,
+    "minor": 200,
+    "angle": 60,
+    "score": 60,
+    "form": "depression",
+    "evidence": "A flat, high-standing basin floor about 11 km across is enclosed by steep, rugged massifs on nearly all sides and drains through a narrow northern outlet, with cones and lobate flow-like landforms nearby.",
+    "against": "The inner margin is irregular and embayed, with wide gaps between massifs, so it could be an intermontane basin dammed by coalescing volcanoes or bounded by faults."
+   },
+   {
+    "x": 785,
+    "y": 355,
+    "major": 225,
+    "minor": 200,
+    "angle": 120,
+    "score": 36,
+    "form": "partial_ring",
+    "evidence": "A crescent of high ridges and knobs curves around the west and north of a lower interior with small central hills, while the outer western flank has radial drainage.",
+    "against": "The eastern and southeastern rim is missing and the interior drains freely east, which also fits an erosional amphitheatre in a dissected volcano or intrusion."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":60,\"candidates\":[{\"x\":105,\"y\":1135,\"major\":245,\"minor\":200,\"angle\":60,\"score\":60,\"form\":\"depression\",\"evidence\":\"A flat, high-standing basin floor about 11 km across is enclosed by steep, rugged massifs on nearly all sides and drains through a narrow northern outlet, with cones and lobate flow-like landforms nearby.\",\"against\":\"The inner margin is irregular and embayed, with wide gaps between massifs, so it could be an intermontane basin dammed by coalescing volcanoes or bounded by faults.\"},{\"x\":785,\"y\":355,\"major\":225,\"minor\":200,\"angle\":120,\"score\":36,\"form\":\"partial_ring\",\"evidence\":\"A crescent of high ridges and knobs curves around the west and north of a lower interior with small central hills, while the outer western flank has radial drainage.\",\"against\":\"The eastern and southeastern rim is missing and the interior drains freely east, which also fits an erosional amphitheatre in a dissected volcano or intrusion.\"}]}"
+}

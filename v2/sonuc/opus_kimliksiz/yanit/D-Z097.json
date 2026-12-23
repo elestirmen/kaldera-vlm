@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z097",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwno9GfcGQA1yaM67f",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022238,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 811,
+  "output_tokens_details": {
+   "thinking_tokens": 634
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 17,
+  "candidates": [
+   {
+    "x": 195,
+    "y": 1388,
+    "major": 215,
+    "minor": 175,
+    "angle": 70,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "A curved ridge at the southern foot of the large volcano wraps around a low interior on its north, east and south sides, with steep inner walls and outward-draining outer flanks.",
+    "against": "It is only about 4 to 5 km across and open to the west, so an eroded or collapsed older cone with an erosional amphitheatre explains it equally well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":17,\"candidates\":[{\"x\":195,\"y\":1388,\"major\":215,\"minor\":175,\"angle\":70,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"A curved ridge at the southern foot of the large volcano wraps around a low interior on its north, east and south sides, with steep inner walls and outward-draining outer flanks.\",\"against\":\"It is only about 4 to 5 km across and open to the west, so an eroded or collapsed older cone with an erosional amphitheatre explains it equally well.\"}]}"
+}

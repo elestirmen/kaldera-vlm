@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E014",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreENVepyBbsfAH5SbV",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021118,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 699,
+  "output_tokens_details": {
+   "thinking_tokens": 493
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 84,
+  "candidates": [
+   {
+    "x": 820,
+    "y": 850,
+    "major": 470,
+    "minor": 410,
+    "angle": 60,
+    "score": 82,
+    "form": "dome_ring",
+    "evidence": "An arcuate chain of steep peaks curves around the northwest and north, continues through domes to the east and south, and encloses low ground at the apex of a broad, gently sloping plateau with strongly radial drainage, like an ignimbrite shield.",
+    "against": "The interior is crowded with peaks and valleys, the southwest side is open, and no continuous topographic wall is visible, so a cluster of eroded cones or domes is possible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":84,\"candidates\":[{\"x\":820,\"y\":850,\"major\":470,\"minor\":410,\"angle\":60,\"score\":82,\"form\":\"dome_ring\",\"evidence\":\"An arcuate chain of steep peaks curves around the northwest and north, continues through domes to the east and south, and encloses low ground at the apex of a broad, gently sloping plateau with strongly radial drainage, like an ignimbrite shield.\",\"against\":\"The interior is crowded with peaks and valleys, the southwest side is open, and no continuous topographic wall is visible, so a cluster of eroded cones or domes is possible.\"}]}"
+}

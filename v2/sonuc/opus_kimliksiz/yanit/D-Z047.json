@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z047",
+ "parti": "msgbatch_01V3Fcw5cWzn9AzqqJQQT3Bv",
+ "ileti": "msg_011CiGZ5LGYwfjhbU1r79r9Q",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023094,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 897,
+  "output_tokens_details": {
+   "thinking_tokens": 582
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 625,
+    "y": 1405,
+    "major": 175,
+    "minor": 140,
+    "angle": 60,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "A compact cluster of high, rugged hills partly encloses a lower interior near (610,1390), which drains through a narrow breach to the northeast, with radial slopes outside.",
+    "against": "The enclosed low is small and irregular with no continuous inner scarp, so an eroded volcanic edifice or erosional amphitheatre explains it equally well."
+   },
+   {
+    "x": 1035,
+    "y": 545,
+    "major": 225,
+    "minor": 205,
+    "angle": 90,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "High ridges curve around the north, east and south of a west-facing embayment, with an isolated hill at (1000,540) near its centre.",
+    "against": "The west side is fully open, the ridges branch as ordinary erosional spurs, and there is no moat or annular drainage."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":625,\"y\":1405,\"major\":175,\"minor\":140,\"angle\":60,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"A compact cluster of high, rugged hills partly encloses a lower interior near (610,1390), which drains through a narrow breach to the northeast, with radial slopes outside.\",\"against\":\"The enclosed low is small and irregular with no continuous inner scarp, so an eroded volcanic edifice or erosional amphitheatre explains it equally well.\"},{\"x\":1035,\"y\":545,\"major\":225,\"minor\":205,\"angle\":90,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"High ridges curve around the north, east and south of a west-facing embayment, with an isolated hill at (1000,540) near its centre.\",\"against\":\"The west side is fully open, the ridges branch as ordinary erosional spurs, and there is no moat or annular drainage.\"}]}"
+}

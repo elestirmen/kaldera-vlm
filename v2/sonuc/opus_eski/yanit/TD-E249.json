@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E249",
+ "parti": "msgbatch_01Jr3cjrhFwRoW58UTeFzmXd",
+ "ileti": "msg_011CiGsXo2CdZBV1SywCH7Mn",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.105474,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 9266,
+  "output_tokens_details": {
+   "thinking_tokens": 9208
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Upper Logar River valley, Wardak Province",
+  "country": "Afghanistan",
+  "latitude": 34.1,
+  "longitude": 68.4,
+  "confidence": 6
+ },
+ "ham": "{\"place\":\"Upper Logar River valley, Wardak Province\",\"country\":\"Afghanistan\",\"latitude\":34.1,\"longitude\":68.4,\"confidence\":6}"
+}

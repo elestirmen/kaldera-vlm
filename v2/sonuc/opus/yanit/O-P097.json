@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P097",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN3pbe4mWEfjFhyCfR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025618,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1149,
+  "output_tokens_details": {
+   "thinking_tokens": 817
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 860,
+    "y": 340,
+    "major": 840,
+    "minor": 620,
+    "angle": 5,
+    "score": 49,
+    "form": "dome_and_moat",
+    "evidence": "A broad, smooth, radially furrowed oval dome with a faulted eastern crest is encircled by low flat basins to the north, west, south and east, with higher massifs beyond the moat to the west and north.",
+    "against": "The outer wall is discontinuous, especially to the south and east, and the asymmetric dome could be a tilted fault block or growing fold within a tectonic basin."
+   },
+   {
+    "x": 655,
+    "y": 1345,
+    "major": 175,
+    "minor": 145,
+    "angle": 40,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "A steep curved scarp encloses a small flat-floored low on its northern and western sides, below a smooth outer upland.",
+    "against": "The enclosed low is only about 4 km across and open to the southeast, so a breached crater, landslide scar or erosional amphitheatre is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":860,\"y\":340,\"major\":840,\"minor\":620,\"angle\":5,\"score\":49,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, smooth, radially furrowed oval dome with a faulted eastern crest is encircled by low flat basins to the north, west, south and east, with higher massifs beyond the moat to the west and north.\",\"against\":\"The outer wall is discontinuous, especially to the south and east, and the asymmetric dome could be a tilted fault block or growing fold within a tectonic basin.\"},{\"x\":655,\"y\":1345,\"major\":175,\"minor\":145,\"angle\":40,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"A steep curved scarp encloses a small flat-floored low on its northern and western sides, below a smooth outer upland.\",\"against\":\"The enclosed low is only about 4 km across and open to the southeast, so a breached crater, landslide scar or erosional amphitheatre is more likely.\"}]}"
+}

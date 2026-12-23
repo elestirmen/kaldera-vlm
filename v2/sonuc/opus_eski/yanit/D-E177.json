@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E177",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWk85XiGsh83u7Vp2",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023414,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 929,
+  "output_tokens_details": {
+   "thinking_tokens": 594
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 990,
+    "y": 935,
+    "major": 480,
+    "minor": 400,
+    "angle": 10,
+    "score": 46,
+    "form": "arcuate_drainage",
+    "evidence": "A deep, smoothly curved valley and parallel arcuate ridge wrap the west and southwest sides, continuing as a moat-like low along the south around a dissected interior with a high central-eastern massif.",
+    "against": "The north and northeast margins are poorly closed, and the curved valley and ridges could follow folds or faults in a tectonically deformed belt."
+   },
+   {
+    "x": 1293,
+    "y": 574,
+    "major": 150,
+    "minor": 118,
+    "angle": -5,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "An isolated near-circular massif about 9 km across has a raised rim around a lower, gently sloping interior, with a curved drainage hugging its southern foot.",
+    "against": "The interior is shallow and stands above the surrounding plain, so it may be an eroded pluton, ring intrusion or small structural basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":990,\"y\":935,\"major\":480,\"minor\":400,\"angle\":10,\"score\":46,\"form\":\"arcuate_drainage\",\"evidence\":\"A deep, smoothly curved valley and parallel arcuate ridge wrap the west and southwest sides, continuing as a moat-like low along the south around a dissected interior with a high central-eastern massif.\",\"against\":\"The north and northeast margins are poorly closed, and the curved valley and ridges could follow folds or faults in a tectonically deformed belt.\"},{\"x\":1293,\"y\":574,\"major\":150,\"minor\":118,\"angle\":-5,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"An isolated near-circular massif about 9 km across has a raised rim around a lower, gently sloping interior, with a curved drainage hugging its southern foot.\",\"against\":\"The interior is shallow and stands above the surrounding plain, so it may be an eroded pluton, ring intrusion or small structural basin.\"}]}"
+}

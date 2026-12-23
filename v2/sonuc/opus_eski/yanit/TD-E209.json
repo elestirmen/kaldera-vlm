@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E209",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryf5ZxBk9u9j7k3rqh",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.0861,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 7329,
+  "output_tokens_details": {
+   "thinking_tokens": 7240
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Comboyne Plateau and Manning Valley to Camden Haven, Mid North Coast, New South Wales (window appears rotated, north not up)",
+  "country": "Australia",
+  "latitude": -31.68,
+  "longitude": 152.48,
+  "confidence": 93
+ },
+ "ham": "{\"place\":\"Comboyne Plateau and Manning Valley to Camden Haven, Mid North Coast, New South Wales (window appears rotated, north not up)\",\"country\":\"Australia\",\"latitude\":-31.68,\"longitude\":152.48,\"confidence\":93}"
+}

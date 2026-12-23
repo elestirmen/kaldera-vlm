@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E209",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZLWhpiF27Q3U5km8",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021354,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 723,
+  "output_tokens_details": {
+   "thinking_tokens": 527
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 735,
+    "y": 948,
+    "major": 390,
+    "minor": 335,
+    "angle": 10,
+    "score": 48,
+    "form": "partial_ring",
+    "evidence": "An arcuate ridge curves around the north and northwest, joins high dissected ground on the east, and encloses a lower, dissected basin with an isolated central massif near (685,1010) and curved drainage on its west side.",
+    "against": "The southern and southwestern margin is open and poorly defined, and the arc could be the erosional edge of a lava-capped plateau or a differentially eroded pluton or fold."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":735,\"y\":948,\"major\":390,\"minor\":335,\"angle\":10,\"score\":48,\"form\":\"partial_ring\",\"evidence\":\"An arcuate ridge curves around the north and northwest, joins high dissected ground on the east, and encloses a lower, dissected basin with an isolated central massif near (685,1010) and curved drainage on its west side.\",\"against\":\"The southern and southwestern margin is open and poorly defined, and the arc could be the erosional edge of a lava-capped plateau or a differentially eroded pluton or fold.\"}]}"
+}

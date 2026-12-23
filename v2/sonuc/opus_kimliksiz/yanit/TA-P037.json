@@ -1,0 +1,34 @@
+{
+ "kol": "TA",
+ "kod": "P037",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZs3kPZYYj3KRxph7w",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.029154,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 1634,
+  "output_tokens_details": {
+   "thinking_tokens": 1564
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Deriba Caldera, Jebel Marra (Marrah Mountains), Darfur",
+  "country": "Sudan",
+  "latitude": 13.0,
+  "longitude": 24.27,
+  "confidence": 85
+ },
+ "ham": "{\"place\":\"Deriba Caldera, Jebel Marra (Marrah Mountains), Darfur\",\"country\":\"Sudan\",\"latitude\":13.0,\"longitude\":24.27,\"confidence\":85}"
+}

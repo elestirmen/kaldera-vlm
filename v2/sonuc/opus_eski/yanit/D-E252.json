@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E252",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1spy5wFGXRG4HzPLu",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025594,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1147,
+  "output_tokens_details": {
+   "thinking_tokens": 814
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 805,
+    "y": 905,
+    "major": 540,
+    "minor": 450,
+    "angle": 80,
+    "score": 34,
+    "form": "dome_and_moat",
+    "evidence": "A high, radially dissected central massif is flanked by a low curved apron on the east, with drainage wrapping around it and a long ridge at x~1040 plus a raised plateau edge on the west as possible rim remnants.",
+    "against": "The massif may simply be an eroded stratovolcano on a volcanic plateau, since the eastern ridge is nearly straight and rift-parallel and no inward-facing scarp closes on the south or west."
+   },
+   {
+    "x": 686,
+    "y": 1332,
+    "major": 95,
+    "minor": 85,
+    "angle": 60,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "A small isolated highland has ridges arranged roughly in a ring around a lower, dissected interior.",
+    "against": "It is barely above 5 km across and fits an eroded single volcanic cone with an enlarged, breached summit crater."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":805,\"y\":905,\"major\":540,\"minor\":450,\"angle\":80,\"score\":34,\"form\":\"dome_and_moat\",\"evidence\":\"A high, radially dissected central massif is flanked by a low curved apron on the east, with drainage wrapping around it and a long ridge at x~1040 plus a raised plateau edge on the west as possible rim remnants.\",\"against\":\"The massif may simply be an eroded stratovolcano on a volcanic plateau, since the eastern ridge is nearly straight and rift-parallel and no inward-facing scarp closes on the south or west.\"},{\"x\":686,\"y\":1332,\"major\":95,\"minor\":85,\"angle\":60,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"A small isolated highland has ridges arranged roughly in a ring around a lower, dissected interior.\",\"against\":\"It is barely above 5 km across and fits an eroded single volcanic cone with an enlarged, breached summit crater.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E141",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1ys7NGwZ46nXeuWjk",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027128,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1300,
+  "output_tokens_details": {
+   "thinking_tokens": 982
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 40,
+  "candidates": [
+   {
+    "x": 875,
+    "y": 25,
+    "major": 430,
+    "minor": 310,
+    "angle": 10,
+    "score": 38,
+    "form": "partial_ring",
+    "evidence": "A flat-floored basin at the top edge is bounded on the south by a continuous arcuate ridge, with a short steep inner side and long gullied outer slopes fanning southward like a truncated volcanic flank.",
+    "against": "The northern half lies outside the window or is low and open, so the arc could be a tectonic basin margin or coalesced eroded volcanoes."
+   },
+   {
+    "x": 478,
+    "y": 498,
+    "major": 150,
+    "minor": 135,
+    "angle": 90,
+    "score": 15,
+    "form": "dome_and_moat",
+    "evidence": "A rounded central hill is partly encircled by a low moat and an arcuate hill ridge on its north and northeast sides.",
+    "against": "It is barely above the size limit, and deep stream incision along a dissected plateau edge could isolate such a hill without collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":40,\"candidates\":[{\"x\":875,\"y\":25,\"major\":430,\"minor\":310,\"angle\":10,\"score\":38,\"form\":\"partial_ring\",\"evidence\":\"A flat-floored basin at the top edge is bounded on the south by a continuous arcuate ridge, with a short steep inner side and long gullied outer slopes fanning southward like a truncated volcanic flank.\",\"against\":\"The northern half lies outside the window or is low and open, so the arc could be a tectonic basin margin or coalesced eroded volcanoes.\"},{\"x\":478,\"y\":498,\"major\":150,\"minor\":135,\"angle\":90,\"score\":15,\"form\":\"dome_and_moat\",\"evidence\":\"A rounded central hill is partly encircled by a low moat and an arcuate hill ridge on its north and northeast sides.\",\"against\":\"It is barely above the size limit, and deep stream incision along a dissected plateau edge could isolate such a hill without collapse.\"}]}"
+}

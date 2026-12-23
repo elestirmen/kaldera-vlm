@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "P002",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN48Cu4fm4qr8oRdnS",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023958,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 983,
+  "output_tokens_details": {
+   "thinking_tokens": 535
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 562,
+    "y": 252,
+    "major": 170,
+    "minor": 125,
+    "angle": 15,
+    "score": 50,
+    "form": "depression",
+    "evidence": "A smooth, steep-walled arcuate rim encloses a low basin about 5-6 km wide inside a radially dissected volcanic edifice, with long ridges flanking an eastern breach.",
+    "against": "The size is near the 5 km minimum, and the open eastern side fits an erosionally enlarged crater or sector collapse of a single cone."
+   },
+   {
+    "x": 945,
+    "y": 1432,
+    "major": 145,
+    "minor": 125,
+    "angle": 90,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "High ridges on the west, north and east curve around a deeply incised central basin in a large edifice with radial outer spurs.",
+    "against": "The basin is small, dendritically dissected and open to the south, as expected for an erosional amphitheatre in an old stratovolcano."
+   },
+   {
+    "x": 435,
+    "y": 1095,
+    "major": 190,
+    "minor": 140,
+    "angle": 60,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "A curved high ridge on the west and north partly encloses a lower interior that drains southeast within a broad, radially dissected massif.",
+    "against": "The interior is a set of branching valleys with no flat floor or closed rim, so headward erosion of a composite volcano explains it well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":562,\"y\":252,\"major\":170,\"minor\":125,\"angle\":15,\"score\":50,\"form\":\"depression\",\"evidence\":\"A smooth, steep-walled arcuate rim encloses a low basin about 5-6 km wide inside a radially dissected volcanic edifice, with long ridges flanking an eastern breach.\",\"against\":\"The size is near the 5 km minimum, and the open eastern side fits an erosionally enlarged crater or sector collapse of a single cone.\"},{\"x\":945,\"y\":1432,\"major\":145,\"minor\":125,\"angle\":90,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"High ridges on the west, north and east curve around a deeply incised central basin in a large edifice with radial outer spurs.\",\"against\":\"The basin is small, dendritically dissected and open to the south, as expected for an erosional amphitheatre in an old stratovolcano.\"},{\"x\":435,\"y\":1095,\"major\":190,\"minor\":140,\"angle\":60,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"A curved high ridge on the west and north partly encloses a lower interior that drains southeast within a broad, radially dissected massif.\",\"against\":\"The interior is a set of branching valleys with no flat floor or closed rim, so headward erosion of a composite volcano explains it well.\"}]}"
+}

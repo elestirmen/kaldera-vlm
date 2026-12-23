@@ -1,0 +1,39 @@
+{
+ "kol": "V",
+ "kod": "V361",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6suqYCCqEGwLK2UkSq",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.017846,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 399,
+  "output_tokens_details": {
+   "thinking_tokens": 324
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 328,
+    "y": 1447,
+    "diameter": 72,
+    "type": "scoria_cone",
+    "score": 24,
+    "evidence": "Isolated rounded steep mound on rough plateau, no clear crater"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":328,\"y\":1447,\"diameter\":72,\"type\":\"scoria_cone\",\"score\":24,\"evidence\":\"Isolated rounded steep mound on rough plateau, no clear crater\"}]}"
+}

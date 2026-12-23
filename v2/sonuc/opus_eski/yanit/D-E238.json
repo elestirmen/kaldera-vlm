@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E238",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCWsLKrvgen2e9DL9",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023248,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 912,
+  "output_tokens_details": {
+   "thinking_tokens": 578
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 728,
+    "y": 755,
+    "major": 310,
+    "minor": 265,
+    "angle": 100,
+    "score": 48,
+    "form": "depression",
+    "evidence": "A deeply cut basin about 10 km wide is enclosed by high crests on the west, south and east, with long radial ridges and valleys descending the outer western flank from a steep inward-facing scarp.",
+    "against": "The floor is thoroughly dissected and drains north through a wide valley, so it could be an erosional amphitheatre in the core of a large volcano or a fault-bounded scarp."
+   },
+   {
+    "x": 1040,
+    "y": 915,
+    "major": 370,
+    "minor": 300,
+    "angle": 80,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "A flat-floored lowland with small isolated hills is bordered by a high ridge on the north and by dissected uplands on the east and west.",
+    "against": "The margin is irregular and the floor continues south into a long valley, which fits a sediment-filled tectonic or erosional basin better than a collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":728,\"y\":755,\"major\":310,\"minor\":265,\"angle\":100,\"score\":48,\"form\":\"depression\",\"evidence\":\"A deeply cut basin about 10 km wide is enclosed by high crests on the west, south and east, with long radial ridges and valleys descending the outer western flank from a steep inward-facing scarp.\",\"against\":\"The floor is thoroughly dissected and drains north through a wide valley, so it could be an erosional amphitheatre in the core of a large volcano or a fault-bounded scarp.\"},{\"x\":1040,\"y\":915,\"major\":370,\"minor\":300,\"angle\":80,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"A flat-floored lowland with small isolated hills is bordered by a high ridge on the north and by dissected uplands on the east and west.\",\"against\":\"The margin is irregular and the floor continues south into a long valley, which fits a sediment-filled tectonic or erosional basin better than a collapse.\"}]}"
+}

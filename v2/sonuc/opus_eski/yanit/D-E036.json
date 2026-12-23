@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E036",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWra1DHaSjp8stbz6",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024398,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1027,
+  "output_tokens_details": {
+   "thinking_tokens": 692
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 77,
+  "candidates": [
+   {
+    "x": 205,
+    "y": 265,
+    "major": 420,
+    "minor": 265,
+    "angle": 2,
+    "score": 76,
+    "form": "partial_ring",
+    "evidence": "A continuous scalloped, steep inward-facing scarp bounds a very flat floor on the north, with gentle radially dissected volcanic slopes falling away outside it.",
+    "against": "The southern wall is missing or buried by lavas, and the flat floor merges south-west with a wider basin, so a fault-bounded basin or sector collapse is possible."
+   },
+   {
+    "x": 375,
+    "y": 640,
+    "major": 350,
+    "minor": 300,
+    "angle": 10,
+    "score": 36,
+    "form": "partial_ring",
+    "evidence": "An arcuate northern ridge with outward-draining flanks and a steep south-facing inner side encloses a raised, subdued floor beside a younger central massif.",
+    "against": "Only the northern and north-eastern arc is clear, and the ridge may simply be overlapping eroded cones or a glacial or erosional amphitheatre."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":77,\"candidates\":[{\"x\":205,\"y\":265,\"major\":420,\"minor\":265,\"angle\":2,\"score\":76,\"form\":\"partial_ring\",\"evidence\":\"A continuous scalloped, steep inward-facing scarp bounds a very flat floor on the north, with gentle radially dissected volcanic slopes falling away outside it.\",\"against\":\"The southern wall is missing or buried by lavas, and the flat floor merges south-west with a wider basin, so a fault-bounded basin or sector collapse is possible.\"},{\"x\":375,\"y\":640,\"major\":350,\"minor\":300,\"angle\":10,\"score\":36,\"form\":\"partial_ring\",\"evidence\":\"An arcuate northern ridge with outward-draining flanks and a steep south-facing inner side encloses a raised, subdued floor beside a younger central massif.\",\"against\":\"Only the northern and north-eastern arc is clear, and the ridge may simply be overlapping eroded cones or a glacial or erosional amphitheatre.\"}]}"
+}

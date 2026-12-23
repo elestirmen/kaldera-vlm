@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "P008",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwo6W9fdb15ksfsg8E",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.029104,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1498,
+  "output_tokens_details": {
+   "thinking_tokens": 1060
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 27,
+  "candidates": [
+   {
+    "x": 1115,
+    "y": 625,
+    "major": 300,
+    "minor": 250,
+    "angle": 70,
+    "score": 21,
+    "form": "arcuate_drainage",
+    "evidence": "A smooth, probably volcanic upland has curved, near-concentric streams bending from north to west inside a high arcuate divide on its east and north-east sides.",
+    "against": "There is no closed rim or clear collapse floor, and the pattern fits a dissected volcanic flank cut back by headward erosion on the east."
+   },
+   {
+    "x": 1115,
+    "y": 1325,
+    "major": 290,
+    "minor": 190,
+    "angle": 10,
+    "score": 15,
+    "form": "partial_ring",
+    "evidence": "Isolated steep hills to the west, north and east partly enclose a smoother low area beside the volcanic plain.",
+    "against": "The hills are discontinuous and of differing form, and the southern side is a river canyon, so separate domes or erosional remnants are equally likely."
+   },
+   {
+    "x": 895,
+    "y": 1155,
+    "major": 115,
+    "minor": 85,
+    "angle": 70,
+    "score": 14,
+    "form": "depression",
+    "evidence": "The summit of a broad, radially drained volcano is split into opposing ridges around a central valley that opens southward.",
+    "against": "The hollow is narrow and near the 5 km limit, so it fits an eroded summit crater or a small flank collapse better than a caldera."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":27,\"candidates\":[{\"x\":1115,\"y\":625,\"major\":300,\"minor\":250,\"angle\":70,\"score\":21,\"form\":\"arcuate_drainage\",\"evidence\":\"A smooth, probably volcanic upland has curved, near-concentric streams bending from north to west inside a high arcuate divide on its east and north-east sides.\",\"against\":\"There is no closed rim or clear collapse floor, and the pattern fits a dissected volcanic flank cut back by headward erosion on the east.\"},{\"x\":1115,\"y\":1325,\"major\":290,\"minor\":190,\"angle\":10,\"score\":15,\"form\":\"partial_ring\",\"evidence\":\"Isolated steep hills to the west, north and east partly enclose a smoother low area beside the volcanic plain.\",\"against\":\"The hills are discontinuous and of differing form, and the southern side is a river canyon, so separate domes or erosional remnants are equally likely.\"},{\"x\":895,\"y\":1155,\"major\":115,\"minor\":85,\"angle\":70,\"score\":14,\"form\":\"depression\",\"evidence\":\"The summit of a broad, radially drained volcano is split into opposing ridges around a central valley that opens southward.\",\"against\":\"The hollow is narrow and near the 5 km limit, so it fits an eroded summit crater or a small flank collapse better than a caldera.\"}]}"
+}

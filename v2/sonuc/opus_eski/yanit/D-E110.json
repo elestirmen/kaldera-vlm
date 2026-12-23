@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E110",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCKTy6rAHLx5PabFS",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023274,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 915,
+  "output_tokens_details": {
+   "thinking_tokens": 578
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 755,
+    "y": 472,
+    "major": 330,
+    "minor": 215,
+    "angle": 38,
+    "score": 22,
+    "form": "dome_and_moat",
+    "evidence": "A smooth, isolated oval upland with coarse internal ridges stands above its surroundings, and valleys curve around its northern, southwestern and eastern margins.",
+    "against": "Its long axis follows the regional northwest structural grain and there is no outer rim, so a pluton, a resistant folded block or a fault-bounded block is equally likely."
+   },
+   {
+    "x": 770,
+    "y": 1050,
+    "major": 310,
+    "minor": 270,
+    "angle": 100,
+    "score": 15,
+    "form": "depression",
+    "evidence": "A low-relief basin about 11 to 12 km across is partly enclosed by high ground to the northwest, an arcuate ridge to the north and an escarpment crest to the east.",
+    "against": "The basin drains south through a dissected margin and lacks a continuous inward-facing scarp or central dome, which fits headward erosion behind the escarpment."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":755,\"y\":472,\"major\":330,\"minor\":215,\"angle\":38,\"score\":22,\"form\":\"dome_and_moat\",\"evidence\":\"A smooth, isolated oval upland with coarse internal ridges stands above its surroundings, and valleys curve around its northern, southwestern and eastern margins.\",\"against\":\"Its long axis follows the regional northwest structural grain and there is no outer rim, so a pluton, a resistant folded block or a fault-bounded block is equally likely.\"},{\"x\":770,\"y\":1050,\"major\":310,\"minor\":270,\"angle\":100,\"score\":15,\"form\":\"depression\",\"evidence\":\"A low-relief basin about 11 to 12 km across is partly enclosed by high ground to the northwest, an arcuate ridge to the north and an escarpment crest to the east.\",\"against\":\"The basin drains south through a dissected margin and lacks a continuous inward-facing scarp or central dome, which fits headward erosion behind the escarpment.\"}]}"
+}

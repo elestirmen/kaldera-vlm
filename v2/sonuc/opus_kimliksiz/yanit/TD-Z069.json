@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Z069",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZtsdhUpu3hhCDBDL7",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.07855,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 6574,
+  "output_tokens_details": {
+   "thinking_tokens": 6520
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Dhamar-Rada volcanic field",
+  "country": "Yemen",
+  "latitude": 14.5,
+  "longitude": 44.7,
+  "confidence": 7
+ },
+ "ham": "{\"place\":\"Dhamar-Rada volcanic field\",\"country\":\"Yemen\",\"latitude\":14.5,\"longitude\":44.7,\"confidence\":7}"
+}

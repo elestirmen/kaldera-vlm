@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E020",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoXEdotwGhnJBHpw8P",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024248,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1012,
+  "output_tokens_details": {
+   "thinking_tokens": 687
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 588,
+    "y": 875,
+    "major": 350,
+    "minor": 270,
+    "angle": 65,
+    "score": 38,
+    "form": "dome_ring",
+    "evidence": "Isolated steep dome-like hills form a broken oval at the south-west, south and east, closed to the north-west by the eroded volcano's high ridge, around lower dissected ground with curving drainage.",
+    "against": "The interior is irregular and partly high, there is no continuous inward-facing scarp, and the hills may be unrelated flank domes or erosional remnants."
+   },
+   {
+    "x": 515,
+    "y": 765,
+    "major": 180,
+    "minor": 150,
+    "angle": 100,
+    "score": 33,
+    "form": "depression",
+    "evidence": "An arcuate crest with radial outer ridges encloses a rugged summit basin about 5 to 6 km across, drained through a single breach to the south.",
+    "against": "The size is marginal, and the breached, gullied hollow fits an erosional amphitheatre or sector collapse on a single old cone."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":588,\"y\":875,\"major\":350,\"minor\":270,\"angle\":65,\"score\":38,\"form\":\"dome_ring\",\"evidence\":\"Isolated steep dome-like hills form a broken oval at the south-west, south and east, closed to the north-west by the eroded volcano's high ridge, around lower dissected ground with curving drainage.\",\"against\":\"The interior is irregular and partly high, there is no continuous inward-facing scarp, and the hills may be unrelated flank domes or erosional remnants.\"},{\"x\":515,\"y\":765,\"major\":180,\"minor\":150,\"angle\":100,\"score\":33,\"form\":\"depression\",\"evidence\":\"An arcuate crest with radial outer ridges encloses a rugged summit basin about 5 to 6 km across, drained through a single breach to the south.\",\"against\":\"The size is marginal, and the breached, gullied hollow fits an erosional amphitheatre or sector collapse on a single old cone.\"}]}"
+}

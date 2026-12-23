@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y059",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqLXy6US9RhshaJ1J7",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022738,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 861,
+  "output_tokens_details": {
+   "thinking_tokens": 535
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 420,
+    "y": 682,
+    "major": 185,
+    "minor": 150,
+    "angle": 10,
+    "score": 20,
+    "form": "dome_and_moat",
+    "evidence": "A small lowland around an isolated steep peak near (415,655) is partly enclosed by an arcuate band of low hills on the south and east, with the main river curving past the west side.",
+    "against": "The ring is small, irregular and open to the north, and could be differential erosion of faulted hills beside an incised river."
+   },
+   {
+    "x": 850,
+    "y": 245,
+    "major": 270,
+    "minor": 220,
+    "angle": 20,
+    "score": 14,
+    "form": "depression",
+    "evidence": "A smooth, high-level basin is bordered by clusters of high peaks to the west, south and east, giving a crudely enclosed upland floor.",
+    "against": "The floor slopes and drains openly to the north and the bordering peaks form irregular dissected ridges, not a curved inward-facing wall, so an intermontane erosional or tilted-block basin is likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":420,\"y\":682,\"major\":185,\"minor\":150,\"angle\":10,\"score\":20,\"form\":\"dome_and_moat\",\"evidence\":\"A small lowland around an isolated steep peak near (415,655) is partly enclosed by an arcuate band of low hills on the south and east, with the main river curving past the west side.\",\"against\":\"The ring is small, irregular and open to the north, and could be differential erosion of faulted hills beside an incised river.\"},{\"x\":850,\"y\":245,\"major\":270,\"minor\":220,\"angle\":20,\"score\":14,\"form\":\"depression\",\"evidence\":\"A smooth, high-level basin is bordered by clusters of high peaks to the west, south and east, giving a crudely enclosed upland floor.\",\"against\":\"The floor slopes and drains openly to the north and the bordering peaks form irregular dissected ridges, not a curved inward-facing wall, so an intermontane erosional or tilted-block basin is likely.\"}]}"
+}

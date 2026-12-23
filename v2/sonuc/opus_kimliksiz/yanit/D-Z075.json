@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z075",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXeviutRhErzhYq6DkR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022198,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 807,
+  "output_tokens_details": {
+   "thinking_tokens": 452
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 475,
+    "y": 880,
+    "major": 400,
+    "minor": 310,
+    "angle": 10,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "A cluster of steep, flat-topped and domal highs near (400,840), (350,900), (445,985), (565,985) and (620,870) loosely encircles a deeply incised low that drains north through a narrow outlet.",
+    "against": "The low is made of branching erosional valleys cut into the plateau edge, with no continuous inward-facing scarp, and the highs could be separate domes or lava remnants."
+   },
+   {
+    "x": 85,
+    "y": 885,
+    "major": 400,
+    "minor": 330,
+    "angle": 90,
+    "score": 12,
+    "form": "dome_and_moat",
+    "evidence": "A high, rugged central massif near (65,890) is partly surrounded by lower ground, with a raised plateau shoulder to the east and small hills to the north.",
+    "against": "The massif looks like a constructional volcano on a lava plateau, and the apparent moat is shallow, has no clear bounding scarp and is cut off by the window edge."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":475,\"y\":880,\"major\":400,\"minor\":310,\"angle\":10,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"A cluster of steep, flat-topped and domal highs near (400,840), (350,900), (445,985), (565,985) and (620,870) loosely encircles a deeply incised low that drains north through a narrow outlet.\",\"against\":\"The low is made of branching erosional valleys cut into the plateau edge, with no continuous inward-facing scarp, and the highs could be separate domes or lava remnants.\"},{\"x\":85,\"y\":885,\"major\":400,\"minor\":330,\"angle\":90,\"score\":12,\"form\":\"dome_and_moat\",\"evidence\":\"A high, rugged central massif near (65,890) is partly surrounded by lower ground, with a raised plateau shoulder to the east and small hills to the north.\",\"against\":\"The massif looks like a constructional volcano on a lava plateau, and the apparent moat is shallow, has no clear bounding scarp and is cut off by the window edge.\"}]}"
+}

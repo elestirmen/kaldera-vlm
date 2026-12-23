@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E104",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM3sjm61HnNTHPSdkb",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027404,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1328,
+  "output_tokens_details": {
+   "thinking_tokens": 1021
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 200,
+    "y": 1272,
+    "major": 88,
+    "minor": 80,
+    "angle": 0,
+    "score": 50,
+    "form": "partial_ring",
+    "evidence": "A nearly circular raised rim about 5.5 km across encloses a flat low floor, with a curved inner moat on the northeast side and gentle outer slopes.",
+    "against": "It is close to the minimum size and could be a large maar, tuff ring or impact crater, and the southern rim is subdued."
+   },
+   {
+    "x": 812,
+    "y": 428,
+    "major": 88,
+    "minor": 70,
+    "angle": 10,
+    "score": 44,
+    "form": "depression",
+    "evidence": "A rounded, flat-floored depression with an arcuate scarp cuts the crest of a gently sloping upland, and a steep radial cone sits on its southwest margin.",
+    "against": "It is only about 5 km across and may be a maar or a gap in the tilted escarpment partly dammed by the later cone."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":200,\"y\":1272,\"major\":88,\"minor\":80,\"angle\":0,\"score\":50,\"form\":\"partial_ring\",\"evidence\":\"A nearly circular raised rim about 5.5 km across encloses a flat low floor, with a curved inner moat on the northeast side and gentle outer slopes.\",\"against\":\"It is close to the minimum size and could be a large maar, tuff ring or impact crater, and the southern rim is subdued.\"},{\"x\":812,\"y\":428,\"major\":88,\"minor\":70,\"angle\":10,\"score\":44,\"form\":\"depression\",\"evidence\":\"A rounded, flat-floored depression with an arcuate scarp cuts the crest of a gently sloping upland, and a steep radial cone sits on its southwest margin.\",\"against\":\"It is only about 5 km across and may be a maar or a gap in the tilted escarpment partly dammed by the later cone.\"}]}"
+}

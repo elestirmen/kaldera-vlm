@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P103",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2haFKMtgZfvdHZ1R",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022478,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 835,
+  "output_tokens_details": {
+   "thinking_tokens": 504
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 1345,
+    "y": 650,
+    "major": 240,
+    "minor": 200,
+    "angle": 40,
+    "score": 14,
+    "form": "arcuate_drainage",
+    "evidence": "A curved, deep valley wraps the west and southwest sides of a compact, rough-textured upland near (1350,640), resembling a partial moat around a central block.",
+    "against": "The arc is open to the north and east, has the trough form of nearby glacial valleys, and lacks a matching outer rim."
+   },
+   {
+    "x": 665,
+    "y": 810,
+    "major": 440,
+    "minor": 360,
+    "angle": 30,
+    "score": 10,
+    "form": "inverted_relief",
+    "evidence": "A broad, smooth, resistant plateau stands above valleys that curve around its north and northeast margins, contrasting with the sharply dissected ranges nearby.",
+    "against": "The surface slopes steadily southwest like a tilted lava plateau or shield flank, and its bounding valleys are ordinary glacial troughs with no inward-facing ring scarp."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":1345,\"y\":650,\"major\":240,\"minor\":200,\"angle\":40,\"score\":14,\"form\":\"arcuate_drainage\",\"evidence\":\"A curved, deep valley wraps the west and southwest sides of a compact, rough-textured upland near (1350,640), resembling a partial moat around a central block.\",\"against\":\"The arc is open to the north and east, has the trough form of nearby glacial valleys, and lacks a matching outer rim.\"},{\"x\":665,\"y\":810,\"major\":440,\"minor\":360,\"angle\":30,\"score\":10,\"form\":\"inverted_relief\",\"evidence\":\"A broad, smooth, resistant plateau stands above valleys that curve around its north and northeast margins, contrasting with the sharply dissected ranges nearby.\",\"against\":\"The surface slopes steadily southwest like a tilted lava plateau or shield flank, and its bounding valleys are ordinary glacial troughs with no inward-facing ring scarp.\"}]}"
+}

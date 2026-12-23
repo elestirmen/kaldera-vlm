@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E201",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreEJH54yqmTogHe84A",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025918,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1179,
+  "output_tokens_details": {
+   "thinking_tokens": 868
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 636,
+    "y": 660,
+    "major": 175,
+    "minor": 125,
+    "angle": 95,
+    "score": 35,
+    "form": "depression",
+    "evidence": "The summit of a large, radially dissected volcano is hollowed by a steep-walled, elongated basin ringed by high crests and drained by a single deep gorge to the south.",
+    "against": "The hollow is narrow and valley-like, partly obscured by missing data, and could be a glacial or erosional amphitheatre or a flank-collapse scar."
+   },
+   {
+    "x": 515,
+    "y": 110,
+    "major": 190,
+    "minor": 130,
+    "angle": 20,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "A low, flat-floored embayment is bounded on the west and south by a curved, steep, high ridge.",
+    "against": "The floor opens broadly to the north-east and connects with neighbouring valleys, which fits an erosional or fault-bounded basin between dissected uplands."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":636,\"y\":660,\"major\":175,\"minor\":125,\"angle\":95,\"score\":35,\"form\":\"depression\",\"evidence\":\"The summit of a large, radially dissected volcano is hollowed by a steep-walled, elongated basin ringed by high crests and drained by a single deep gorge to the south.\",\"against\":\"The hollow is narrow and valley-like, partly obscured by missing data, and could be a glacial or erosional amphitheatre or a flank-collapse scar.\"},{\"x\":515,\"y\":110,\"major\":190,\"minor\":130,\"angle\":20,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"A low, flat-floored embayment is bounded on the west and south by a curved, steep, high ridge.\",\"against\":\"The floor opens broadly to the north-east and connects with neighbouring valleys, which fits an erosional or fault-bounded basin between dissected uplands.\"}]}"
+}

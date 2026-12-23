@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E255",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCTeWZsygkDqNaQTw",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023588,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 946,
+  "output_tokens_details": {
+   "thinking_tokens": 609
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 96,
+  "candidates": [
+   {
+    "x": 578,
+    "y": 748,
+    "major": 485,
+    "minor": 450,
+    "angle": 10,
+    "score": 96,
+    "form": "dome_and_moat",
+    "evidence": "A steep, inward-facing arcuate scarp about 11 km across wraps the west, north and east sides of a low annular moat around a high central massif, with gently sloping, radially drained flanks outside.",
+    "against": "The southern rim is missing or buried under the plain, so a breached erosional amphitheatre or sector collapse is a weaker alternative."
+   },
+   {
+    "x": 195,
+    "y": 655,
+    "major": 290,
+    "minor": 275,
+    "angle": 0,
+    "score": 42,
+    "form": "arcuate_drainage",
+    "evidence": "A smooth curved valley with higher ground outside it bounds the northwest side of a low cone, resembling an older collapse margin about 6 km wide partly filled by a later volcano.",
+    "against": "The arc may simply be drainage diverted around the toe of a young shield or lava apron, and no southern or eastern rim is visible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":96,\"candidates\":[{\"x\":578,\"y\":748,\"major\":485,\"minor\":450,\"angle\":10,\"score\":96,\"form\":\"dome_and_moat\",\"evidence\":\"A steep, inward-facing arcuate scarp about 11 km across wraps the west, north and east sides of a low annular moat around a high central massif, with gently sloping, radially drained flanks outside.\",\"against\":\"The southern rim is missing or buried under the plain, so a breached erosional amphitheatre or sector collapse is a weaker alternative.\"},{\"x\":195,\"y\":655,\"major\":290,\"minor\":275,\"angle\":0,\"score\":42,\"form\":\"arcuate_drainage\",\"evidence\":\"A smooth curved valley with higher ground outside it bounds the northwest side of a low cone, resembling an older collapse margin about 6 km wide partly filled by a later volcano.\",\"against\":\"The arc may simply be drainage diverted around the toe of a young shield or lava apron, and no southern or eastern rim is visible.\"}]}"
+}

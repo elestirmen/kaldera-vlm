@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P016",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCoCtKUj9CjYJGGu9C",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022638,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 851,
+  "output_tokens_details": {
+   "thinking_tokens": 519
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 625,
+    "y": 1090,
+    "major": 270,
+    "minor": 220,
+    "angle": 0,
+    "score": 27,
+    "form": "dome_and_moat",
+    "evidence": "A compact upland near (595,1100) is wrapped on its west and south sides by a smooth arcuate valley, with higher ground outside to the east and southwest and nearby plateau surfaces that could be volcanic sheets.",
+    "against": "The moat is open to the north and northeast, where drainage simply runs off the eastern highland, so ordinary erosion around a residual plateau could explain it."
+   },
+   {
+    "x": 860,
+    "y": 455,
+    "major": 350,
+    "minor": 240,
+    "angle": 70,
+    "score": 20,
+    "form": "arcuate_drainage",
+    "evidence": "Concentric curved ridges and valleys surround an oval upland, with a deep river bending around its western margin.",
+    "against": "The closely spaced parallel ridges look like eroded layered strata in a plunging fold or structural dome, matching the folded belts to the northwest."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":625,\"y\":1090,\"major\":270,\"minor\":220,\"angle\":0,\"score\":27,\"form\":\"dome_and_moat\",\"evidence\":\"A compact upland near (595,1100) is wrapped on its west and south sides by a smooth arcuate valley, with higher ground outside to the east and southwest and nearby plateau surfaces that could be volcanic sheets.\",\"against\":\"The moat is open to the north and northeast, where drainage simply runs off the eastern highland, so ordinary erosion around a residual plateau could explain it.\"},{\"x\":860,\"y\":455,\"major\":350,\"minor\":240,\"angle\":70,\"score\":20,\"form\":\"arcuate_drainage\",\"evidence\":\"Concentric curved ridges and valleys surround an oval upland, with a deep river bending around its western margin.\",\"against\":\"The closely spaced parallel ridges look like eroded layered strata in a plunging fold or structural dome, matching the folded belts to the northwest.\"}]}"
+}

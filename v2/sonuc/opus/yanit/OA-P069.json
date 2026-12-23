@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P069",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjiTt4krvULBdfsBiR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021268,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 714,
+  "output_tokens_details": {
+   "thinking_tokens": 405
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 97,
+  "candidates": [
+   {
+    "x": 998,
+    "y": 1018,
+    "major": 315,
+    "minor": 235,
+    "angle": 20,
+    "score": 97,
+    "form": "depression",
+    "evidence": "A broad shield is truncated by a sharp inward-facing arcuate scarp on the north and east, enclosing a flat floor with a nested annular trench about 5.5 km wide around a raised central block.",
+    "against": "The western and southwestern rim is buried by younger flows and a southern cone, so the outer margin there is inferred."
+   },
+   {
+    "x": 742,
+    "y": 412,
+    "major": 285,
+    "minor": 215,
+    "angle": 20,
+    "score": 77,
+    "form": "partial_ring",
+    "evidence": "Inward-facing curved scarps on the east and south partly encircle a younger cone, with a moat between them and radial gullies draining the outer flank.",
+    "against": "The western and northern rim is not visible beneath lava lobes, and the obvious summit crater is only about 2 km wide."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":97,\"candidates\":[{\"x\":998,\"y\":1018,\"major\":315,\"minor\":235,\"angle\":20,\"score\":97,\"form\":\"depression\",\"evidence\":\"A broad shield is truncated by a sharp inward-facing arcuate scarp on the north and east, enclosing a flat floor with a nested annular trench about 5.5 km wide around a raised central block.\",\"against\":\"The western and southwestern rim is buried by younger flows and a southern cone, so the outer margin there is inferred.\"},{\"x\":742,\"y\":412,\"major\":285,\"minor\":215,\"angle\":20,\"score\":77,\"form\":\"partial_ring\",\"evidence\":\"Inward-facing curved scarps on the east and south partly encircle a younger cone, with a moat between them and radial gullies draining the outer flank.\",\"against\":\"The western and northern rim is not visible beneath lava lobes, and the obvious summit crater is only about 2 km wide.\"}]}"
+}

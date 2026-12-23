@@ -1,0 +1,47 @@
+{
+ "kol": "V",
+ "kod": "V224",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7KpJPGgYF1J7f1KKT3",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.017776,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 392,
+  "output_tokens_details": {
+   "thinking_tokens": 256
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 345,
+    "y": 1303,
+    "diameter": 125,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Isolated steep smooth mound rising above surrounding slopes, no crater"
+   },
+   {
+    "x": 495,
+    "y": 868,
+    "diameter": 90,
+    "type": "lava_dome",
+    "score": 14,
+    "evidence": "Small isolated rounded hill, possibly erosional remnant"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":345,\"y\":1303,\"diameter\":125,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Isolated steep smooth mound rising above surrounding slopes, no crater\"},{\"x\":495,\"y\":868,\"diameter\":90,\"type\":\"lava_dome\",\"score\":14,\"evidence\":\"Small isolated rounded hill, possibly erosional remnant\"}]}"
+}

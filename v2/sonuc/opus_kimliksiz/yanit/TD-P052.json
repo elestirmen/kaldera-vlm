@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P052",
+ "parti": "msgbatch_01V3Fcw5cWzn9AzqqJQQT3Bv",
+ "ileti": "msg_011CiGZ5KtjGensXLMvQHpsV",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.081594,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 6878,
+  "output_tokens_details": {
+   "thinking_tokens": 6809
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Bingöl Mountains area, Eastern Anatolia (low-confidence guess)",
+  "country": "Turkey",
+  "latitude": 39.4,
+  "longitude": 41.4,
+  "confidence": 3
+ },
+ "ham": "{\"place\":\"Bingöl Mountains area, Eastern Anatolia (low-confidence guess)\",\"country\":\"Turkey\",\"latitude\":39.4,\"longitude\":41.4,\"confidence\":3}"
+}

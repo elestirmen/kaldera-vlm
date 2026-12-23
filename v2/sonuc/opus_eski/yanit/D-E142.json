@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E142",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZA6bw2FocRDoaFWZ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024988,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1086,
+  "output_tokens_details": {
+   "thinking_tokens": 757
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 86,
+  "candidates": [
+   {
+    "x": 328,
+    "y": 612,
+    "major": 410,
+    "minor": 315,
+    "angle": 85,
+    "score": 86,
+    "form": "partial_ring",
+    "evidence": "A high arcuate ridge with a steep inward scarp on the west and southwest encloses a smooth curved bench or moat, an inner ring of hills and a central steep-walled basin, with the river bending around the north and east.",
+    "against": "The eastern rim is missing or cut by the river, and the inner basin alone is well under 5 km across, so the full collapse size is uncertain."
+   },
+   {
+    "x": 725,
+    "y": 1040,
+    "major": 330,
+    "minor": 290,
+    "angle": 0,
+    "score": 32,
+    "form": "dome_and_moat",
+    "evidence": "An isolated steep central hill stands in subdued, low-relief ground, with streams curving around its southern and eastern sides.",
+    "against": "There is no continuous inward-facing rim, and the hill could be a lone lava dome or erosional remnant with ordinary drainage bends around it."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":86,\"candidates\":[{\"x\":328,\"y\":612,\"major\":410,\"minor\":315,\"angle\":85,\"score\":86,\"form\":\"partial_ring\",\"evidence\":\"A high arcuate ridge with a steep inward scarp on the west and southwest encloses a smooth curved bench or moat, an inner ring of hills and a central steep-walled basin, with the river bending around the north and east.\",\"against\":\"The eastern rim is missing or cut by the river, and the inner basin alone is well under 5 km across, so the full collapse size is uncertain.\"},{\"x\":725,\"y\":1040,\"major\":330,\"minor\":290,\"angle\":0,\"score\":32,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated steep central hill stands in subdued, low-relief ground, with streams curving around its southern and eastern sides.\",\"against\":\"There is no continuous inward-facing rim, and the hill could be a lone lava dome or erosional remnant with ordinary drainage bends around it.\"}]}"
+}

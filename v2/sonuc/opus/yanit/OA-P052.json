@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P052",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjj3MbCEJaTbRspavZ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023958,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 983,
+  "output_tokens_details": {
+   "thinking_tokens": 654
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 905,
+    "y": 535,
+    "major": 430,
+    "minor": 330,
+    "angle": 95,
+    "score": 34,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, steep, dissected massif about 5 by 7 km rises from a low, flat-floored basin that wraps around most of it, with higher dissected ground to the west, north and south.",
+    "against": "The basin is irregular, open to the southeast and joined to linear valleys and a tilted ridge block, so a tectonic basin with a residual hill is equally plausible."
+   },
+   {
+    "x": 540,
+    "y": 300,
+    "major": 190,
+    "minor": 150,
+    "angle": 70,
+    "score": 13,
+    "form": "arcuate_drainage",
+    "evidence": "A deep valley curves around the west, south and east sides of a high central block, with an outer ridge along its southern side.",
+    "against": "The feature is barely caldera-sized, and the curved valley may be an ordinary drainage bend in a deeply dissected volcanic or mountain ridge."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":905,\"y\":535,\"major\":430,\"minor\":330,\"angle\":95,\"score\":34,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated, steep, dissected massif about 5 by 7 km rises from a low, flat-floored basin that wraps around most of it, with higher dissected ground to the west, north and south.\",\"against\":\"The basin is irregular, open to the southeast and joined to linear valleys and a tilted ridge block, so a tectonic basin with a residual hill is equally plausible.\"},{\"x\":540,\"y\":300,\"major\":190,\"minor\":150,\"angle\":70,\"score\":13,\"form\":\"arcuate_drainage\",\"evidence\":\"A deep valley curves around the west, south and east sides of a high central block, with an outer ridge along its southern side.\",\"against\":\"The feature is barely caldera-sized, and the curved valley may be an ordinary drainage bend in a deeply dissected volcanic or mountain ridge.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P030",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2asx3i96WEvADrpc",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022028,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 790,
+  "output_tokens_details": {
+   "thinking_tokens": 489
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 665,
+    "y": 1040,
+    "major": 210,
+    "minor": 130,
+    "angle": 50,
+    "score": 20,
+    "form": "other",
+    "evidence": "Beside the large young cone, a patch of subdued, irregularly dissected ground with valley heads converging on it interrupts the sharper surrounding ridge pattern.",
+    "against": "There is no continuous rim, floor or moat, and glacial valley heads and lava-mantled ridges could produce the same texture."
+   },
+   {
+    "x": 870,
+    "y": 705,
+    "major": 250,
+    "minor": 150,
+    "angle": 15,
+    "score": 9,
+    "form": "arcuate_drainage",
+    "evidence": "A deep curved valley wraps around the upper and right sides of an isolated dissected massif, resembling part of a moat.",
+    "against": "The valley is a U-shaped glacial trough that joins the regional drainage, and the lower side is a straight ridge with no ring closure."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":665,\"y\":1040,\"major\":210,\"minor\":130,\"angle\":50,\"score\":20,\"form\":\"other\",\"evidence\":\"Beside the large young cone, a patch of subdued, irregularly dissected ground with valley heads converging on it interrupts the sharper surrounding ridge pattern.\",\"against\":\"There is no continuous rim, floor or moat, and glacial valley heads and lava-mantled ridges could produce the same texture.\"},{\"x\":870,\"y\":705,\"major\":250,\"minor\":150,\"angle\":15,\"score\":9,\"form\":\"arcuate_drainage\",\"evidence\":\"A deep curved valley wraps around the upper and right sides of an isolated dissected massif, resembling part of a moat.\",\"against\":\"The valley is a U-shaped glacial trough that joins the regional drainage, and the lower side is a straight ridge with no ring closure.\"}]}"
+}

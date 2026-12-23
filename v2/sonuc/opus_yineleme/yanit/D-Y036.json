@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y036",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqLvHTHVYEpocQDVYx",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023138,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 901,
+  "output_tokens_details": {
+   "thinking_tokens": 556
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 17,
+  "candidates": [
+   {
+    "x": 705,
+    "y": 295,
+    "major": 270,
+    "minor": 215,
+    "angle": 35,
+    "score": 14,
+    "form": "dome_and_moat",
+    "evidence": "A broad rounded dome about 4-5 km wide is wrapped on its north and northeast sides by a curved incised valley, with steep ridges facing it to the northwest.",
+    "against": "The valley may simply be a river diverted around a young shield or dome, the south side has no moat or rim, and the adjacent ridges look like parallel tilted fault blocks."
+   },
+   {
+    "x": 1165,
+    "y": 600,
+    "major": 540,
+    "minor": 400,
+    "angle": 0,
+    "score": 11,
+    "form": "depression",
+    "evidence": "A broad flat-floored low is partly enclosed by curved ridges to the north and northeast, a volcanic high to the west and dissected hills to the south.",
+    "against": "The margins are irregular and made of unrelated hills, cones and fault-aligned ridges with no continuous inward-facing scarp, which fits a tectonic or lava-dammed basin better."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":17,\"candidates\":[{\"x\":705,\"y\":295,\"major\":270,\"minor\":215,\"angle\":35,\"score\":14,\"form\":\"dome_and_moat\",\"evidence\":\"A broad rounded dome about 4-5 km wide is wrapped on its north and northeast sides by a curved incised valley, with steep ridges facing it to the northwest.\",\"against\":\"The valley may simply be a river diverted around a young shield or dome, the south side has no moat or rim, and the adjacent ridges look like parallel tilted fault blocks.\"},{\"x\":1165,\"y\":600,\"major\":540,\"minor\":400,\"angle\":0,\"score\":11,\"form\":\"depression\",\"evidence\":\"A broad flat-floored low is partly enclosed by curved ridges to the north and northeast, a volcanic high to the west and dissected hills to the south.\",\"against\":\"The margins are irregular and made of unrelated hills, cones and fault-aligned ridges with no continuous inward-facing scarp, which fits a tectonic or lava-dammed basin better.\"}]}"
+}

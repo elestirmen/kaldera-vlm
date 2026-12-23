@@ -1,0 +1,111 @@
+{
+ "kol": "V",
+ "kod": "V325",
+ "parti": "msgbatch_01KKgAFCzT8bBpbU4GBtQV8w",
+ "ileti": "msg_011CiH7aK1Rncdi3FTyvnYXL",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021826,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 797,
+  "output_tokens_details": {
+   "thinking_tokens": 164
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1046,
+    "y": 718,
+    "diameter": 150,
+    "type": "scoria_cone",
+    "score": 88,
+    "evidence": "Isolated steep, nearly circular cone rising above gentle plain"
+   },
+   {
+    "x": 337,
+    "y": 267,
+    "diameter": 165,
+    "type": "scoria_cone",
+    "score": 82,
+    "evidence": "Large steep rounded cone with radial flanks, distinct summit"
+   },
+   {
+    "x": 277,
+    "y": 362,
+    "diameter": 115,
+    "type": "scoria_cone",
+    "score": 58,
+    "evidence": "Elongated steep mound adjoining larger cone, separate summit"
+   },
+   {
+    "x": 142,
+    "y": 252,
+    "diameter": 130,
+    "type": "scoria_cone",
+    "score": 60,
+    "evidence": "Smooth steep mound on plain, aligned with neighbouring cones"
+   },
+   {
+    "x": 207,
+    "y": 236,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Rounded eastern lobe of elongated mound, possible overlapping vent"
+   },
+   {
+    "x": 68,
+    "y": 278,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small western lobe attached to larger smooth mound"
+   },
+   {
+    "x": 512,
+    "y": 490,
+    "diameter": 100,
+    "type": "scoria_cone",
+    "score": 55,
+    "evidence": "Rounded steep mound at western end of aligned cluster"
+   },
+   {
+    "x": 580,
+    "y": 492,
+    "diameter": 105,
+    "type": "scoria_cone",
+    "score": 55,
+    "evidence": "Central rounded summit in chain, separated by shallow saddles"
+   },
+   {
+    "x": 645,
+    "y": 512,
+    "diameter": 130,
+    "type": "scoria_cone",
+    "score": 60,
+    "evidence": "Broad steep eastern mound of overlapping cluster, distinct summit"
+   },
+   {
+    "x": 742,
+    "y": 546,
+    "diameter": 28,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Tiny isolated conical knob beside larger volcanic mounds"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1046,\"y\":718,\"diameter\":150,\"type\":\"scoria_cone\",\"score\":88,\"evidence\":\"Isolated steep, nearly circular cone rising above gentle plain\"},{\"x\":337,\"y\":267,\"diameter\":165,\"type\":\"scoria_cone\",\"score\":82,\"evidence\":\"Large steep rounded cone with radial flanks, distinct summit\"},{\"x\":277,\"y\":362,\"diameter\":115,\"type\":\"scoria_cone\",\"score\":58,\"evidence\":\"Elongated steep mound adjoining larger cone, separate summit\"},{\"x\":142,\"y\":252,\"diameter\":130,\"type\":\"scoria_cone\",\"score\":60,\"evidence\":\"Smooth steep mound on plain, aligned with neighbouring cones\"},{\"x\":207,\"y\":236,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Rounded eastern lobe of elongated mound, possible overlapping vent\"},{\"x\":68,\"y\":278,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small western lobe attached to larger smooth mound\"},{\"x\":512,\"y\":490,\"diameter\":100,\"type\":\"scoria_cone\",\"score\":55,\"evidence\":\"Rounded steep mound at western end of aligned cluster\"},{\"x\":580,\"y\":492,\"diameter\":105,\"type\":\"scoria_cone\",\"score\":55,\"evidence\":\"Central rounded summit in chain, separated by shallow saddles\"},{\"x\":645,\"y\":512,\"diameter\":130,\"type\":\"scoria_cone\",\"score\":60,\"evidence\":\"Broad steep eastern mound of overlapping cluster, distinct summit\"},{\"x\":742,\"y\":546,\"diameter\":28,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Tiny isolated conical knob beside larger volcanic mounds\"}]}"
+}

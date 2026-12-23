@@ -1,0 +1,43 @@
+{
+ "kol": "OA",
+ "kod": "P080",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2kJnayq4sbcYa7UN",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023568,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 944,
+  "output_tokens_details": {
+   "thinking_tokens": 749
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 56,
+  "candidates": [
+   {
+    "x": 895,
+    "y": 800,
+    "major": 870,
+    "minor": 470,
+    "angle": 96,
+    "score": 56,
+    "form": "inverted_relief",
+    "evidence": "An isolated oval massif about 35 by 19 km stands high with radial drainage, cutting across the north-south fold ridges and ringed by smooth low aprons, as expected of a resurgent or inverted caldera fill.",
+    "against": "There is no preserved collapse rim or closed ring scarp, and an eroded pluton or glaciated volcanic pile with outwash aprons could look the same."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":56,\"candidates\":[{\"x\":895,\"y\":800,\"major\":870,\"minor\":470,\"angle\":96,\"score\":56,\"form\":\"inverted_relief\",\"evidence\":\"An isolated oval massif about 35 by 19 km stands high with radial drainage, cutting across the north-south fold ridges and ringed by smooth low aprons, as expected of a resurgent or inverted caldera fill.\",\"against\":\"There is no preserved collapse rim or closed ring scarp, and an eroded pluton or glaciated volcanic pile with outwash aprons could look the same.\"}]}"
+}

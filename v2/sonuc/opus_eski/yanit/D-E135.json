@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E135",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1qNP7Pj3vMQabXpc3",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024118,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 999,
+  "output_tokens_details": {
+   "thinking_tokens": 637
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 1175,
+    "y": 575,
+    "major": 300,
+    "minor": 225,
+    "angle": 10,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "A smooth curved ridge from about (1070,510) to (1320,470) has a steep inward, south-facing scarp and gentler outer slopes, enclosing a bench, a small basin and an isolated high at (1150,600), with high peaks continuing the arc to the west.",
+    "against": "The southern and eastern rim is missing, and headward erosion toward the deep eastern valley or a fault scarp could have produced the amphitheatre."
+   },
+   {
+    "x": 860,
+    "y": 1065,
+    "major": 430,
+    "minor": 340,
+    "angle": 100,
+    "score": 27,
+    "form": "dome_and_moat",
+    "evidence": "An isolated high massif with radial valleys is almost encircled by low ground and curved drainage, including a pronounced river arc around its northern end near (850,865).",
+    "against": "There is no matching outer rim or inward-facing scarp, so it may simply be an eroded volcano or uplifted block with rivers deflected around it."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":1175,\"y\":575,\"major\":300,\"minor\":225,\"angle\":10,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"A smooth curved ridge from about (1070,510) to (1320,470) has a steep inward, south-facing scarp and gentler outer slopes, enclosing a bench, a small basin and an isolated high at (1150,600), with high peaks continuing the arc to the west.\",\"against\":\"The southern and eastern rim is missing, and headward erosion toward the deep eastern valley or a fault scarp could have produced the amphitheatre.\"},{\"x\":860,\"y\":1065,\"major\":430,\"minor\":340,\"angle\":100,\"score\":27,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated high massif with radial valleys is almost encircled by low ground and curved drainage, including a pronounced river arc around its northern end near (850,865).\",\"against\":\"There is no matching outer rim or inward-facing scarp, so it may simply be an eroded volcano or uplifted block with rivers deflected around it.\"}]}"
+}

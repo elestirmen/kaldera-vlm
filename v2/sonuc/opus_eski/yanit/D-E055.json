@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E055",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCRAYpwHzGawnvn9T",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.033774,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1965,
+  "output_tokens_details": {
+   "thinking_tokens": 1492
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 60,
+  "candidates": [
+   {
+    "x": 1488,
+    "y": 1210,
+    "major": 580,
+    "minor": 430,
+    "angle": 90,
+    "score": 60,
+    "form": "depression",
+    "evidence": "Deep flat-floored basin bounded on the west by a continuous, steep, scalloped arcuate scarp that curves round at the south, with a high shoulder sloping gently away from the rim.",
+    "against": "The basin is cut off by the window edge, its northern rim is low and faulted, and the long north-south scarp could be an eroded rift or half-graben shoulder."
+   },
+   {
+    "x": 738,
+    "y": 945,
+    "major": 160,
+    "minor": 130,
+    "angle": 0,
+    "score": 30,
+    "form": "depression",
+    "evidence": "The summit of a large radially drained volcanic massif has a curved high rim around an uneven interior, drained by one deep winding gorge through the northeast side.",
+    "against": "No clear closed floor or complete ring wall is visible, so it may be an erosional amphitheatre at the head of the gorge on a dissected volcano."
+   },
+   {
+    "x": 792,
+    "y": 350,
+    "major": 150,
+    "minor": 110,
+    "angle": 80,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "A broad volcanic massif has a flat summit area with sharp peaks along its southern margin, which could be a filled summit caldera.",
+    "against": "No inward-facing scarp is visible, missing data obscures the summit, and a lava plateau with later cones or domes explains the shape equally well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":60,\"candidates\":[{\"x\":1488,\"y\":1210,\"major\":580,\"minor\":430,\"angle\":90,\"score\":60,\"form\":\"depression\",\"evidence\":\"Deep flat-floored basin bounded on the west by a continuous, steep, scalloped arcuate scarp that curves round at the south, with a high shoulder sloping gently away from the rim.\",\"against\":\"The basin is cut off by the window edge, its northern rim is low and faulted, and the long north-south scarp could be an eroded rift or half-graben shoulder.\"},{\"x\":738,\"y\":945,\"major\":160,\"minor\":130,\"angle\":0,\"score\":30,\"form\":\"depression\",\"evidence\":\"The summit of a large radially drained volcanic massif has a curved high rim around an uneven interior, drained by one deep winding gorge through the northeast side.\",\"against\":\"No clear closed floor or complete ring wall is visible, so it may be an erosional amphitheatre at the head of the gorge on a dissected volcano.\"},{\"x\":792,\"y\":350,\"major\":150,\"minor\":110,\"angle\":80,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"A broad volcanic massif has a flat summit area with sharp peaks along its southern margin, which could be a filled summit caldera.\",\"against\":\"No inward-facing scarp is visible, missing data obscures the summit, and a lava plateau with later cones or domes explains the shape equally well.\"}]}"
+}

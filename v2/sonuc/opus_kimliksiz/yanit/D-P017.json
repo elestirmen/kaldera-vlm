@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P017",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpn1wHLZgd8TjCHg4w",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024428,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1030,
+  "output_tokens_details": {
+   "thinking_tokens": 695
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 335,
+    "y": 915,
+    "major": 215,
+    "minor": 175,
+    "angle": 125,
+    "score": 33,
+    "form": "depression",
+    "evidence": "A deeply cut central hollow, breached to the southwest, sits inside high crests whose outer flanks carry smooth, radially diverging ridges, like an eroded volcanic edifice.",
+    "against": "The hollow is narrow and valley-shaped with no flat floor or continuous scarp, so it may be an erosional amphitheatre along a fault-guided stream."
+   },
+   {
+    "x": 480,
+    "y": 1385,
+    "major": 175,
+    "minor": 145,
+    "angle": 70,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "A small, roughly round low basin with converging drainage is partly enclosed by hills, including a sharp isolated peak on its northwest rim.",
+    "against": "It is barely 5 to 7 km wide, the rim is irregular and dissected, and there are no clear outward volcanic flanks, so differential erosion could explain it."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":335,\"y\":915,\"major\":215,\"minor\":175,\"angle\":125,\"score\":33,\"form\":\"depression\",\"evidence\":\"A deeply cut central hollow, breached to the southwest, sits inside high crests whose outer flanks carry smooth, radially diverging ridges, like an eroded volcanic edifice.\",\"against\":\"The hollow is narrow and valley-shaped with no flat floor or continuous scarp, so it may be an erosional amphitheatre along a fault-guided stream.\"},{\"x\":480,\"y\":1385,\"major\":175,\"minor\":145,\"angle\":70,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"A small, roughly round low basin with converging drainage is partly enclosed by hills, including a sharp isolated peak on its northwest rim.\",\"against\":\"It is barely 5 to 7 km wide, the rim is irregular and dissected, and there are no clear outward volcanic flanks, so differential erosion could explain it.\"}]}"
+}

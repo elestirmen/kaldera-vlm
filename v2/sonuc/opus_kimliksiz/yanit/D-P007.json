@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P007",
+ "parti": "msgbatch_0177QWSN3M2e6yGQDz2tCE2y",
+ "ileti": "msg_011CiGYXL3WY6jeNNtfoxcCk",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.030188,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1606,
+  "output_tokens_details": {
+   "thinking_tokens": 1283
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 93,
+  "candidates": [
+   {
+    "x": 535,
+    "y": 970,
+    "major": 580,
+    "minor": 375,
+    "angle": -22,
+    "score": 92,
+    "form": "depression",
+    "evidence": "A broad, flat-floored closed basin about 20 km long is enclosed by inward-facing scarps on the west, south and north, and holds a young central cone near (440,1020) and further volcanic cones to the east.",
+    "against": "The northeast margin is buried by younger cones and the north wall is breached by an outlet valley, so the outline there is uncertain."
+   },
+   {
+    "x": 35,
+    "y": 1525,
+    "major": 600,
+    "minor": 520,
+    "angle": 0,
+    "score": 74,
+    "form": "depression",
+    "evidence": "A high, steep arcuate wall near x 310 curves northwest around a low flat floor at the lower left corner, with gentler outer slopes to the east.",
+    "against": "Only the northeastern part lies inside the window, so closure, size and centre cannot be verified, and a fault-bounded basin remains possible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":93,\"candidates\":[{\"x\":535,\"y\":970,\"major\":580,\"minor\":375,\"angle\":-22,\"score\":92,\"form\":\"depression\",\"evidence\":\"A broad, flat-floored closed basin about 20 km long is enclosed by inward-facing scarps on the west, south and north, and holds a young central cone near (440,1020) and further volcanic cones to the east.\",\"against\":\"The northeast margin is buried by younger cones and the north wall is breached by an outlet valley, so the outline there is uncertain.\"},{\"x\":35,\"y\":1525,\"major\":600,\"minor\":520,\"angle\":0,\"score\":74,\"form\":\"depression\",\"evidence\":\"A high, steep arcuate wall near x 310 curves northwest around a low flat floor at the lower left corner, with gentler outer slopes to the east.\",\"against\":\"Only the northeastern part lies inside the window, so closure, size and centre cannot be verified, and a fault-bounded basin remains possible.\"}]}"
+}

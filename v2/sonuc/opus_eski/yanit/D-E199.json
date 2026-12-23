@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E199",
+ "parti": "msgbatch_01Jr3cjrhFwRoW58UTeFzmXd",
+ "ileti": "msg_011CiGsXoB8LmatvjKBommmo",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022178,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 805,
+  "output_tokens_details": {
+   "thinking_tokens": 476
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 865,
+    "y": 700,
+    "major": 440,
+    "minor": 340,
+    "angle": 125,
+    "score": 22,
+    "form": "inverted_relief",
+    "evidence": "An isolated, broadly oval dissected highland has high crests on its north, east and south sides around a subdued upland basin near (915,660), with drainage radiating off its flanks.",
+    "against": "The crests are irregular and the western side is a tilted, ridge-and-valley slope with a straight margin, which fits a fault-bounded or eroded volcanic or plutonic massif equally well."
+   },
+   {
+    "x": 1080,
+    "y": 365,
+    "major": 290,
+    "minor": 230,
+    "angle": 50,
+    "score": 13,
+    "form": "dome_and_moat",
+    "evidence": "A compact rounded massif with a high central dome is partly encircled by curved valleys on its north, east and south sides.",
+    "against": "There is no outer rim or inward-facing scarp, and the uniform knobby dissection resembles an exhumed pluton or uplifted block."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":865,\"y\":700,\"major\":440,\"minor\":340,\"angle\":125,\"score\":22,\"form\":\"inverted_relief\",\"evidence\":\"An isolated, broadly oval dissected highland has high crests on its north, east and south sides around a subdued upland basin near (915,660), with drainage radiating off its flanks.\",\"against\":\"The crests are irregular and the western side is a tilted, ridge-and-valley slope with a straight margin, which fits a fault-bounded or eroded volcanic or plutonic massif equally well.\"},{\"x\":1080,\"y\":365,\"major\":290,\"minor\":230,\"angle\":50,\"score\":13,\"form\":\"dome_and_moat\",\"evidence\":\"A compact rounded massif with a high central dome is partly encircled by curved valleys on its north, east and south sides.\",\"against\":\"There is no outer rim or inward-facing scarp, and the uniform knobby dissection resembles an exhumed pluton or uplifted block.\"}]}"
+}

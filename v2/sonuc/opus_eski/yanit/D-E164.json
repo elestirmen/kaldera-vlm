@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E164",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCcaCELGTqizfJZqv",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023234,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 911,
+  "output_tokens_details": {
+   "thinking_tokens": 578
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 632,
+    "y": 770,
+    "major": 300,
+    "minor": 245,
+    "angle": 90,
+    "score": 46,
+    "form": "depression",
+    "evidence": "A deep central hollow sits at the focus of a large radially dissected shield, enclosed by high inward-facing scarps to the west, north and east, with smooth flanks dipping outward beyond them.",
+    "against": "The hollow is drained by a long, deeply incised valley to the south-southeast and its walls are spurred and gullied, so headward erosion of the shield core could explain it without collapse."
+   },
+   {
+    "x": 1212,
+    "y": 222,
+    "major": 185,
+    "minor": 160,
+    "angle": 0,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "Concentric arcuate ridges and grooves curve around a low, rounded centre beside the river in the northeast.",
+    "against": "The thin, evenly spaced concentric benches merge with nearby linear layered ridges, which favours a fold or dome in stratified rocks over volcanic collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":632,\"y\":770,\"major\":300,\"minor\":245,\"angle\":90,\"score\":46,\"form\":\"depression\",\"evidence\":\"A deep central hollow sits at the focus of a large radially dissected shield, enclosed by high inward-facing scarps to the west, north and east, with smooth flanks dipping outward beyond them.\",\"against\":\"The hollow is drained by a long, deeply incised valley to the south-southeast and its walls are spurred and gullied, so headward erosion of the shield core could explain it without collapse.\"},{\"x\":1212,\"y\":222,\"major\":185,\"minor\":160,\"angle\":0,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"Concentric arcuate ridges and grooves curve around a low, rounded centre beside the river in the northeast.\",\"against\":\"The thin, evenly spaced concentric benches merge with nearby linear layered ridges, which favours a fold or dome in stratified rocks over volcanic collapse.\"}]}"
+}

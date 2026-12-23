@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P056",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZsS57JNX2SjgyNmQo",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.029438,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1531,
+  "output_tokens_details": {
+   "thinking_tokens": 1193
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 880,
+    "y": 650,
+    "major": 740,
+    "minor": 580,
+    "angle": 10,
+    "score": 45,
+    "form": "depression",
+    "evidence": "A broad low basin with a flat, partly filled floor collects drainage from the west, north and east, is rimmed by dissected higher ground, and has a steep twin dome and smaller domes near its southern side.",
+    "against": "The margin is irregular and heavily dissected with no continuous arcuate scarp, and the straight north-south escarpments nearby suggest a fault-controlled basin."
+   },
+   {
+    "x": 1320,
+    "y": 1240,
+    "major": 580,
+    "minor": 450,
+    "angle": 80,
+    "score": 22,
+    "form": "dome_ring",
+    "evidence": "Steep, lobate lava domes partly encircle a smooth elevated plain in the southeast, suggesting vents around a filled depression.",
+    "against": "The domes form mainly linear north-south chains, and the enclosed plain is high and could simply be ponded between coalescing domes, with no visible collapse scarp."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":880,\"y\":650,\"major\":740,\"minor\":580,\"angle\":10,\"score\":45,\"form\":\"depression\",\"evidence\":\"A broad low basin with a flat, partly filled floor collects drainage from the west, north and east, is rimmed by dissected higher ground, and has a steep twin dome and smaller domes near its southern side.\",\"against\":\"The margin is irregular and heavily dissected with no continuous arcuate scarp, and the straight north-south escarpments nearby suggest a fault-controlled basin.\"},{\"x\":1320,\"y\":1240,\"major\":580,\"minor\":450,\"angle\":80,\"score\":22,\"form\":\"dome_ring\",\"evidence\":\"Steep, lobate lava domes partly encircle a smooth elevated plain in the southeast, suggesting vents around a filled depression.\",\"against\":\"The domes form mainly linear north-south chains, and the enclosed plain is high and could simply be ponded between coalescing domes, with no visible collapse scarp.\"}]}"
+}

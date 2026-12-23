@@ -1,0 +1,79 @@
+{
+ "kol": "V",
+ "kod": "V221",
+ "parti": "msgbatch_01KKgAFCzT8bBpbU4GBtQV8w",
+ "ileti": "msg_011CiH7aK9cnPoVPAF8UgNeJ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023102,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6851,
+  "output_tokens": 940,
+  "output_tokens_details": {
+   "thinking_tokens": 559
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 655,
+    "y": 1415,
+    "diameter": 430,
+    "type": "composite_volcano",
+    "score": 95,
+    "evidence": "High steep cone, radial drainage, lobate lava flows on flanks"
+   },
+   {
+    "x": 455,
+    "y": 1240,
+    "diameter": 230,
+    "type": "composite_volcano",
+    "score": 66,
+    "evidence": "Older dissected edifice, radial valleys, horseshoe summit crater"
+   },
+   {
+    "x": 480,
+    "y": 1300,
+    "diameter": 100,
+    "type": "caldera",
+    "score": 42,
+    "evidence": "Horseshoe rim with steep inner walls, breached southward"
+   },
+   {
+    "x": 635,
+    "y": 1488,
+    "diameter": 260,
+    "type": "composite_volcano",
+    "score": 36,
+    "evidence": "Second high rugged summit adjoining main cone, cut by edge"
+   },
+   {
+    "x": 108,
+    "y": 760,
+    "diameter": 125,
+    "type": "dome_complex",
+    "score": 38,
+    "evidence": "Isolated steep clustered peaks rising from plain, radial apron"
+   },
+   {
+    "x": 706,
+    "y": 788,
+    "diameter": 110,
+    "type": "dome_complex",
+    "score": 20,
+    "evidence": "Low isolated rounded massif with small summit knob"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":655,\"y\":1415,\"diameter\":430,\"type\":\"composite_volcano\",\"score\":95,\"evidence\":\"High steep cone, radial drainage, lobate lava flows on flanks\"},{\"x\":455,\"y\":1240,\"diameter\":230,\"type\":\"composite_volcano\",\"score\":66,\"evidence\":\"Older dissected edifice, radial valleys, horseshoe summit crater\"},{\"x\":480,\"y\":1300,\"diameter\":100,\"type\":\"caldera\",\"score\":42,\"evidence\":\"Horseshoe rim with steep inner walls, breached southward\"},{\"x\":635,\"y\":1488,\"diameter\":260,\"type\":\"composite_volcano\",\"score\":36,\"evidence\":\"Second high rugged summit adjoining main cone, cut by edge\"},{\"x\":108,\"y\":760,\"diameter\":125,\"type\":\"dome_complex\",\"score\":38,\"evidence\":\"Isolated steep clustered peaks rising from plain, radial apron\"},{\"x\":706,\"y\":788,\"diameter\":110,\"type\":\"dome_complex\",\"score\":20,\"evidence\":\"Low isolated rounded massif with small summit knob\"}]}"
+}

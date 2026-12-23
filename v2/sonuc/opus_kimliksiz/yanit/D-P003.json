@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P003",
+ "parti": "msgbatch_019GgxdyfWAzV1yPFwXKVgiw",
+ "ileti": "msg_011CiGZn2QAAUruB8dD14bZR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024198,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1007,
+  "output_tokens_details": {
+   "thinking_tokens": 673
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 1318,
+    "y": 495,
+    "major": 245,
+    "minor": 200,
+    "angle": 15,
+    "score": 34,
+    "form": "partial_ring",
+    "evidence": "A high, jagged ridge curves around the west, north and east of a raised summit floor that holds a distinct young cone near (1310,500), with more small cones along the open southern side.",
+    "against": "The radial spurs and scalloped headwalls could be erosional or glacial cirques, or a sector-collapse amphitheatre on one large stratovolcano, and the southern rim is missing."
+   },
+   {
+    "x": 1025,
+    "y": 1065,
+    "major": 210,
+    "minor": 180,
+    "angle": -35,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "A smooth, curved outer scarp bounds the east and southeast of a raised block with an inner hollow near (1040,1050).",
+    "against": "The block lies among parallel northeast-trending fault ridges and has no closed rim, so a tilted fault block or eroded lava shield is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":1318,\"y\":495,\"major\":245,\"minor\":200,\"angle\":15,\"score\":34,\"form\":\"partial_ring\",\"evidence\":\"A high, jagged ridge curves around the west, north and east of a raised summit floor that holds a distinct young cone near (1310,500), with more small cones along the open southern side.\",\"against\":\"The radial spurs and scalloped headwalls could be erosional or glacial cirques, or a sector-collapse amphitheatre on one large stratovolcano, and the southern rim is missing.\"},{\"x\":1025,\"y\":1065,\"major\":210,\"minor\":180,\"angle\":-35,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"A smooth, curved outer scarp bounds the east and southeast of a raised block with an inner hollow near (1040,1050).\",\"against\":\"The block lies among parallel northeast-trending fault ridges and has no closed rim, so a tilted fault block or eroded lava shield is more likely.\"}]}"
+}

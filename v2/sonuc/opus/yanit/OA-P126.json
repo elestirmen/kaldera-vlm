@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P126",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2r1RTTc1pYjAt7Kj",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025618,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1149,
+  "output_tokens_details": {
+   "thinking_tokens": 833
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 875,
+    "y": 725,
+    "major": 290,
+    "minor": 245,
+    "angle": 145,
+    "score": 48,
+    "form": "depression",
+    "evidence": "A broad lowland about 11 km across holds a dissected low central hill mass, with flat fill and drainage curving around it, backed by steep scalloped walls to the south and a ridge to the west.",
+    "against": "The northeast edge follows a straight trunk valley and the floor opens eastward, so a tectonic or fluvial basin with fans is possible."
+   },
+   {
+    "x": 665,
+    "y": 675,
+    "major": 210,
+    "minor": 180,
+    "angle": 20,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "A young cone with a thick lava lobe sits inside an embayment enclosed by high ridges to the south and a plateau to the west, with valleys curving around the cone.",
+    "against": "The enclosure is open to the north and could be only erosional valley heads around an isolated stratovolcano."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":875,\"y\":725,\"major\":290,\"minor\":245,\"angle\":145,\"score\":48,\"form\":\"depression\",\"evidence\":\"A broad lowland about 11 km across holds a dissected low central hill mass, with flat fill and drainage curving around it, backed by steep scalloped walls to the south and a ridge to the west.\",\"against\":\"The northeast edge follows a straight trunk valley and the floor opens eastward, so a tectonic or fluvial basin with fans is possible.\"},{\"x\":665,\"y\":675,\"major\":210,\"minor\":180,\"angle\":20,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"A young cone with a thick lava lobe sits inside an embayment enclosed by high ridges to the south and a plateau to the west, with valleys curving around the cone.\",\"against\":\"The enclosure is open to the north and could be only erosional valley heads around an isolated stratovolcano.\"}]}"
+}

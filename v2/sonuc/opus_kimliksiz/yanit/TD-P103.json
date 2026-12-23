@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P103",
+ "parti": "msgbatch_0177QWSN3M2e6yGQDz2tCE2y",
+ "ileti": "msg_011CiGYXLCSgwMxE1vyZ4QQj",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.067744,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 5493,
+  "output_tokens_details": {
+   "thinking_tokens": 5415
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Eastern Nyenchen Tanglha Mountains, near Lhari / Gongbo'gyamda, Tibet",
+  "country": "China",
+  "latitude": 30.5,
+  "longitude": 93.6,
+  "confidence": 14
+ },
+ "ham": "{\"place\":\"Eastern Nyenchen Tanglha Mountains, near Lhari / Gongbo'gyamda, Tibet\",\"country\":\"China\",\"latitude\":30.5,\"longitude\":93.6,\"confidence\":14}"
+}

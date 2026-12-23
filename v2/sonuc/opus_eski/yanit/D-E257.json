@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E257",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1qseU6Lbs4XyEpigq",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024358,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1023,
+  "output_tokens_details": {
+   "thinking_tokens": 679
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 350,
+    "y": 455,
+    "major": 320,
+    "minor": 280,
+    "angle": 30,
+    "score": 66,
+    "form": "partial_ring",
+    "evidence": "An arcuate northern ridge and southern and western massifs form a broken ring around lower ground with inner domes, and a broad, smooth, radially incised ignimbrite-like apron fans out to the north.",
+    "against": "The ring is irregular and breached to the west, so it could be a deeply eroded cluster of stratovolcanoes with glacial or erosional valleys rather than a collapse."
+   },
+   {
+    "x": 1180,
+    "y": 490,
+    "major": 390,
+    "minor": 330,
+    "angle": 70,
+    "score": 17,
+    "form": "dome_and_moat",
+    "evidence": "A large smooth elongated dome or thick lava body stands within a flat low basin that wraps around its western, southern and north-eastern sides.",
+    "against": "No continuous inward-facing scarp encloses the basin, and the high looks like a viscous lava flow erupted onto an ordinary intervolcanic basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":350,\"y\":455,\"major\":320,\"minor\":280,\"angle\":30,\"score\":66,\"form\":\"partial_ring\",\"evidence\":\"An arcuate northern ridge and southern and western massifs form a broken ring around lower ground with inner domes, and a broad, smooth, radially incised ignimbrite-like apron fans out to the north.\",\"against\":\"The ring is irregular and breached to the west, so it could be a deeply eroded cluster of stratovolcanoes with glacial or erosional valleys rather than a collapse.\"},{\"x\":1180,\"y\":490,\"major\":390,\"minor\":330,\"angle\":70,\"score\":17,\"form\":\"dome_and_moat\",\"evidence\":\"A large smooth elongated dome or thick lava body stands within a flat low basin that wraps around its western, southern and north-eastern sides.\",\"against\":\"No continuous inward-facing scarp encloses the basin, and the high looks like a viscous lava flow erupted onto an ordinary intervolcanic basin.\"}]}"
+}

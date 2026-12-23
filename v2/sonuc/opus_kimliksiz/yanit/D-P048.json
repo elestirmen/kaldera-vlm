@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P048",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpnjM8yPDzwgNYKAdw",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020458,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 633,
+  "output_tokens_details": {
+   "thinking_tokens": 301
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 690,
+    "y": 715,
+    "major": 400,
+    "minor": 330,
+    "angle": 10,
+    "score": 27,
+    "form": "arcuate_drainage",
+    "evidence": "A low dissected hill mass near (690,735) is wrapped on the north, east and south by curved, wide valleys, inside a higher western and southern divide that includes smooth high remnants near (640,880).",
+    "against": "The basin opens east into a converging dendritic network with no closed rim or steep inner scarp, so an erosional amphitheatre explains it well."
+   },
+   {
+    "x": 1445,
+    "y": 1090,
+    "major": 350,
+    "minor": 290,
+    "angle": 80,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "Smooth, little-dissected high surfaces near (1360,940), (1440,1090) and (1420,1225) partly surround a low area at the eastern edge.",
+    "against": "The smooth surfaces look like plateau remnants cut by headward-eroding valleys, and the window edge truncates any ring."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":690,\"y\":715,\"major\":400,\"minor\":330,\"angle\":10,\"score\":27,\"form\":\"arcuate_drainage\",\"evidence\":\"A low dissected hill mass near (690,735) is wrapped on the north, east and south by curved, wide valleys, inside a higher western and southern divide that includes smooth high remnants near (640,880).\",\"against\":\"The basin opens east into a converging dendritic network with no closed rim or steep inner scarp, so an erosional amphitheatre explains it well.\"},{\"x\":1445,\"y\":1090,\"major\":350,\"minor\":290,\"angle\":80,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"Smooth, little-dissected high surfaces near (1360,940), (1440,1090) and (1420,1225) partly surround a low area at the eastern edge.\",\"against\":\"The smooth surfaces look like plateau remnants cut by headward-eroding valleys, and the window edge truncates any ring.\"}]}"
+}

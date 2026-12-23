@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y078",
+ "parti": "msgbatch_01L4xdkqLpJWnrumFbRsQ7N2",
+ "ileti": "msg_011CiGh5tRVvHjwH57NwemNB",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021454,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 733,
+  "output_tokens_details": {
+   "thinking_tokens": 527
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 875,
+    "y": 765,
+    "major": 290,
+    "minor": 225,
+    "angle": 65,
+    "score": 64,
+    "form": "dome_and_moat",
+    "evidence": "A high, lobate central dome cluster sits inside a radially drained volcanic massif, bounded by an arcuate southern crest with a narrow moat at its inner foot and by a steep inward-facing northern wall above a deep breach valley.",
+    "against": "The western and eastern rims are discontinuous, and glacial or fluvial cirque erosion of a large composite volcano could produce similar inward-facing scarps and valleys."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":875,\"y\":765,\"major\":290,\"minor\":225,\"angle\":65,\"score\":64,\"form\":\"dome_and_moat\",\"evidence\":\"A high, lobate central dome cluster sits inside a radially drained volcanic massif, bounded by an arcuate southern crest with a narrow moat at its inner foot and by a steep inward-facing northern wall above a deep breach valley.\",\"against\":\"The western and eastern rims are discontinuous, and glacial or fluvial cirque erosion of a large composite volcano could produce similar inward-facing scarps and valleys.\"}]}"
+}

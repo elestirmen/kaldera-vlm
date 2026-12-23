@@ -1,0 +1,535 @@
+{
+ "kol": "V",
+ "kod": "V052",
+ "parti": "msgbatch_011nAxGkHkMv6CuFwXupxfhB",
+ "ileti": "msg_011CiH7zxohSfUuPE73FnxrP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.048836,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 3498,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 530,
+    "y": 330,
+    "diameter": 1300,
+    "type": "composite_volcano",
+    "score": 93,
+    "evidence": "Large edifice, radial ridges and valleys, summit, gullied flanks"
+   },
+   {
+    "x": 1070,
+    "y": 205,
+    "diameter": 175,
+    "type": "scoria_cone",
+    "score": 88,
+    "evidence": "Large isolated steep cone with small summit crater"
+   },
+   {
+    "x": 1335,
+    "y": 100,
+    "diameter": 200,
+    "type": "scoria_cone",
+    "score": 80,
+    "evidence": "Large steep cone with radial gullies and summit notch"
+   },
+   {
+    "x": 1428,
+    "y": 155,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 68,
+    "evidence": "Small cone with summit depression beside larger cone"
+   },
+   {
+    "x": 1187,
+    "y": 242,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 60,
+    "evidence": "Small steep mound beside large cone"
+   },
+   {
+    "x": 1168,
+    "y": 140,
+    "diameter": 38,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Tiny isolated steep conical mound"
+   },
+   {
+    "x": 1245,
+    "y": 125,
+    "diameter": 35,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Tiny knob at foot of large cone"
+   },
+   {
+    "x": 1285,
+    "y": 275,
+    "diameter": 110,
+    "type": "scoria_cone",
+    "score": 68,
+    "evidence": "Cone with small summit crater and lava apron"
+   },
+   {
+    "x": 1130,
+    "y": 420,
+    "diameter": 115,
+    "type": "scoria_cone",
+    "score": 72,
+    "evidence": "Smooth isolated rounded cone"
+   },
+   {
+    "x": 1250,
+    "y": 480,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 55,
+    "evidence": "Cone at head of aligned vent chain"
+   },
+   {
+    "x": 1303,
+    "y": 515,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Aligned small mound along vent chain"
+   },
+   {
+    "x": 935,
+    "y": 595,
+    "diameter": 90,
+    "type": "scoria_cone",
+    "score": 45,
+    "evidence": "Smooth mound on lower volcano flank"
+   },
+   {
+    "x": 1165,
+    "y": 710,
+    "diameter": 190,
+    "type": "lava_dome",
+    "score": 60,
+    "evidence": "Broad steep-sided bulbous mound, irregular summit"
+   },
+   {
+    "x": 1335,
+    "y": 703,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 60,
+    "evidence": "Small steep cone in aligned pair"
+   },
+   {
+    "x": 1375,
+    "y": 740,
+    "diameter": 80,
+    "type": "scoria_cone",
+    "score": 55,
+    "evidence": "Elongate cone adjoining neighbour, possible breach"
+   },
+   {
+    "x": 1492,
+    "y": 690,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 62,
+    "evidence": "Steep rounded cone at window edge"
+   },
+   {
+    "x": 1490,
+    "y": 755,
+    "diameter": 80,
+    "type": "scoria_cone",
+    "score": 55,
+    "evidence": "Steep cone touching northern neighbour"
+   },
+   {
+    "x": 154,
+    "y": 692,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 68,
+    "evidence": "Small round cone in aligned group"
+   },
+   {
+    "x": 190,
+    "y": 732,
+    "diameter": 62,
+    "type": "scoria_cone",
+    "score": 75,
+    "evidence": "Smooth steep cone in aligned chain"
+   },
+   {
+    "x": 173,
+    "y": 780,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 74,
+    "evidence": "Smooth steep cone touching chain neighbour"
+   },
+   {
+    "x": 232,
+    "y": 805,
+    "diameter": 80,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Elongate smooth mound feeding possible lava flow"
+   },
+   {
+    "x": 150,
+    "y": 930,
+    "diameter": 145,
+    "type": "scoria_cone",
+    "score": 82,
+    "evidence": "Large smooth steep cone with pointed summit"
+   },
+   {
+    "x": 118,
+    "y": 1222,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 74,
+    "evidence": "Isolated cone with summit depression"
+   },
+   {
+    "x": 376,
+    "y": 1240,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 90,
+    "evidence": "Round cone with crater breached westward"
+   },
+   {
+    "x": 467,
+    "y": 1160,
+    "diameter": 70,
+    "type": "scoria_cone",
+    "score": 50,
+    "evidence": "Small rounded mound with rough surface"
+   },
+   {
+    "x": 450,
+    "y": 1370,
+    "diameter": 125,
+    "type": "lava_dome",
+    "score": 48,
+    "evidence": "Rough lobate steep-sided mound"
+   },
+   {
+    "x": 610,
+    "y": 890,
+    "diameter": 180,
+    "type": "lava_dome",
+    "score": 72,
+    "evidence": "Bulbous rough vent area feeding thick ridged coulee"
+   },
+   {
+    "x": 515,
+    "y": 860,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Small mound partly buried by thick lava"
+   },
+   {
+    "x": 706,
+    "y": 746,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 65,
+    "evidence": "Small isolated round cone"
+   },
+   {
+    "x": 732,
+    "y": 787,
+    "diameter": 38,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Small elongate mound aligned with adjacent cone"
+   },
+   {
+    "x": 847,
+    "y": 818,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 80,
+    "evidence": "Steep smooth cone at chain head"
+   },
+   {
+    "x": 862,
+    "y": 870,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 76,
+    "evidence": "Steep cone within aligned chain"
+   },
+   {
+    "x": 885,
+    "y": 915,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 72,
+    "evidence": "Steep cone overlapping aligned chain"
+   },
+   {
+    "x": 928,
+    "y": 983,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 45,
+    "evidence": "Small knob at end of cone chain"
+   },
+   {
+    "x": 655,
+    "y": 1065,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 60,
+    "evidence": "Steep cone partly surrounded by lava flow"
+   },
+   {
+    "x": 435,
+    "y": 1040,
+    "diameter": 130,
+    "type": "lava_dome",
+    "score": 35,
+    "evidence": "Broad lobate steep-edged mound"
+   },
+   {
+    "x": 540,
+    "y": 1090,
+    "diameter": 90,
+    "type": "scoria_cone",
+    "score": 32,
+    "evidence": "Rounded mound adjoining irregular hill group"
+   },
+   {
+    "x": 622,
+    "y": 1187,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 48,
+    "evidence": "Small isolated steep mound"
+   },
+   {
+    "x": 712,
+    "y": 1225,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 60,
+    "evidence": "Mound with crater opening toward southwest"
+   },
+   {
+    "x": 855,
+    "y": 1335,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Mound beyond toe of thick lava"
+   },
+   {
+    "x": 1085,
+    "y": 950,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 60,
+    "evidence": "Rounded cone with flow extending southeast"
+   },
+   {
+    "x": 1135,
+    "y": 1072,
+    "diameter": 68,
+    "type": "scoria_cone",
+    "score": 68,
+    "evidence": "Small smooth steep cone"
+   },
+   {
+    "x": 1169,
+    "y": 1045,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 65,
+    "evidence": "Small round cone beside another cone"
+   },
+   {
+    "x": 1003,
+    "y": 1015,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Elongate steep mound along vent alignment"
+   },
+   {
+    "x": 980,
+    "y": 1078,
+    "diameter": 70,
+    "type": "scoria_cone",
+    "score": 45,
+    "evidence": "Mound with summit notch on aligned ridge"
+   },
+   {
+    "x": 1018,
+    "y": 1145,
+    "diameter": 50,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Small knob along linear vent chain"
+   },
+   {
+    "x": 993,
+    "y": 1185,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Small isolated mound near aligned vents"
+   },
+   {
+    "x": 1205,
+    "y": 1203,
+    "diameter": 68,
+    "type": "scoria_cone",
+    "score": 72,
+    "evidence": "Smooth round steep cone"
+   },
+   {
+    "x": 1247,
+    "y": 1150,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 48,
+    "evidence": "Small steep mound in cone cluster"
+   },
+   {
+    "x": 1270,
+    "y": 1186,
+    "diameter": 35,
+    "type": "scoria_cone",
+    "score": 50,
+    "evidence": "Small round cone between larger cones"
+   },
+   {
+    "x": 1303,
+    "y": 1217,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 78,
+    "evidence": "Round cone with small summit crater"
+   },
+   {
+    "x": 1375,
+    "y": 1265,
+    "diameter": 105,
+    "type": "scoria_cone",
+    "score": 62,
+    "evidence": "Ring-like cone with broad central crater"
+   },
+   {
+    "x": 1384,
+    "y": 1348,
+    "diameter": 48,
+    "type": "scoria_cone",
+    "score": 52,
+    "evidence": "Small isolated rounded cone"
+   },
+   {
+    "x": 1100,
+    "y": 1255,
+    "diameter": 165,
+    "type": "scoria_cone",
+    "score": 45,
+    "evidence": "Large steep mound with radiating ridges"
+   },
+   {
+    "x": 1152,
+    "y": 1290,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 32,
+    "evidence": "Steep knob adjoining larger ridged edifice"
+   },
+   {
+    "x": 1235,
+    "y": 1310,
+    "diameter": 125,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Steep mound with possible northward breached crater"
+   },
+   {
+    "x": 1155,
+    "y": 1370,
+    "diameter": 80,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Rounded steep mound in vent cluster"
+   },
+   {
+    "x": 1183,
+    "y": 1413,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Small steep knob in southern chain"
+   },
+   {
+    "x": 1057,
+    "y": 1425,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 28,
+    "evidence": "Small isolated mound, form indistinct"
+   },
+   {
+    "x": 1213,
+    "y": 1485,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Small elongate mound along southern alignment"
+   },
+   {
+    "x": 12,
+    "y": 1050,
+    "diameter": 90,
+    "type": "scoria_cone",
+    "score": 52,
+    "evidence": "Steep rounded mound cut by window edge"
+   },
+   {
+    "x": 10,
+    "y": 1145,
+    "diameter": 90,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Steep mound at edge, aligned with neighbour"
+   },
+   {
+    "x": 577,
+    "y": 8,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Small mound with crater at top edge"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":530,\"y\":330,\"diameter\":1300,\"type\":\"composite_volcano\",\"score\":93,\"evidence\":\"Large edifice, radial ridges and valleys, summit, gullied flanks\"},{\"x\":1070,\"y\":205,\"diameter\":175,\"type\":\"scoria_cone\",\"score\":88,\"evidence\":\"Large isolated steep cone with small summit crater\"},{\"x\":1335,\"y\":100,\"diameter\":200,\"type\":\"scoria_cone\",\"score\":80,\"evidence\":\"Large steep cone with radial gullies and summit notch\"},{\"x\":1428,\"y\":155,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":68,\"evidence\":\"Small cone with summit depression beside larger cone\"},{\"x\":1187,\"y\":242,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":60,\"evidence\":\"Small steep mound beside large cone\"},{\"x\":1168,\"y\":140,\"diameter\":38,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Tiny isolated steep conical mound\"},{\"x\":1245,\"y\":125,\"diameter\":35,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Tiny knob at foot of large cone\"},{\"x\":1285,\"y\":275,\"diameter\":110,\"type\":\"scoria_cone\",\"score\":68,\"evidence\":\"Cone with small summit crater and lava apron\"},{\"x\":1130,\"y\":420,\"diameter\":115,\"type\":\"scoria_cone\",\"score\":72,\"evidence\":\"Smooth isolated rounded cone\"},{\"x\":1250,\"y\":480,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":55,\"evidence\":\"Cone at head of aligned vent chain\"},{\"x\":1303,\"y\":515,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Aligned small mound along vent chain\"},{\"x\":935,\"y\":595,\"diameter\":90,\"type\":\"scoria_cone\",\"score\":45,\"evidence\":\"Smooth mound on lower volcano flank\"},{\"x\":1165,\"y\":710,\"diameter\":190,\"type\":\"lava_dome\",\"score\":60,\"evidence\":\"Broad steep-sided bulbous mound, irregular summit\"},{\"x\":1335,\"y\":703,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":60,\"evidence\":\"Small steep cone in aligned pair\"},{\"x\":1375,\"y\":740,\"diameter\":80,\"type\":\"scoria_cone\",\"score\":55,\"evidence\":\"Elongate cone adjoining neighbour, possible breach\"},{\"x\":1492,\"y\":690,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":62,\"evidence\":\"Steep rounded cone at window edge\"},{\"x\":1490,\"y\":755,\"diameter\":80,\"type\":\"scoria_cone\",\"score\":55,\"evidence\":\"Steep cone touching northern neighbour\"},{\"x\":154,\"y\":692,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":68,\"evidence\":\"Small round cone in aligned group\"},{\"x\":190,\"y\":732,\"diameter\":62,\"type\":\"scoria_cone\",\"score\":75,\"evidence\":\"Smooth steep cone in aligned chain\"},{\"x\":173,\"y\":780,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":74,\"evidence\":\"Smooth steep cone touching chain neighbour\"},{\"x\":232,\"y\":805,\"diameter\":80,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Elongate smooth mound feeding possible lava flow\"},{\"x\":150,\"y\":930,\"diameter\":145,\"type\":\"scoria_cone\",\"score\":82,\"evidence\":\"Large smooth steep cone with pointed summit\"},{\"x\":118,\"y\":1222,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":74,\"evidence\":\"Isolated cone with summit depression\"},{\"x\":376,\"y\":1240,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":90,\"evidence\":\"Round cone with crater breached westward\"},{\"x\":467,\"y\":1160,\"diameter\":70,\"type\":\"scoria_cone\",\"score\":50,\"evidence\":\"Small rounded mound with rough surface\"},{\"x\":450,\"y\":1370,\"diameter\":125,\"type\":\"lava_dome\",\"score\":48,\"evidence\":\"Rough lobate steep-sided mound\"},{\"x\":610,\"y\":890,\"diameter\":180,\"type\":\"lava_dome\",\"score\":72,\"evidence\":\"Bulbous rough vent area feeding thick ridged coulee\"},{\"x\":515,\"y\":860,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Small mound partly buried by thick lava\"},{\"x\":706,\"y\":746,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":65,\"evidence\":\"Small isolated round cone\"},{\"x\":732,\"y\":787,\"diameter\":38,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Small elongate mound aligned with adjacent cone\"},{\"x\":847,\"y\":818,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":80,\"evidence\":\"Steep smooth cone at chain head\"},{\"x\":862,\"y\":870,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":76,\"evidence\":\"Steep cone within aligned chain\"},{\"x\":885,\"y\":915,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":72,\"evidence\":\"Steep cone overlapping aligned chain\"},{\"x\":928,\"y\":983,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":45,\"evidence\":\"Small knob at end of cone chain\"},{\"x\":655,\"y\":1065,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":60,\"evidence\":\"Steep cone partly surrounded by lava flow\"},{\"x\":435,\"y\":1040,\"diameter\":130,\"type\":\"lava_dome\",\"score\":35,\"evidence\":\"Broad lobate steep-edged mound\"},{\"x\":540,\"y\":1090,\"diameter\":90,\"type\":\"scoria_cone\",\"score\":32,\"evidence\":\"Rounded mound adjoining irregular hill group\"},{\"x\":622,\"y\":1187,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":48,\"evidence\":\"Small isolated steep mound\"},{\"x\":712,\"y\":1225,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":60,\"evidence\":\"Mound with crater opening toward southwest\"},{\"x\":855,\"y\":1335,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Mound beyond toe of thick lava\"},{\"x\":1085,\"y\":950,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":60,\"evidence\":\"Rounded cone with flow extending southeast\"},{\"x\":1135,\"y\":1072,\"diameter\":68,\"type\":\"scoria_cone\",\"score\":68,\"evidence\":\"Small smooth steep cone\"},{\"x\":1169,\"y\":1045,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":65,\"evidence\":\"Small round cone beside another cone\"},{\"x\":1003,\"y\":1015,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Elongate steep mound along vent alignment\"},{\"x\":980,\"y\":1078,\"diameter\":70,\"type\":\"scoria_cone\",\"score\":45,\"evidence\":\"Mound with summit notch on aligned ridge\"},{\"x\":1018,\"y\":1145,\"diameter\":50,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Small knob along linear vent chain\"},{\"x\":993,\"y\":1185,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Small isolated mound near aligned vents\"},{\"x\":1205,\"y\":1203,\"diameter\":68,\"type\":\"scoria_cone\",\"score\":72,\"evidence\":\"Smooth round steep cone\"},{\"x\":1247,\"y\":1150,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":48,\"evidence\":\"Small steep mound in cone cluster\"},{\"x\":1270,\"y\":1186,\"diameter\":35,\"type\":\"scoria_cone\",\"score\":50,\"evidence\":\"Small round cone between larger cones\"},{\"x\":1303,\"y\":1217,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":78,\"evidence\":\"Round cone with small summit crater\"},{\"x\":1375,\"y\":1265,\"diameter\":105,\"type\":\"scoria_cone\",\"score\":62,\"evidence\":\"Ring-like cone with broad central crater\"},{\"x\":1384,\"y\":1348,\"diameter\":48,\"type\":\"scoria_cone\",\"score\":52,\"evidence\":\"Small isolated rounded cone\"},{\"x\":1100,\"y\":1255,\"diameter\":165,\"type\":\"scoria_cone\",\"score\":45,\"evidence\":\"Large steep mound with radiating ridges\"},{\"x\":1152,\"y\":1290,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":32,\"evidence\":\"Steep knob adjoining larger ridged edifice\"},{\"x\":1235,\"y\":1310,\"diameter\":125,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Steep mound with possible northward breached crater\"},{\"x\":1155,\"y\":1370,\"diameter\":80,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Rounded steep mound in vent cluster\"},{\"x\":1183,\"y\":1413,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Small steep knob in southern chain\"},{\"x\":1057,\"y\":1425,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":28,\"evidence\":\"Small isolated mound, form indistinct\"},{\"x\":1213,\"y\":1485,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Small elongate mound along southern alignment\"},{\"x\":12,\"y\":1050,\"diameter\":90,\"type\":\"scoria_cone\",\"score\":52,\"evidence\":\"Steep rounded mound cut by window edge\"},{\"x\":10,\"y\":1145,\"diameter\":90,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Steep mound at edge, aligned with neighbour\"},{\"x\":577,\"y\":8,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Small mound with crater at top edge\"}]}"
+}

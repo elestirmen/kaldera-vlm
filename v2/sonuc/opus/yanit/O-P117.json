@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P117",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkHRyULjUT9DMaH62",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022458,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 833,
+  "output_tokens_details": {
+   "thinking_tokens": 657
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 1365,
+    "y": 625,
+    "major": 290,
+    "minor": 260,
+    "angle": 20,
+    "score": 20,
+    "form": "arcuate_drainage",
+    "evidence": "Deep valleys curve around the north, west and southwest of a dissected upland, with nested arcuate ridges and streams on its southeastern side.",
+    "against": "There is no continuous inward-facing rim or clear moat, and the curved valleys could reflect ordinary fault-guided and radial erosion of an old volcanic upland."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":1365,\"y\":625,\"major\":290,\"minor\":260,\"angle\":20,\"score\":20,\"form\":\"arcuate_drainage\",\"evidence\":\"Deep valleys curve around the north, west and southwest of a dissected upland, with nested arcuate ridges and streams on its southeastern side.\",\"against\":\"There is no continuous inward-facing rim or clear moat, and the curved valleys could reflect ordinary fault-guided and radial erosion of an old volcanic upland.\"}]}"
+}

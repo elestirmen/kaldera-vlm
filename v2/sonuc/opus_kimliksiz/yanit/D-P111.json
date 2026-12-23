@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P111",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMvxZhLeqirgwmFvU3",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022068,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 794,
+  "output_tokens_details": {
+   "thinking_tokens": 472
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 900,
+    "y": 645,
+    "major": 430,
+    "minor": 330,
+    "angle": 40,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "A low, gently floored basin lies between a high curved ridge on the northeast and a cluster of steep hills on the southwest, giving a crude partial ring.",
+    "against": "The northeast ridge is long and nearly linear, continuing far northwest like a tilted or faulted range, and the basin drains south like an erosional pediment."
+   },
+   {
+    "x": 365,
+    "y": 1090,
+    "major": 250,
+    "minor": 200,
+    "angle": 120,
+    "score": 11,
+    "form": "partial_ring",
+    "evidence": "Hills curve around the west, north and northeast of a low, flat embayment about 7 to 8 km across that opens southeast.",
+    "against": "The hills are irregular, partly buried inselbergs at a mountain front, with no inward scarp, dome or outward-dipping flank, so an erosional embayment is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":900,\"y\":645,\"major\":430,\"minor\":330,\"angle\":40,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"A low, gently floored basin lies between a high curved ridge on the northeast and a cluster of steep hills on the southwest, giving a crude partial ring.\",\"against\":\"The northeast ridge is long and nearly linear, continuing far northwest like a tilted or faulted range, and the basin drains south like an erosional pediment.\"},{\"x\":365,\"y\":1090,\"major\":250,\"minor\":200,\"angle\":120,\"score\":11,\"form\":\"partial_ring\",\"evidence\":\"Hills curve around the west, north and northeast of a low, flat embayment about 7 to 8 km across that opens southeast.\",\"against\":\"The hills are irregular, partly buried inselbergs at a mountain front, with no inward scarp, dome or outward-dipping flank, so an erosional embayment is more likely.\"}]}"
+}

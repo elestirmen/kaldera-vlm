@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E102",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1sSQXLeTBX9RVUZJo",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.030198,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1607,
+  "output_tokens_details": {
+   "thinking_tokens": 1277
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 685,
+    "y": 885,
+    "major": 1000,
+    "minor": 940,
+    "angle": 90,
+    "score": 40,
+    "form": "arcuate_drainage",
+    "evidence": "A curved, inward-facing scarp bounds the plateau on the west and northwest, the plateau surface drains outward from it, and a low moat-like basin and valleys surround a central volcanic massif.",
+    "against": "The outline is very large at about 33 km, its southern and eastern margins are not defined by a scarp, and a faulted basin later filled by separate stratovolcanoes could look the same."
+   },
+   {
+    "x": 920,
+    "y": 1397,
+    "major": 190,
+    "minor": 170,
+    "angle": 0,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "A compact isolated massif has high ridges on its west, east and south sides around a lower, hummocky centre that opens north.",
+    "against": "The massif is only about 6 km across, so the hollow is well under 5 km and fits an eroded single cone or dome cluster."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":685,\"y\":885,\"major\":1000,\"minor\":940,\"angle\":90,\"score\":40,\"form\":\"arcuate_drainage\",\"evidence\":\"A curved, inward-facing scarp bounds the plateau on the west and northwest, the plateau surface drains outward from it, and a low moat-like basin and valleys surround a central volcanic massif.\",\"against\":\"The outline is very large at about 33 km, its southern and eastern margins are not defined by a scarp, and a faulted basin later filled by separate stratovolcanoes could look the same.\"},{\"x\":920,\"y\":1397,\"major\":190,\"minor\":170,\"angle\":0,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"A compact isolated massif has high ridges on its west, east and south sides around a lower, hummocky centre that opens north.\",\"against\":\"The massif is only about 6 km across, so the hollow is well under 5 km and fits an eroded single cone or dome cluster.\"}]}"
+}

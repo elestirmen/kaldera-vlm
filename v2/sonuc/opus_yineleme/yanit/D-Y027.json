@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "Y027",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzMAbvsZ91yg2xBfP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027988,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1386,
+  "output_tokens_details": {
+   "thinking_tokens": 919
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 1275,
+    "y": 560,
+    "major": 215,
+    "minor": 185,
+    "angle": 80,
+    "score": 32,
+    "form": "partial_ring",
+    "evidence": "A steep arcuate scarp curves around the west and north of a deep basin about 8-9 km wide, with gentler outer slopes falling away to the northwest, like a breached volcanic rim.",
+    "against": "The basin is open to the south and filled by a branching headwater network, so it may be only an erosional amphitheatre cut into the volcanic highland."
+   },
+   {
+    "x": 430,
+    "y": 1405,
+    "major": 135,
+    "minor": 120,
+    "angle": 70,
+    "score": 27,
+    "form": "arcuate_drainage",
+    "evidence": "A subdued, near-circular interior about 5-6 km wide is bounded by a curved ridge on the west and north and by a curving valley on the east.",
+    "against": "It is small, lies in deeply dissected older terrain, and could be a drainage bend or an eroded intrusion without a complete rim."
+   },
+   {
+    "x": 505,
+    "y": 525,
+    "major": 260,
+    "minor": 190,
+    "angle": 15,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "Volcanic ridges with steep inward faces partly surround a high area holding a small flat-floored basin between two eruptive centres.",
+    "against": "The flat floor is only about 2 km wide, and the ridges may be overlapping separate cones or fault blocks that pond sediment between them."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":1275,\"y\":560,\"major\":215,\"minor\":185,\"angle\":80,\"score\":32,\"form\":\"partial_ring\",\"evidence\":\"A steep arcuate scarp curves around the west and north of a deep basin about 8-9 km wide, with gentler outer slopes falling away to the northwest, like a breached volcanic rim.\",\"against\":\"The basin is open to the south and filled by a branching headwater network, so it may be only an erosional amphitheatre cut into the volcanic highland.\"},{\"x\":430,\"y\":1405,\"major\":135,\"minor\":120,\"angle\":70,\"score\":27,\"form\":\"arcuate_drainage\",\"evidence\":\"A subdued, near-circular interior about 5-6 km wide is bounded by a curved ridge on the west and north and by a curving valley on the east.\",\"against\":\"It is small, lies in deeply dissected older terrain, and could be a drainage bend or an eroded intrusion without a complete rim.\"},{\"x\":505,\"y\":525,\"major\":260,\"minor\":190,\"angle\":15,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"Volcanic ridges with steep inward faces partly surround a high area holding a small flat-floored basin between two eruptive centres.\",\"against\":\"The flat floor is only about 2 km wide, and the ridges may be overlapping separate cones or fault blocks that pond sediment between them.\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E189",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCSQT9s1EZBeqnrPz",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027938,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1381,
+  "output_tokens_details": {
+   "thinking_tokens": 911
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 297,
+    "y": 308,
+    "major": 155,
+    "minor": 135,
+    "angle": 35,
+    "score": 34,
+    "form": "arcuate_drainage",
+    "evidence": "Nested concentric drainage lines and low curved ridges surround a small central high, with a higher arcuate margin on the west and southwest and a valley bending around the east.",
+    "against": "Relief is subdued and the size is near the lower limit, so an eroded structural dome, a small pluton or a chance drainage bend could give the same pattern."
+   },
+   {
+    "x": 775,
+    "y": 315,
+    "major": 175,
+    "minor": 145,
+    "angle": -40,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "A high, sharp horseshoe ridge curves around the south and east of a lower interior that contains small isolated hills and opens to the northwest.",
+    "against": "The ridge is nearly straight on its southwest limb and the northwest side is missing, which fits an erosional amphitheatre or a tilted, eroded volcanic edifice."
+   },
+   {
+    "x": 415,
+    "y": 880,
+    "major": 240,
+    "minor": 205,
+    "angle": 70,
+    "score": 20,
+    "form": "dome_ring",
+    "evidence": "A cluster of rounded, dome-like hills forms a loose ring on a high plateau east of the main massif, with low ground along its western side.",
+    "against": "The hills look like separate cones or domes built on a plateau, with no continuous rim, collapse scarp or enclosed floor."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":297,\"y\":308,\"major\":155,\"minor\":135,\"angle\":35,\"score\":34,\"form\":\"arcuate_drainage\",\"evidence\":\"Nested concentric drainage lines and low curved ridges surround a small central high, with a higher arcuate margin on the west and southwest and a valley bending around the east.\",\"against\":\"Relief is subdued and the size is near the lower limit, so an eroded structural dome, a small pluton or a chance drainage bend could give the same pattern.\"},{\"x\":775,\"y\":315,\"major\":175,\"minor\":145,\"angle\":-40,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"A high, sharp horseshoe ridge curves around the south and east of a lower interior that contains small isolated hills and opens to the northwest.\",\"against\":\"The ridge is nearly straight on its southwest limb and the northwest side is missing, which fits an erosional amphitheatre or a tilted, eroded volcanic edifice.\"},{\"x\":415,\"y\":880,\"major\":240,\"minor\":205,\"angle\":70,\"score\":20,\"form\":\"dome_ring\",\"evidence\":\"A cluster of rounded, dome-like hills forms a loose ring on a high plateau east of the main massif, with low ground along its western side.\",\"against\":\"The hills look like separate cones or domes built on a plateau, with no continuous rim, collapse scarp or enclosed floor.\"}]}"
+}

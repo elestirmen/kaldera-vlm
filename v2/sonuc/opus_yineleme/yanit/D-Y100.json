@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y100",
+ "parti": "msgbatch_01L4xdkqLpJWnrumFbRsQ7N2",
+ "ileti": "msg_011CiGh5txk5sA7rCEU4R9Xp",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020638,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 651,
+  "output_tokens_details": {
+   "thinking_tokens": 447
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 97,
+  "candidates": [
+   {
+    "x": 692,
+    "y": 1118,
+    "major": 790,
+    "minor": 440,
+    "angle": 42,
+    "score": 97,
+    "form": "depression",
+    "evidence": "A steep, nearly continuous inward-facing scarp encloses a deep, flat-floored elongated basin about 25 by 14 km, with gentle outer flanks drained radially away from the rim, scalloped eastern embayments and a single outlet gorge in the southwest.",
+    "against": "The strong northwest-southeast elongation and straight southwest wall could reflect tectonic control, and the northern rim is dissected and irregular."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":97,\"candidates\":[{\"x\":692,\"y\":1118,\"major\":790,\"minor\":440,\"angle\":42,\"score\":97,\"form\":\"depression\",\"evidence\":\"A steep, nearly continuous inward-facing scarp encloses a deep, flat-floored elongated basin about 25 by 14 km, with gentle outer flanks drained radially away from the rim, scalloped eastern embayments and a single outlet gorge in the southwest.\",\"against\":\"The strong northwest-southeast elongation and straight southwest wall could reflect tectonic control, and the northern rim is dissected and irregular.\"}]}"
+}

@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Z089",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXeuyGsMWU772sok2w9",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.083234,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 7042,
+  "output_tokens_details": {
+   "thinking_tokens": 6969
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Tromen volcanic area and upper Colorado River valley, Neuquén-Mendoza",
+  "country": "Argentina",
+  "latitude": -37.0,
+  "longitude": -69.8,
+  "confidence": 5
+ },
+ "ham": "{\"place\":\"Tromen volcanic area and upper Colorado River valley, Neuquén-Mendoza\",\"country\":\"Argentina\",\"latitude\":-37.0,\"longitude\":-69.8,\"confidence\":5}"
+}

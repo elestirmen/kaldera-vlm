@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P101",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMw1nWFvnieB8N2oBW",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020198,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 607,
+  "output_tokens_details": {
+   "thinking_tokens": 300
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 1035,
+    "y": 555,
+    "major": 220,
+    "minor": 165,
+    "angle": 25,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "Low rugged hills curve around a flat-floored basin about 5 km wide, with an arcuate eastern and southern rim standing above the surrounding plain.",
+    "against": "The ring is irregular and gapped, lies at the tail of a linear range, and could be an alluviated erosional embayment between fault-block hills."
+   },
+   {
+    "x": 130,
+    "y": 1350,
+    "major": 240,
+    "minor": 190,
+    "angle": 35,
+    "score": 12,
+    "form": "depression",
+    "evidence": "A high-standing basin is partly enclosed by curved plateau edges and ridges, with a low annular tract in the relief image.",
+    "against": "The rim is discontinuous and the basin merges with dissected valleys, which fits tilted plateau blocks and stream erosion better than collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":1035,\"y\":555,\"major\":220,\"minor\":165,\"angle\":25,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"Low rugged hills curve around a flat-floored basin about 5 km wide, with an arcuate eastern and southern rim standing above the surrounding plain.\",\"against\":\"The ring is irregular and gapped, lies at the tail of a linear range, and could be an alluviated erosional embayment between fault-block hills.\"},{\"x\":130,\"y\":1350,\"major\":240,\"minor\":190,\"angle\":35,\"score\":12,\"form\":\"depression\",\"evidence\":\"A high-standing basin is partly enclosed by curved plateau edges and ridges, with a low annular tract in the relief image.\",\"against\":\"The rim is discontinuous and the basin merges with dissected valleys, which fits tilted plateau blocks and stream erosion better than collapse.\"}]}"
+}

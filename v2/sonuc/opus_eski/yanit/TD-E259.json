@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E259",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1qNdRNzp3n2JQgtgD",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.070974,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 5816,
+  "output_tokens_details": {
+   "thinking_tokens": 5750
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Gobustan–Absheron area west of Baku (tentative guess)",
+  "country": "Azerbaijan",
+  "latitude": 40.3,
+  "longitude": 49.5,
+  "confidence": 3
+ },
+ "ham": "{\"place\":\"Gobustan–Absheron area west of Baku (tentative guess)\",\"country\":\"Azerbaijan\",\"latitude\":40.3,\"longitude\":49.5,\"confidence\":3}"
+}

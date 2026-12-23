@@ -1,0 +1,175 @@
+{
+ "kol": "V",
+ "kod": "V284",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6surXvPPSEQGcfAa15",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.029276,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 1542,
+  "output_tokens_details": {
+   "thinking_tokens": 474
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1177,
+    "y": 65,
+    "diameter": 115,
+    "type": "lava_dome",
+    "score": 90,
+    "evidence": "Steep-sided isolated mound with rough, furrowed blocky summit"
+   },
+   {
+    "x": 1352,
+    "y": 275,
+    "diameter": 95,
+    "type": "maar",
+    "score": 92,
+    "evidence": "Circular crater with low rim surrounding central dome"
+   },
+   {
+    "x": 1363,
+    "y": 278,
+    "diameter": 56,
+    "type": "lava_dome",
+    "score": 90,
+    "evidence": "Small rough steep dome nested inside circular crater"
+   },
+   {
+    "x": 1178,
+    "y": 163,
+    "diameter": 46,
+    "type": "maar",
+    "score": 74,
+    "evidence": "Shallow rounded flat-floored crater beside dome"
+   },
+   {
+    "x": 1224,
+    "y": 191,
+    "diameter": 56,
+    "type": "maar",
+    "score": 78,
+    "evidence": "Rounded shallow crater with low rim, adjoining another crater"
+   },
+   {
+    "x": 1437,
+    "y": 390,
+    "diameter": 66,
+    "type": "maar",
+    "score": 66,
+    "evidence": "Shallow closed oval depression cut into surrounding plain"
+   },
+   {
+    "x": 1085,
+    "y": 618,
+    "diameter": 135,
+    "type": "lava_dome",
+    "score": 88,
+    "evidence": "Steep bulbous mound with rough ridged lobate surface"
+   },
+   {
+    "x": 1001,
+    "y": 550,
+    "diameter": 55,
+    "type": "lava_dome",
+    "score": 35,
+    "evidence": "Small rounded steep-edged mound adjoining larger dome"
+   },
+   {
+    "x": 1150,
+    "y": 690,
+    "diameter": 100,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Rough lobate ridged mass attached to main dome"
+   },
+   {
+    "x": 1052,
+    "y": 905,
+    "diameter": 115,
+    "type": "scoria_cone",
+    "score": 82,
+    "evidence": "Steep cone with distinct circular summit crater"
+   },
+   {
+    "x": 1100,
+    "y": 868,
+    "diameter": 185,
+    "type": "maar",
+    "score": 45,
+    "evidence": "Large arcuate ring ridge enclosing low floor, breached north"
+   },
+   {
+    "x": 1190,
+    "y": 832,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Rounded mound on outer side of ring ridge"
+   },
+   {
+    "x": 955,
+    "y": 1062,
+    "diameter": 160,
+    "type": "lava_dome",
+    "score": 82,
+    "evidence": "Isolated steep mound with rough lobate summit, aligned vents"
+   },
+   {
+    "x": 1014,
+    "y": 1068,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Small crater-like hollow on dome's eastern flank"
+   },
+   {
+    "x": 820,
+    "y": 381,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 50,
+    "evidence": "Small isolated smooth steep conical hill on plain"
+   },
+   {
+    "x": 1475,
+    "y": 97,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Isolated small conical hill with smooth apron"
+   },
+   {
+    "x": 478,
+    "y": 80,
+    "diameter": 215,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Large isolated steep mound, dissected, rising from plain"
+   },
+   {
+    "x": 645,
+    "y": 145,
+    "diameter": 170,
+    "type": "lava_dome",
+    "score": 24,
+    "evidence": "Rounded dissected steep mound beside larger peak"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1177,\"y\":65,\"diameter\":115,\"type\":\"lava_dome\",\"score\":90,\"evidence\":\"Steep-sided isolated mound with rough, furrowed blocky summit\"},{\"x\":1352,\"y\":275,\"diameter\":95,\"type\":\"maar\",\"score\":92,\"evidence\":\"Circular crater with low rim surrounding central dome\"},{\"x\":1363,\"y\":278,\"diameter\":56,\"type\":\"lava_dome\",\"score\":90,\"evidence\":\"Small rough steep dome nested inside circular crater\"},{\"x\":1178,\"y\":163,\"diameter\":46,\"type\":\"maar\",\"score\":74,\"evidence\":\"Shallow rounded flat-floored crater beside dome\"},{\"x\":1224,\"y\":191,\"diameter\":56,\"type\":\"maar\",\"score\":78,\"evidence\":\"Rounded shallow crater with low rim, adjoining another crater\"},{\"x\":1437,\"y\":390,\"diameter\":66,\"type\":\"maar\",\"score\":66,\"evidence\":\"Shallow closed oval depression cut into surrounding plain\"},{\"x\":1085,\"y\":618,\"diameter\":135,\"type\":\"lava_dome\",\"score\":88,\"evidence\":\"Steep bulbous mound with rough ridged lobate surface\"},{\"x\":1001,\"y\":550,\"diameter\":55,\"type\":\"lava_dome\",\"score\":35,\"evidence\":\"Small rounded steep-edged mound adjoining larger dome\"},{\"x\":1150,\"y\":690,\"diameter\":100,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Rough lobate ridged mass attached to main dome\"},{\"x\":1052,\"y\":905,\"diameter\":115,\"type\":\"scoria_cone\",\"score\":82,\"evidence\":\"Steep cone with distinct circular summit crater\"},{\"x\":1100,\"y\":868,\"diameter\":185,\"type\":\"maar\",\"score\":45,\"evidence\":\"Large arcuate ring ridge enclosing low floor, breached north\"},{\"x\":1190,\"y\":832,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Rounded mound on outer side of ring ridge\"},{\"x\":955,\"y\":1062,\"diameter\":160,\"type\":\"lava_dome\",\"score\":82,\"evidence\":\"Isolated steep mound with rough lobate summit, aligned vents\"},{\"x\":1014,\"y\":1068,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Small crater-like hollow on dome's eastern flank\"},{\"x\":820,\"y\":381,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":50,\"evidence\":\"Small isolated smooth steep conical hill on plain\"},{\"x\":1475,\"y\":97,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Isolated small conical hill with smooth apron\"},{\"x\":478,\"y\":80,\"diameter\":215,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Large isolated steep mound, dissected, rising from plain\"},{\"x\":645,\"y\":145,\"diameter\":170,\"type\":\"lava_dome\",\"score\":24,\"evidence\":\"Rounded dissected steep mound beside larger peak\"}]}"
+}

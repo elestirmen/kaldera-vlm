@@ -1,0 +1,34 @@
+{
+ "kol": "TC",
+ "kod": "P101",
+ "parti": "msgbatch_0177QWSN3M2e6yGQDz2tCE2y",
+ "ileti": "msg_011CiGYXLKdeWkVRVTxjY1Gr",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.128794,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 11598,
+  "output_tokens_details": {
+   "thinking_tokens": 11496
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Black Rock Desert and Calico Mountains, northwestern Nevada (Granite Range to the southwest, Black Rock Range to the east, High Rock Canyon area to the northwest)",
+  "country": "United States",
+  "latitude": 41.04,
+  "longitude": -119.2,
+  "confidence": 88
+ },
+ "ham": "{\"place\":\"Black Rock Desert and Calico Mountains, northwestern Nevada (Granite Range to the southwest, Black Rock Range to the east, High Rock Canyon area to the northwest)\",\"country\":\"United States\",\"latitude\":41.04,\"longitude\":-119.2,\"confidence\":88}"
+}

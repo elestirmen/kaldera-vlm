@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "P113",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpmUwFmVshHmFvQ8oz",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023134,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 901,
+  "output_tokens_details": {
+   "thinking_tokens": 712
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 640,
+    "y": 488,
+    "major": 440,
+    "minor": 385,
+    "angle": 50,
+    "score": 64,
+    "form": "partial_ring",
+    "evidence": "An arcuate chain of scarps and ridge crests runs from about (410,460) through (460,340), (580,300) and (710,355) to (850,460), enclosing a smooth high plateau with a younger cone offset to its south side.",
+    "against": "The southern half of the rim is not visible beneath the cone, and the northern scarps could partly be glacial or erosional valley headwalls."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":640,\"y\":488,\"major\":440,\"minor\":385,\"angle\":50,\"score\":64,\"form\":\"partial_ring\",\"evidence\":\"An arcuate chain of scarps and ridge crests runs from about (410,460) through (460,340), (580,300) and (710,355) to (850,460), enclosing a smooth high plateau with a younger cone offset to its south side.\",\"against\":\"The southern half of the rim is not visible beneath the cone, and the northern scarps could partly be glacial or erosional valley headwalls.\"}]}"
+}

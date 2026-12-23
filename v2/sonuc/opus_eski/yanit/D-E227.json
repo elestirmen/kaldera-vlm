@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E227",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCdZcG6wzJDMcvzeX",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024144,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1002,
+  "output_tokens_details": {
+   "thinking_tokens": 652
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 45,
+  "candidates": [
+   {
+    "x": 690,
+    "y": 625,
+    "major": 175,
+    "minor": 145,
+    "angle": 15,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "A horseshoe of high ridges at the head of a large radially drained volcanic edifice encloses a lower, dissected basin about 10 km across that opens to the east-northeast, with steep inner walls and long outer slopes to the west.",
+    "against": "The basin is breached and drained by headward-cutting streams, so it could be an erosional amphitheatre or flank-collapse scar, and no closed rim or clear moat survives."
+   },
+   {
+    "x": 775,
+    "y": 815,
+    "major": 220,
+    "minor": 190,
+    "angle": 60,
+    "score": 17,
+    "form": "dome_ring",
+    "evidence": "A cluster of small steep dome-like hills forms a loose, irregular ring around lower ground on the southeastern volcanic highland.",
+    "against": "The hills are scattered rather than clearly arcuate, there is no continuous scarp or annular drainage, and they may simply be a field of separate domes and vents."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":45,\"candidates\":[{\"x\":690,\"y\":625,\"major\":175,\"minor\":145,\"angle\":15,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"A horseshoe of high ridges at the head of a large radially drained volcanic edifice encloses a lower, dissected basin about 10 km across that opens to the east-northeast, with steep inner walls and long outer slopes to the west.\",\"against\":\"The basin is breached and drained by headward-cutting streams, so it could be an erosional amphitheatre or flank-collapse scar, and no closed rim or clear moat survives.\"},{\"x\":775,\"y\":815,\"major\":220,\"minor\":190,\"angle\":60,\"score\":17,\"form\":\"dome_ring\",\"evidence\":\"A cluster of small steep dome-like hills forms a loose, irregular ring around lower ground on the southeastern volcanic highland.\",\"against\":\"The hills are scattered rather than clearly arcuate, there is no continuous scarp or annular drainage, and they may simply be a field of separate domes and vents.\"}]}"
+}

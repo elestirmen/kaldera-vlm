@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E037",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryf2bX29sH7wkYQ4W9",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020608,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 648,
+  "output_tokens_details": {
+   "thinking_tokens": 455
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 570,
+    "y": 474,
+    "major": 300,
+    "minor": 250,
+    "angle": 5,
+    "score": 65,
+    "form": "depression",
+    "evidence": "A basin about 8-9 km wide is enclosed by steep inward-facing scarps on the north, west and south, with long radial ridges and valleys descending the outer flanks and young cones clustered against the western rim.",
+    "against": "The basin is open to the east along a deeply incised valley and has a scalloped rim, so it could be an erosional amphitheatre or sector-collapse scar in an old volcano."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":570,\"y\":474,\"major\":300,\"minor\":250,\"angle\":5,\"score\":65,\"form\":\"depression\",\"evidence\":\"A basin about 8-9 km wide is enclosed by steep inward-facing scarps on the north, west and south, with long radial ridges and valleys descending the outer flanks and young cones clustered against the western rim.\",\"against\":\"The basin is open to the east along a deeply incised valley and has a scalloped rim, so it could be an erosional amphitheatre or sector-collapse scar in an old volcano.\"}]}"
+}

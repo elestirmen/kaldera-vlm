@@ -1,0 +1,34 @@
+{
+ "kol": "T",
+ "kod": "P001",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2eMM1uGFnVxx4ECs",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018664,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 585,
+  "output_tokens_details": {
+   "thinking_tokens": 491
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Timber Mountain caldera, Nevada (southwestern Nevada volcanic field, with Pahute Mesa to the north and Yucca Mountain to the south)",
+  "country": "United States",
+  "latitude": 37.08,
+  "longitude": -116.51,
+  "confidence": 97
+ },
+ "ham": "{\"place\":\"Timber Mountain caldera, Nevada (southwestern Nevada volcanic field, with Pahute Mesa to the north and Yucca Mountain to the south)\",\"country\":\"United States\",\"latitude\":37.08,\"longitude\":-116.51,\"confidence\":97}"
+}

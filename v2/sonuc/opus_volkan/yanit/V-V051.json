@@ -1,0 +1,39 @@
+{
+ "kol": "V",
+ "kod": "V051",
+ "parti": "msgbatch_01KKgAFCzT8bBpbU4GBtQV8w",
+ "ileti": "msg_011CiH7aK88M5pGbqWMWohzQ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018386,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 453,
+  "output_tokens_details": {
+   "thinking_tokens": 371
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1170,
+    "y": 1180,
+    "diameter": 850,
+    "type": "composite_volcano",
+    "score": 30,
+    "evidence": "Large elongated high, smooth concave flanks, radial drainage; possibly erosional range"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1170,\"y\":1180,\"diameter\":850,\"type\":\"composite_volcano\",\"score\":30,\"evidence\":\"Large elongated high, smooth concave flanks, radial drainage; possibly erosional range\"}]}"
+}

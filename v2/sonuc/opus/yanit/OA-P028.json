@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P028",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCoYyYj5y3zBEuoNqw",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022048,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 792,
+  "output_tokens_details": {
+   "thinking_tokens": 459
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 795,
+    "y": 1318,
+    "major": 230,
+    "minor": 180,
+    "angle": 50,
+    "score": 20,
+    "form": "depression",
+    "evidence": "A smooth, high-level basin about 7-9 km across is partly enclosed by high, sharp peaks to the north, east and southeast, and its floor is much less dissected than the surrounding mountains.",
+    "against": "The rim is irregular and open to the west and southwest, with no clear outer volcanic flanks, so a glacial or erosional headwater basin or a small tectonic basin is equally plausible."
+   },
+   {
+    "x": 625,
+    "y": 1095,
+    "major": 230,
+    "minor": 180,
+    "angle": 15,
+    "score": 11,
+    "form": "partial_ring",
+    "evidence": "Arcuate ridges on the north and east curve around a dissected interior that drains west, suggesting a broken ring.",
+    "against": "The interior is rugged and high with no distinct floor or moat, and ordinary stream erosion of a mountain block could produce the same amphitheatre."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":795,\"y\":1318,\"major\":230,\"minor\":180,\"angle\":50,\"score\":20,\"form\":\"depression\",\"evidence\":\"A smooth, high-level basin about 7-9 km across is partly enclosed by high, sharp peaks to the north, east and southeast, and its floor is much less dissected than the surrounding mountains.\",\"against\":\"The rim is irregular and open to the west and southwest, with no clear outer volcanic flanks, so a glacial or erosional headwater basin or a small tectonic basin is equally plausible.\"},{\"x\":625,\"y\":1095,\"major\":230,\"minor\":180,\"angle\":15,\"score\":11,\"form\":\"partial_ring\",\"evidence\":\"Arcuate ridges on the north and east curve around a dissected interior that drains west, suggesting a broken ring.\",\"against\":\"The interior is rugged and high with no distinct floor or moat, and ordinary stream erosion of a mountain block could produce the same amphitheatre.\"}]}"
+}

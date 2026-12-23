@@ -1,0 +1,65 @@
+{
+ "kol": "OA",
+ "kod": "P077",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCo2ib6kEyUL232DxB",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018688,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 456,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 98,
+  "candidates": [
+   {
+    "x": 545,
+    "y": 675,
+    "major": 250,
+    "minor": 205,
+    "angle": 35,
+    "score": 97,
+    "form": "depression",
+    "evidence": "Flat-floored, steep-walled summit depression 8 to 10 km across truncates a broad radially dissected shield and holds a nested central cone complex with craters.",
+    "against": "The outline is somewhat angular and the northwest side opens into a large valley, so part of the margin may be modified by faulting or sector collapse."
+   },
+   {
+    "x": 647,
+    "y": 990,
+    "major": 165,
+    "minor": 95,
+    "angle": 70,
+    "score": 50,
+    "form": "depression",
+    "evidence": "An elongated summit basin with a scalloped, steep eastern rim and flat infilled floor sits on a deeply dissected edifice north of the high cone.",
+    "against": "It is only about 4 km wide and may be overlapping summit craters or an erosional hollow partly filled by younger cones."
+   },
+   {
+    "x": 925,
+    "y": 500,
+    "major": 330,
+    "minor": 260,
+    "angle": 120,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "A long, smooth arcuate ridge with a steep inward-facing scarp bounds the southeast side of a lower, gently sloping sector about 10 km across.",
+    "against": "The arc is open to the north and west with no closing rim, so it may be an old edifice remnant or landslide scar buried by younger shield flanks."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":98,\"candidates\":[{\"x\":545,\"y\":675,\"major\":250,\"minor\":205,\"angle\":35,\"score\":97,\"form\":\"depression\",\"evidence\":\"Flat-floored, steep-walled summit depression 8 to 10 km across truncates a broad radially dissected shield and holds a nested central cone complex with craters.\",\"against\":\"The outline is somewhat angular and the northwest side opens into a large valley, so part of the margin may be modified by faulting or sector collapse.\"},{\"x\":647,\"y\":990,\"major\":165,\"minor\":95,\"angle\":70,\"score\":50,\"form\":\"depression\",\"evidence\":\"An elongated summit basin with a scalloped, steep eastern rim and flat infilled floor sits on a deeply dissected edifice north of the high cone.\",\"against\":\"It is only about 4 km wide and may be overlapping summit craters or an erosional hollow partly filled by younger cones.\"},{\"x\":925,\"y\":500,\"major\":330,\"minor\":260,\"angle\":120,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"A long, smooth arcuate ridge with a steep inward-facing scarp bounds the southeast side of a lower, gently sloping sector about 10 km across.\",\"against\":\"The arc is open to the north and west with no closing rim, so it may be an old edifice remnant or landslide scar buried by younger shield flanks.\"}]}"
+}

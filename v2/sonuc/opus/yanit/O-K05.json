@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "K05",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2e71hhrwVNxdZotM",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.028908,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1478,
+  "output_tokens_details": {
+   "thinking_tokens": 1124
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 910,
+    "y": 425,
+    "major": 300,
+    "minor": 225,
+    "angle": 5,
+    "score": 58,
+    "form": "partial_ring",
+    "evidence": "A low floor holding steep dome-like hills is enclosed by an inward-facing eastern scarp near (1050,420), hills to the west and a steep range front to the south, while drainage fans outward to the east and north.",
+    "against": "The northern and western margins are low and discontinuous, and the southern wall is an older-looking dissected range with a fairly straight front that could be fault controlled."
+   },
+   {
+    "x": 610,
+    "y": 1125,
+    "major": 370,
+    "minor": 320,
+    "angle": 10,
+    "score": 24,
+    "form": "dome_ring",
+    "evidence": "A broad dissected volcanic upland carries a rounded dome complex near (540,1125) on its west side and high domes and cones near (790,1180) on its east side, with outward drainage around much of its edge.",
+    "against": "There is no continuous inward-facing scarp or moat, so it may simply be a cluster of overlapping eroded volcanoes and lava domes."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":910,\"y\":425,\"major\":300,\"minor\":225,\"angle\":5,\"score\":58,\"form\":\"partial_ring\",\"evidence\":\"A low floor holding steep dome-like hills is enclosed by an inward-facing eastern scarp near (1050,420), hills to the west and a steep range front to the south, while drainage fans outward to the east and north.\",\"against\":\"The northern and western margins are low and discontinuous, and the southern wall is an older-looking dissected range with a fairly straight front that could be fault controlled.\"},{\"x\":610,\"y\":1125,\"major\":370,\"minor\":320,\"angle\":10,\"score\":24,\"form\":\"dome_ring\",\"evidence\":\"A broad dissected volcanic upland carries a rounded dome complex near (540,1125) on its west side and high domes and cones near (790,1180) on its east side, with outward drainage around much of its edge.\",\"against\":\"There is no continuous inward-facing scarp or moat, so it may simply be a cluster of overlapping eroded volcanoes and lava domes.\"}]}"
+}

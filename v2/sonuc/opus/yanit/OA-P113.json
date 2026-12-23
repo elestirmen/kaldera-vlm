@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P113",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjgP7ZNpDMBxuoBfSV",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025118,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1099,
+  "output_tokens_details": {
+   "thinking_tokens": 746
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 676,
+    "y": 542,
+    "major": 180,
+    "minor": 130,
+    "angle": 160,
+    "score": 60,
+    "form": "partial_ring",
+    "evidence": "A smooth, high summit platform is bounded on the west and south by a curved, inward-facing scarp near (600,570) to (660,597), with the younger steep cone built off-centre on its northeast margin.",
+    "against": "The northern and eastern rim is buried or missing, the size is close to the 5 km limit, and ice cover or a glacial or flank-collapse scarp could produce part of the platform edge."
+   },
+   {
+    "x": 235,
+    "y": 770,
+    "major": 210,
+    "minor": 170,
+    "angle": 70,
+    "score": 18,
+    "form": "partial_ring",
+    "evidence": "A broad high volcanic shoulder with small basins and broken ridges near (190,805) and (325,810) lies south of the summit cone and could be a filled older collapse.",
+    "against": "No continuous arcuate wall is visible, and the basins and ridges are equally explained by glacial erosion and overlapping vents on a stratovolcano."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":676,\"y\":542,\"major\":180,\"minor\":130,\"angle\":160,\"score\":60,\"form\":\"partial_ring\",\"evidence\":\"A smooth, high summit platform is bounded on the west and south by a curved, inward-facing scarp near (600,570) to (660,597), with the younger steep cone built off-centre on its northeast margin.\",\"against\":\"The northern and eastern rim is buried or missing, the size is close to the 5 km limit, and ice cover or a glacial or flank-collapse scarp could produce part of the platform edge.\"},{\"x\":235,\"y\":770,\"major\":210,\"minor\":170,\"angle\":70,\"score\":18,\"form\":\"partial_ring\",\"evidence\":\"A broad high volcanic shoulder with small basins and broken ridges near (190,805) and (325,810) lies south of the summit cone and could be a filled older collapse.\",\"against\":\"No continuous arcuate wall is visible, and the basins and ridges are equally explained by glacial erosion and overlapping vents on a stratovolcano.\"}]}"
+}

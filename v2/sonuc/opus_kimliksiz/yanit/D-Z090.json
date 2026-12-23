@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z090",
+ "parti": "msgbatch_019GgxdyfWAzV1yPFwXKVgiw",
+ "ileti": "msg_011CiGZn2Qu9J4itoqUkmgec",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.028218,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1409,
+  "output_tokens_details": {
+   "thinking_tokens": 1059
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 46,
+  "candidates": [
+   {
+    "x": 1195,
+    "y": 730,
+    "major": 275,
+    "minor": 215,
+    "angle": -15,
+    "score": 43,
+    "form": "partial_ring",
+    "evidence": "A steep, curved inward-facing scarp on the northwest and north bounds a low moat around a large dome-like massif and a young cone, with hills closing the south side.",
+    "against": "The eastern margin is poorly defined and the basin opens southwest, so the scarp could be an erosional or fault-controlled valley wall cut in a volcanic plateau."
+   },
+   {
+    "x": 1110,
+    "y": 355,
+    "major": 340,
+    "minor": 230,
+    "angle": 25,
+    "score": 34,
+    "form": "depression",
+    "evidence": "A low volcanic basin holds a rugged dome complex and is edged on the south by an arcuate inward-facing scarp, from which gently dipping, finely gullied slopes fan outward to the south and southwest.",
+    "against": "The northeast side is a nearly straight front of a high massif and the west side is open, which also fits a fault-bounded basin with scattered monogenetic vents."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":46,\"candidates\":[{\"x\":1195,\"y\":730,\"major\":275,\"minor\":215,\"angle\":-15,\"score\":43,\"form\":\"partial_ring\",\"evidence\":\"A steep, curved inward-facing scarp on the northwest and north bounds a low moat around a large dome-like massif and a young cone, with hills closing the south side.\",\"against\":\"The eastern margin is poorly defined and the basin opens southwest, so the scarp could be an erosional or fault-controlled valley wall cut in a volcanic plateau.\"},{\"x\":1110,\"y\":355,\"major\":340,\"minor\":230,\"angle\":25,\"score\":34,\"form\":\"depression\",\"evidence\":\"A low volcanic basin holds a rugged dome complex and is edged on the south by an arcuate inward-facing scarp, from which gently dipping, finely gullied slopes fan outward to the south and southwest.\",\"against\":\"The northeast side is a nearly straight front of a high massif and the west side is open, which also fits a fault-bounded basin with scattered monogenetic vents.\"}]}"
+}

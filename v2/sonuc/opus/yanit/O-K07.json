@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "K07",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2bNascHzc3MogVmc",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025868,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1174,
+  "output_tokens_details": {
+   "thinking_tokens": 842
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 34,
+  "candidates": [
+   {
+    "x": 1045,
+    "y": 1345,
+    "major": 270,
+    "minor": 225,
+    "angle": 20,
+    "score": 32,
+    "form": "arcuate_drainage",
+    "evidence": "Curved valleys wrap around an interior high near (1030,1340), enclosed by high dissected ridges to the north, west and south, forming a rough ring about 9-11 km across.",
+    "against": "The rim is irregular and strongly dissected, and the surrounding mountains have similar branching valleys, so ordinary erosion or structural control could explain the basin."
+   },
+   {
+    "x": 190,
+    "y": 725,
+    "major": 270,
+    "minor": 220,
+    "angle": 10,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "High ridges on the north and west and hills to the south partly enclose a lower, dissected interior that opens east, within a clearly volcanic district.",
+    "against": "The enclosure is incomplete and has no clear inward-facing scarp, so it may be an erosional amphitheatre between separate volcanic centres."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":34,\"candidates\":[{\"x\":1045,\"y\":1345,\"major\":270,\"minor\":225,\"angle\":20,\"score\":32,\"form\":\"arcuate_drainage\",\"evidence\":\"Curved valleys wrap around an interior high near (1030,1340), enclosed by high dissected ridges to the north, west and south, forming a rough ring about 9-11 km across.\",\"against\":\"The rim is irregular and strongly dissected, and the surrounding mountains have similar branching valleys, so ordinary erosion or structural control could explain the basin.\"},{\"x\":190,\"y\":725,\"major\":270,\"minor\":220,\"angle\":10,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"High ridges on the north and west and hills to the south partly enclose a lower, dissected interior that opens east, within a clearly volcanic district.\",\"against\":\"The enclosure is incomplete and has no clear inward-facing scarp, so it may be an erosional amphitheatre between separate volcanic centres.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E278",
+ "parti": "msgbatch_01ATK9HvApTcw8cmEV8EsMUn",
+ "ileti": "msg_011CiGqZ3xuuSLWSPyVDFdT2",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024368,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1024,
+  "output_tokens_details": {
+   "thinking_tokens": 701
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 93,
+  "candidates": [
+   {
+    "x": 918,
+    "y": 938,
+    "major": 465,
+    "minor": 390,
+    "angle": 5,
+    "score": 93,
+    "form": "dome_and_moat",
+    "evidence": "A broad, radially dissected elliptical dome is encircled by a low moat with annular drainage, and a steep inward-facing arcuate wall bounds it on the north side near y=740.",
+    "against": "The western margin is low and poorly defined, and the dome alone could be read as an eroded volcano or an uplifted intrusion."
+   },
+   {
+    "x": 592,
+    "y": 1255,
+    "major": 215,
+    "minor": 190,
+    "angle": 0,
+    "score": 57,
+    "form": "dome_and_moat",
+    "evidence": "A compact central peak sits inside a narrow annular low, with partial arcuate rims and curved scarps to the east and southeast on a high volcanic-looking plateau.",
+    "against": "The central peak may be a single eroded volcanic cone with a simple erosional moat, and the outer rim is discontinuous."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":93,\"candidates\":[{\"x\":918,\"y\":938,\"major\":465,\"minor\":390,\"angle\":5,\"score\":93,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, radially dissected elliptical dome is encircled by a low moat with annular drainage, and a steep inward-facing arcuate wall bounds it on the north side near y=740.\",\"against\":\"The western margin is low and poorly defined, and the dome alone could be read as an eroded volcano or an uplifted intrusion.\"},{\"x\":592,\"y\":1255,\"major\":215,\"minor\":190,\"angle\":0,\"score\":57,\"form\":\"dome_and_moat\",\"evidence\":\"A compact central peak sits inside a narrow annular low, with partial arcuate rims and curved scarps to the east and southeast on a high volcanic-looking plateau.\",\"against\":\"The central peak may be a single eroded volcanic cone with a simple erosional moat, and the outer rim is discontinuous.\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E044",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryfPfkq2DRACsLJKbE",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024718,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1059,
+  "output_tokens_details": {
+   "thinking_tokens": 603
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 55,
+  "candidates": [
+   {
+    "x": 1398,
+    "y": 112,
+    "major": 270,
+    "minor": 225,
+    "angle": 80,
+    "score": 50,
+    "form": "partial_ring",
+    "evidence": "A high, steep arcuate ridge curves around the west and southwest of a lower interior about 12 to 14 km across, with concentric inner ridges and isolated interior hills.",
+    "against": "The eastern side is low and poorly closed, and the concentric ridges could equally be an eroded ring intrusion or a folded resistant layer."
+   },
+   {
+    "x": 930,
+    "y": 858,
+    "major": 185,
+    "minor": 135,
+    "angle": -30,
+    "score": 42,
+    "form": "depression",
+    "evidence": "A deep central basin sits inside the high crest of a large, radially dissected volcano-like massif and drains out through a single gap to the northeast.",
+    "against": "The basin is a branching valley network with no smooth collapse wall, so it may be an erosional amphitheatre cut into a single cone."
+   },
+   {
+    "x": 1375,
+    "y": 520,
+    "major": 150,
+    "minor": 110,
+    "angle": -20,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "Curved ridges on the west and south enclose a small, roughly circular area of subdued relief about 6 to 8 km across.",
+    "against": "The southern ridge continues northeast as a long strike ridge parallel to nearby layered ridges, suggesting a fold nose or a small pluton."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":55,\"candidates\":[{\"x\":1398,\"y\":112,\"major\":270,\"minor\":225,\"angle\":80,\"score\":50,\"form\":\"partial_ring\",\"evidence\":\"A high, steep arcuate ridge curves around the west and southwest of a lower interior about 12 to 14 km across, with concentric inner ridges and isolated interior hills.\",\"against\":\"The eastern side is low and poorly closed, and the concentric ridges could equally be an eroded ring intrusion or a folded resistant layer.\"},{\"x\":930,\"y\":858,\"major\":185,\"minor\":135,\"angle\":-30,\"score\":42,\"form\":\"depression\",\"evidence\":\"A deep central basin sits inside the high crest of a large, radially dissected volcano-like massif and drains out through a single gap to the northeast.\",\"against\":\"The basin is a branching valley network with no smooth collapse wall, so it may be an erosional amphitheatre cut into a single cone.\"},{\"x\":1375,\"y\":520,\"major\":150,\"minor\":110,\"angle\":-20,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"Curved ridges on the west and south enclose a small, roughly circular area of subdued relief about 6 to 8 km across.\",\"against\":\"The southern ridge continues northeast as a long strike ridge parallel to nearby layered ridges, suggesting a fold nose or a small pluton.\"}]}"
+}

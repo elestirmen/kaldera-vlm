@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y018",
+ "parti": "msgbatch_01Em7cUTqxhhB19EJDZE5m2F",
+ "ileti": "msg_011CiGhc6FEgnCcV2GZxCRSM",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024358,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1023,
+  "output_tokens_details": {
+   "thinking_tokens": 682
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 56,
+  "candidates": [
+   {
+    "x": 188,
+    "y": 1212,
+    "major": 250,
+    "minor": 215,
+    "angle": 110,
+    "score": 56,
+    "form": "partial_ring",
+    "evidence": "An isolated, dissected massif has a curved high crest on its west, north and east sides, radial outer slopes, and a flat-floored low basin near its centre.",
+    "against": "The flat floor is only about 3 to 4 km wide and the southern rim is broken and irregular, so an erosionally enlarged crater or eroded volcanic or intrusive massif is possible."
+   },
+   {
+    "x": 645,
+    "y": 920,
+    "major": 490,
+    "minor": 350,
+    "angle": 90,
+    "score": 10,
+    "form": "partial_ring",
+    "evidence": "A steep west-facing scarp curves around the east side of a low plain, with isolated hills to the northwest and west that could complete a broken ring.",
+    "against": "The scarp is the edge of a gently east-sloping block in a terrain of parallel tilted fault blocks, and the southwest side has no rim, which favours faulting and erosion."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":56,\"candidates\":[{\"x\":188,\"y\":1212,\"major\":250,\"minor\":215,\"angle\":110,\"score\":56,\"form\":\"partial_ring\",\"evidence\":\"An isolated, dissected massif has a curved high crest on its west, north and east sides, radial outer slopes, and a flat-floored low basin near its centre.\",\"against\":\"The flat floor is only about 3 to 4 km wide and the southern rim is broken and irregular, so an erosionally enlarged crater or eroded volcanic or intrusive massif is possible.\"},{\"x\":645,\"y\":920,\"major\":490,\"minor\":350,\"angle\":90,\"score\":10,\"form\":\"partial_ring\",\"evidence\":\"A steep west-facing scarp curves around the east side of a low plain, with isolated hills to the northwest and west that could complete a broken ring.\",\"against\":\"The scarp is the edge of a gently east-sloping block in a terrain of parallel tilted fault blocks, and the southwest side has no rim, which favours faulting and erosion.\"}]}"
+}

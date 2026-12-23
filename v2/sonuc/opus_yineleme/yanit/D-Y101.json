@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y101",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNznTjxoBqQp3YvZUP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023238,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 911,
+  "output_tokens_details": {
+   "thinking_tokens": 588
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 77,
+  "candidates": [
+   {
+    "x": 445,
+    "y": 1020,
+    "major": 330,
+    "minor": 290,
+    "angle": 20,
+    "score": 76,
+    "form": "dome_ring",
+    "evidence": "A ring of steep, separate peaks about 18 km across encloses lower dissected ground, at the apex of a broad, gently sloping plateau with radial gullies that resembles an ignimbrite shield.",
+    "against": "There is no continuous inward-facing scarp or closed depression, so the peaks could be a cluster of younger cones or an eroded composite volcano."
+   },
+   {
+    "x": 705,
+    "y": 1025,
+    "major": 285,
+    "minor": 240,
+    "angle": 20,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "A flat low basin is partly enclosed by curved ridges on the east and southwest and by the high volcanic massif on the west.",
+    "against": "The rim is low and discontinuous, and the basin may simply be ponded between volcanic edifices and lava or ignimbrite margins."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":77,\"candidates\":[{\"x\":445,\"y\":1020,\"major\":330,\"minor\":290,\"angle\":20,\"score\":76,\"form\":\"dome_ring\",\"evidence\":\"A ring of steep, separate peaks about 18 km across encloses lower dissected ground, at the apex of a broad, gently sloping plateau with radial gullies that resembles an ignimbrite shield.\",\"against\":\"There is no continuous inward-facing scarp or closed depression, so the peaks could be a cluster of younger cones or an eroded composite volcano.\"},{\"x\":705,\"y\":1025,\"major\":285,\"minor\":240,\"angle\":20,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"A flat low basin is partly enclosed by curved ridges on the east and southwest and by the high volcanic massif on the west.\",\"against\":\"The rim is low and discontinuous, and the basin may simply be ponded between volcanic edifices and lava or ignimbrite margins.\"}]}"
+}

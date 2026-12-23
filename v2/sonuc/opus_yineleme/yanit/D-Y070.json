@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y070",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzRP73Nk4CnvEujbV",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.029008,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1488,
+  "output_tokens_details": {
+   "thinking_tokens": 1148
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 84,
+  "candidates": [
+   {
+    "x": 285,
+    "y": 608,
+    "major": 410,
+    "minor": 290,
+    "angle": 10,
+    "score": 83,
+    "form": "arcuate_drainage",
+    "evidence": "Two deeply cut valleys curve around the north, west and south of a high, radially dissected massif, forming a nearly closed oval moat about 14 by 20 km around a central dome-like block.",
+    "against": "The eastern side is closed only by high ridges and short tributaries, and glacial valley erosion could exaggerate the oval pattern."
+   },
+   {
+    "x": 722,
+    "y": 798,
+    "major": 325,
+    "minor": 305,
+    "angle": 75,
+    "score": 74,
+    "form": "arcuate_drainage",
+    "evidence": "Smoothly curved trunk valleys on the west, south and east join at a southern confluence and enclose a roughly circular, 15 km mountain block, consistent with erosion along ring faults.",
+    "against": "The interior is as high and rugged as the surroundings, with no preserved basin or clear topographic rim, and the northern margin is indistinct."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":84,\"candidates\":[{\"x\":285,\"y\":608,\"major\":410,\"minor\":290,\"angle\":10,\"score\":83,\"form\":\"arcuate_drainage\",\"evidence\":\"Two deeply cut valleys curve around the north, west and south of a high, radially dissected massif, forming a nearly closed oval moat about 14 by 20 km around a central dome-like block.\",\"against\":\"The eastern side is closed only by high ridges and short tributaries, and glacial valley erosion could exaggerate the oval pattern.\"},{\"x\":722,\"y\":798,\"major\":325,\"minor\":305,\"angle\":75,\"score\":74,\"form\":\"arcuate_drainage\",\"evidence\":\"Smoothly curved trunk valleys on the west, south and east join at a southern confluence and enclose a roughly circular, 15 km mountain block, consistent with erosion along ring faults.\",\"against\":\"The interior is as high and rugged as the surroundings, with no preserved basin or clear topographic rim, and the northern margin is indistinct.\"}]}"
+}

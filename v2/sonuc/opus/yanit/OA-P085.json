@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P085",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjh5YDgqcBLNYCTBUt",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024108,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 998,
+  "output_tokens_details": {
+   "thinking_tokens": 672
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 720,
+    "y": 1225,
+    "major": 430,
+    "minor": 350,
+    "angle": 80,
+    "score": 34,
+    "form": "inverted_relief",
+    "evidence": "A broad, finely dissected upland block replaces the narrow linear range here, bounded to the north by a curved high crest and a deep oblique valley, which could be thick resistant fill now standing high.",
+    "against": "There is no closed rim or moat, and the main valleys drain straight through to the south-west, so faulting and tilting of the range could explain the block."
+   },
+   {
+    "x": 1345,
+    "y": 1420,
+    "major": 250,
+    "minor": 170,
+    "angle": 10,
+    "score": 15,
+    "form": "partial_ring",
+    "evidence": "Isolated hills and a curved western ridge partly enclose a flat, slightly raised basin about 7 to 10 km across.",
+    "against": "The western ridge is a straight, tilted fault-block form and the hills are irregular with wide gaps, which fits partly buried basin-and-range blocks."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":720,\"y\":1225,\"major\":430,\"minor\":350,\"angle\":80,\"score\":34,\"form\":\"inverted_relief\",\"evidence\":\"A broad, finely dissected upland block replaces the narrow linear range here, bounded to the north by a curved high crest and a deep oblique valley, which could be thick resistant fill now standing high.\",\"against\":\"There is no closed rim or moat, and the main valleys drain straight through to the south-west, so faulting and tilting of the range could explain the block.\"},{\"x\":1345,\"y\":1420,\"major\":250,\"minor\":170,\"angle\":10,\"score\":15,\"form\":\"partial_ring\",\"evidence\":\"Isolated hills and a curved western ridge partly enclose a flat, slightly raised basin about 7 to 10 km across.\",\"against\":\"The western ridge is a straight, tilted fault-block form and the hills are irregular with wide gaps, which fits partly buried basin-and-range blocks.\"}]}"
+}

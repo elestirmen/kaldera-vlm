@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y117",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzDUjMDNiY8ksA8Ra",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022814,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 869,
+  "output_tokens_details": {
+   "thinking_tokens": 521
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 280,
+    "y": 1185,
+    "major": 330,
+    "minor": 250,
+    "angle": 115,
+    "score": 29,
+    "form": "partial_ring",
+    "evidence": "A sharp, continuous arcuate rim on the east and south, with a separate ridge to the northwest, encloses a broad, low-relief floor with steep inner walls and radially gullied outer flanks.",
+    "against": "The rim is only about 4 to 5 km across and is breached to the north and west, so it fits a sector-collapse amphitheatre or large breached crater on a single cone."
+   },
+   {
+    "x": 1385,
+    "y": 845,
+    "major": 420,
+    "minor": 350,
+    "angle": 90,
+    "score": 17,
+    "form": "depression",
+    "evidence": "A smooth, flat-floored basin is bounded by a steep, curving western scarp, a high ridge to the north and volcanic highlands to the south.",
+    "against": "The eastern side is cut off by the window edge, and the western scarp looks like the fronts of thick lava flows and domes, so this may simply be a basin ponded between volcanoes."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":280,\"y\":1185,\"major\":330,\"minor\":250,\"angle\":115,\"score\":29,\"form\":\"partial_ring\",\"evidence\":\"A sharp, continuous arcuate rim on the east and south, with a separate ridge to the northwest, encloses a broad, low-relief floor with steep inner walls and radially gullied outer flanks.\",\"against\":\"The rim is only about 4 to 5 km across and is breached to the north and west, so it fits a sector-collapse amphitheatre or large breached crater on a single cone.\"},{\"x\":1385,\"y\":845,\"major\":420,\"minor\":350,\"angle\":90,\"score\":17,\"form\":\"depression\",\"evidence\":\"A smooth, flat-floored basin is bounded by a steep, curving western scarp, a high ridge to the north and volcanic highlands to the south.\",\"against\":\"The eastern side is cut off by the window edge, and the western scarp looks like the fronts of thick lava flows and domes, so this may simply be a basin ponded between volcanoes.\"}]}"
+}

@@ -1,0 +1,43 @@
+{
+ "kol": "OA",
+ "kod": "P024",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3NpEMgBFtSQ8rnc1",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026238,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1211,
+  "output_tokens_details": {
+   "thinking_tokens": 1020
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 1345,
+    "y": 965,
+    "major": 370,
+    "minor": 310,
+    "angle": 0,
+    "score": 40,
+    "form": "depression",
+    "evidence": "A broad, smooth, low-relief basin lies between a dissected mountain front to the north, a curved ridge end to the west and a young volcanic cluster to the south-east, with drainage converging near its western centre.",
+    "against": "No continuous inward-facing ring scarp is visible, and the lowland could be a tectonic or erosional basin infilled by volcanic aprons and ignimbrite."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":1345,\"y\":965,\"major\":370,\"minor\":310,\"angle\":0,\"score\":40,\"form\":\"depression\",\"evidence\":\"A broad, smooth, low-relief basin lies between a dissected mountain front to the north, a curved ridge end to the west and a young volcanic cluster to the south-east, with drainage converging near its western centre.\",\"against\":\"No continuous inward-facing ring scarp is visible, and the lowland could be a tectonic or erosional basin infilled by volcanic aprons and ignimbrite.\"}]}"
+}

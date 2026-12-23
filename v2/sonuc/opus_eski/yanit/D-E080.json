@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E080",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreD47UG29Qvv4DfYVk",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024808,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1068,
+  "output_tokens_details": {
+   "thinking_tokens": 583
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 80,
+  "candidates": [
+   {
+    "x": 1010,
+    "y": 770,
+    "major": 220,
+    "minor": 170,
+    "angle": 25,
+    "score": 80,
+    "form": "depression",
+    "evidence": "A steep, near-continuous arcuate rim about 7 to 8 km across encloses a flat-floored basin at the summit of a large, radially dissected volcanic cone.",
+    "against": "The basin is breached to the southeast by a deep valley, so erosional enlargement or flank collapse of a smaller summit crater could explain its size."
+   },
+   {
+    "x": 1272,
+    "y": 200,
+    "major": 275,
+    "minor": 205,
+    "angle": 35,
+    "score": 56,
+    "form": "depression",
+    "evidence": "A curved high rim on the north, east and southwest surrounds a broad low interior about 8 to 10 km across, with radial valleys on the outer flanks.",
+    "against": "The interior opens widely southeast into a trunk valley and the rim is ragged, consistent with an erosional amphitheatre or sector collapse on an old volcano."
+   },
+   {
+    "x": 715,
+    "y": 385,
+    "major": 330,
+    "minor": 245,
+    "angle": 15,
+    "score": 20,
+    "form": "arcuate_drainage",
+    "evidence": "A curved western valley and low outer ridge wrap around a central hill mass, with flat low ground to the south resembling a partial moat.",
+    "against": "There is no clear inward-facing scarp or closed ring, and the curved drainage may simply skirt an eroded volcanic cone beside a lava-dammed or sediment-filled basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":80,\"candidates\":[{\"x\":1010,\"y\":770,\"major\":220,\"minor\":170,\"angle\":25,\"score\":80,\"form\":\"depression\",\"evidence\":\"A steep, near-continuous arcuate rim about 7 to 8 km across encloses a flat-floored basin at the summit of a large, radially dissected volcanic cone.\",\"against\":\"The basin is breached to the southeast by a deep valley, so erosional enlargement or flank collapse of a smaller summit crater could explain its size.\"},{\"x\":1272,\"y\":200,\"major\":275,\"minor\":205,\"angle\":35,\"score\":56,\"form\":\"depression\",\"evidence\":\"A curved high rim on the north, east and southwest surrounds a broad low interior about 8 to 10 km across, with radial valleys on the outer flanks.\",\"against\":\"The interior opens widely southeast into a trunk valley and the rim is ragged, consistent with an erosional amphitheatre or sector collapse on an old volcano.\"},{\"x\":715,\"y\":385,\"major\":330,\"minor\":245,\"angle\":15,\"score\":20,\"form\":\"arcuate_drainage\",\"evidence\":\"A curved western valley and low outer ridge wrap around a central hill mass, with flat low ground to the south resembling a partial moat.\",\"against\":\"There is no clear inward-facing scarp or closed ring, and the curved drainage may simply skirt an eroded volcanic cone beside a lava-dammed or sediment-filled basin.\"}]}"
+}

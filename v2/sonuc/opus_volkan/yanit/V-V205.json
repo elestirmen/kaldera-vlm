@@ -1,0 +1,71 @@
+{
+ "kol": "V",
+ "kod": "V205",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7KpWYCdTJfnDDn4guD",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019196,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 534,
+  "output_tokens_details": {
+   "thinking_tokens": 216
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 728,
+    "y": 80,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Isolated steep rounded hill, radial gullies, surrounded by smooth apron"
+   },
+   {
+    "x": 692,
+    "y": 22,
+    "diameter": 80,
+    "type": "lava_dome",
+    "score": 24,
+    "evidence": "Small rounded mound adjoining larger isolated dome-like hill"
+   },
+   {
+    "x": 232,
+    "y": 1450,
+    "diameter": 90,
+    "type": "lava_dome",
+    "score": 26,
+    "evidence": "Smooth rounded steep-sided knob on ridge crest"
+   },
+   {
+    "x": 1046,
+    "y": 1300,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small isolated conical hill on gentle surface"
+   },
+   {
+    "x": 1125,
+    "y": 1025,
+    "diameter": 85,
+    "type": "lava_dome",
+    "score": 20,
+    "evidence": "Compact steep knob in cluster of isolated hills"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":728,\"y\":80,\"diameter\":150,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Isolated steep rounded hill, radial gullies, surrounded by smooth apron\"},{\"x\":692,\"y\":22,\"diameter\":80,\"type\":\"lava_dome\",\"score\":24,\"evidence\":\"Small rounded mound adjoining larger isolated dome-like hill\"},{\"x\":232,\"y\":1450,\"diameter\":90,\"type\":\"lava_dome\",\"score\":26,\"evidence\":\"Smooth rounded steep-sided knob on ridge crest\"},{\"x\":1046,\"y\":1300,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small isolated conical hill on gentle surface\"},{\"x\":1125,\"y\":1025,\"diameter\":85,\"type\":\"lava_dome\",\"score\":20,\"evidence\":\"Compact steep knob in cluster of isolated hills\"}]}"
+}

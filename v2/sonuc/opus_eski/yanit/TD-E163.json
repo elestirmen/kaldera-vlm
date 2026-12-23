@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E163",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM3zgTVuJrVvsgB6Hr",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.03807,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 2526,
+  "output_tokens_details": {
+   "thinking_tokens": 2453
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Southern edge of the Khomas Hochland near the Gamsberg, west of Rehoboth",
+  "country": "Namibia",
+  "latitude": -23.5,
+  "longitude": 16.5,
+  "confidence": 8
+ },
+ "ham": "{\"place\":\"Southern edge of the Khomas Hochland near the Gamsberg, west of Rehoboth\",\"country\":\"Namibia\",\"latitude\":-23.5,\"longitude\":16.5,\"confidence\":8}"
+}

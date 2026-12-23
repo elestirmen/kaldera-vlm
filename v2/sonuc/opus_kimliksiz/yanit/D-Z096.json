@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z096",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpmjKZpCfsdXeczkE7",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020558,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 643,
+  "output_tokens_details": {
+   "thinking_tokens": 465
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 1150,
+    "y": 985,
+    "major": 540,
+    "minor": 390,
+    "angle": 20,
+    "score": 11,
+    "form": "partial_ring",
+    "evidence": "Separate steep hill masses at the west, north and southeast form a loose, broken arc around lower dissected ground.",
+    "against": "The hills follow an irregular north-south range with radiating spurs and ridges crossing the interior, with no continuous inward scarp, moat or annular drainage, which fits an eroded fault block or intrusive hills better."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":1150,\"y\":985,\"major\":540,\"minor\":390,\"angle\":20,\"score\":11,\"form\":\"partial_ring\",\"evidence\":\"Separate steep hill masses at the west, north and southeast form a loose, broken arc around lower dissected ground.\",\"against\":\"The hills follow an irregular north-south range with radiating spurs and ridges crossing the interior, with no continuous inward scarp, moat or annular drainage, which fits an eroded fault block or intrusive hills better.\"}]}"
+}

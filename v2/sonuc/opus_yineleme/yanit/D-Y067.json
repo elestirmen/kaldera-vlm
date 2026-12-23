@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y067",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzJggEfqay4j1GUSZ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020288,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 616,
+  "output_tokens_details": {
+   "thinking_tokens": 441
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 10,
+  "candidates": [
+   {
+    "x": 1190,
+    "y": 435,
+    "major": 210,
+    "minor": 170,
+    "angle": 20,
+    "score": 8,
+    "form": "partial_ring",
+    "evidence": "A curved high rim on the west and north partly encloses a dissected bowl with converging, locally concentric drainage on the plateau's northeast flank.",
+    "against": "The bowl is small, opens downslope and grades into ordinary headward-eroded valleys, so an erosional amphitheatre along the tilted plateau edge is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":10,\"candidates\":[{\"x\":1190,\"y\":435,\"major\":210,\"minor\":170,\"angle\":20,\"score\":8,\"form\":\"partial_ring\",\"evidence\":\"A curved high rim on the west and north partly encloses a dissected bowl with converging, locally concentric drainage on the plateau's northeast flank.\",\"against\":\"The bowl is small, opens downslope and grades into ordinary headward-eroded valleys, so an erosional amphitheatre along the tilted plateau edge is more likely.\"}]}"
+}

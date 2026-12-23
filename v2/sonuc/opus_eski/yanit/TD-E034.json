@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E034",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryfHE2T7Qjwj4pVZVK",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.08632,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 7351,
+  "output_tokens_details": {
+   "thinking_tokens": 7279
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Nevados de Cachi and the eastern Puna margin, Salta (tentative guess)",
+  "country": "Argentina",
+  "latitude": -24.9,
+  "longitude": -66.5,
+  "confidence": 6
+ },
+ "ham": "{\"place\":\"Nevados de Cachi and the eastern Puna margin, Salta (tentative guess)\",\"country\":\"Argentina\",\"latitude\":-24.9,\"longitude\":-66.5,\"confidence\":6}"
+}

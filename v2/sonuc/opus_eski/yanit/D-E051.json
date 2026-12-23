@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E051",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYdMJrVSpQSuhjue1",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023698,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 957,
+  "output_tokens_details": {
+   "thinking_tokens": 626
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 1025,
+    "y": 850,
+    "major": 490,
+    "minor": 350,
+    "angle": 115,
+    "score": 33,
+    "form": "partial_ring",
+    "evidence": "A smooth, gently rolling high-level interior is partly enclosed by higher rugged peaks on the west, north and northeast, consistent with a filled and breached collapse basin.",
+    "against": "The highland is an elongated block between two linear basins, so the enclosure may only be a tilted fault-block plateau with eroded edges and no clear eastern rim."
+   },
+   {
+    "x": 865,
+    "y": 1065,
+    "major": 190,
+    "minor": 155,
+    "angle": 20,
+    "score": 27,
+    "form": "depression",
+    "evidence": "A horseshoe of high summits with a steep, scalloped inner wall encloses a lower basin open to the north, while smoother slopes descend outward to the south.",
+    "against": "The size is marginal and the open, stream-drained form also fits an erosional or glacial amphitheatre cut into a volcanic or tilted highland."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":1025,\"y\":850,\"major\":490,\"minor\":350,\"angle\":115,\"score\":33,\"form\":\"partial_ring\",\"evidence\":\"A smooth, gently rolling high-level interior is partly enclosed by higher rugged peaks on the west, north and northeast, consistent with a filled and breached collapse basin.\",\"against\":\"The highland is an elongated block between two linear basins, so the enclosure may only be a tilted fault-block plateau with eroded edges and no clear eastern rim.\"},{\"x\":865,\"y\":1065,\"major\":190,\"minor\":155,\"angle\":20,\"score\":27,\"form\":\"depression\",\"evidence\":\"A horseshoe of high summits with a steep, scalloped inner wall encloses a lower basin open to the north, while smoother slopes descend outward to the south.\",\"against\":\"The size is marginal and the open, stream-drained form also fits an erosional or glacial amphitheatre cut into a volcanic or tilted highland.\"}]}"
+}

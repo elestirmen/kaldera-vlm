@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P061",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3W18wQVj5c4t5zCT",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022668,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 854,
+  "output_tokens_details": {
+   "thinking_tokens": 520
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 72,
+  "candidates": [
+   {
+    "x": 229,
+    "y": 808,
+    "major": 215,
+    "minor": 152,
+    "angle": 100,
+    "score": 72,
+    "form": "dome_and_moat",
+    "evidence": "An isolated smooth oval dome near (205,810) is wrapped on its north and east by a curved moat, with a continuous arcuate ridge outside it from about (215,705) to (300,830).",
+    "against": "The western rim is missing or merged with the dome flank and the south is cut by drainage, so a young volcanic dome beside an eroded ridge is possible."
+   },
+   {
+    "x": 288,
+    "y": 1122,
+    "major": 225,
+    "minor": 195,
+    "angle": 15,
+    "score": 27,
+    "form": "arcuate_drainage",
+    "evidence": "A compact, radially dissected massif is nearly encircled by deep curved valleys on its north, east and south sides, with hills beyond.",
+    "against": "The outer hills do not form a coherent inward-facing scarp, so this may be a resistant intrusion or eroded volcano with drainage deflected around it."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":72,\"candidates\":[{\"x\":229,\"y\":808,\"major\":215,\"minor\":152,\"angle\":100,\"score\":72,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated smooth oval dome near (205,810) is wrapped on its north and east by a curved moat, with a continuous arcuate ridge outside it from about (215,705) to (300,830).\",\"against\":\"The western rim is missing or merged with the dome flank and the south is cut by drainage, so a young volcanic dome beside an eroded ridge is possible.\"},{\"x\":288,\"y\":1122,\"major\":225,\"minor\":195,\"angle\":15,\"score\":27,\"form\":\"arcuate_drainage\",\"evidence\":\"A compact, radially dissected massif is nearly encircled by deep curved valleys on its north, east and south sides, with hills beyond.\",\"against\":\"The outer hills do not form a coherent inward-facing scarp, so this may be a resistant intrusion or eroded volcano with drainage deflected around it.\"}]}"
+}

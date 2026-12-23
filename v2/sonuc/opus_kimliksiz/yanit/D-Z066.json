@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z066",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZssMm2N2ZvRMqFwD7",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019958,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 583,
+  "output_tokens_details": {
+   "thinking_tokens": 401
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 640,
+    "y": 1355,
+    "major": 285,
+    "minor": 245,
+    "angle": 60,
+    "score": 35,
+    "form": "arcuate_drainage",
+    "evidence": "Curved streams on the west, south and east nearly encircle interior hills and a smooth-floored basin, with an arcuate high ridge along the north and a long ridge on the west.",
+    "against": "The basin is drained by through-going valleys in strongly dissected mountains, and the ring is irregular, so differential erosion or fault-block relief could explain it."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":640,\"y\":1355,\"major\":285,\"minor\":245,\"angle\":60,\"score\":35,\"form\":\"arcuate_drainage\",\"evidence\":\"Curved streams on the west, south and east nearly encircle interior hills and a smooth-floored basin, with an arcuate high ridge along the north and a long ridge on the west.\",\"against\":\"The basin is drained by through-going valleys in strongly dissected mountains, and the ring is irregular, so differential erosion or fault-block relief could explain it.\"}]}"
+}

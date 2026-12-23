@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E224",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWm7g394PP6EHN3vJ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023654,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 953,
+  "output_tokens_details": {
+   "thinking_tokens": 643
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 785,
+    "y": 1045,
+    "major": 610,
+    "minor": 450,
+    "angle": 165,
+    "score": 64,
+    "form": "partial_ring",
+    "evidence": "A broad arcuate rim curves around the east and south of a flat-floored basin, with inward drainage, a radially dissected outer slope and a large central volcanic massif partly encircled by a moat.",
+    "against": "The western and northern margins are poorly defined and overlapped by younger cones, so the basin could be an intervolcanic or tectonic depression."
+   },
+   {
+    "x": 1325,
+    "y": 1300,
+    "major": 175,
+    "minor": 130,
+    "angle": 75,
+    "score": 27,
+    "form": "dome_and_moat",
+    "evidence": "An isolated central peak is surrounded by an annular low and a curved outer ridge, clearest on the west side.",
+    "against": "The ring is low, small and incomplete to the east, and may be an eroded single volcano or lava remnants around a plug."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":785,\"y\":1045,\"major\":610,\"minor\":450,\"angle\":165,\"score\":64,\"form\":\"partial_ring\",\"evidence\":\"A broad arcuate rim curves around the east and south of a flat-floored basin, with inward drainage, a radially dissected outer slope and a large central volcanic massif partly encircled by a moat.\",\"against\":\"The western and northern margins are poorly defined and overlapped by younger cones, so the basin could be an intervolcanic or tectonic depression.\"},{\"x\":1325,\"y\":1300,\"major\":175,\"minor\":130,\"angle\":75,\"score\":27,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated central peak is surrounded by an annular low and a curved outer ridge, clearest on the west side.\",\"against\":\"The ring is low, small and incomplete to the east, and may be an eroded single volcano or lava remnants around a plug.\"}]}"
+}

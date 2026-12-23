@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E132",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1qSrG1vTFNd14zLWC",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.064664,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 5185,
+  "output_tokens_details": {
+   "thinking_tokens": 5118
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Mount Guna, Amhara Region (Ethiopian Highlands)",
+  "country": "Ethiopia",
+  "latitude": 11.72,
+  "longitude": 38.23,
+  "confidence": 18
+ },
+ "ham": "{\"place\":\"Mount Guna, Amhara Region (Ethiopian Highlands)\",\"country\":\"Ethiopia\",\"latitude\":11.72,\"longitude\":38.23,\"confidence\":18}"
+}

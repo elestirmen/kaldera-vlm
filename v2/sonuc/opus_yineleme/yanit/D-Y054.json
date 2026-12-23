@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y054",
+ "parti": "msgbatch_01L4xdkqLpJWnrumFbRsQ7N2",
+ "ileti": "msg_011CiGh5td9zTtXaRejBN141",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020508,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 638,
+  "output_tokens_details": {
+   "thinking_tokens": 447
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 815,
+    "y": 790,
+    "major": 440,
+    "minor": 390,
+    "angle": 100,
+    "score": 35,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, radially dissected twin-peaked massif, split by a central axial valley, is wrapped by low ground and curving river valleys on its north, east and south sides, with lower hills to the northwest.",
+    "against": "No clear inward-facing topographic rim is preserved, and the massif could be an eroded volcano, pluton or uplifted block with rivers simply diverted around it."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":815,\"y\":790,\"major\":440,\"minor\":390,\"angle\":100,\"score\":35,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated, radially dissected twin-peaked massif, split by a central axial valley, is wrapped by low ground and curving river valleys on its north, east and south sides, with lower hills to the northwest.\",\"against\":\"No clear inward-facing topographic rim is preserved, and the massif could be an eroded volcano, pluton or uplifted block with rivers simply diverted around it.\"}]}"
+}

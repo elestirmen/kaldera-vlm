@@ -1,0 +1,87 @@
+{
+ "kol": "V",
+ "kod": "V032",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6sus2Uu1qE79ufnd63",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020536,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 668,
+  "output_tokens_details": {
+   "thinking_tokens": 224
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1158,
+    "y": 778,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 50,
+    "evidence": "Steep isolated conical mound, radial slopes, paired with neighbour"
+   },
+   {
+    "x": 1098,
+    "y": 745,
+    "diameter": 130,
+    "type": "lava_dome",
+    "score": 42,
+    "evidence": "Steep rounded summit adjoining twin peak, radially gullied flanks"
+   },
+   {
+    "x": 1235,
+    "y": 112,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Isolated steep mound rising from smooth gentle slope"
+   },
+   {
+    "x": 1465,
+    "y": 75,
+    "diameter": 150,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Steep high mound, eastern side cut by apparent quarrying"
+   },
+   {
+    "x": 1130,
+    "y": 18,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Steep rounded mound on upland, cut by window edge"
+   },
+   {
+    "x": 1075,
+    "y": 12,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Rounded mound beside similar mound, partly outside window"
+   },
+   {
+    "x": 1455,
+    "y": 1110,
+    "diameter": 190,
+    "type": "lava_dome",
+    "score": 28,
+    "evidence": "Large steep bulbous high summit with radial drainage"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1158,\"y\":778,\"diameter\":150,\"type\":\"lava_dome\",\"score\":50,\"evidence\":\"Steep isolated conical mound, radial slopes, paired with neighbour\"},{\"x\":1098,\"y\":745,\"diameter\":130,\"type\":\"lava_dome\",\"score\":42,\"evidence\":\"Steep rounded summit adjoining twin peak, radially gullied flanks\"},{\"x\":1235,\"y\":112,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Isolated steep mound rising from smooth gentle slope\"},{\"x\":1465,\"y\":75,\"diameter\":150,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Steep high mound, eastern side cut by apparent quarrying\"},{\"x\":1130,\"y\":18,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Steep rounded mound on upland, cut by window edge\"},{\"x\":1075,\"y\":12,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Rounded mound beside similar mound, partly outside window\"},{\"x\":1455,\"y\":1110,\"diameter\":190,\"type\":\"lava_dome\",\"score\":28,\"evidence\":\"Large steep bulbous high summit with radial drainage\"}]}"
+}

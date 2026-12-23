@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "P016",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN4GdZxEmgeATgg1TV",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022418,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 829,
+  "output_tokens_details": {
+   "thinking_tokens": 410
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 662,
+    "y": 482,
+    "major": 250,
+    "minor": 215,
+    "angle": 110,
+    "score": 36,
+    "form": "arcuate_drainage",
+    "evidence": "Nested curved valleys and ridges wrap the north and west sides of a dissected central high about 9 km across, and a bowed trunk valley closes the east side.",
+    "against": "The closely spaced concentric ridges could be eroded layering on a structural dome or a pluton, and there is no clear collapse scarp or volcanic fill."
+   },
+   {
+    "x": 1000,
+    "y": 500,
+    "major": 430,
+    "minor": 290,
+    "angle": 80,
+    "score": 15,
+    "form": "arcuate_drainage",
+    "evidence": "A curved valley bounds the northeast and east sides of a broad dissected upland whose streams converge southward.",
+    "against": "The converging streams fit an ordinary tilted catchment beside a linear fold ridge, with no closed rim or central dome."
+   },
+   {
+    "x": 900,
+    "y": 1090,
+    "major": 210,
+    "minor": 170,
+    "angle": 0,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "A small upland is partly encircled by a curved low valley on its east and south sides.",
+    "against": "The ring is weak and open to the west, and it can be explained by drainage bending around a resistant remnant."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":662,\"y\":482,\"major\":250,\"minor\":215,\"angle\":110,\"score\":36,\"form\":\"arcuate_drainage\",\"evidence\":\"Nested curved valleys and ridges wrap the north and west sides of a dissected central high about 9 km across, and a bowed trunk valley closes the east side.\",\"against\":\"The closely spaced concentric ridges could be eroded layering on a structural dome or a pluton, and there is no clear collapse scarp or volcanic fill.\"},{\"x\":1000,\"y\":500,\"major\":430,\"minor\":290,\"angle\":80,\"score\":15,\"form\":\"arcuate_drainage\",\"evidence\":\"A curved valley bounds the northeast and east sides of a broad dissected upland whose streams converge southward.\",\"against\":\"The converging streams fit an ordinary tilted catchment beside a linear fold ridge, with no closed rim or central dome.\"},{\"x\":900,\"y\":1090,\"major\":210,\"minor\":170,\"angle\":0,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"A small upland is partly encircled by a curved low valley on its east and south sides.\",\"against\":\"The ring is weak and open to the west, and it can be explained by drainage bending around a resistant remnant.\"}]}"
+}

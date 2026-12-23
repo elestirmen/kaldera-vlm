@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E215",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryf7o9u3e8B9txCUf3",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025248,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1112,
+  "output_tokens_details": {
+   "thinking_tokens": 775
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 292,
+    "y": 1118,
+    "major": 255,
+    "minor": 170,
+    "angle": 80,
+    "score": 34,
+    "form": "dome_and_moat",
+    "evidence": "A dissected central massif about 4 km wide sits in a low, smooth moat between an inward-facing scarp on the west and a curved ridge on the east, with a flat low floor to the north and south.",
+    "against": "The western scarp is nearly straight and parallel to the eastern ridge, and the north and south margins are open, so a small graben with a later volcanic centre is plausible."
+   },
+   {
+    "x": 775,
+    "y": 1125,
+    "major": 205,
+    "minor": 175,
+    "angle": 60,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "A smooth, gently sloping basin floor is enclosed by an arcuate ridge on its north and east sides, and its streams converge westward to a single outlet.",
+    "against": "The rim is low and missing on the west and south, and the converging streams fit an ordinary erosional amphitheatre beside the incised river."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":292,\"y\":1118,\"major\":255,\"minor\":170,\"angle\":80,\"score\":34,\"form\":\"dome_and_moat\",\"evidence\":\"A dissected central massif about 4 km wide sits in a low, smooth moat between an inward-facing scarp on the west and a curved ridge on the east, with a flat low floor to the north and south.\",\"against\":\"The western scarp is nearly straight and parallel to the eastern ridge, and the north and south margins are open, so a small graben with a later volcanic centre is plausible.\"},{\"x\":775,\"y\":1125,\"major\":205,\"minor\":175,\"angle\":60,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"A smooth, gently sloping basin floor is enclosed by an arcuate ridge on its north and east sides, and its streams converge westward to a single outlet.\",\"against\":\"The rim is low and missing on the west and south, and the converging streams fit an ordinary erosional amphitheatre beside the incised river.\"}]}"
+}

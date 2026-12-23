@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z083",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3d88SW9kALFDdTT9T",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023588,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 946,
+  "output_tokens_details": {
+   "thinking_tokens": 628
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 580,
+    "y": 725,
+    "major": 430,
+    "minor": 370,
+    "angle": 15,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "A high arcuate ridge with a steep south-facing inner scarp and long radially drained outer slopes to the north curves southeast into a chain of hills, partly enclosing a lower area with small isolated central hills.",
+    "against": "The southern and southwestern sides are open and drained by ordinary southwest-flowing valleys, so the scarp could be an erosional escarpment on tilted resistant layers."
+   },
+   {
+    "x": 120,
+    "y": 410,
+    "major": 260,
+    "minor": 210,
+    "angle": 80,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "High peaks to the north, east and south form a curved ridge around a low embayment that opens to the west.",
+    "against": "The embayment is small, irregular and fully open to the west, which fits headward erosion between ridge spurs better than collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":580,\"y\":725,\"major\":430,\"minor\":370,\"angle\":15,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"A high arcuate ridge with a steep south-facing inner scarp and long radially drained outer slopes to the north curves southeast into a chain of hills, partly enclosing a lower area with small isolated central hills.\",\"against\":\"The southern and southwestern sides are open and drained by ordinary southwest-flowing valleys, so the scarp could be an erosional escarpment on tilted resistant layers.\"},{\"x\":120,\"y\":410,\"major\":260,\"minor\":210,\"angle\":80,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"High peaks to the north, east and south form a curved ridge around a low embayment that opens to the west.\",\"against\":\"The embayment is small, irregular and fully open to the west, which fits headward erosion between ridge spurs better than collapse.\"}]}"
+}

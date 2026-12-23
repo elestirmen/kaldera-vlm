@@ -1,0 +1,167 @@
+{
+ "kol": "V",
+ "kod": "V328",
+ "parti": "msgbatch_01SEeFxiJcD9GXtAdBicsBz8",
+ "ileti": "msg_011CiH7naatVmQbiCa9xFCMK",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024062,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6851,
+  "output_tokens": 1036,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1165,
+    "y": 545,
+    "diameter": 620,
+    "type": "composite_volcano",
+    "score": 95,
+    "evidence": "Huge dissected cone, radial drainage, high central summit ridges"
+   },
+   {
+    "x": 1460,
+    "y": 710,
+    "diameter": 290,
+    "type": "composite_volcano",
+    "score": 88,
+    "evidence": "Radially dissected edifice with central breached crater, window edge"
+   },
+   {
+    "x": 1235,
+    "y": 275,
+    "diameter": 240,
+    "type": "composite_volcano",
+    "score": 42,
+    "evidence": "Separate dissected high on northern flank, radial ridges"
+   },
+   {
+    "x": 1212,
+    "y": 385,
+    "diameter": 230,
+    "type": "composite_volcano",
+    "score": 35,
+    "evidence": "Subsidiary peak with radial ridges north of main summit"
+   },
+   {
+    "x": 1180,
+    "y": 530,
+    "diameter": 170,
+    "type": "caldera",
+    "score": 35,
+    "evidence": "Deep amphitheatre enclosed by summit ridges, breached northeast"
+   },
+   {
+    "x": 1480,
+    "y": 715,
+    "diameter": 105,
+    "type": "caldera",
+    "score": 30,
+    "evidence": "Arcuate summit rim enclosing deep basin, opening east"
+   },
+   {
+    "x": 1138,
+    "y": 1095,
+    "diameter": 170,
+    "type": "composite_volcano",
+    "score": 60,
+    "evidence": "Conical edifice with summit crater and radial flanks"
+   },
+   {
+    "x": 1420,
+    "y": 1145,
+    "diameter": 190,
+    "type": "dome_complex",
+    "score": 50,
+    "evidence": "Rounded clustered massif with concentric lobes and rough surface"
+   },
+   {
+    "x": 1188,
+    "y": 1070,
+    "diameter": 150,
+    "type": "dome_complex",
+    "score": 36,
+    "evidence": "Steep lobate overlapping masses beside cratered cone"
+   },
+   {
+    "x": 1085,
+    "y": 935,
+    "diameter": 250,
+    "type": "composite_volcano",
+    "score": 36,
+    "evidence": "Isolated eroded massif with roughly radial ridges"
+   },
+   {
+    "x": 945,
+    "y": 700,
+    "diameter": 220,
+    "type": "dome_complex",
+    "score": 35,
+    "evidence": "Clustered rounded highs on southwestern volcano flank"
+   },
+   {
+    "x": 1255,
+    "y": 615,
+    "diameter": 270,
+    "type": "composite_volcano",
+    "score": 35,
+    "evidence": "Secondary summit with radial ridges southeast of main peak"
+   },
+   {
+    "x": 550,
+    "y": 1225,
+    "diameter": 140,
+    "type": "composite_volcano",
+    "score": 28,
+    "evidence": "Broad low cone with small summit knob, gentle flanks"
+   },
+   {
+    "x": 352,
+    "y": 1365,
+    "diameter": 150,
+    "type": "composite_volcano",
+    "score": 27,
+    "evidence": "Low broad shield-like cone with radial slopes"
+   },
+   {
+    "x": 175,
+    "y": 1207,
+    "diameter": 130,
+    "type": "composite_volcano",
+    "score": 25,
+    "evidence": "Isolated low cone with radial gullies on plateau"
+   },
+   {
+    "x": 1320,
+    "y": 1235,
+    "diameter": 160,
+    "type": "dome_complex",
+    "score": 25,
+    "evidence": "Clustered small rounded highs near crater and cones"
+   },
+   {
+    "x": 215,
+    "y": 275,
+    "diameter": 200,
+    "type": "caldera",
+    "score": 20,
+    "evidence": "Circular drainage and arcuate ridge around interior high"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1165,\"y\":545,\"diameter\":620,\"type\":\"composite_volcano\",\"score\":95,\"evidence\":\"Huge dissected cone, radial drainage, high central summit ridges\"},{\"x\":1460,\"y\":710,\"diameter\":290,\"type\":\"composite_volcano\",\"score\":88,\"evidence\":\"Radially dissected edifice with central breached crater, window edge\"},{\"x\":1235,\"y\":275,\"diameter\":240,\"type\":\"composite_volcano\",\"score\":42,\"evidence\":\"Separate dissected high on northern flank, radial ridges\"},{\"x\":1212,\"y\":385,\"diameter\":230,\"type\":\"composite_volcano\",\"score\":35,\"evidence\":\"Subsidiary peak with radial ridges north of main summit\"},{\"x\":1180,\"y\":530,\"diameter\":170,\"type\":\"caldera\",\"score\":35,\"evidence\":\"Deep amphitheatre enclosed by summit ridges, breached northeast\"},{\"x\":1480,\"y\":715,\"diameter\":105,\"type\":\"caldera\",\"score\":30,\"evidence\":\"Arcuate summit rim enclosing deep basin, opening east\"},{\"x\":1138,\"y\":1095,\"diameter\":170,\"type\":\"composite_volcano\",\"score\":60,\"evidence\":\"Conical edifice with summit crater and radial flanks\"},{\"x\":1420,\"y\":1145,\"diameter\":190,\"type\":\"dome_complex\",\"score\":50,\"evidence\":\"Rounded clustered massif with concentric lobes and rough surface\"},{\"x\":1188,\"y\":1070,\"diameter\":150,\"type\":\"dome_complex\",\"score\":36,\"evidence\":\"Steep lobate overlapping masses beside cratered cone\"},{\"x\":1085,\"y\":935,\"diameter\":250,\"type\":\"composite_volcano\",\"score\":36,\"evidence\":\"Isolated eroded massif with roughly radial ridges\"},{\"x\":945,\"y\":700,\"diameter\":220,\"type\":\"dome_complex\",\"score\":35,\"evidence\":\"Clustered rounded highs on southwestern volcano flank\"},{\"x\":1255,\"y\":615,\"diameter\":270,\"type\":\"composite_volcano\",\"score\":35,\"evidence\":\"Secondary summit with radial ridges southeast of main peak\"},{\"x\":550,\"y\":1225,\"diameter\":140,\"type\":\"composite_volcano\",\"score\":28,\"evidence\":\"Broad low cone with small summit knob, gentle flanks\"},{\"x\":352,\"y\":1365,\"diameter\":150,\"type\":\"composite_volcano\",\"score\":27,\"evidence\":\"Low broad shield-like cone with radial slopes\"},{\"x\":175,\"y\":1207,\"diameter\":130,\"type\":\"composite_volcano\",\"score\":25,\"evidence\":\"Isolated low cone with radial gullies on plateau\"},{\"x\":1320,\"y\":1235,\"diameter\":160,\"type\":\"dome_complex\",\"score\":25,\"evidence\":\"Clustered small rounded highs near crater and cones\"},{\"x\":215,\"y\":275,\"diameter\":200,\"type\":\"caldera\",\"score\":20,\"evidence\":\"Circular drainage and arcuate ridge around interior high\"}]}"
+}

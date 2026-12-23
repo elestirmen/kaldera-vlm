@@ -1,0 +1,29 @@
+{
+ "kol": "D",
+ "kod": "E130",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1qCi5taG9TUyZLMss",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023464,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 934,
+  "output_tokens_details": {
+   "thinking_tokens": 586
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": null,
+ "ham": "{\"window_score\":80,\"candidates\":[{\"x\":755,\"y\":1040,\"major\":690,\"minor\":490,\"angle\":15,\"score\":80,\"form\":\"dome_and_moat\",\"evidence\":\"A continuous curved ridge bounds the west and south of a broad flat-floored basin, with a dissected central massif near (745,1040), a surrounding moat holding a flat lake-like floor, and a flat-topped lava dome near (975,1015).\",\"against\":\"The northern and eastern margins are discontinuous and overlapped by younger cones, so the basin could partly be an enclosed depression between volcanoes, and the central massif could be a later volcano.\"},{\"x\":115,\"y\":1185,\"major\":145,\"minor\":170,\"angle\":90,\"score\":20,\"form\":\"dome_ring\",\"evidence\":\"A small central peak is surrounded by an annular low and a partial ring of low hills about 10 km across.\",\"against\":\"The relief is low and the ring is irregular, so it may be an eroded cone, an intrusion or a dissected fold rather than a collapse structure.\"}]}",
+ "gecersiz": "AssertionError()"
+}

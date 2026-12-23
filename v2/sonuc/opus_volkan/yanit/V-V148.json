@@ -1,0 +1,79 @@
+{
+ "kol": "V",
+ "kod": "V148",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6sutm8THxuJjNvcPFW",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020676,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 682,
+  "output_tokens_details": {
+   "thinking_tokens": 301
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 770,
+    "y": 947,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 57,
+    "evidence": "Isolated steep rounded cone rising from smooth lava-like plateau"
+   },
+   {
+    "x": 858,
+    "y": 710,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 53,
+    "evidence": "Small steep summit atop broad shield-like rise"
+   },
+   {
+    "x": 816,
+    "y": 758,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 50,
+    "evidence": "Small steep cone aligned with neighbouring vent on rise"
+   },
+   {
+    "x": 1000,
+    "y": 1010,
+    "diameter": 340,
+    "type": "composite_volcano",
+    "score": 40,
+    "evidence": "Large eroded isolated edifice with radiating ridges and aprons"
+   },
+   {
+    "x": 1185,
+    "y": 1130,
+    "diameter": 105,
+    "type": "scoria_cone",
+    "score": 36,
+    "evidence": "Rounded steep hill on flank, possible breached summit"
+   },
+   {
+    "x": 960,
+    "y": 135,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Small knob on lobate lava-capped mesa, possible vent"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":770,\"y\":947,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":57,\"evidence\":\"Isolated steep rounded cone rising from smooth lava-like plateau\"},{\"x\":858,\"y\":710,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":53,\"evidence\":\"Small steep summit atop broad shield-like rise\"},{\"x\":816,\"y\":758,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":50,\"evidence\":\"Small steep cone aligned with neighbouring vent on rise\"},{\"x\":1000,\"y\":1010,\"diameter\":340,\"type\":\"composite_volcano\",\"score\":40,\"evidence\":\"Large eroded isolated edifice with radiating ridges and aprons\"},{\"x\":1185,\"y\":1130,\"diameter\":105,\"type\":\"scoria_cone\",\"score\":36,\"evidence\":\"Rounded steep hill on flank, possible breached summit\"},{\"x\":960,\"y\":135,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Small knob on lobate lava-capped mesa, possible vent\"}]}"
+}

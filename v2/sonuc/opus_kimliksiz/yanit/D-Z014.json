@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z014",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMxFCb18p5EkhPdL5a",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024368,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1024,
+  "output_tokens_details": {
+   "thinking_tokens": 714
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 57,
+  "candidates": [
+   {
+    "x": 628,
+    "y": 970,
+    "major": 430,
+    "minor": 325,
+    "angle": 5,
+    "score": 56,
+    "form": "partial_ring",
+    "evidence": "A smooth, elevated inner basin around a large lobate dome is partly enclosed by ridges to the west, north, east and south, with drainage radiating outward from the highland.",
+    "against": "The rim is discontinuous and cut by valleys, so the basin could simply be ground enclosed between coalesced domes and eroded volcanic ridges."
+   },
+   {
+    "x": 525,
+    "y": 1005,
+    "major": 285,
+    "minor": 245,
+    "angle": -25,
+    "score": 27,
+    "form": "dome_and_moat",
+    "evidence": "Steep arcuate ridges on the west and north wrap around a rounded central dome, with a narrow low between them.",
+    "against": "It is only about 5 km across and open to the east, so it fits a breached cone or sector-collapse scar filled by a later dome."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":57,\"candidates\":[{\"x\":628,\"y\":970,\"major\":430,\"minor\":325,\"angle\":5,\"score\":56,\"form\":\"partial_ring\",\"evidence\":\"A smooth, elevated inner basin around a large lobate dome is partly enclosed by ridges to the west, north, east and south, with drainage radiating outward from the highland.\",\"against\":\"The rim is discontinuous and cut by valleys, so the basin could simply be ground enclosed between coalesced domes and eroded volcanic ridges.\"},{\"x\":525,\"y\":1005,\"major\":285,\"minor\":245,\"angle\":-25,\"score\":27,\"form\":\"dome_and_moat\",\"evidence\":\"Steep arcuate ridges on the west and north wrap around a rounded central dome, with a narrow low between them.\",\"against\":\"It is only about 5 km across and open to the east, so it fits a breached cone or sector-collapse scar filled by a later dome.\"}]}"
+}

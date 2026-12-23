@@ -1,0 +1,29 @@
+{
+ "kol": "OA",
+ "kod": "P088",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCoGbxb9nwEPxE5fth",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021428,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 730,
+  "output_tokens_details": {
+   "thinking_tokens": 411
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": null,
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":945,\"y\":1018,\"major\":155,\"minor\":125,\"angle\":35,\"score\":23,\"form\":\"partial_ring\",\"evidence\":\"A rounded, flat-floored basin about 5 to 6 km across is enclosed by a curved hill rim on the west and south and a steep ridge on the east.\",\"against\":\"It is barely caldera-sized, and its rim merges with long linear ridges, so a fold-controlled or erosional basin beside the fault-bounded valley is equally plausible.\"},{\"x\":1150,\"y\":985,\"major\":270,\"minor\":330,\"angle\":0,\"score\":10,\"form\":\"inverted_relief\",\"evidence\":\"A dissected high plateau with an arcuate inner scarp and curved drainage on its west side stands above the surrounding valleys.\",\"against\":\"The tilted planar surfaces and long parallel ridges running south look like folded or faulted layered rocks rather than a ring collapse.\"}]}",
+ "gecersiz": "AssertionError()"
+}

@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y079",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzCEjbA8jRA4LHP2d",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.016008,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 188,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 96,
+  "candidates": [
+   {
+    "x": 1290,
+    "y": 578,
+    "major": 310,
+    "minor": 172,
+    "angle": 15,
+    "score": 96,
+    "form": "depression",
+    "evidence": "Elliptical flat-floored depression about 10 by 6 km with steep scalloped inner walls, cut into the summit of a broad shield with radially dissected outer flanks and a small cone on the floor.",
+    "against": "The eastern to southeastern rim is low and breached toward an adjoining flat basin, and rift faults cross the area, so some of the subsidence could be tectonic."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":96,\"candidates\":[{\"x\":1290,\"y\":578,\"major\":310,\"minor\":172,\"angle\":15,\"score\":96,\"form\":\"depression\",\"evidence\":\"Elliptical flat-floored depression about 10 by 6 km with steep scalloped inner walls, cut into the summit of a broad shield with radially dissected outer flanks and a small cone on the floor.\",\"against\":\"The eastern to southeastern rim is low and breached toward an adjoining flat basin, and rift faults cross the area, so some of the subsidence could be tectonic.\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "P128",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN4EA5dTP61GGG3L7Y",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.030428,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1630,
+  "output_tokens_details": {
+   "thinking_tokens": 1179
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 170,
+    "y": 715,
+    "major": 225,
+    "minor": 205,
+    "angle": 10,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "A high C-shaped ridge with a steep, scalloped inner wall encloses a smooth basin about 7 km across that opens east, within a field of volcanic massifs.",
+    "against": "The open side and fan-like floor fit an erosional or sector-collapse amphitheatre in a single old volcano, with no moat or matching eastern rim."
+   },
+   {
+    "x": 933,
+    "y": 1482,
+    "major": 130,
+    "minor": 125,
+    "angle": 0,
+    "score": 24,
+    "form": "depression",
+    "evidence": "A nearly circular low rim with a raised eastern arc surrounds a flat-floored depression about 5 km across.",
+    "against": "Its low, narrow rim and small size suit a maar or tuff ring better than a caldera, and the window edge cuts off the southern part."
+   },
+   {
+    "x": 1040,
+    "y": 950,
+    "major": 510,
+    "minor": 350,
+    "angle": 5,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "Outward-sloping ridges on the north and south and an arcuate valley and ridge on the east surround a lower elongated interior.",
+    "against": "Parallel strike ridges converging around the eastern nose, with flatiron-like outer slopes, strongly indicate a breached plunging anticline."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":170,\"y\":715,\"major\":225,\"minor\":205,\"angle\":10,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"A high C-shaped ridge with a steep, scalloped inner wall encloses a smooth basin about 7 km across that opens east, within a field of volcanic massifs.\",\"against\":\"The open side and fan-like floor fit an erosional or sector-collapse amphitheatre in a single old volcano, with no moat or matching eastern rim.\"},{\"x\":933,\"y\":1482,\"major\":130,\"minor\":125,\"angle\":0,\"score\":24,\"form\":\"depression\",\"evidence\":\"A nearly circular low rim with a raised eastern arc surrounds a flat-floored depression about 5 km across.\",\"against\":\"Its low, narrow rim and small size suit a maar or tuff ring better than a caldera, and the window edge cuts off the southern part.\"},{\"x\":1040,\"y\":950,\"major\":510,\"minor\":350,\"angle\":5,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"Outward-sloping ridges on the north and south and an arcuate valley and ridge on the east surround a lower elongated interior.\",\"against\":\"Parallel strike ridges converging around the eastern nose, with flatiron-like outer slopes, strongly indicate a breached plunging anticline.\"}]}"
+}

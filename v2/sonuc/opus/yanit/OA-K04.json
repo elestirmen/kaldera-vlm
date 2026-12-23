@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "K04",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjhf1sn4SRFRcxCkq6",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023738,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 961,
+  "output_tokens_details": {
+   "thinking_tokens": 636
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 1275,
+    "y": 422,
+    "major": 300,
+    "minor": 215,
+    "angle": 5,
+    "score": 65,
+    "form": "depression",
+    "evidence": "A low flat-floored basin holds steep dome-like hills and is bounded by a curved western rim and a truncated mountain front to the south, with drainage radiating west and north from its margins like a dissected outflow sheet.",
+    "against": "The eastern and northern rims are low and indistinct, and the basin could be a fault-bounded or lava-dammed low between separate volcanic centres."
+   },
+   {
+    "x": 1295,
+    "y": 1385,
+    "major": 270,
+    "minor": 210,
+    "angle": 20,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "High peaks form a rough arc around a lower, dissected interior in the southeastern massif, with an outlet to the west.",
+    "against": "The branching ridges and valley heads look like ordinary erosional amphitheatres in a high massif, with no continuous inward-facing wall."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":1275,\"y\":422,\"major\":300,\"minor\":215,\"angle\":5,\"score\":65,\"form\":\"depression\",\"evidence\":\"A low flat-floored basin holds steep dome-like hills and is bounded by a curved western rim and a truncated mountain front to the south, with drainage radiating west and north from its margins like a dissected outflow sheet.\",\"against\":\"The eastern and northern rims are low and indistinct, and the basin could be a fault-bounded or lava-dammed low between separate volcanic centres.\"},{\"x\":1295,\"y\":1385,\"major\":270,\"minor\":210,\"angle\":20,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"High peaks form a rough arc around a lower, dissected interior in the southeastern massif, with an outlet to the west.\",\"against\":\"The branching ridges and valley heads look like ordinary erosional amphitheatres in a high massif, with no continuous inward-facing wall.\"}]}"
+}

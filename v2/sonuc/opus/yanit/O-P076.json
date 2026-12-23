@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P076",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkHBtoTiqbLdN5sT4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024928,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1080,
+  "output_tokens_details": {
+   "thinking_tokens": 899
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 795,
+    "y": 825,
+    "major": 350,
+    "minor": 310,
+    "angle": 75,
+    "score": 62,
+    "form": "partial_ring",
+    "evidence": "Separate hill clusters to the north, east, south and west surround a flat, sediment-filled, nearly circular basin about 8 km wide, with the inner slopes facing a common centre.",
+    "against": "The ring has wide gaps to the northwest and southwest, and the hills could be unrelated domes or eroded blocks around an ordinary alluvial basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":795,\"y\":825,\"major\":350,\"minor\":310,\"angle\":75,\"score\":62,\"form\":\"partial_ring\",\"evidence\":\"Separate hill clusters to the north, east, south and west surround a flat, sediment-filled, nearly circular basin about 8 km wide, with the inner slopes facing a common centre.\",\"against\":\"The ring has wide gaps to the northwest and southwest, and the hills could be unrelated domes or eroded blocks around an ordinary alluvial basin.\"}]}"
+}

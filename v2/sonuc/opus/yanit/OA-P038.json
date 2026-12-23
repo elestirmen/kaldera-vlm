@@ -1,0 +1,43 @@
+{
+ "kol": "OA",
+ "kod": "P038",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjgFgBJPuw3xgyms5o",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020848,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 672,
+  "output_tokens_details": {
+   "thinking_tokens": 496
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 12,
+  "candidates": [
+   {
+    "x": 1405,
+    "y": 375,
+    "major": 240,
+    "minor": 200,
+    "angle": 30,
+    "score": 10,
+    "form": "arcuate_drainage",
+    "evidence": "A dissected, lower hilly area has a curved southwest margin and is partly wrapped by a valley on its south side, below a high ridge to the north and east.",
+    "against": "The curve is short and irregular, with no closed rim, moat or central dome, so ordinary erosion below a high escarpment or a range-front fault explains it as well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":12,\"candidates\":[{\"x\":1405,\"y\":375,\"major\":240,\"minor\":200,\"angle\":30,\"score\":10,\"form\":\"arcuate_drainage\",\"evidence\":\"A dissected, lower hilly area has a curved southwest margin and is partly wrapped by a valley on its south side, below a high ridge to the north and east.\",\"against\":\"The curve is short and irregular, with no closed rim, moat or central dome, so ordinary erosion below a high escarpment or a range-front fault explains it as well.\"}]}"
+}

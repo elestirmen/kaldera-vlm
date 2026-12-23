@@ -1,0 +1,167 @@
+{
+ "kol": "V",
+ "kod": "V326",
+ "parti": "msgbatch_011nAxGkHkMv6CuFwXupxfhB",
+ "ileti": "msg_011CiH7zwLPZ4WPBgRJJsyq8",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027406,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 1355,
+  "output_tokens_details": {
+   "thinking_tokens": 340
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 610,
+    "y": 150,
+    "diameter": 190,
+    "type": "scoria_cone",
+    "score": 66,
+    "evidence": "Horseshoe-shaped smooth rim, breached toward northwest, isolated on plain"
+   },
+   {
+    "x": 1088,
+    "y": 1265,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 62,
+    "evidence": "Small ring-shaped cone with central summit crater"
+   },
+   {
+    "x": 1015,
+    "y": 1195,
+    "diameter": 120,
+    "type": "scoria_cone",
+    "score": 52,
+    "evidence": "Small mound with arcuate rim and open crater"
+   },
+   {
+    "x": 772,
+    "y": 1258,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 52,
+    "evidence": "Isolated steep rounded mound with bulbous oval base"
+   },
+   {
+    "x": 688,
+    "y": 1145,
+    "diameter": 115,
+    "type": "lava_dome",
+    "score": 46,
+    "evidence": "Steep conical mound beside similar aligned mounds"
+   },
+   {
+    "x": 653,
+    "y": 1225,
+    "diameter": 115,
+    "type": "lava_dome",
+    "score": 44,
+    "evidence": "Rounded steep mound with rough summit, clustered"
+   },
+   {
+    "x": 720,
+    "y": 1358,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Small steep hill with arcuate southeast-facing hollow"
+   },
+   {
+    "x": 130,
+    "y": 715,
+    "diameter": 130,
+    "type": "scoria_cone",
+    "score": 48,
+    "evidence": "Isolated smooth steep cone rising from gentle apron"
+   },
+   {
+    "x": 42,
+    "y": 835,
+    "diameter": 110,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Small steep elongated cone within hill cluster"
+   },
+   {
+    "x": 150,
+    "y": 842,
+    "diameter": 70,
+    "type": "scoria_cone",
+    "score": 32,
+    "evidence": "Small rounded mound near other cones"
+   },
+   {
+    "x": 50,
+    "y": 930,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 28,
+    "evidence": "Small isolated rounded mound with smooth flanks"
+   },
+   {
+    "x": 250,
+    "y": 865,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Rough-topped bulbous hill on volcano's lower flank"
+   },
+   {
+    "x": 445,
+    "y": 485,
+    "diameter": 170,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Large smooth steep elongated hill, isolated on flank"
+   },
+   {
+    "x": 220,
+    "y": 485,
+    "diameter": 150,
+    "type": "scoria_cone",
+    "score": 46,
+    "evidence": "Crescent-shaped ridge resembling cone breached northward"
+   },
+   {
+    "x": 355,
+    "y": 512,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 36,
+    "evidence": "Small round mound with pit at summit"
+   },
+   {
+    "x": 1170,
+    "y": 700,
+    "diameter": 290,
+    "type": "lava_dome",
+    "score": 42,
+    "evidence": "Broad isolated flat-topped mound with steep gullied margins"
+   },
+   {
+    "x": 560,
+    "y": 780,
+    "diameter": 850,
+    "type": "composite_volcano",
+    "score": 50,
+    "evidence": "Large high edifice with radial ridges and valleys"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":610,\"y\":150,\"diameter\":190,\"type\":\"scoria_cone\",\"score\":66,\"evidence\":\"Horseshoe-shaped smooth rim, breached toward northwest, isolated on plain\"},{\"x\":1088,\"y\":1265,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":62,\"evidence\":\"Small ring-shaped cone with central summit crater\"},{\"x\":1015,\"y\":1195,\"diameter\":120,\"type\":\"scoria_cone\",\"score\":52,\"evidence\":\"Small mound with arcuate rim and open crater\"},{\"x\":772,\"y\":1258,\"diameter\":150,\"type\":\"lava_dome\",\"score\":52,\"evidence\":\"Isolated steep rounded mound with bulbous oval base\"},{\"x\":688,\"y\":1145,\"diameter\":115,\"type\":\"lava_dome\",\"score\":46,\"evidence\":\"Steep conical mound beside similar aligned mounds\"},{\"x\":653,\"y\":1225,\"diameter\":115,\"type\":\"lava_dome\",\"score\":44,\"evidence\":\"Rounded steep mound with rough summit, clustered\"},{\"x\":720,\"y\":1358,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Small steep hill with arcuate southeast-facing hollow\"},{\"x\":130,\"y\":715,\"diameter\":130,\"type\":\"scoria_cone\",\"score\":48,\"evidence\":\"Isolated smooth steep cone rising from gentle apron\"},{\"x\":42,\"y\":835,\"diameter\":110,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Small steep elongated cone within hill cluster\"},{\"x\":150,\"y\":842,\"diameter\":70,\"type\":\"scoria_cone\",\"score\":32,\"evidence\":\"Small rounded mound near other cones\"},{\"x\":50,\"y\":930,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":28,\"evidence\":\"Small isolated rounded mound with smooth flanks\"},{\"x\":250,\"y\":865,\"diameter\":150,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Rough-topped bulbous hill on volcano's lower flank\"},{\"x\":445,\"y\":485,\"diameter\":170,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Large smooth steep elongated hill, isolated on flank\"},{\"x\":220,\"y\":485,\"diameter\":150,\"type\":\"scoria_cone\",\"score\":46,\"evidence\":\"Crescent-shaped ridge resembling cone breached northward\"},{\"x\":355,\"y\":512,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":36,\"evidence\":\"Small round mound with pit at summit\"},{\"x\":1170,\"y\":700,\"diameter\":290,\"type\":\"lava_dome\",\"score\":42,\"evidence\":\"Broad isolated flat-topped mound with steep gullied margins\"},{\"x\":560,\"y\":780,\"diameter\":850,\"type\":\"composite_volcano\",\"score\":50,\"evidence\":\"Large high edifice with radial ridges and valleys\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "P068",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMvyoV7PaiVzzjhajJ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027608,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1348,
+  "output_tokens_details": {
+   "thinking_tokens": 891
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 750,
+    "y": 88,
+    "major": 145,
+    "minor": 120,
+    "angle": 90,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "A sharp horseshoe rim on a smooth-flanked volcano encloses a lower floor with several small cone- or dome-like knobs and opens to the north.",
+    "against": "The width is only about 5 to 6 km and the wide one-sided breach fits a sector-collapse amphitheatre on a single cone."
+   },
+   {
+    "x": 785,
+    "y": 350,
+    "major": 205,
+    "minor": 150,
+    "angle": -15,
+    "score": 34,
+    "form": "depression",
+    "evidence": "A flat-floored, roughly round perched basin is enclosed by an arcuate dissected ridge on the west and higher ground on the south.",
+    "against": "The southeast side is a straight ridge parallel to a long linear fault valley, so a tectonic or dammed basin is plausible, and the flat floor is only about 4 km wide."
+   },
+   {
+    "x": 115,
+    "y": 640,
+    "major": 300,
+    "minor": 190,
+    "angle": 105,
+    "score": 20,
+    "form": "depression",
+    "evidence": "A smooth high-level basin lies between a high volcanic massif on the west and a curving ridge crest on the east and south.",
+    "against": "The eastern rim is part of a long, fairly straight regional escarpment and the basin opens north, suggesting an intermontane fill rather than collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":750,\"y\":88,\"major\":145,\"minor\":120,\"angle\":90,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"A sharp horseshoe rim on a smooth-flanked volcano encloses a lower floor with several small cone- or dome-like knobs and opens to the north.\",\"against\":\"The width is only about 5 to 6 km and the wide one-sided breach fits a sector-collapse amphitheatre on a single cone.\"},{\"x\":785,\"y\":350,\"major\":205,\"minor\":150,\"angle\":-15,\"score\":34,\"form\":\"depression\",\"evidence\":\"A flat-floored, roughly round perched basin is enclosed by an arcuate dissected ridge on the west and higher ground on the south.\",\"against\":\"The southeast side is a straight ridge parallel to a long linear fault valley, so a tectonic or dammed basin is plausible, and the flat floor is only about 4 km wide.\"},{\"x\":115,\"y\":640,\"major\":300,\"minor\":190,\"angle\":105,\"score\":20,\"form\":\"depression\",\"evidence\":\"A smooth high-level basin lies between a high volcanic massif on the west and a curving ridge crest on the east and south.\",\"against\":\"The eastern rim is part of a long, fairly straight regional escarpment and the basin opens north, suggesting an intermontane fill rather than collapse.\"}]}"
+}

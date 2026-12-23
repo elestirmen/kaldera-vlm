@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P130",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3dc9WLwh1pE2VY1mx",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.030808,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1668,
+  "output_tokens_details": {
+   "thinking_tokens": 1372
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 70,
+  "candidates": [
+   {
+    "x": 1297,
+    "y": 128,
+    "major": 190,
+    "minor": 175,
+    "angle": 10,
+    "score": 70,
+    "form": "dome_and_moat",
+    "evidence": "An isolated high dome is wrapped by a curved low moat, with an arcuate outer scarp to the north and east and drainage bending around it.",
+    "against": "The western and southern rim is dissected and poorly closed, so it could be a volcanic cone on a plateau with erosional scarps."
+   },
+   {
+    "x": 1050,
+    "y": 795,
+    "major": 215,
+    "minor": 180,
+    "angle": -15,
+    "score": 24,
+    "form": "other",
+    "evidence": "A compact, steep, roughly equant massif with radial drainage and a curved southern front stands alone, with small hills on its eastern flank.",
+    "against": "The straight, abrupt southern front suggests a fault-bounded uplifted block, and no moat or outer rim is visible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":70,\"candidates\":[{\"x\":1297,\"y\":128,\"major\":190,\"minor\":175,\"angle\":10,\"score\":70,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated high dome is wrapped by a curved low moat, with an arcuate outer scarp to the north and east and drainage bending around it.\",\"against\":\"The western and southern rim is dissected and poorly closed, so it could be a volcanic cone on a plateau with erosional scarps.\"},{\"x\":1050,\"y\":795,\"major\":215,\"minor\":180,\"angle\":-15,\"score\":24,\"form\":\"other\",\"evidence\":\"A compact, steep, roughly equant massif with radial drainage and a curved southern front stands alone, with small hills on its eastern flank.\",\"against\":\"The straight, abrupt southern front suggests a fault-bounded uplifted block, and no moat or outer rim is visible.\"}]}"
+}

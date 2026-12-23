@@ -1,0 +1,79 @@
+{
+ "kol": "V",
+ "kod": "V283",
+ "parti": "msgbatch_01SEeFxiJcD9GXtAdBicsBz8",
+ "ileti": "msg_011CiH7nb4fHFdtSfUwtXeCw",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022342,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6851,
+  "output_tokens": 864,
+  "output_tokens_details": {
+   "thinking_tokens": 479
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1385,
+    "y": 375,
+    "diameter": 760,
+    "type": "composite_volcano",
+    "score": 96,
+    "evidence": "Huge high cone, radial valleys, flank domes and lobate lavas"
+   },
+   {
+    "x": 1475,
+    "y": 1240,
+    "diameter": 340,
+    "type": "composite_volcano",
+    "score": 46,
+    "evidence": "Dissected highland with radiating drainage, truncated northern side"
+   },
+   {
+    "x": 690,
+    "y": 265,
+    "diameter": 220,
+    "type": "composite_volcano",
+    "score": 32,
+    "evidence": "Eroded peak with radiating ridges and gently sloping flank"
+   },
+   {
+    "x": 468,
+    "y": 448,
+    "diameter": 130,
+    "type": "dome_complex",
+    "score": 35,
+    "evidence": "Clustered rounded summits rising above smooth volcanic-looking plateau"
+   },
+   {
+    "x": 208,
+    "y": 900,
+    "diameter": 140,
+    "type": "composite_volcano",
+    "score": 27,
+    "evidence": "Isolated low cone with radial spurs and broad apron"
+   },
+   {
+    "x": 385,
+    "y": 1060,
+    "diameter": 120,
+    "type": "composite_volcano",
+    "score": 27,
+    "evidence": "Isolated conical hill with radial gullies on plateau"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1385,\"y\":375,\"diameter\":760,\"type\":\"composite_volcano\",\"score\":96,\"evidence\":\"Huge high cone, radial valleys, flank domes and lobate lavas\"},{\"x\":1475,\"y\":1240,\"diameter\":340,\"type\":\"composite_volcano\",\"score\":46,\"evidence\":\"Dissected highland with radiating drainage, truncated northern side\"},{\"x\":690,\"y\":265,\"diameter\":220,\"type\":\"composite_volcano\",\"score\":32,\"evidence\":\"Eroded peak with radiating ridges and gently sloping flank\"},{\"x\":468,\"y\":448,\"diameter\":130,\"type\":\"dome_complex\",\"score\":35,\"evidence\":\"Clustered rounded summits rising above smooth volcanic-looking plateau\"},{\"x\":208,\"y\":900,\"diameter\":140,\"type\":\"composite_volcano\",\"score\":27,\"evidence\":\"Isolated low cone with radial spurs and broad apron\"},{\"x\":385,\"y\":1060,\"diameter\":120,\"type\":\"composite_volcano\",\"score\":27,\"evidence\":\"Isolated conical hill with radial gullies on plateau\"}]}"
+}

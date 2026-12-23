@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z017",
+ "parti": "msgbatch_01AjwpUmV1uJ6VL1wKVMr2gD",
+ "ileti": "msg_011CiGYEXapjdVjTfgdmqJ8v",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020458,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 633,
+  "output_tokens_details": {
+   "thinking_tokens": 428
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 325,
+    "y": 285,
+    "major": 310,
+    "minor": 240,
+    "angle": 70,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "A raised, gently sloping, dissected fill surface sits between an arcuate chain of steep ridges on the west and southwest and the high volcanic massif on the east, with incised drainage along both margins and an opening to the south.",
+    "against": "The enclosing ridges have radial spurs like separate eroded cones or domes, there is no continuous inward-facing scarp, and the fill could simply be lava or fan material ponded between edifices."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":325,\"y\":285,\"major\":310,\"minor\":240,\"angle\":70,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"A raised, gently sloping, dissected fill surface sits between an arcuate chain of steep ridges on the west and southwest and the high volcanic massif on the east, with incised drainage along both margins and an opening to the south.\",\"against\":\"The enclosing ridges have radial spurs like separate eroded cones or domes, there is no continuous inward-facing scarp, and the fill could simply be lava or fan material ponded between edifices.\"}]}"
+}

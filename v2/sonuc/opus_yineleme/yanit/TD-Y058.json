@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y058",
+ "parti": "msgbatch_01Em7cUTqxhhB19EJDZE5m2F",
+ "ileti": "msg_011CiGhc6XMURxTTuMywPAtW",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019974,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 716,
+  "output_tokens_details": {
+   "thinking_tokens": 643
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Yatsugatake Mountains (Mount Tateshina and Saku Basin area, Nagano)",
+  "country": "Japan",
+  "latitude": 36.108,
+  "longitude": 138.404,
+  "confidence": 95
+ },
+ "ham": "{\"place\":\"Yatsugatake Mountains (Mount Tateshina and Saku Basin area, Nagano)\",\"country\":\"Japan\",\"latitude\":36.108,\"longitude\":138.404,\"confidence\":95}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P072",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN3u4iSSTaFmX2o7yX",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021798,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 767,
+  "output_tokens_details": {
+   "thinking_tokens": 420
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 780,
+    "y": 690,
+    "major": 350,
+    "minor": 240,
+    "angle": 5,
+    "score": 32,
+    "form": "partial_ring",
+    "evidence": "A broad, hummocky high summit plateau with younger cones lies between a steep west-southwest scarp near (635,780) and arcuate south-facing scarps near (850-960,660), suggesting a filled and breached summit collapse.",
+    "against": "No continuous rim or closed floor is visible, and the scarps line up with the heads of deep radial valleys that erosion alone could have cut."
+   },
+   {
+    "x": 738,
+    "y": 500,
+    "major": 180,
+    "minor": 135,
+    "angle": 75,
+    "score": 22,
+    "form": "depression",
+    "evidence": "A steep-walled, wide-floored basin about 5 to 7 km across cuts the north flank, with sharp inward-facing walls on its west, south and east sides.",
+    "against": "It drains north-west through a dissected outlet and has a branching valley floor, which fits an erosional amphitheatre or flank-collapse scar better than a caldera."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":780,\"y\":690,\"major\":350,\"minor\":240,\"angle\":5,\"score\":32,\"form\":\"partial_ring\",\"evidence\":\"A broad, hummocky high summit plateau with younger cones lies between a steep west-southwest scarp near (635,780) and arcuate south-facing scarps near (850-960,660), suggesting a filled and breached summit collapse.\",\"against\":\"No continuous rim or closed floor is visible, and the scarps line up with the heads of deep radial valleys that erosion alone could have cut.\"},{\"x\":738,\"y\":500,\"major\":180,\"minor\":135,\"angle\":75,\"score\":22,\"form\":\"depression\",\"evidence\":\"A steep-walled, wide-floored basin about 5 to 7 km across cuts the north flank, with sharp inward-facing walls on its west, south and east sides.\",\"against\":\"It drains north-west through a dissected outlet and has a branching valley floor, which fits an erosional amphitheatre or flank-collapse scar better than a caldera.\"}]}"
+}

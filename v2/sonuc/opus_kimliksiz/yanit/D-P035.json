@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "P035",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMw51TogAcJYNsAs7s",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024528,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1040,
+  "output_tokens_details": {
+   "thinking_tokens": 570
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 885,
+    "y": 805,
+    "major": 330,
+    "minor": 250,
+    "angle": -15,
+    "score": 46,
+    "form": "dome_and_moat",
+    "evidence": "A broad, smooth upland with central knobs is wrapped on the north, east and south by incised arcuate valleys, with higher dissected volcanic ground outside to the north-east and south-east.",
+    "against": "The upland could be a young lava shield or dome complex whose margins simply deflected the rivers, and no clear inward-facing scarp or western rim is visible."
+   },
+   {
+    "x": 915,
+    "y": 545,
+    "major": 270,
+    "minor": 200,
+    "angle": 75,
+    "score": 36,
+    "form": "depression",
+    "evidence": "A subdued high-level basin is partly enclosed by dissected hills on the west, north and east, within a broad, radially drained volcanic upland.",
+    "against": "The rim is irregular and the southern side is overlapped by the neighbouring massif, so it may be an erosional basin between volcanic centres."
+   },
+   {
+    "x": 342,
+    "y": 385,
+    "major": 210,
+    "minor": 170,
+    "angle": 70,
+    "score": 30,
+    "form": "partial_ring",
+    "evidence": "A curved high scarp on a large radially drained volcano encloses a small flat floor, with a younger-looking cone immediately to the south.",
+    "against": "The flat floor is only about 3 km wide and the open scarp could be a sector-collapse or erosional amphitheatre between two adjacent cones."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":885,\"y\":805,\"major\":330,\"minor\":250,\"angle\":-15,\"score\":46,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, smooth upland with central knobs is wrapped on the north, east and south by incised arcuate valleys, with higher dissected volcanic ground outside to the north-east and south-east.\",\"against\":\"The upland could be a young lava shield or dome complex whose margins simply deflected the rivers, and no clear inward-facing scarp or western rim is visible.\"},{\"x\":915,\"y\":545,\"major\":270,\"minor\":200,\"angle\":75,\"score\":36,\"form\":\"depression\",\"evidence\":\"A subdued high-level basin is partly enclosed by dissected hills on the west, north and east, within a broad, radially drained volcanic upland.\",\"against\":\"The rim is irregular and the southern side is overlapped by the neighbouring massif, so it may be an erosional basin between volcanic centres.\"},{\"x\":342,\"y\":385,\"major\":210,\"minor\":170,\"angle\":70,\"score\":30,\"form\":\"partial_ring\",\"evidence\":\"A curved high scarp on a large radially drained volcano encloses a small flat floor, with a younger-looking cone immediately to the south.\",\"against\":\"The flat floor is only about 3 km wide and the open scarp could be a sector-collapse or erosional amphitheatre between two adjacent cones.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z082",
+ "parti": "msgbatch_0177QWSN3M2e6yGQDz2tCE2y",
+ "ileti": "msg_011CiGYXLLdBcyNUg3YiUroS",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024038,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 991,
+  "output_tokens_details": {
+   "thinking_tokens": 672
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 735,
+    "y": 765,
+    "major": 370,
+    "minor": 300,
+    "angle": 80,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "A high, east-concave crest on the west, with hills to the north near (780,600) and south near (700,915), partly encloses lower ground with small interior hills around (800,750).",
+    "against": "The eastern side is open and drained by parallel streams, and the scalloped crest fits headward or glacial erosion of a tilted fault-block range."
+   },
+   {
+    "x": 665,
+    "y": 395,
+    "major": 240,
+    "minor": 190,
+    "angle": 25,
+    "score": 15,
+    "form": "dome_and_moat",
+    "evidence": "An isolated oval massif with radial flank drainage is wrapped by curved valleys on its northwest, east and south sides.",
+    "against": "There is no outer rim or inward-facing scarp, so a single eroded volcano, pluton or tilted resistant block bounded by ordinary streams is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":735,\"y\":765,\"major\":370,\"minor\":300,\"angle\":80,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"A high, east-concave crest on the west, with hills to the north near (780,600) and south near (700,915), partly encloses lower ground with small interior hills around (800,750).\",\"against\":\"The eastern side is open and drained by parallel streams, and the scalloped crest fits headward or glacial erosion of a tilted fault-block range.\"},{\"x\":665,\"y\":395,\"major\":240,\"minor\":190,\"angle\":25,\"score\":15,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated oval massif with radial flank drainage is wrapped by curved valleys on its northwest, east and south sides.\",\"against\":\"There is no outer rim or inward-facing scarp, so a single eroded volcano, pluton or tilted resistant block bounded by ordinary streams is more likely.\"}]}"
+}

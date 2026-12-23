@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E262",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWn73EDVGsQ24P7xP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021658,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 753,
+  "output_tokens_details": {
+   "thinking_tokens": 402
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 45,
+  "candidates": [
+   {
+    "x": 985,
+    "y": 900,
+    "major": 690,
+    "minor": 620,
+    "angle": 20,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "A steep inward-facing scarp curves around the west, south and southeast of a broad low basin with a central massif, and dissected outer flanks with radial valleys fall away from the rim.",
+    "against": "The scalloped headwall, the river-dissected floor and the wide northeast outlet to the coast fit erosional excavation of a large shield volcano better than collapse."
+   },
+   {
+    "x": 955,
+    "y": 872,
+    "major": 190,
+    "minor": 155,
+    "angle": -20,
+    "score": 32,
+    "form": "dome_and_moat",
+    "evidence": "A high central peak is enclosed by a curved annular valley and a concentric outer ridge about 7 to 8 km across, suggesting a ring-fracture or ring-dyke complex.",
+    "against": "The ring stands above the surrounding basin and may be an exhumed intrusive plug with resistant ring dykes or a contact aureole, not a subsided caldera."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":45,\"candidates\":[{\"x\":985,\"y\":900,\"major\":690,\"minor\":620,\"angle\":20,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"A steep inward-facing scarp curves around the west, south and southeast of a broad low basin with a central massif, and dissected outer flanks with radial valleys fall away from the rim.\",\"against\":\"The scalloped headwall, the river-dissected floor and the wide northeast outlet to the coast fit erosional excavation of a large shield volcano better than collapse.\"},{\"x\":955,\"y\":872,\"major\":190,\"minor\":155,\"angle\":-20,\"score\":32,\"form\":\"dome_and_moat\",\"evidence\":\"A high central peak is enclosed by a curved annular valley and a concentric outer ridge about 7 to 8 km across, suggesting a ring-fracture or ring-dyke complex.\",\"against\":\"The ring stands above the surrounding basin and may be an exhumed intrusive plug with resistant ring dykes or a contact aureole, not a subsided caldera.\"}]}"
+}

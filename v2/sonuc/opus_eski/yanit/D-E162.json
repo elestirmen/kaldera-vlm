@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E162",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoX4UFyphaHFUVpBiH",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021618,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 749,
+  "output_tokens_details": {
+   "thinking_tokens": 420
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 1235,
+    "y": 670,
+    "major": 400,
+    "minor": 340,
+    "angle": 60,
+    "score": 19,
+    "form": "dome_and_moat",
+    "evidence": "An isolated central hill mass near (1220,640) is partly encircled by low ground and a curving drainage on its east side, with higher hills to the east and south.",
+    "against": "The outer hills follow a linear fault-block range to the south, the west side is an open tilted piedmont, and no continuous inward-facing scarp is visible."
+   },
+   {
+    "x": 415,
+    "y": 1070,
+    "major": 430,
+    "minor": 370,
+    "angle": 80,
+    "score": 14,
+    "form": "arcuate_drainage",
+    "evidence": "Deeply incised valleys curve around the west, north and east sides of a dissected highland, suggesting a partial annular drainage about 13 km across.",
+    "against": "The valleys join a regional through-going river and tributary network, and there is no matching outer rim or topographic wall, so ordinary incision around a mountain block fits well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":1235,\"y\":670,\"major\":400,\"minor\":340,\"angle\":60,\"score\":19,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated central hill mass near (1220,640) is partly encircled by low ground and a curving drainage on its east side, with higher hills to the east and south.\",\"against\":\"The outer hills follow a linear fault-block range to the south, the west side is an open tilted piedmont, and no continuous inward-facing scarp is visible.\"},{\"x\":415,\"y\":1070,\"major\":430,\"minor\":370,\"angle\":80,\"score\":14,\"form\":\"arcuate_drainage\",\"evidence\":\"Deeply incised valleys curve around the west, north and east sides of a dissected highland, suggesting a partial annular drainage about 13 km across.\",\"against\":\"The valleys join a regional through-going river and tributary network, and there is no matching outer rim or topographic wall, so ordinary incision around a mountain block fits well.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z045",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZsPqaX5V8nYeK5ozu",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027658,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1353,
+  "output_tokens_details": {
+   "thinking_tokens": 1031
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 582,
+    "y": 45,
+    "major": 295,
+    "minor": 245,
+    "angle": 0,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "A curved ridge about 16 km across is concave to the north, with a steep inner scarp, a gentler furrowed outer slope to the south, and flat low ground with an isolated hill inside.",
+    "against": "Only the southern arc is present, and nearby ranges share the same steep-north, gentle-south asymmetry, so a tilted fault block or fold is equally plausible."
+   },
+   {
+    "x": 1375,
+    "y": 1125,
+    "major": 210,
+    "minor": 165,
+    "angle": -25,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "A high dissected massif curves around a low embayment open to the southeast, within a field of small volcanic cones and lava flows.",
+    "against": "The embayment is widely open with no southeastern rim, and is better explained by erosion or flank collapse of a volcanic massif."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":582,\"y\":45,\"major\":295,\"minor\":245,\"angle\":0,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"A curved ridge about 16 km across is concave to the north, with a steep inner scarp, a gentler furrowed outer slope to the south, and flat low ground with an isolated hill inside.\",\"against\":\"Only the southern arc is present, and nearby ranges share the same steep-north, gentle-south asymmetry, so a tilted fault block or fold is equally plausible.\"},{\"x\":1375,\"y\":1125,\"major\":210,\"minor\":165,\"angle\":-25,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"A high dissected massif curves around a low embayment open to the southeast, within a field of small volcanic cones and lava flows.\",\"against\":\"The embayment is widely open with no southeastern rim, and is better explained by erosion or flank collapse of a volcanic massif.\"}]}"
+}

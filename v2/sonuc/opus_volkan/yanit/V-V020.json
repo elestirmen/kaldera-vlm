@@ -1,0 +1,103 @@
+{
+ "kol": "V",
+ "kod": "V020",
+ "parti": "msgbatch_01KKgAFCzT8bBpbU4GBtQV8w",
+ "ileti": "msg_011CiH7aKKn6b4PEDSGeiieg",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022742,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6851,
+  "output_tokens": 904,
+  "output_tokens_details": {
+   "thinking_tokens": 351
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1485,
+    "y": 1150,
+    "diameter": 760,
+    "type": "composite_volcano",
+    "score": 96,
+    "evidence": "Huge high edifice, radial drainage, lava flows, flank cones"
+   },
+   {
+    "x": 565,
+    "y": 1080,
+    "diameter": 210,
+    "type": "composite_volcano",
+    "score": 66,
+    "evidence": "Isolated dissected summit with broad gently sloping apron"
+   },
+   {
+    "x": 305,
+    "y": 618,
+    "diameter": 200,
+    "type": "composite_volcano",
+    "score": 56,
+    "evidence": "Broad shield-like edifice, central peak, radial drainage"
+   },
+   {
+    "x": 485,
+    "y": 466,
+    "diameter": 150,
+    "type": "composite_volcano",
+    "score": 54,
+    "evidence": "Isolated eroded cone with radial ridges and apron"
+   },
+   {
+    "x": 112,
+    "y": 486,
+    "diameter": 140,
+    "type": "composite_volcano",
+    "score": 46,
+    "evidence": "Low radial edifice with summit knob on plateau"
+   },
+   {
+    "x": 208,
+    "y": 870,
+    "diameter": 130,
+    "type": "composite_volcano",
+    "score": 36,
+    "evidence": "Steep central cone on broader shield-like base"
+   },
+   {
+    "x": 650,
+    "y": 566,
+    "diameter": 120,
+    "type": "composite_volcano",
+    "score": 30,
+    "evidence": "Dissected conical hill with radial gullies near scarp"
+   },
+   {
+    "x": 1500,
+    "y": 265,
+    "diameter": 200,
+    "type": "composite_volcano",
+    "score": 25,
+    "evidence": "Radiating ridges and valleys, truncated by window edge"
+   },
+   {
+    "x": 780,
+    "y": 1265,
+    "diameter": 190,
+    "type": "composite_volcano",
+    "score": 22,
+    "evidence": "Dissected high with radiating spurs, possibly tilted ridge"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1485,\"y\":1150,\"diameter\":760,\"type\":\"composite_volcano\",\"score\":96,\"evidence\":\"Huge high edifice, radial drainage, lava flows, flank cones\"},{\"x\":565,\"y\":1080,\"diameter\":210,\"type\":\"composite_volcano\",\"score\":66,\"evidence\":\"Isolated dissected summit with broad gently sloping apron\"},{\"x\":305,\"y\":618,\"diameter\":200,\"type\":\"composite_volcano\",\"score\":56,\"evidence\":\"Broad shield-like edifice, central peak, radial drainage\"},{\"x\":485,\"y\":466,\"diameter\":150,\"type\":\"composite_volcano\",\"score\":54,\"evidence\":\"Isolated eroded cone with radial ridges and apron\"},{\"x\":112,\"y\":486,\"diameter\":140,\"type\":\"composite_volcano\",\"score\":46,\"evidence\":\"Low radial edifice with summit knob on plateau\"},{\"x\":208,\"y\":870,\"diameter\":130,\"type\":\"composite_volcano\",\"score\":36,\"evidence\":\"Steep central cone on broader shield-like base\"},{\"x\":650,\"y\":566,\"diameter\":120,\"type\":\"composite_volcano\",\"score\":30,\"evidence\":\"Dissected conical hill with radial gullies near scarp\"},{\"x\":1500,\"y\":265,\"diameter\":200,\"type\":\"composite_volcano\",\"score\":25,\"evidence\":\"Radiating ridges and valleys, truncated by window edge\"},{\"x\":780,\"y\":1265,\"diameter\":190,\"type\":\"composite_volcano\",\"score\":22,\"evidence\":\"Dissected high with radiating spurs, possibly tilted ridge\"}]}"
+}

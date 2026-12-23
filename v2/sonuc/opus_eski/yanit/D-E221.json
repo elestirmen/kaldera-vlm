@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E221",
+ "parti": "msgbatch_01Jr3cjrhFwRoW58UTeFzmXd",
+ "ileti": "msg_011CiGsXo3gu9BSoYjHCxXby",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020398,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 627,
+  "output_tokens_details": {
+   "thinking_tokens": 413
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 93,
+  "candidates": [
+   {
+    "x": 1215,
+    "y": 288,
+    "major": 490,
+    "minor": 420,
+    "angle": 75,
+    "score": 93,
+    "form": "dome_and_moat",
+    "evidence": "A near-circular dome about 11-13 km across, with radial outer drainage and a central graben-like valley, is wrapped on the north, east and south by a broad, flat-floored arcuate valley and on the northwest by a narrower curved valley.",
+    "against": "The moat is narrow and poorly defined on the west and southwest, where the dome merges with adjoining high ground, so an exhumed pluton or structural dome ringed by a river bend is possible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":93,\"candidates\":[{\"x\":1215,\"y\":288,\"major\":490,\"minor\":420,\"angle\":75,\"score\":93,\"form\":\"dome_and_moat\",\"evidence\":\"A near-circular dome about 11-13 km across, with radial outer drainage and a central graben-like valley, is wrapped on the north, east and south by a broad, flat-floored arcuate valley and on the northwest by a narrower curved valley.\",\"against\":\"The moat is narrow and poorly defined on the west and southwest, where the dome merges with adjoining high ground, so an exhumed pluton or structural dome ringed by a river bend is possible.\"}]}"
+}

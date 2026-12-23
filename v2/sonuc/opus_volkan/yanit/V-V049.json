@@ -1,0 +1,63 @@
+{
+ "kol": "V",
+ "kod": "V049",
+ "parti": "msgbatch_01CSnsESQziop1TuDDYRvzX9",
+ "ileti": "msg_011CiH6hrb3xZoZPzQZyoP1v",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019386,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 553,
+  "output_tokens_details": {
+   "thinking_tokens": 291
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 822,
+    "y": 646,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Isolated steep rounded twin-peaked mound rising from flat plain"
+   },
+   {
+    "x": 480,
+    "y": 1478,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Small isolated steep hill on smooth gentle surface, cut off"
+   },
+   {
+    "x": 60,
+    "y": 355,
+    "diameter": 170,
+    "type": "lava_dome",
+    "score": 22,
+    "evidence": "High steep bulbous massif with radial gullies, possibly erosional"
+   },
+   {
+    "x": 52,
+    "y": 495,
+    "diameter": 105,
+    "type": "lava_dome",
+    "score": 20,
+    "evidence": "Steep rounded mound adjoining larger massif, radially gullied"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":822,\"y\":646,\"diameter\":150,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Isolated steep rounded twin-peaked mound rising from flat plain\"},{\"x\":480,\"y\":1478,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Small isolated steep hill on smooth gentle surface, cut off\"},{\"x\":60,\"y\":355,\"diameter\":170,\"type\":\"lava_dome\",\"score\":22,\"evidence\":\"High steep bulbous massif with radial gullies, possibly erosional\"},{\"x\":52,\"y\":495,\"diameter\":105,\"type\":\"lava_dome\",\"score\":20,\"evidence\":\"Steep rounded mound adjoining larger massif, radially gullied\"}]}"
+}

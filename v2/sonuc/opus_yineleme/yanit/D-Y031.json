@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y031",
+ "parti": "msgbatch_01Em7cUTqxhhB19EJDZE5m2F",
+ "ileti": "msg_011CiGhc6MBeQAzCzJN4a9J9",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.030998,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1687,
+  "output_tokens_details": {
+   "thinking_tokens": 1483
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 825,
+    "y": 950,
+    "major": 540,
+    "minor": 420,
+    "angle": 18,
+    "score": 48,
+    "form": "partial_ring",
+    "evidence": "A broad, low lava-floored area lies between the steep inward-facing highland scarps on the west (x 580-650) and the broken uplands on the east (x 1000-1130), and the long ridge from the northeast ends abruptly at its northern margin.",
+    "against": "The ring is discontinuous, rift faults and fissures cut through it, and missing data hides much of the floor, so it could be a graben between separate volcanic ridges."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":825,\"y\":950,\"major\":540,\"minor\":420,\"angle\":18,\"score\":48,\"form\":\"partial_ring\",\"evidence\":\"A broad, low lava-floored area lies between the steep inward-facing highland scarps on the west (x 580-650) and the broken uplands on the east (x 1000-1130), and the long ridge from the northeast ends abruptly at its northern margin.\",\"against\":\"The ring is discontinuous, rift faults and fissures cut through it, and missing data hides much of the floor, so it could be a graben between separate volcanic ridges.\"}]}"
+}

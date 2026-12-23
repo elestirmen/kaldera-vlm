@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z006",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpoUVWYKDFJ3dRkoZG",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027668,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1354,
+  "output_tokens_details": {
+   "thinking_tokens": 1021
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 485,
+    "y": 585,
+    "major": 270,
+    "minor": 225,
+    "angle": 15,
+    "score": 34,
+    "form": "dome_and_moat",
+    "evidence": "A broad, roughly circular volcanic highland has a compact rounded central dome near (470,570), partly curved valleys around it, and clustered lobate domes and a crater on its eastern margin.",
+    "against": "No continuous inward-facing scarp is visible, and the outer flanks drain radially, so it could simply be an eroded dome complex or composite volcano."
+   },
+   {
+    "x": 412,
+    "y": 752,
+    "major": 215,
+    "minor": 175,
+    "angle": 70,
+    "score": 27,
+    "form": "depression",
+    "evidence": "A flat-floored, roughly equant basin is enclosed by volcanic massifs to the west and south and by steep dome-like hills to the east and north.",
+    "against": "The margins are the outer slopes of separate volcanoes with open gaps between them, which fits a sediment-filled intervolcanic basin better than a collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":485,\"y\":585,\"major\":270,\"minor\":225,\"angle\":15,\"score\":34,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, roughly circular volcanic highland has a compact rounded central dome near (470,570), partly curved valleys around it, and clustered lobate domes and a crater on its eastern margin.\",\"against\":\"No continuous inward-facing scarp is visible, and the outer flanks drain radially, so it could simply be an eroded dome complex or composite volcano.\"},{\"x\":412,\"y\":752,\"major\":215,\"minor\":175,\"angle\":70,\"score\":27,\"form\":\"depression\",\"evidence\":\"A flat-floored, roughly equant basin is enclosed by volcanic massifs to the west and south and by steep dome-like hills to the east and north.\",\"against\":\"The margins are the outer slopes of separate volcanoes with open gaps between them, which fits a sediment-filled intervolcanic basin better than a collapse.\"}]}"
+}

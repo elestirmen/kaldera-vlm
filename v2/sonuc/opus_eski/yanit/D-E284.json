@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E284",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCRfHDSduQr5byHDX",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021958,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 783,
+  "output_tokens_details": {
+   "thinking_tokens": 464
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 1125,
+    "y": 975,
+    "major": 430,
+    "minor": 330,
+    "angle": 15,
+    "score": 23,
+    "form": "depression",
+    "evidence": "A broad low basin about 9-10 km across holds small isolated hills and is partly enclosed by a steep inward-facing ridge on the west and high scarps on the north and east.",
+    "against": "Branching drainage feeds a through-going valley to the south and the rim is irregular, so an erosional amphitheatre or fault-bounded basin fits equally well."
+   },
+   {
+    "x": 830,
+    "y": 145,
+    "major": 225,
+    "minor": 205,
+    "angle": 70,
+    "score": 13,
+    "form": "arcuate_drainage",
+    "evidence": "A compact dissected hill mass is wrapped on its east side by a curved valley, giving a roughly circular outline about 5 km across.",
+    "against": "It is small, has no outer rim or collapse scarp, and the curved valley may simply be ordinary drainage around a resistant block."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":1125,\"y\":975,\"major\":430,\"minor\":330,\"angle\":15,\"score\":23,\"form\":\"depression\",\"evidence\":\"A broad low basin about 9-10 km across holds small isolated hills and is partly enclosed by a steep inward-facing ridge on the west and high scarps on the north and east.\",\"against\":\"Branching drainage feeds a through-going valley to the south and the rim is irregular, so an erosional amphitheatre or fault-bounded basin fits equally well.\"},{\"x\":830,\"y\":145,\"major\":225,\"minor\":205,\"angle\":70,\"score\":13,\"form\":\"arcuate_drainage\",\"evidence\":\"A compact dissected hill mass is wrapped on its east side by a curved valley, giving a roughly circular outline about 5 km across.\",\"against\":\"It is small, has no outer rim or collapse scarp, and the curved valley may simply be ordinary drainage around a resistant block.\"}]}"
+}

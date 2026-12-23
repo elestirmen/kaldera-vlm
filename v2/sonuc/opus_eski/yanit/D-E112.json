@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E112",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZBLcsupS8rJ6CDTN",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022218,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 809,
+  "output_tokens_details": {
+   "thinking_tokens": 486
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 1115,
+    "y": 765,
+    "major": 250,
+    "minor": 205,
+    "angle": 35,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "A smooth, high-standing basin about 8 km across is enclosed on its west, south and southeast by an arcuate crest of sharp peaks, next to a large radially drained massif.",
+    "against": "The northern rim is missing and the floor slopes like a dissected flank or glacial/erosional bowl, with no clear inward-facing collapse scarp."
+   },
+   {
+    "x": 1165,
+    "y": 1110,
+    "major": 200,
+    "minor": 180,
+    "angle": 20,
+    "score": 13,
+    "form": "arcuate_drainage",
+    "evidence": "A compact group of hills is wrapped on the west, south and east by a U-shaped valley, suggesting a dome with a partial moat.",
+    "against": "The feature is small, has no outer rim, and the curved valley could simply be drainage deflected around a resistant hill or intrusion."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":1115,\"y\":765,\"major\":250,\"minor\":205,\"angle\":35,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"A smooth, high-standing basin about 8 km across is enclosed on its west, south and southeast by an arcuate crest of sharp peaks, next to a large radially drained massif.\",\"against\":\"The northern rim is missing and the floor slopes like a dissected flank or glacial/erosional bowl, with no clear inward-facing collapse scarp.\"},{\"x\":1165,\"y\":1110,\"major\":200,\"minor\":180,\"angle\":20,\"score\":13,\"form\":\"arcuate_drainage\",\"evidence\":\"A compact group of hills is wrapped on the west, south and east by a U-shaped valley, suggesting a dome with a partial moat.\",\"against\":\"The feature is small, has no outer rim, and the curved valley could simply be drainage deflected around a resistant hill or intrusion.\"}]}"
+}

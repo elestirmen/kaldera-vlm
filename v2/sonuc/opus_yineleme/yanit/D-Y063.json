@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y063",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzLBDLc7rRZEwZUVK",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023014,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 889,
+  "output_tokens_details": {
+   "thinking_tokens": 703
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 335,
+    "y": 270,
+    "major": 380,
+    "minor": 285,
+    "angle": 105,
+    "score": 29,
+    "form": "partial_ring",
+    "evidence": "A curved, dissected ridge wraps the north, west and southwest sides of a smooth, flat-floored basin about 15-20 km across, with steeper hills at its southern end.",
+    "against": "The east side is closed only by the dip slope of a long, straight tilted ridge, so a sediment-filled tectonic basin between fault blocks or folded strata explains it equally well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":335,\"y\":270,\"major\":380,\"minor\":285,\"angle\":105,\"score\":29,\"form\":\"partial_ring\",\"evidence\":\"A curved, dissected ridge wraps the north, west and southwest sides of a smooth, flat-floored basin about 15-20 km across, with steeper hills at its southern end.\",\"against\":\"The east side is closed only by the dip slope of a long, straight tilted ridge, so a sediment-filled tectonic basin between fault blocks or folded strata explains it equally well.\"}]}"
+}

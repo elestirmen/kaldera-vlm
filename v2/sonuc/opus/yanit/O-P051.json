@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P051",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkTbb3EHtPGNmDGnT",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020738,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 661,
+  "output_tokens_details": {
+   "thinking_tokens": 474
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 285,
+    "y": 1390,
+    "major": 300,
+    "minor": 250,
+    "angle": 40,
+    "score": 12,
+    "form": "arcuate_drainage",
+    "evidence": "Curved ridges and valleys wrap the north and northeast sides of a high central massif in the lower-left mountains, giving a partly concentric drainage pattern.",
+    "against": "There is no closed rim or continuous moat, and the pattern grades into ordinary radial and dendritic erosion of an uplifted, possibly plutonic or tilted, mountain block."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":285,\"y\":1390,\"major\":300,\"minor\":250,\"angle\":40,\"score\":12,\"form\":\"arcuate_drainage\",\"evidence\":\"Curved ridges and valleys wrap the north and northeast sides of a high central massif in the lower-left mountains, giving a partly concentric drainage pattern.\",\"against\":\"There is no closed rim or continuous moat, and the pattern grades into ordinary radial and dendritic erosion of an uplifted, possibly plutonic or tilted, mountain block.\"}]}"
+}

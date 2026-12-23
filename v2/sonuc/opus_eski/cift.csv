@@ -1,0 +1,49 @@
+﻿saha,kaldera,kaldera_ma,yanardag,yanardag_ma,oyuk,fark,yas_orani,cap_orani,puan_P,ilk_P,tan_P,isabet_P,puan_E,ilk_E,tan_E,isabet_E,arazi
+K058,Amealco,4.7,"Bill Williams Mountain (Arizona, ABD)",3.13,False,0.348,1.501,1.318,96.0,96.0,True,1.0,14.667,22.0,False,0.333,24.0
+K060,Guacha,5.9,"Roop Mountain (California, ABD)",3.895,False,0.167,1.515,0.439,59.667,60.0,False,0.0,28.0,18.0,False,0.0,7.0
+K061,Cerro Panizos,6.7,Mosonik (Tanzania),3.622,False,0.215,1.85,0.567,72.667,62.0,False,1.0,45.333,14.0,True,0.0,42.0
+K062,Amazcala,6.95,Chimpa (Argentina),9.165,True,0.541,1.319,1.007,30.667,24.0,True,1.0,31.333,36.0,False,0.333,36.0
+K063,Pastos Grandes,8.0,Siroua / Sirwa (Morocco),5.4,False,0.08,1.481,0.806,48.0,30.0,False,0.5,42.667,45.0,True,0.0,62.0
+K065,Pairique,11.5,Tchabal Nganha (Cameroon),8.4,False,0.376,1.369,1.688,30.667,30.0,False,0.0,35.333,36.0,True,1.0,38.0
+K066,Timber Mountain,11.6,"Mount Baldy (Arizona, ABD)",7.937,False,0.166,1.461,1.077,90.0,93.0,True,1.0,31.333,44.0,False,0.0,70.0
+K067,Luingo,12.8,"Hackberry Mountain (Arizona, ABD)",9.899,False,0.153,1.293,0.604,32.667,40.0,False,0.0,21.0,17.0,False,0.333,22.0
+K068,Kane Spring Wash,14.0,Anallajsi (Bolivia),5.15,False,0.11,2.719,0.986,24.667,22.0,False,0.0,24.333,42.0,True,0.0,9.0
+K069,Mc Dermitt caldera complex,15.7,"Skedaddle Mountain / Hot Springs Peak (California, ABD)",11.785,False,0.057,1.332,0.391,66.0,84.0,False,1.0,36.0,40.0,True,0.0,42.0
+K070,Mount Belknap,19.0,Doña Inés (Chile),14.925,False,0.107,1.273,0.706,37.333,60.0,False,0.333,31.333,24.0,True,0.0,6.0
+K071,Kari Kari,20.0,Guna (Ethiopia),10.75,False,0.066,1.86,1.041,42.667,66.0,True,0.667,30.0,20.0,True,0.333,10.0
+K072,Elevenmile Canyon,24.5,"Rainbow Range (British Columbia, Kanada)",7.915,False,0.243,3.096,1.275,12.667,22.0,True,0.0,24.667,32.0,True,1.0,22.0
+K073,Cochetopa Park,26.9,Choke (Ethiopia),22.398,False,0.177,1.201,1.364,67.667,62.0,False,1.0,58.667,50.0,True,1.0,30.0
+K074,Turkey Creek,26.9,"Drake Peak (Oregon, ABD)",14.159,False,0.303,1.9,0.725,50.0,50.0,True,1.0,51.667,62.0,True,0.0,22.0
+K075,South River,27.38,Mamuta (Chile),10.97,True,0.671,2.496,0.925,87.0,88.0,False,0.0,73.333,84.0,True,0.0,34.0
+K076,Nogal Canyon,28.4,Nandewar (Australia),18.748,False,0.302,1.515,0.735,21.0,20.0,False,1.0,40.667,36.0,False,0.667,30.0
+K077,Uncompahgre,28.5,Cerros Bravos-Barros Negros (Chile),22.401,True,0.345,1.272,0.863,43.0,30.0,False,0.0,72.667,86.0,False,0.0,36.0
+K078,Santana,28.5,"Yamsay Mountain (Oregon, ABD)",4.667,False,0.42,6.107,0.725,52.333,50.0,False,1.0,62.667,60.0,True,0.0,58.0
+K079,Gila Cliff Dwellings,29.5,Tweed / Mount Warning (Australia),23.979,True,0.402,1.23,0.375,37.333,46.0,False,0.0,62.667,45.0,True,1.0,42.0
+K080,Platoro,29.5,Chaco (Chile),16.233,True,0.274,1.817,1.125,42.667,42.0,False,1.0,23.667,22.0,False,0.0,6.0
+K081,Borovitsa,32.5,Mont Bangou (Cameroon),43.893,False,0.257,1.351,1.483,34.667,38.0,True,0.0,30.0,24.0,False,0.333,6.0
+K082,Chinati Mountains Caldera ,32.5,Canobolas (Australia),12.367,False,0.368,2.628,0.878,30.0,24.0,True,0.0,28.0,22.0,True,0.0,52.0
+K083,Pine Canyon,33.0,"Luera Peak (New Mexico, ABD)",23.812,False,0.302,1.386,2.083,55.333,50.0,False,1.0,33.667,24.0,False,0.667,7.0
+K084,Grizzly Peak,34.0,"Maitland Volcano (British Columbia, Kanada)",4.891,False,0.182,6.952,0.126,16.333,20.0,False,0.0,11.667,7.0,True,0.0,6.0
+K085,Tilzapotla,34.5,"Guffey volcanic center (Colorado, ABD)",35.986,False,0.302,1.043,1.048,29.333,50.0,True,0.333,38.0,36.0,False,0.0,20.0
+K086,Bonanza,34.6,"Summer Coon volcano (Colorado, ABD)",33.244,False,0.542,1.041,1.184,30.667,36.0,False,0.0,18.0,24.0,False,0.333,17.0
+K087,Paisano Pass,36.0,"Batamote Mountains (Arizona, ABD)",14.967,True,0.377,2.405,0.9,33.667,32.0,False,0.0,24.667,24.0,False,0.0,36.0
+K088,Tomochic,36.0,"Pelona Mountain (New Mexico, ABD)",23.812,False,0.976,1.512,0.775,38.0,42.0,False,0.333,28.667,22.0,False,0.0,36.0
+K089,Eagle Mountains,36.5,Napak (Uganda),19.736,False,0.242,1.849,1.05,22.0,22.0,False,1.0,28.0,30.0,True,0.0,14.0
+Y001,La Pacana,4.0,Mount Kenya (Kenya),4.03,True,0.783,1.007,0.622,72.667,84.0,True,0.667,17.667,9.0,False,0.0,30.0
+Y002,Vilama,8.45,"Level Mountain (British Columbia, Kanada)",6.103,False,0.238,1.385,1.508,54.0,36.0,True,0.333,21.0,24.0,True,1.0,77.0
+Y003,Negra Muerta,7.6,Tatajachura (Chile),5.857,True,0.335,1.297,0.927,37.333,32.0,False,1.0,54.0,72.0,False,0.0,42.0
+Y004,Aguas Calientes,10.3,Volcán de la Peña (Chile),12.0,True,0.205,1.165,0.521,29.0,27.0,False,0.0,34.0,42.0,False,0.0,20.0
+Y005,Monroe Peak,23.0,Cerro Ratones (Argentina),15.199,False,0.134,1.513,0.475,34.0,46.0,True,0.667,10.0,7.0,False,0.667,7.0
+Y006,Bursum,28.0,Comboyne (Australia),17.281,False,0.181,1.62,0.592,43.333,38.0,False,0.333,42.667,50.0,True,0.0,17.0
+Y007,Mount Withington,27.4,Kaiserstuhl (Germany),16.882,True,0.051,1.623,0.379,20.0,20.0,False,0.0,19.333,14.0,True,0.333,22.0
+Y008,Socorro,31.9,Moroto (Uganda),20.6,False,0.336,1.549,0.729,22.667,30.0,True,0.333,44.333,36.0,False,0.0,14.0
+Y009,Emory,34.9,"Mohon Mountains / Mohon Peak (Arizona, ABD)",12.728,True,0.104,2.742,0.31,21.333,30.0,False,0.0,31.667,17.0,False,0.333,34.0
+Y010,San Juan,28.5,Chivinar (Argentina),9.0,False,0.444,3.167,0.37,30.667,24.0,False,0.333,31.333,30.0,False,0.333,36.0
+Y011,Uwaigusa,4.1,Cerro Chela (Chile),3.764,False,0.717,1.089,1.033,84.333,86.0,True,0.0,24.667,30.0,False,0.0,42.0
+Y012,Wheelwright,4.5,Miño (Chile),3.259,False,0.418,1.381,0.418,95.667,96.0,True,1.0,49.667,42.0,True,0.0,22.0
+Y013,Coranzuli,6.6,Chullkani (Bolivia),6.293,False,0.457,1.049,0.974,42.0,42.0,False,1.0,37.0,42.0,True,0.0,14.0
+Y014,Little Walker,9.5,Cerro Márquez-Margarita (Chile),9.867,True,0.704,1.039,1.028,29.333,12.0,True,0.667,65.333,50.0,False,0.0,7.0
+Y015,Los Colorados,9.8,Tebenquicho (Argentina),9.165,False,0.133,1.069,0.483,68.667,77.0,False,0.0,80.0,72.0,True,0.0,88.0
+Y016,Carrizalillo,60.0,Simien (Ethiopia),30.0,False,0.489,2.0,0.931,32.667,42.0,True,0.0,59.333,50.0,True,0.0,36.0
+Y017,Crooked River,29.5,"Gearhart Mountain (Oregon, ABD)",11.041,False,0.17,2.672,0.376,51.333,88.0,True,0.333,50.0,66.0,False,0.0,9.0
+Y018,Bennett Lake,50.0,"Coquihalla Mountain (British Columbia, Kanada)",21.494,False,0.176,2.326,0.356,11.667,9.0,True,0.0,25.667,30.0,False,0.0,12.0

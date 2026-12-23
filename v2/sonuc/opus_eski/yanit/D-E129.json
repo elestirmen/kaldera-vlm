@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E129",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM4DKrnubT87M4g4t2",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024258,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1013,
+  "output_tokens_details": {
+   "thinking_tokens": 556
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 910,
+    "y": 975,
+    "major": 290,
+    "minor": 230,
+    "angle": 25,
+    "score": 38,
+    "form": "partial_ring",
+    "evidence": "High peaks form an arc around the west, north and east of a lower, dissected interior that drains south, with smoother outer slopes falling away to the north.",
+    "against": "The interior is deeply gullied with no clear floor or southern wall, so it could be an erosional amphitheatre cut into a volcanic massif or uplifted range."
+   },
+   {
+    "x": 430,
+    "y": 78,
+    "major": 125,
+    "minor": 115,
+    "angle": 90,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "Concentric curved ridges and valleys enclose a small, roughly circular low with a central rise, unlike the branching drainage of the surrounding plateau.",
+    "against": "It is close to the minimum size and low in relief, and could be an eroded dome, intrusion or chance drainage curvature."
+   },
+   {
+    "x": 885,
+    "y": 570,
+    "major": 190,
+    "minor": 165,
+    "angle": 20,
+    "score": 16,
+    "form": "arcuate_drainage",
+    "evidence": "A cluster of rounded hills around (880,550) and (940,520) is partly wrapped by curving valleys to the west and south.",
+    "against": "The bounding valleys are mostly straight and there is no continuous rim or inward-facing scarp, so separate eroded domes or cones are more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":910,\"y\":975,\"major\":290,\"minor\":230,\"angle\":25,\"score\":38,\"form\":\"partial_ring\",\"evidence\":\"High peaks form an arc around the west, north and east of a lower, dissected interior that drains south, with smoother outer slopes falling away to the north.\",\"against\":\"The interior is deeply gullied with no clear floor or southern wall, so it could be an erosional amphitheatre cut into a volcanic massif or uplifted range.\"},{\"x\":430,\"y\":78,\"major\":125,\"minor\":115,\"angle\":90,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"Concentric curved ridges and valleys enclose a small, roughly circular low with a central rise, unlike the branching drainage of the surrounding plateau.\",\"against\":\"It is close to the minimum size and low in relief, and could be an eroded dome, intrusion or chance drainage curvature.\"},{\"x\":885,\"y\":570,\"major\":190,\"minor\":165,\"angle\":20,\"score\":16,\"form\":\"arcuate_drainage\",\"evidence\":\"A cluster of rounded hills around (880,550) and (940,520) is partly wrapped by curving valleys to the west and south.\",\"against\":\"The bounding valleys are mostly straight and there is no continuous rim or inward-facing scarp, so separate eroded domes or cones are more likely.\"}]}"
+}

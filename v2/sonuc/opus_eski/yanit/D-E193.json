@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E193",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCYcFQrahfUYftuXL",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020554,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 643,
+  "output_tokens_details": {
+   "thinking_tokens": 449
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 1020,
+    "y": 655,
+    "major": 300,
+    "minor": 235,
+    "angle": 40,
+    "score": 60,
+    "form": "depression",
+    "evidence": "Outward-dipping, radially dissected shield flanks to the west and north are cut off at high, inward-facing scarps that surround a deep central basin with converging headwaters, breached to the northwest.",
+    "against": "The basin is deeply dissected and open along a long valley, and a high ridge crosses its southern side, so headward erosion of a large shield volcano could have produced the amphitheatre without collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":1020,\"y\":655,\"major\":300,\"minor\":235,\"angle\":40,\"score\":60,\"form\":\"depression\",\"evidence\":\"Outward-dipping, radially dissected shield flanks to the west and north are cut off at high, inward-facing scarps that surround a deep central basin with converging headwaters, breached to the northwest.\",\"against\":\"The basin is deeply dissected and open along a long valley, and a high ridge crosses its southern side, so headward erosion of a large shield volcano could have produced the amphitheatre without collapse.\"}]}"
+}

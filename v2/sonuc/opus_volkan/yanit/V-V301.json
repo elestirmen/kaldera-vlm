@@ -1,0 +1,71 @@
+{
+ "kol": "V",
+ "kod": "V301",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78irR3XHo3hYi7V2hq",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021606,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 775,
+  "output_tokens_details": {
+   "thinking_tokens": 466
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 201,
+    "y": 1384,
+    "diameter": 68,
+    "type": "scoria_cone",
+    "score": 56,
+    "evidence": "Isolated rounded steep mound rising from rugged lobate lava field"
+   },
+   {
+    "x": 236,
+    "y": 1443,
+    "diameter": 36,
+    "type": "scoria_cone",
+    "score": 34,
+    "evidence": "Small rounded mound beside larger cone on lava field"
+   },
+   {
+    "x": 431,
+    "y": 269,
+    "diameter": 48,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Small mound with central pit; could be a quarry"
+   },
+   {
+    "x": 320,
+    "y": 1238,
+    "diameter": 50,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Small knob at high source area of lobate flows"
+   },
+   {
+    "x": 325,
+    "y": 1315,
+    "diameter": 190,
+    "type": "lava_dome",
+    "score": 22,
+    "evidence": "Rough, steep-sided high mass with ridged surface amid flows"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":201,\"y\":1384,\"diameter\":68,\"type\":\"scoria_cone\",\"score\":56,\"evidence\":\"Isolated rounded steep mound rising from rugged lobate lava field\"},{\"x\":236,\"y\":1443,\"diameter\":36,\"type\":\"scoria_cone\",\"score\":34,\"evidence\":\"Small rounded mound beside larger cone on lava field\"},{\"x\":431,\"y\":269,\"diameter\":48,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Small mound with central pit; could be a quarry\"},{\"x\":320,\"y\":1238,\"diameter\":50,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Small knob at high source area of lobate flows\"},{\"x\":325,\"y\":1315,\"diameter\":190,\"type\":\"lava_dome\",\"score\":22,\"evidence\":\"Rough, steep-sided high mass with ridged surface amid flows\"}]}"
+}

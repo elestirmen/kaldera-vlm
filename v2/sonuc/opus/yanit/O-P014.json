@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P014",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN45EEvo4LJm1BZ6ey",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020158,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 603,
+  "output_tokens_details": {
+   "thinking_tokens": 405
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 84,
+  "candidates": [
+   {
+    "x": 482,
+    "y": 968,
+    "major": 450,
+    "minor": 410,
+    "angle": 10,
+    "score": 82,
+    "form": "dome_ring",
+    "evidence": "A cluster of steep lava-dome-like peaks forms a rough ring about 17 km across around lower interior valleys, at the apex of a broad, gently outward-sloping, radially drained plateau resembling an ignimbrite shield.",
+    "against": "There is no continuous topographic rim or closed basin, so the peaks could be an eroded composite volcano or dome cluster built on a shield without major collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":84,\"candidates\":[{\"x\":482,\"y\":968,\"major\":450,\"minor\":410,\"angle\":10,\"score\":82,\"form\":\"dome_ring\",\"evidence\":\"A cluster of steep lava-dome-like peaks forms a rough ring about 17 km across around lower interior valleys, at the apex of a broad, gently outward-sloping, radially drained plateau resembling an ignimbrite shield.\",\"against\":\"There is no continuous topographic rim or closed basin, so the peaks could be an eroded composite volcano or dome cluster built on a shield without major collapse.\"}]}"
+}

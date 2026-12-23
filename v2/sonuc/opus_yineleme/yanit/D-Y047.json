@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y047",
+ "parti": "msgbatch_01L4xdkqLpJWnrumFbRsQ7N2",
+ "ileti": "msg_011CiGh5tHZxFLvuLVAnd9Vy",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023764,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 964,
+  "output_tokens_details": {
+   "thinking_tokens": 658
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 34,
+  "candidates": [
+   {
+    "x": 560,
+    "y": 1185,
+    "major": 310,
+    "minor": 250,
+    "angle": 10,
+    "score": 32,
+    "form": "partial_ring",
+    "evidence": "A high massif curves around the west, south and southeast of a dissected interior that drains north, with an arcuate valley near (660,1180) running inside the southeastern outer ridge.",
+    "against": "There is no clear inner scarp or flat floor, and the northern side is open, so this may simply be an old volcano dissected by headward erosion."
+   },
+   {
+    "x": 630,
+    "y": 670,
+    "major": 150,
+    "minor": 100,
+    "angle": 0,
+    "score": 20,
+    "form": "depression",
+    "evidence": "The summit of the large radially drained volcano is cut by a deep, steep-headed hollow that opens east into a trunk valley.",
+    "against": "The hollow is narrow and elongated downslope like a glacial or landslide amphitheatre, and missing data obscures its walls."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":34,\"candidates\":[{\"x\":560,\"y\":1185,\"major\":310,\"minor\":250,\"angle\":10,\"score\":32,\"form\":\"partial_ring\",\"evidence\":\"A high massif curves around the west, south and southeast of a dissected interior that drains north, with an arcuate valley near (660,1180) running inside the southeastern outer ridge.\",\"against\":\"There is no clear inner scarp or flat floor, and the northern side is open, so this may simply be an old volcano dissected by headward erosion.\"},{\"x\":630,\"y\":670,\"major\":150,\"minor\":100,\"angle\":0,\"score\":20,\"form\":\"depression\",\"evidence\":\"The summit of the large radially drained volcano is cut by a deep, steep-headed hollow that opens east into a trunk valley.\",\"against\":\"The hollow is narrow and elongated downslope like a glacial or landslide amphitheatre, and missing data obscures its walls.\"}]}"
+}

@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P118",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXexEwykThoN7qsyfZT",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.058434,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 4562,
+  "output_tokens_details": {
+   "thinking_tokens": 4494
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Maipo volcano and Diamante caldera (Laguna del Diamante)",
+  "country": "Argentina",
+  "latitude": -34.2,
+  "longitude": -69.78,
+  "confidence": 50
+ },
+ "ham": "{\"place\":\"Maipo volcano and Diamante caldera (Laguna del Diamante)\",\"country\":\"Argentina\",\"latitude\":-34.2,\"longitude\":-69.78,\"confidence\":50}"
+}

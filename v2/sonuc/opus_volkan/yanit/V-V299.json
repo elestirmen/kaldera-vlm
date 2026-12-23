@@ -1,0 +1,207 @@
+{
+ "kol": "V",
+ "kod": "V299",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7KojuMZapGAdRm38iT",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026106,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 1225,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 235,
+    "y": 515,
+    "diameter": 620,
+    "type": "composite_volcano",
+    "score": 93,
+    "evidence": "Large radially gullied cone with summit crater"
+   },
+   {
+    "x": 615,
+    "y": 380,
+    "diameter": 460,
+    "type": "composite_volcano",
+    "score": 85,
+    "evidence": "High steep edifice with radiating ridges and lava flows"
+   },
+   {
+    "x": 376,
+    "y": 540,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 50,
+    "evidence": "Steep conical peak with small summit knob on flank"
+   },
+   {
+    "x": 545,
+    "y": 520,
+    "diameter": 100,
+    "type": "lava_dome",
+    "score": 58,
+    "evidence": "Isolated steep rounded mound between the two large edifices"
+   },
+   {
+    "x": 730,
+    "y": 545,
+    "diameter": 105,
+    "type": "lava_dome",
+    "score": 45,
+    "evidence": "Isolated steep conical mound at foot of edifice"
+   },
+   {
+    "x": 993,
+    "y": 432,
+    "diameter": 50,
+    "type": "scoria_cone",
+    "score": 62,
+    "evidence": "Small circular cone with clear summit crater"
+   },
+   {
+    "x": 935,
+    "y": 430,
+    "diameter": 60,
+    "type": "scoria_cone",
+    "score": 28,
+    "evidence": "Small rounded mound beside cratered cone"
+   },
+   {
+    "x": 965,
+    "y": 505,
+    "diameter": 105,
+    "type": "lava_dome",
+    "score": 42,
+    "evidence": "Rough steep-sided bulbous mound"
+   },
+   {
+    "x": 935,
+    "y": 568,
+    "diameter": 65,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Small steep lobate mound adjoining larger dome"
+   },
+   {
+    "x": 1037,
+    "y": 543,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Small isolated steep rounded cone"
+   },
+   {
+    "x": 1055,
+    "y": 490,
+    "diameter": 38,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Small steep mound near other vents"
+   },
+   {
+    "x": 674,
+    "y": 618,
+    "diameter": 24,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Tiny smooth isolated round mound"
+   },
+   {
+    "x": 598,
+    "y": 631,
+    "diameter": 48,
+    "type": "lava_dome",
+    "score": 30,
+    "evidence": "Small steep rounded mound on lower flank"
+   },
+   {
+    "x": 730,
+    "y": 640,
+    "diameter": 65,
+    "type": "lava_dome",
+    "score": 35,
+    "evidence": "Bulbous mound at head of leveed lava flow"
+   },
+   {
+    "x": 885,
+    "y": 660,
+    "diameter": 125,
+    "type": "lava_dome",
+    "score": 40,
+    "evidence": "Rough lobate steep-fronted mound"
+   },
+   {
+    "x": 705,
+    "y": 425,
+    "diameter": 130,
+    "type": "lava_dome",
+    "score": 30,
+    "evidence": "Steep secondary peak on eastern edifice shoulder"
+   },
+   {
+    "x": 787,
+    "y": 145,
+    "diameter": 48,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Small rounded cone with possible breached summit"
+   },
+   {
+    "x": 521,
+    "y": 191,
+    "diameter": 30,
+    "type": "scoria_cone",
+    "score": 27,
+    "evidence": "Tiny round mound on smooth flank"
+   },
+   {
+    "x": 497,
+    "y": 150,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small steep mound on lower flank"
+   },
+   {
+    "x": 310,
+    "y": 465,
+    "diameter": 110,
+    "type": "lava_dome",
+    "score": 22,
+    "evidence": "Steep secondary summit beside main crater"
+   },
+   {
+    "x": 1487,
+    "y": 42,
+    "diameter": 60,
+    "type": "scoria_cone",
+    "score": 28,
+    "evidence": "Isolated rounded steep hill at window edge"
+   },
+   {
+    "x": 686,
+    "y": 840,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small rounded steep mound among lava flows"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":235,\"y\":515,\"diameter\":620,\"type\":\"composite_volcano\",\"score\":93,\"evidence\":\"Large radially gullied cone with summit crater\"},{\"x\":615,\"y\":380,\"diameter\":460,\"type\":\"composite_volcano\",\"score\":85,\"evidence\":\"High steep edifice with radiating ridges and lava flows\"},{\"x\":376,\"y\":540,\"diameter\":150,\"type\":\"lava_dome\",\"score\":50,\"evidence\":\"Steep conical peak with small summit knob on flank\"},{\"x\":545,\"y\":520,\"diameter\":100,\"type\":\"lava_dome\",\"score\":58,\"evidence\":\"Isolated steep rounded mound between the two large edifices\"},{\"x\":730,\"y\":545,\"diameter\":105,\"type\":\"lava_dome\",\"score\":45,\"evidence\":\"Isolated steep conical mound at foot of edifice\"},{\"x\":993,\"y\":432,\"diameter\":50,\"type\":\"scoria_cone\",\"score\":62,\"evidence\":\"Small circular cone with clear summit crater\"},{\"x\":935,\"y\":430,\"diameter\":60,\"type\":\"scoria_cone\",\"score\":28,\"evidence\":\"Small rounded mound beside cratered cone\"},{\"x\":965,\"y\":505,\"diameter\":105,\"type\":\"lava_dome\",\"score\":42,\"evidence\":\"Rough steep-sided bulbous mound\"},{\"x\":935,\"y\":568,\"diameter\":65,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Small steep lobate mound adjoining larger dome\"},{\"x\":1037,\"y\":543,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Small isolated steep rounded cone\"},{\"x\":1055,\"y\":490,\"diameter\":38,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Small steep mound near other vents\"},{\"x\":674,\"y\":618,\"diameter\":24,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Tiny smooth isolated round mound\"},{\"x\":598,\"y\":631,\"diameter\":48,\"type\":\"lava_dome\",\"score\":30,\"evidence\":\"Small steep rounded mound on lower flank\"},{\"x\":730,\"y\":640,\"diameter\":65,\"type\":\"lava_dome\",\"score\":35,\"evidence\":\"Bulbous mound at head of leveed lava flow\"},{\"x\":885,\"y\":660,\"diameter\":125,\"type\":\"lava_dome\",\"score\":40,\"evidence\":\"Rough lobate steep-fronted mound\"},{\"x\":705,\"y\":425,\"diameter\":130,\"type\":\"lava_dome\",\"score\":30,\"evidence\":\"Steep secondary peak on eastern edifice shoulder\"},{\"x\":787,\"y\":145,\"diameter\":48,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Small rounded cone with possible breached summit\"},{\"x\":521,\"y\":191,\"diameter\":30,\"type\":\"scoria_cone\",\"score\":27,\"evidence\":\"Tiny round mound on smooth flank\"},{\"x\":497,\"y\":150,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small steep mound on lower flank\"},{\"x\":310,\"y\":465,\"diameter\":110,\"type\":\"lava_dome\",\"score\":22,\"evidence\":\"Steep secondary summit beside main crater\"},{\"x\":1487,\"y\":42,\"diameter\":60,\"type\":\"scoria_cone\",\"score\":28,\"evidence\":\"Isolated rounded steep hill at window edge\"},{\"x\":686,\"y\":840,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small rounded steep mound among lava flows\"}]}"
+}

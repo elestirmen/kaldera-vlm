@@ -1,0 +1,34 @@
+{
+ "kol": "TC",
+ "kod": "P093",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpmcd56sWHrcSdvkbk",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.030214,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 1740,
+  "output_tokens_details": {
+   "thinking_tokens": 1643
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Rangitikei–Whangaehu hill country south of Mount Ruapehu (Waiouru–Taihape area), Manawatū-Whanganui, North Island",
+  "country": "New Zealand",
+  "latitude": -39.69,
+  "longitude": 175.6,
+  "confidence": 91
+ },
+ "ham": "{\"place\":\"Rangitikei–Whangaehu hill country south of Mount Ruapehu (Waiouru–Taihape area), Manawatū-Whanganui, North Island\",\"country\":\"New Zealand\",\"latitude\":-39.69,\"longitude\":175.6,\"confidence\":91}"
+}

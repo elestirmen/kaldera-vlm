@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Z053",
+ "parti": "msgbatch_01V3Fcw5cWzn9AzqqJQQT3Bv",
+ "ileti": "msg_011CiGZ5KuDr6SbMUaF8k67k",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.108974,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 9616,
+  "output_tokens_details": {
+   "thinking_tokens": 9538
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Sultan Marshes / Develi Plain, west-southwest of Mount Erciyes, Central Anatolia",
+  "country": "Turkey",
+  "latitude": 38.42,
+  "longitude": 35.23,
+  "confidence": 10
+ },
+ "ham": "{\"place\":\"Sultan Marshes / Develi Plain, west-southwest of Mount Erciyes, Central Anatolia\",\"country\":\"Turkey\",\"latitude\":38.42,\"longitude\":35.23,\"confidence\":10}"
+}

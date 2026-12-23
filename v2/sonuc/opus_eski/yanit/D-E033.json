@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E033",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1r73BZy8cYv6tZKSD",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026678,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1255,
+  "output_tokens_details": {
+   "thinking_tokens": 927
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 785,
+    "y": 218,
+    "major": 225,
+    "minor": 185,
+    "angle": 25,
+    "score": 28,
+    "form": "dome_and_moat",
+    "evidence": "A broad, gently domed block about 10 km wide is bounded by curved drainage on the west and south and by an arcuate low below a high ridge on the north-east, with steep peaks close to its margin.",
+    "against": "The southern and western rim is weak, and the block could be a fault-bounded or tilted plateau remnant dissected by ordinary streams."
+   },
+   {
+    "x": 1265,
+    "y": 350,
+    "major": 440,
+    "minor": 370,
+    "angle": 35,
+    "score": 12,
+    "form": "arcuate_drainage",
+    "evidence": "A curved west-facing upland edge and a sweeping flat-floored valley on the east partly enclose a dissected lower area with a central hill mass.",
+    "against": "The outline is open and irregular, and the branching drainage and scalloped scarps fit an erosional or tectonic basin better than collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":785,\"y\":218,\"major\":225,\"minor\":185,\"angle\":25,\"score\":28,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, gently domed block about 10 km wide is bounded by curved drainage on the west and south and by an arcuate low below a high ridge on the north-east, with steep peaks close to its margin.\",\"against\":\"The southern and western rim is weak, and the block could be a fault-bounded or tilted plateau remnant dissected by ordinary streams.\"},{\"x\":1265,\"y\":350,\"major\":440,\"minor\":370,\"angle\":35,\"score\":12,\"form\":\"arcuate_drainage\",\"evidence\":\"A curved west-facing upland edge and a sweeping flat-floored valley on the east partly enclose a dissected lower area with a central hill mass.\",\"against\":\"The outline is open and irregular, and the branching drainage and scalloped scarps fit an erosional or tectonic basin better than collapse.\"}]}"
+}

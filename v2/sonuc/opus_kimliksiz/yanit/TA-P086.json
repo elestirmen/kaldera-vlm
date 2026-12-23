@@ -1,0 +1,34 @@
+{
+ "kol": "TA",
+ "kod": "P086",
+ "parti": "msgbatch_01AjwpUmV1uJ6VL1wKVMr2gD",
+ "ileti": "msg_011CiGYEXh2F37K5KRze5uxL",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021164,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 835,
+  "output_tokens_details": {
+   "thinking_tokens": 726
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Cotopaxi volcano region, Eastern Cordillera of the Andes (with Antisana, Sincholagua, Rumiñahui and Quilindaña; window appears mirrored east-west)",
+  "country": "Ecuador",
+  "latitude": -0.704,
+  "longitude": -78.281,
+  "confidence": 95
+ },
+ "ham": "{\"place\":\"Cotopaxi volcano region, Eastern Cordillera of the Andes (with Antisana, Sincholagua, Rumiñahui and Quilindaña; window appears mirrored east-west)\",\"country\":\"Ecuador\",\"latitude\":-0.704,\"longitude\":-78.281,\"confidence\":95}"
+}

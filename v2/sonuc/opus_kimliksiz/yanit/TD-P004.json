@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P004",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpmALjueMAp8Epdaqv",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022864,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 1005,
+  "output_tokens_details": {
+   "thinking_tokens": 932
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Crater Lake (Mount Mazama caldera), Oregon, with the view rotated so north is not up",
+  "country": "United States",
+  "latitude": 42.936,
+  "longitude": -122.151,
+  "confidence": 97
+ },
+ "ham": "{\"place\":\"Crater Lake (Mount Mazama caldera), Oregon, with the view rotated so north is not up\",\"country\":\"United States\",\"latitude\":42.936,\"longitude\":-122.151,\"confidence\":97}"
+}

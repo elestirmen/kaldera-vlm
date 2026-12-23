@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y115",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNz2KPT21Rg1UDi38V",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020474,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 635,
+  "output_tokens_details": {
+   "thinking_tokens": 441
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 815,
+    "y": 835,
+    "major": 510,
+    "minor": 330,
+    "angle": 97,
+    "score": 18,
+    "form": "inverted_relief",
+    "evidence": "An isolated, steep-sided oval massif with a high, cliff-bounded, west-tilted summit block stands well above the plain and could be resistant caldera fill left in inverted relief.",
+    "against": "There is no ring fault, moat or outer rim, and the curved drainage to the east follows the toe of the debris apron, so a tilted erosional mesa or inselberg explains the form equally well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":815,\"y\":835,\"major\":510,\"minor\":330,\"angle\":97,\"score\":18,\"form\":\"inverted_relief\",\"evidence\":\"An isolated, steep-sided oval massif with a high, cliff-bounded, west-tilted summit block stands well above the plain and could be resistant caldera fill left in inverted relief.\",\"against\":\"There is no ring fault, moat or outer rim, and the curved drainage to the east follows the toe of the debris apron, so a tilted erosional mesa or inselberg explains the form equally well.\"}]}"
+}

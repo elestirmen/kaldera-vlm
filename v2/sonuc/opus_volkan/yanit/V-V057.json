@@ -1,0 +1,47 @@
+{
+ "kol": "V",
+ "kod": "V057",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7Kpyp9jSXUEpeYwCme",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018516,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 466,
+  "output_tokens_details": {
+   "thinking_tokens": 324
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 290,
+    "y": 1430,
+    "diameter": 1000,
+    "type": "composite_volcano",
+    "score": 50,
+    "evidence": "High steep massif, radial drainage, dissected apron, scalloped summit crest"
+   },
+   {
+    "x": 85,
+    "y": 570,
+    "diameter": 330,
+    "type": "lava_dome",
+    "score": 22,
+    "evidence": "Isolated peak with radiating spurs above smooth gentle flanks"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":290,\"y\":1430,\"diameter\":1000,\"type\":\"composite_volcano\",\"score\":50,\"evidence\":\"High steep massif, radial drainage, dissected apron, scalloped summit crest\"},{\"x\":85,\"y\":570,\"diameter\":330,\"type\":\"lava_dome\",\"score\":22,\"evidence\":\"Isolated peak with radiating spurs above smooth gentle flanks\"}]}"
+}

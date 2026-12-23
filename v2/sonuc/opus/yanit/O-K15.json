@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "K15",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjgmBk9HNVEBdFKjwm",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.032018,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1789,
+  "output_tokens_details": {
+   "thinking_tokens": 1327
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 1465,
+    "y": 355,
+    "major": 215,
+    "minor": 185,
+    "angle": 90,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "Low, flat ground at the east edge holds small fresh cratered cones and is partly enclosed by an arcuate dissected ridge to the south and hills to the northeast.",
+    "against": "The western rim is almost absent, the window cuts off the eastern side, and the ridge could be an unrelated erosional remnant."
+   },
+   {
+    "x": 1290,
+    "y": 1105,
+    "major": 420,
+    "minor": 360,
+    "angle": 15,
+    "score": 36,
+    "form": "dome_ring",
+    "evidence": "A broad, roughly circular highland carries clustered steep domes and thick flows around its margins, with a dissected interior, a crater lake to the north and small vents nearby.",
+    "against": "There is no continuous inward-facing scarp or clear moat, so it may simply be a coalesced dome and lava complex."
+   },
+   {
+    "x": 1335,
+    "y": 1335,
+    "major": 260,
+    "minor": 210,
+    "angle": 120,
+    "score": 24,
+    "form": "depression",
+    "evidence": "A flat-floored basin is ringed by volcanic massifs to the north, east and southwest and drains through a narrow western outlet.",
+    "against": "The surrounding slopes look like the outer flanks of separate volcanoes, which suggests an intervolcanic or fault-controlled basin filled with sediment."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":1465,\"y\":355,\"major\":215,\"minor\":185,\"angle\":90,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"Low, flat ground at the east edge holds small fresh cratered cones and is partly enclosed by an arcuate dissected ridge to the south and hills to the northeast.\",\"against\":\"The western rim is almost absent, the window cuts off the eastern side, and the ridge could be an unrelated erosional remnant.\"},{\"x\":1290,\"y\":1105,\"major\":420,\"minor\":360,\"angle\":15,\"score\":36,\"form\":\"dome_ring\",\"evidence\":\"A broad, roughly circular highland carries clustered steep domes and thick flows around its margins, with a dissected interior, a crater lake to the north and small vents nearby.\",\"against\":\"There is no continuous inward-facing scarp or clear moat, so it may simply be a coalesced dome and lava complex.\"},{\"x\":1335,\"y\":1335,\"major\":260,\"minor\":210,\"angle\":120,\"score\":24,\"form\":\"depression\",\"evidence\":\"A flat-floored basin is ringed by volcanic massifs to the north, east and southwest and drains through a narrow western outlet.\",\"against\":\"The surrounding slopes look like the outer flanks of separate volcanoes, which suggests an intervolcanic or fault-controlled basin filled with sediment.\"}]}"
+}

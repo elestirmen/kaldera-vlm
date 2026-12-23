@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E235",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZ7cxBBBSQxWbNVKu",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020764,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 664,
+  "output_tokens_details": {
+   "thinking_tokens": 318
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 957,
+    "y": 893,
+    "major": 705,
+    "minor": 622,
+    "angle": 85,
+    "score": 66,
+    "form": "dome_and_moat",
+    "evidence": "A near-circular massif about 10-11 km across has a high dissected interior, a curved low on its east side and a narrow arcuate outer ridge from northeast to southeast, with curved valleys on the west.",
+    "against": "The sharply bounded, high-standing circular mass could be an eroded pluton or intrusive ring complex, with no preserved collapse basin or outward-dipping volcanic flanks."
+   },
+   {
+    "x": 247,
+    "y": 1015,
+    "major": 395,
+    "minor": 365,
+    "angle": 10,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "A continuous curved ridge wraps the west, south and east sides of a smooth low interior about 6 km across, with a steep outer face on the south.",
+    "against": "The north side is open and sediment-filled, so it may be an eroded ring intrusion or an erosional amphitheatre rather than a collapse rim."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":957,\"y\":893,\"major\":705,\"minor\":622,\"angle\":85,\"score\":66,\"form\":\"dome_and_moat\",\"evidence\":\"A near-circular massif about 10-11 km across has a high dissected interior, a curved low on its east side and a narrow arcuate outer ridge from northeast to southeast, with curved valleys on the west.\",\"against\":\"The sharply bounded, high-standing circular mass could be an eroded pluton or intrusive ring complex, with no preserved collapse basin or outward-dipping volcanic flanks.\"},{\"x\":247,\"y\":1015,\"major\":395,\"minor\":365,\"angle\":10,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"A continuous curved ridge wraps the west, south and east sides of a smooth low interior about 6 km across, with a steep outer face on the south.\",\"against\":\"The north side is open and sediment-filled, so it may be an eroded ring intrusion or an erosional amphitheatre rather than a collapse rim.\"}]}"
+}

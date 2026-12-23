@@ -1,0 +1,55 @@
+{
+ "kol": "V",
+ "kod": "V273",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78ix7eHszgvc22tHDP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019086,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 523,
+  "output_tokens_details": {
+   "thinking_tokens": 332
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 597,
+    "y": 192,
+    "diameter": 110,
+    "type": "scoria_cone",
+    "score": 34,
+    "evidence": "Smooth conical summit mound on ridge, tiny central pit"
+   },
+   {
+    "x": 678,
+    "y": 155,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 29,
+    "evidence": "Isolated rounded smooth mound beside similar summit on upland"
+   },
+   {
+    "x": 844,
+    "y": 755,
+    "diameter": 50,
+    "type": "scoria_cone",
+    "score": 20,
+    "evidence": "Small isolated steep knob above dissected low hills"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":597,\"y\":192,\"diameter\":110,\"type\":\"scoria_cone\",\"score\":34,\"evidence\":\"Smooth conical summit mound on ridge, tiny central pit\"},{\"x\":678,\"y\":155,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":29,\"evidence\":\"Isolated rounded smooth mound beside similar summit on upland\"},{\"x\":844,\"y\":755,\"diameter\":50,\"type\":\"scoria_cone\",\"score\":20,\"evidence\":\"Small isolated steep knob above dissected low hills\"}]}"
+}

@@ -1,0 +1,63 @@
+{
+ "kol": "V",
+ "kod": "W007",
+ "parti": "msgbatch_01XdnGQ9unnSGgPp6FDryxhL",
+ "ileti": "msg_011CiH5wYKyNJ7CyHwW4Da5C",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019926,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 607,
+  "output_tokens_details": {
+   "thinking_tokens": 341
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 402,
+    "y": 1027,
+    "diameter": 135,
+    "type": "scoria_cone",
+    "score": 80,
+    "evidence": "Isolated smooth cone, summit notch breached southeast, on lava-like platform"
+   },
+   {
+    "x": 1488,
+    "y": 318,
+    "diameter": 275,
+    "type": "scoria_cone",
+    "score": 72,
+    "evidence": "Isolated steep smooth cone rising from plain, breached summit crater"
+   },
+   {
+    "x": 468,
+    "y": 862,
+    "diameter": 105,
+    "type": "lava_dome",
+    "score": 20,
+    "evidence": "Rounded bulbous mound with steep margin, weakly dissected"
+   },
+   {
+    "x": 210,
+    "y": 112,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small isolated rounded hill at plain margin, no crater"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":402,\"y\":1027,\"diameter\":135,\"type\":\"scoria_cone\",\"score\":80,\"evidence\":\"Isolated smooth cone, summit notch breached southeast, on lava-like platform\"},{\"x\":1488,\"y\":318,\"diameter\":275,\"type\":\"scoria_cone\",\"score\":72,\"evidence\":\"Isolated steep smooth cone rising from plain, breached summit crater\"},{\"x\":468,\"y\":862,\"diameter\":105,\"type\":\"lava_dome\",\"score\":20,\"evidence\":\"Rounded bulbous mound with steep margin, weakly dissected\"},{\"x\":210,\"y\":112,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small isolated rounded hill at plain margin, no crater\"}]}"
+}

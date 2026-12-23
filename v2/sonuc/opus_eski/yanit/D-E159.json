@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E159",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCRAmzHjr9D8a8bcP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022884,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 876,
+  "output_tokens_details": {
+   "thinking_tokens": 679
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 915,
+    "y": 965,
+    "major": 440,
+    "minor": 360,
+    "angle": 60,
+    "score": 22,
+    "form": "inverted_relief",
+    "evidence": "The highest, most massive block of the range stands as a compact upland with drainage radiating from its summit near (930, 985), partly bounded by deep valleys to the west and east, which could be resistant caldera fill left high.",
+    "against": "There is no closed rim, continuous moat or clear annular drainage, and the straight north-south spurs and valleys fit ordinary erosion of an uplifted range or pluton."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":915,\"y\":965,\"major\":440,\"minor\":360,\"angle\":60,\"score\":22,\"form\":\"inverted_relief\",\"evidence\":\"The highest, most massive block of the range stands as a compact upland with drainage radiating from its summit near (930, 985), partly bounded by deep valleys to the west and east, which could be resistant caldera fill left high.\",\"against\":\"There is no closed rim, continuous moat or clear annular drainage, and the straight north-south spurs and valleys fit ordinary erosion of an uplifted range or pluton.\"}]}"
+}

@@ -1,0 +1,55 @@
+{
+ "kol": "V",
+ "kod": "V335",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7KnncEpty3jGiZMK3b",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018826,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 497,
+  "output_tokens_details": {
+   "thinking_tokens": 298
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1402,
+    "y": 240,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Steep isolated elongated mound with small summit pit, smooth apron"
+   },
+   {
+    "x": 426,
+    "y": 1240,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Small knob with possible pit atop smooth lobate upland"
+   },
+   {
+    "x": 622,
+    "y": 236,
+    "diameter": 130,
+    "type": "lava_dome",
+    "score": 24,
+    "evidence": "Rounded steep hill with arcuate rim and eroded central hollow"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1402,\"y\":240,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Steep isolated elongated mound with small summit pit, smooth apron\"},{\"x\":426,\"y\":1240,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Small knob with possible pit atop smooth lobate upland\"},{\"x\":622,\"y\":236,\"diameter\":130,\"type\":\"lava_dome\",\"score\":24,\"evidence\":\"Rounded steep hill with arcuate rim and eroded central hollow\"}]}"
+}

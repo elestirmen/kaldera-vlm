@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P122",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkQNjo3R4wo3gmAcp",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.016018,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 189,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 99,
+  "candidates": [
+   {
+    "x": 626,
+    "y": 679,
+    "major": 336,
+    "minor": 278,
+    "angle": 72,
+    "score": 99,
+    "form": "depression",
+    "evidence": "A flat-floored, steep-walled summit depression about 11 by 13 km crowns a broad shield with radial drainage, and contains cones, a northern bench and a nested inner crater.",
+    "against": "The rim is notched by gorges on the northeast side and lowered to the south, but no erosional or tectonic origin fits the closed scarp on a volcano summit."
+   }
+  ]
+ },
+ "ham": "{\"window_score\": 99, \"candidates\": [{\"x\": 626, \"y\": 679, \"major\": 336, \"minor\": 278, \"angle\": 72, \"score\": 99, \"form\": \"depression\", \"evidence\": \"A flat-floored, steep-walled summit depression about 11 by 13 km crowns a broad shield with radial drainage, and contains cones, a northern bench and a nested inner crater.\", \"against\": \"The rim is notched by gorges on the northeast side and lowered to the south, but no erosional or tectonic origin fits the closed scarp on a volcano summit.\"}]}"
+}

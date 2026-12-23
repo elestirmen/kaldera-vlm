@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "P040",
+ "parti": "msgbatch_01AjwpUmV1uJ6VL1wKVMr2gD",
+ "ileti": "msg_011CiGYEXg2aGQKwU9Ujtzmw",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021538,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 741,
+  "output_tokens_details": {
+   "thinking_tokens": 558
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 92,
+  "candidates": [
+   {
+    "x": 272,
+    "y": 895,
+    "major": 475,
+    "minor": 425,
+    "angle": 90,
+    "score": 92,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, near-circular dome about 11-13 km across, with radial drainage and a notched axial valley, is ringed on its west, north and south sides by a curving flat-floored moat valley.",
+    "against": "The eastern moat is poorly defined where high ground adjoins the dome, and a river bending around an eroded domal uplift or pluton could look similar."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":92,\"candidates\":[{\"x\":272,\"y\":895,\"major\":475,\"minor\":425,\"angle\":90,\"score\":92,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated, near-circular dome about 11-13 km across, with radial drainage and a notched axial valley, is ringed on its west, north and south sides by a curving flat-floored moat valley.\",\"against\":\"The eastern moat is poorly defined where high ground adjoins the dome, and a river bending around an eroded domal uplift or pluton could look similar.\"}]}"
+}

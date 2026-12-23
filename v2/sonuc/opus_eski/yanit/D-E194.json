@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E194",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWvnd5riXPfATokNG",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023018,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 889,
+  "output_tokens_details": {
+   "thinking_tokens": 565
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 225,
+    "y": 250,
+    "major": 330,
+    "minor": 270,
+    "angle": 120,
+    "score": 17,
+    "form": "dome_and_moat",
+    "evidence": "An isolated rounded upland about 5 km across is wrapped on its west, south and southeast sides by a continuous flat-floored curving valley, with dissected plateau remnants beyond it.",
+    "against": "The valley looks like a through-going river bending around a residual hill, and there is no matching inward-facing outer scarp or closed ring."
+   },
+   {
+    "x": 850,
+    "y": 660,
+    "major": 520,
+    "minor": 380,
+    "angle": 50,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "A curved high divide on the north and east encloses a lower basin where tributaries converge before leaving through a narrow southeast outlet.",
+    "against": "Branching spurs, an irregular divide and ordinary dendritic valleys fit an erosional headwater amphitheatre, with no central dome or continuous rim."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":225,\"y\":250,\"major\":330,\"minor\":270,\"angle\":120,\"score\":17,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated rounded upland about 5 km across is wrapped on its west, south and southeast sides by a continuous flat-floored curving valley, with dissected plateau remnants beyond it.\",\"against\":\"The valley looks like a through-going river bending around a residual hill, and there is no matching inward-facing outer scarp or closed ring.\"},{\"x\":850,\"y\":660,\"major\":520,\"minor\":380,\"angle\":50,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"A curved high divide on the north and east encloses a lower basin where tributaries converge before leaving through a narrow southeast outlet.\",\"against\":\"Branching spurs, an irregular divide and ordinary dendritic valleys fit an erosional headwater amphitheatre, with no central dome or continuous rim.\"}]}"
+}

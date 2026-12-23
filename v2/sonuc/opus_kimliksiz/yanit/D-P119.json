@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P119",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXetumgUXzwiGf65RhR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022898,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 877,
+  "output_tokens_details": {
+   "thinking_tokens": 553
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 265,
+    "y": 840,
+    "major": 390,
+    "minor": 290,
+    "angle": 15,
+    "score": 17,
+    "form": "arcuate_drainage",
+    "evidence": "A large, deeply dissected volcanic massif has radial outer drainage around a broken ring of high summits, with deep valley heads cut into its core near (230,870).",
+    "against": "The central hollows are narrow, branching valley heads separated by ridges, which fits erosional amphitheatres on an old stratovolcano better than a collapse floor."
+   },
+   {
+    "x": 645,
+    "y": 125,
+    "major": 330,
+    "minor": 270,
+    "angle": 60,
+    "score": 12,
+    "form": "dome_and_moat",
+    "evidence": "A broad rounded upland about 9 km across is partly encircled by low ground, with a flat basin to the west and curved valleys to the south.",
+    "against": "There is no outer rim or inward-facing scarp, and the bordering lows look like fault-controlled basins around a simple lava dome or shield."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":265,\"y\":840,\"major\":390,\"minor\":290,\"angle\":15,\"score\":17,\"form\":\"arcuate_drainage\",\"evidence\":\"A large, deeply dissected volcanic massif has radial outer drainage around a broken ring of high summits, with deep valley heads cut into its core near (230,870).\",\"against\":\"The central hollows are narrow, branching valley heads separated by ridges, which fits erosional amphitheatres on an old stratovolcano better than a collapse floor.\"},{\"x\":645,\"y\":125,\"major\":330,\"minor\":270,\"angle\":60,\"score\":12,\"form\":\"dome_and_moat\",\"evidence\":\"A broad rounded upland about 9 km across is partly encircled by low ground, with a flat basin to the west and curved valleys to the south.\",\"against\":\"There is no outer rim or inward-facing scarp, and the bordering lows look like fault-controlled basins around a simple lava dome or shield.\"}]}"
+}

@@ -1,0 +1,95 @@
+{
+ "kol": "V",
+ "kod": "V142",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7Kpr8Jz442eVt73LaW",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018666,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 481,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1381,
+    "y": 843,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 95,
+    "evidence": "Isolated steep circular cone, summit crater breached to west"
+   },
+   {
+    "x": 430,
+    "y": 1052,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 92,
+    "evidence": "Steep cone with horseshoe crater opening to the northeast"
+   },
+   {
+    "x": 508,
+    "y": 1038,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 82,
+    "evidence": "Small circular cone with summit depression beside larger cone"
+   },
+   {
+    "x": 793,
+    "y": 997,
+    "diameter": 150,
+    "type": "maar",
+    "score": 88,
+    "evidence": "Broad circular flat-floored crater cut into surrounding upland"
+   },
+   {
+    "x": 645,
+    "y": 1195,
+    "diameter": 130,
+    "type": "scoria_cone",
+    "score": 66,
+    "evidence": "Large steep conical edifice, southern side cut by scarp"
+   },
+   {
+    "x": 834,
+    "y": 1332,
+    "diameter": 48,
+    "type": "scoria_cone",
+    "score": 45,
+    "evidence": "Small isolated conical mound with rounded base"
+   },
+   {
+    "x": 1352,
+    "y": 546,
+    "diameter": 50,
+    "type": "scoria_cone",
+    "score": 28,
+    "evidence": "Small isolated rough knob with radiating gentle apron"
+   },
+   {
+    "x": 1237,
+    "y": 1066,
+    "diameter": 30,
+    "type": "scoria_cone",
+    "score": 20,
+    "evidence": "Small round isolated mound in valley"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1381,\"y\":843,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":95,\"evidence\":\"Isolated steep circular cone, summit crater breached to west\"},{\"x\":430,\"y\":1052,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":92,\"evidence\":\"Steep cone with horseshoe crater opening to the northeast\"},{\"x\":508,\"y\":1038,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":82,\"evidence\":\"Small circular cone with summit depression beside larger cone\"},{\"x\":793,\"y\":997,\"diameter\":150,\"type\":\"maar\",\"score\":88,\"evidence\":\"Broad circular flat-floored crater cut into surrounding upland\"},{\"x\":645,\"y\":1195,\"diameter\":130,\"type\":\"scoria_cone\",\"score\":66,\"evidence\":\"Large steep conical edifice, southern side cut by scarp\"},{\"x\":834,\"y\":1332,\"diameter\":48,\"type\":\"scoria_cone\",\"score\":45,\"evidence\":\"Small isolated conical mound with rounded base\"},{\"x\":1352,\"y\":546,\"diameter\":50,\"type\":\"scoria_cone\",\"score\":28,\"evidence\":\"Small isolated rough knob with radiating gentle apron\"},{\"x\":1237,\"y\":1066,\"diameter\":30,\"type\":\"scoria_cone\",\"score\":20,\"evidence\":\"Small round isolated mound in valley\"}]}"
+}

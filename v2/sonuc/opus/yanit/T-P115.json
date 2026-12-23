@@ -1,0 +1,34 @@
+{
+ "kol": "T",
+ "kod": "P115",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3RYNdGrFEWZe5fPj",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.098584,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 8577,
+  "output_tokens_details": {
+   "thinking_tokens": 8493
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Chinati Mountains and Cuesta del Burro, southwest of Marfa, Presidio County, Trans-Pecos Texas",
+  "country": "United States",
+  "latitude": 30.0,
+  "longitude": -104.25,
+  "confidence": 72
+ },
+ "ham": "{\"place\":\"Chinati Mountains and Cuesta del Burro, southwest of Marfa, Presidio County, Trans-Pecos Texas\",\"country\":\"United States\",\"latitude\":30.0,\"longitude\":-104.25,\"confidence\":72}"
+}

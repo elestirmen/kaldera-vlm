@@ -1,0 +1,111 @@
+{
+ "kol": "V",
+ "kod": "V195",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6sv1hyEF9UL2Lt1WQK",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.030002,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6851,
+  "output_tokens": 1630,
+  "output_tokens_details": {
+   "thinking_tokens": 1022
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 985,
+    "y": 150,
+    "diameter": 290,
+    "type": "composite_volcano",
+    "score": 42,
+    "evidence": "High dissected massif, radial southern valleys, small domes on flank"
+   },
+   {
+    "x": 1000,
+    "y": 320,
+    "diameter": 300,
+    "type": "caldera",
+    "score": 40,
+    "evidence": "Basin with arcuate western scarp, outward-draining flanks, interior domes"
+   },
+   {
+    "x": 390,
+    "y": 1415,
+    "diameter": 340,
+    "type": "composite_volcano",
+    "score": 46,
+    "evidence": "Large isolated edifice, central summit, long radial drainage"
+   },
+   {
+    "x": 448,
+    "y": 1020,
+    "diameter": 220,
+    "type": "composite_volcano",
+    "score": 34,
+    "evidence": "Isolated conical dissected massif with radial drainage"
+   },
+   {
+    "x": 52,
+    "y": 298,
+    "diameter": 190,
+    "type": "composite_volcano",
+    "score": 32,
+    "evidence": "High summit rising from gently sloping lava-like plateau"
+   },
+   {
+    "x": 408,
+    "y": 95,
+    "diameter": 200,
+    "type": "composite_volcano",
+    "score": 28,
+    "evidence": "Broad shield-like slopes rising to small central peak"
+   },
+   {
+    "x": 675,
+    "y": 545,
+    "diameter": 120,
+    "type": "dome_complex",
+    "score": 28,
+    "evidence": "Steep isolated lobate massif near young volcanic cones"
+   },
+   {
+    "x": 948,
+    "y": 360,
+    "diameter": 100,
+    "type": "dome_complex",
+    "score": 35,
+    "evidence": "Steep clustered domes with summit crater in basin"
+   },
+   {
+    "x": 1340,
+    "y": 525,
+    "diameter": 190,
+    "type": "dome_complex",
+    "score": 26,
+    "evidence": "Clustered rounded summits with lobate flow-like southern margin"
+   },
+   {
+    "x": 120,
+    "y": 1345,
+    "diameter": 140,
+    "type": "composite_volcano",
+    "score": 20,
+    "evidence": "Small conical dissected hill with radial ridges"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":985,\"y\":150,\"diameter\":290,\"type\":\"composite_volcano\",\"score\":42,\"evidence\":\"High dissected massif, radial southern valleys, small domes on flank\"},{\"x\":1000,\"y\":320,\"diameter\":300,\"type\":\"caldera\",\"score\":40,\"evidence\":\"Basin with arcuate western scarp, outward-draining flanks, interior domes\"},{\"x\":390,\"y\":1415,\"diameter\":340,\"type\":\"composite_volcano\",\"score\":46,\"evidence\":\"Large isolated edifice, central summit, long radial drainage\"},{\"x\":448,\"y\":1020,\"diameter\":220,\"type\":\"composite_volcano\",\"score\":34,\"evidence\":\"Isolated conical dissected massif with radial drainage\"},{\"x\":52,\"y\":298,\"diameter\":190,\"type\":\"composite_volcano\",\"score\":32,\"evidence\":\"High summit rising from gently sloping lava-like plateau\"},{\"x\":408,\"y\":95,\"diameter\":200,\"type\":\"composite_volcano\",\"score\":28,\"evidence\":\"Broad shield-like slopes rising to small central peak\"},{\"x\":675,\"y\":545,\"diameter\":120,\"type\":\"dome_complex\",\"score\":28,\"evidence\":\"Steep isolated lobate massif near young volcanic cones\"},{\"x\":948,\"y\":360,\"diameter\":100,\"type\":\"dome_complex\",\"score\":35,\"evidence\":\"Steep clustered domes with summit crater in basin\"},{\"x\":1340,\"y\":525,\"diameter\":190,\"type\":\"dome_complex\",\"score\":26,\"evidence\":\"Clustered rounded summits with lobate flow-like southern margin\"},{\"x\":120,\"y\":1345,\"diameter\":140,\"type\":\"composite_volcano\",\"score\":20,\"evidence\":\"Small conical dissected hill with radial ridges\"}]}"
+}

@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y028",
+ "parti": "msgbatch_01Em7cUTqxhhB19EJDZE5m2F",
+ "ileti": "msg_011CiGhc6b5N9vX5CwsG8mXH",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019248,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 512,
+  "output_tokens_details": {
+   "thinking_tokens": 326
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 12,
+  "candidates": [
+   {
+    "x": 705,
+    "y": 675,
+    "major": 270,
+    "minor": 225,
+    "angle": 30,
+    "score": 11,
+    "form": "partial_ring",
+    "evidence": "Low, eroded hills form a broken ring around a flat-floored embayment about 7 to 8 km across, with an arcuate southern rim.",
+    "against": "The hills follow the northwest-trending ridges and faults of the range front, so they fit partly buried fold or fault ridges in an alluvial basin, with no dome, radial flanks or outflow sheet centred here."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":12,\"candidates\":[{\"x\":705,\"y\":675,\"major\":270,\"minor\":225,\"angle\":30,\"score\":11,\"form\":\"partial_ring\",\"evidence\":\"Low, eroded hills form a broken ring around a flat-floored embayment about 7 to 8 km across, with an arcuate southern rim.\",\"against\":\"The hills follow the northwest-trending ridges and faults of the range front, so they fit partly buried fold or fault ridges in an alluvial basin, with no dome, radial flanks or outflow sheet centred here.\"}]}"
+}

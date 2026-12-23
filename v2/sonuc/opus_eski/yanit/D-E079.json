@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E079",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreEBaquh8dPAVX2zhX",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026888,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1276,
+  "output_tokens_details": {
+   "thinking_tokens": 903
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 650,
+    "y": 570,
+    "major": 460,
+    "minor": 330,
+    "angle": 5,
+    "score": 34,
+    "form": "arcuate_drainage",
+    "evidence": "Long ridges and valleys fan out to the north, northwest and northeast from a high arcuate crest whose steep inner scarp faces a deeply cut hollow around a central massif near (680,600), like an eroded volcano with a breached core.",
+    "against": "The hollow drains both east and west through branching headwater valleys and the scarp is scalloped, so headward erosion of a dipping lava pile explains it without collapse."
+   },
+   {
+    "x": 765,
+    "y": 860,
+    "major": 470,
+    "minor": 350,
+    "angle": 15,
+    "score": 20,
+    "form": "depression",
+    "evidence": "A broad low basin is partly enclosed by the high north-south ridge on the west, the massif to the north and hills to the south, with small isolated knobs and thin dyke-like ridges on its floor.",
+    "against": "The enclosing hills are irregular and unrelated in form, the basin opens widely to the southeast, and there is no continuous arcuate scarp or outward-dipping flank."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":650,\"y\":570,\"major\":460,\"minor\":330,\"angle\":5,\"score\":34,\"form\":\"arcuate_drainage\",\"evidence\":\"Long ridges and valleys fan out to the north, northwest and northeast from a high arcuate crest whose steep inner scarp faces a deeply cut hollow around a central massif near (680,600), like an eroded volcano with a breached core.\",\"against\":\"The hollow drains both east and west through branching headwater valleys and the scarp is scalloped, so headward erosion of a dipping lava pile explains it without collapse.\"},{\"x\":765,\"y\":860,\"major\":470,\"minor\":350,\"angle\":15,\"score\":20,\"form\":\"depression\",\"evidence\":\"A broad low basin is partly enclosed by the high north-south ridge on the west, the massif to the north and hills to the south, with small isolated knobs and thin dyke-like ridges on its floor.\",\"against\":\"The enclosing hills are irregular and unrelated in form, the basin opens widely to the southeast, and there is no continuous arcuate scarp or outward-dipping flank.\"}]}"
+}

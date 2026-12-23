@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y041",
+ "parti": "msgbatch_01Em7cUTqxhhB19EJDZE5m2F",
+ "ileti": "msg_011CiGhc6mjaY9FXiRCRfZ31",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018448,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 432,
+  "output_tokens_details": {
+   "thinking_tokens": 241
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 18,
+  "candidates": [
+   {
+    "x": 1290,
+    "y": 770,
+    "major": 440,
+    "minor": 380,
+    "angle": 80,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "A smooth, raised basin floor is partly enclosed by an arcuate eastern and southern highland, with inward drainage gathering at a northwest outlet and a broad rounded high on the west side.",
+    "against": "The western rim is missing, the eastern slope is dissected like an ordinary erosional headwater amphitheatre, and nearby linear ridges and valleys point to fault control."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":18,\"candidates\":[{\"x\":1290,\"y\":770,\"major\":440,\"minor\":380,\"angle\":80,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"A smooth, raised basin floor is partly enclosed by an arcuate eastern and southern highland, with inward drainage gathering at a northwest outlet and a broad rounded high on the west side.\",\"against\":\"The western rim is missing, the eastern slope is dissected like an ordinary erosional headwater amphitheatre, and nearby linear ridges and valleys point to fault control.\"}]}"
+}

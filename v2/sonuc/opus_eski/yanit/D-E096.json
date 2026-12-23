@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E096",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreENjxwZWzPabDFwGn",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024128,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1000,
+  "output_tokens_details": {
+   "thinking_tokens": 536
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 32,
+  "candidates": [
+   {
+    "x": 285,
+    "y": 182,
+    "major": 185,
+    "minor": 150,
+    "angle": 10,
+    "score": 29,
+    "form": "dome_and_moat",
+    "evidence": "An isolated smooth rounded dome is wrapped by curved valleys on its north, west and south sides, with higher dissected hills beyond to the northeast and south.",
+    "against": "The moat is open to the east, there is no continuous inward-facing rim, and river and glacial erosion around a resistant pluton could give the same form."
+   },
+   {
+    "x": 440,
+    "y": 790,
+    "major": 390,
+    "minor": 270,
+    "angle": 110,
+    "score": 24,
+    "form": "arcuate_drainage",
+    "evidence": "Deep trunk valleys almost encircle a rugged central massif, and an inner curved valley follows the same arc on its northwest side.",
+    "against": "The valleys look like ordinary connected glacial troughs, with no distinct collapse scarp or basin and similar valley loops elsewhere in the range."
+   },
+   {
+    "x": 1025,
+    "y": 1090,
+    "major": 150,
+    "minor": 130,
+    "angle": 60,
+    "score": 15,
+    "form": "dome_and_moat",
+    "evidence": "A compact, nearly circular smooth upland stands alone, with low ground curving around its north, west and south sides.",
+    "against": "It is barely caldera-sized and has no outer ring, so it is more likely an ice-rounded intrusion or erosional remnant beside glacially carved valleys."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":32,\"candidates\":[{\"x\":285,\"y\":182,\"major\":185,\"minor\":150,\"angle\":10,\"score\":29,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated smooth rounded dome is wrapped by curved valleys on its north, west and south sides, with higher dissected hills beyond to the northeast and south.\",\"against\":\"The moat is open to the east, there is no continuous inward-facing rim, and river and glacial erosion around a resistant pluton could give the same form.\"},{\"x\":440,\"y\":790,\"major\":390,\"minor\":270,\"angle\":110,\"score\":24,\"form\":\"arcuate_drainage\",\"evidence\":\"Deep trunk valleys almost encircle a rugged central massif, and an inner curved valley follows the same arc on its northwest side.\",\"against\":\"The valleys look like ordinary connected glacial troughs, with no distinct collapse scarp or basin and similar valley loops elsewhere in the range.\"},{\"x\":1025,\"y\":1090,\"major\":150,\"minor\":130,\"angle\":60,\"score\":15,\"form\":\"dome_and_moat\",\"evidence\":\"A compact, nearly circular smooth upland stands alone, with low ground curving around its north, west and south sides.\",\"against\":\"It is barely caldera-sized and has no outer ring, so it is more likely an ice-rounded intrusion or erosional remnant beside glacially carved valleys.\"}]}"
+}

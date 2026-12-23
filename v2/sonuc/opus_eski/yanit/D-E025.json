@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E025",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1r15pkyNNPY7n9BFs",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023344,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 922,
+  "output_tokens_details": {
+   "thinking_tokens": 731
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 1245,
+    "y": 1290,
+    "major": 430,
+    "minor": 330,
+    "angle": 10,
+    "score": 20,
+    "form": "arcuate_drainage",
+    "evidence": "Valleys curve around the north and east sides of a dissected highland and a north-south valley bounds it on the west, giving a partial annular drainage pattern around high volcanic-looking ground.",
+    "against": "The southern margin is open and merges with other mountains, there is no inward-facing scarp, and the drainage may simply wrap around an eroded volcano or follow regional structure."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":1245,\"y\":1290,\"major\":430,\"minor\":330,\"angle\":10,\"score\":20,\"form\":\"arcuate_drainage\",\"evidence\":\"Valleys curve around the north and east sides of a dissected highland and a north-south valley bounds it on the west, giving a partial annular drainage pattern around high volcanic-looking ground.\",\"against\":\"The southern margin is open and merges with other mountains, there is no inward-facing scarp, and the drainage may simply wrap around an eroded volcano or follow regional structure.\"}]}"
+}

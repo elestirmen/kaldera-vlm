@@ -1,0 +1,47 @@
+{
+ "kol": "V",
+ "kod": "V230",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78jYqFxPb6atuvNoVd",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.017316,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 346,
+  "output_tokens_details": {
+   "thinking_tokens": 205
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1468,
+    "y": 74,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 27,
+    "evidence": "Small isolated round smooth mound on fan; no crater visible"
+   },
+   {
+    "x": 1195,
+    "y": 783,
+    "diameter": 66,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Isolated subcircular steep hill; no crater, possibly erosional inselberg"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1468,\"y\":74,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":27,\"evidence\":\"Small isolated round smooth mound on fan; no crater visible\"},{\"x\":1195,\"y\":783,\"diameter\":66,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Isolated subcircular steep hill; no crater, possibly erosional inselberg\"}]}"
+}

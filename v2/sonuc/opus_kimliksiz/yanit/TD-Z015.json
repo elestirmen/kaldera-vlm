@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Z015",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZsXGkHjm5WYaSTVdP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.094054,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 8124,
+  "output_tokens_details": {
+   "thinking_tokens": 8037
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Trans-Mexican Volcanic Belt, dissected volcanic complex with cinder cones and a crater lake (Michoacán region)",
+  "country": "Mexico",
+  "latitude": 19.75,
+  "longitude": -100.9,
+  "confidence": 6
+ },
+ "ham": "{\"place\":\"Trans-Mexican Volcanic Belt, dissected volcanic complex with cinder cones and a crater lake (Michoacán region)\",\"country\":\"Mexico\",\"latitude\":19.75,\"longitude\":-100.9,\"confidence\":6}"
+}

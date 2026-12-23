@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E136",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM3uUKJxFvy6fskwve",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026438,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1231,
+  "output_tokens_details": {
+   "thinking_tokens": 1055
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 620,
+    "y": 580,
+    "major": 400,
+    "minor": 350,
+    "angle": 20,
+    "score": 40,
+    "form": "depression",
+    "evidence": "A broad area of low, subdued, hummocky ground forms an embayment between higher ranges to the west, south and east, with streams curving around its northern and eastern edges and low interior hills.",
+    "against": "The rim is discontinuous with no clear ring scarp, and glacial deposition, faulting and river erosion could explain the low ground and curved valleys."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":620,\"y\":580,\"major\":400,\"minor\":350,\"angle\":20,\"score\":40,\"form\":\"depression\",\"evidence\":\"A broad area of low, subdued, hummocky ground forms an embayment between higher ranges to the west, south and east, with streams curving around its northern and eastern edges and low interior hills.\",\"against\":\"The rim is discontinuous with no clear ring scarp, and glacial deposition, faulting and river erosion could explain the low ground and curved valleys.\"}]}"
+}

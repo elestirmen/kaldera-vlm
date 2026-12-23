@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P114",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkZ41Jt2qtWb4jsW2",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022078,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 795,
+  "output_tokens_details": {
+   "thinking_tokens": 476
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 90,
+  "candidates": [
+   {
+    "x": 602,
+    "y": 1050,
+    "major": 128,
+    "minor": 108,
+    "angle": 5,
+    "score": 86,
+    "form": "partial_ring",
+    "evidence": "A sharp arcuate scarp with a steep inner wall curves around the north and east of a younger central cone, separated from it by a crescent-shaped moat, on a broad radially gullied volcano.",
+    "against": "The ring is only about 5 km across, near the size limit, and its south and west rim is buried or breached."
+   },
+   {
+    "x": -10,
+    "y": 1040,
+    "major": 340,
+    "minor": 300,
+    "angle": 0,
+    "score": 78,
+    "form": "partial_ring",
+    "evidence": "A curved highland and ridge with steep inward-facing scarps bounds low ground on the north and east, which holds a cluster of nested craters and tuff-ring-like cones.",
+    "against": "Only the eastern part lies in the window, the south is under water, and overlapping small craters could account for some of the scalloped scarps."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":90,\"candidates\":[{\"x\":602,\"y\":1050,\"major\":128,\"minor\":108,\"angle\":5,\"score\":86,\"form\":\"partial_ring\",\"evidence\":\"A sharp arcuate scarp with a steep inner wall curves around the north and east of a younger central cone, separated from it by a crescent-shaped moat, on a broad radially gullied volcano.\",\"against\":\"The ring is only about 5 km across, near the size limit, and its south and west rim is buried or breached.\"},{\"x\":-10,\"y\":1040,\"major\":340,\"minor\":300,\"angle\":0,\"score\":78,\"form\":\"partial_ring\",\"evidence\":\"A curved highland and ridge with steep inward-facing scarps bounds low ground on the north and east, which holds a cluster of nested craters and tuff-ring-like cones.\",\"against\":\"Only the eastern part lies in the window, the south is under water, and overlapping small craters could account for some of the scalloped scarps.\"}]}"
+}

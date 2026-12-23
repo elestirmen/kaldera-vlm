@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P103",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN3uJggnZgyZNc62mL",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023298,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 917,
+  "output_tokens_details": {
+   "thinking_tokens": 600
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 178,
+    "y": 665,
+    "major": 235,
+    "minor": 190,
+    "angle": 125,
+    "score": 15,
+    "form": "partial_ring",
+    "evidence": "A curved high ridge on the west and north partly encloses a lower, hummocky basin about 8 km across, which drains out through a curving valley to the northeast.",
+    "against": "The rim is irregular and open to the east, and nearby glacial cirques and troughs have similar curved heads, so an erosional amphitheatre is more likely."
+   },
+   {
+    "x": 715,
+    "y": 865,
+    "major": 260,
+    "minor": 190,
+    "angle": 30,
+    "score": 14,
+    "form": "depression",
+    "evidence": "A scalloped, steep-walled hollow lies at the high apex of a broad, gently sloping plateau that resembles a dissected volcanic shield.",
+    "against": "The hollow leads straight into a long U-shaped trough and has no closed ring or moat, which fits a glacial valley head cut into a shield."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":178,\"y\":665,\"major\":235,\"minor\":190,\"angle\":125,\"score\":15,\"form\":\"partial_ring\",\"evidence\":\"A curved high ridge on the west and north partly encloses a lower, hummocky basin about 8 km across, which drains out through a curving valley to the northeast.\",\"against\":\"The rim is irregular and open to the east, and nearby glacial cirques and troughs have similar curved heads, so an erosional amphitheatre is more likely.\"},{\"x\":715,\"y\":865,\"major\":260,\"minor\":190,\"angle\":30,\"score\":14,\"form\":\"depression\",\"evidence\":\"A scalloped, steep-walled hollow lies at the high apex of a broad, gently sloping plateau that resembles a dissected volcanic shield.\",\"against\":\"The hollow leads straight into a long U-shaped trough and has no closed ring or moat, which fits a glacial valley head cut into a shield.\"}]}"
+}

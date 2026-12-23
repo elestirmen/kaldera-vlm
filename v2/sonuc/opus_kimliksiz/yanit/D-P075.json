@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P075",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3eqKUNUozDuPofbWK",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026558,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1243,
+  "output_tokens_details": {
+   "thinking_tokens": 901
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 290,
+    "y": 1695,
+    "major": 900,
+    "minor": 680,
+    "angle": 3,
+    "score": 50,
+    "form": "partial_ring",
+    "evidence": "A steep, gullied, north-convex scarp along the lower-left edge drops to a low flat floor, while the highland behind its crest slopes smoothly away northward with subparallel drainage, like the outer flank of a collapsed volcano.",
+    "against": "Only the northern arc is visible, and nearby northeast-trending fault scarps and a flat-floored graben mean it could be a curved rift escarpment."
+   },
+   {
+    "x": 390,
+    "y": 775,
+    "major": 290,
+    "minor": 260,
+    "angle": 45,
+    "score": 10,
+    "form": "dome_and_moat",
+    "evidence": "A cluster of steep hills around a central ridge is encircled by slightly lower ground, with a drainage line bending along its west side.",
+    "against": "The hills look like one dissected volcanic or residual massif partly buried by younger plains, with no enclosing rim and a span barely around 5 km."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":290,\"y\":1695,\"major\":900,\"minor\":680,\"angle\":3,\"score\":50,\"form\":\"partial_ring\",\"evidence\":\"A steep, gullied, north-convex scarp along the lower-left edge drops to a low flat floor, while the highland behind its crest slopes smoothly away northward with subparallel drainage, like the outer flank of a collapsed volcano.\",\"against\":\"Only the northern arc is visible, and nearby northeast-trending fault scarps and a flat-floored graben mean it could be a curved rift escarpment.\"},{\"x\":390,\"y\":775,\"major\":290,\"minor\":260,\"angle\":45,\"score\":10,\"form\":\"dome_and_moat\",\"evidence\":\"A cluster of steep hills around a central ridge is encircled by slightly lower ground, with a drainage line bending along its west side.\",\"against\":\"The hills look like one dissected volcanic or residual massif partly buried by younger plains, with no enclosing rim and a span barely around 5 km.\"}]}"
+}

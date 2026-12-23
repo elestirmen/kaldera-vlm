@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "Z008",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwoBTnHRnjjZgPmm5V",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.029604,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1548,
+  "output_tokens_details": {
+   "thinking_tokens": 1079
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 1082,
+    "y": 155,
+    "major": 235,
+    "minor": 185,
+    "angle": 125,
+    "score": 40,
+    "form": "arcuate_drainage",
+    "evidence": "A curved valley wraps around a rounded interior upland at about (1075,125), enclosed by high dissected ridges to the west and east, with a smooth raised fill surface to the south-east.",
+    "against": "The rim is discontinuous and strongly dissected, so the curve may be ordinary erosion between neighbouring volcanic or intrusive highlands."
+   },
+   {
+    "x": 915,
+    "y": 865,
+    "major": 270,
+    "minor": 220,
+    "angle": 110,
+    "score": 25,
+    "form": "partial_ring",
+    "evidence": "A flat, elevated basin is nearly encircled by steep volcanic-looking massifs to the north, west and east, with a narrow outlet to the south.",
+    "against": "The surrounding massifs have their own radial drainage and no shared inward scarp, so the basin may simply be sediment ponded between separate volcanoes."
+   },
+   {
+    "x": 805,
+    "y": 965,
+    "major": 235,
+    "minor": 215,
+    "angle": 60,
+    "score": 22,
+    "form": "dome_ring",
+    "evidence": "A broad, roughly circular upland of clustered dome-like hills has a higher southern centre and a lobate, curved southern margin.",
+    "against": "There is no clear collapse scarp or continuous moat, and the form fits an eroded lava dome complex or a single shield."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":1082,\"y\":155,\"major\":235,\"minor\":185,\"angle\":125,\"score\":40,\"form\":\"arcuate_drainage\",\"evidence\":\"A curved valley wraps around a rounded interior upland at about (1075,125), enclosed by high dissected ridges to the west and east, with a smooth raised fill surface to the south-east.\",\"against\":\"The rim is discontinuous and strongly dissected, so the curve may be ordinary erosion between neighbouring volcanic or intrusive highlands.\"},{\"x\":915,\"y\":865,\"major\":270,\"minor\":220,\"angle\":110,\"score\":25,\"form\":\"partial_ring\",\"evidence\":\"A flat, elevated basin is nearly encircled by steep volcanic-looking massifs to the north, west and east, with a narrow outlet to the south.\",\"against\":\"The surrounding massifs have their own radial drainage and no shared inward scarp, so the basin may simply be sediment ponded between separate volcanoes.\"},{\"x\":805,\"y\":965,\"major\":235,\"minor\":215,\"angle\":60,\"score\":22,\"form\":\"dome_ring\",\"evidence\":\"A broad, roughly circular upland of clustered dome-like hills has a higher southern centre and a lobate, curved southern margin.\",\"against\":\"There is no clear collapse scarp or continuous moat, and the form fits an eroded lava dome complex or a single shield.\"}]}"
+}

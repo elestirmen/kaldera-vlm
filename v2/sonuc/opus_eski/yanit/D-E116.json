@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E116",
+ "parti": "msgbatch_01ATK9HvApTcw8cmEV8EsMUn",
+ "ileti": "msg_011CiGqZ4A56i3As5kYz7yoe",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020838,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 671,
+  "output_tokens_details": {
+   "thinking_tokens": 351
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 825,
+    "y": 825,
+    "major": 430,
+    "minor": 390,
+    "angle": 60,
+    "score": 34,
+    "form": "partial_ring",
+    "evidence": "Separate steep hill masses to the north, west, south and east loosely encircle a flat low basin about 11 km across, with an isolated steep hill near its centre-north that could be a resurgent or post-collapse dome.",
+    "against": "The ring is widely breached to the northeast and southeast, has no continuous inward-facing scarp, and may just be eroded hills partly buried by alluvium like others in the plain."
+   },
+   {
+    "x": 1235,
+    "y": 405,
+    "major": 310,
+    "minor": 280,
+    "angle": 90,
+    "score": 12,
+    "form": "depression",
+    "evidence": "A dissected low area is partly enclosed by higher flat-topped plateaus to the west, east and north.",
+    "against": "Branching stream incision between resistant-capped mesas explains the hollow, and there is no arcuate rim or central dome."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":825,\"y\":825,\"major\":430,\"minor\":390,\"angle\":60,\"score\":34,\"form\":\"partial_ring\",\"evidence\":\"Separate steep hill masses to the north, west, south and east loosely encircle a flat low basin about 11 km across, with an isolated steep hill near its centre-north that could be a resurgent or post-collapse dome.\",\"against\":\"The ring is widely breached to the northeast and southeast, has no continuous inward-facing scarp, and may just be eroded hills partly buried by alluvium like others in the plain.\"},{\"x\":1235,\"y\":405,\"major\":310,\"minor\":280,\"angle\":90,\"score\":12,\"form\":\"depression\",\"evidence\":\"A dissected low area is partly enclosed by higher flat-topped plateaus to the west, east and north.\",\"against\":\"Branching stream incision between resistant-capped mesas explains the hollow, and there is no arcuate rim or central dome.\"}]}"
+}

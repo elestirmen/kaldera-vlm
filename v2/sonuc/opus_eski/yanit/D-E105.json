@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E105",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYzg3nXUCcrFQovDN",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023288,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 916,
+  "output_tokens_details": {
+   "thinking_tokens": 590
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 305,
+    "y": 190,
+    "major": 370,
+    "minor": 330,
+    "angle": 80,
+    "score": 18,
+    "form": "dome_and_moat",
+    "evidence": "A dissected central peak near (335,150) is partly encircled by a curved, deeply incised valley with concentric scarps on its east side and by another valley on the west, which join to the south.",
+    "against": "The valleys may simply be drainage wrapped around a single eroded cone or dome between neighbouring volcanoes, with no inward-facing rim and a diameter barely above 5 km."
+   },
+   {
+    "x": 610,
+    "y": 130,
+    "major": 300,
+    "minor": 240,
+    "angle": 120,
+    "score": 10,
+    "form": "partial_ring",
+    "evidence": "A curved, sharp-crested ridge forms a horseshoe around a high, smooth floor that opens to the north.",
+    "against": "The enclosed hollow is only about 3 to 4 km wide and fits an eroded or breached cone amphitheatre better than a caldera."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":305,\"y\":190,\"major\":370,\"minor\":330,\"angle\":80,\"score\":18,\"form\":\"dome_and_moat\",\"evidence\":\"A dissected central peak near (335,150) is partly encircled by a curved, deeply incised valley with concentric scarps on its east side and by another valley on the west, which join to the south.\",\"against\":\"The valleys may simply be drainage wrapped around a single eroded cone or dome between neighbouring volcanoes, with no inward-facing rim and a diameter barely above 5 km.\"},{\"x\":610,\"y\":130,\"major\":300,\"minor\":240,\"angle\":120,\"score\":10,\"form\":\"partial_ring\",\"evidence\":\"A curved, sharp-crested ridge forms a horseshoe around a high, smooth floor that opens to the north.\",\"against\":\"The enclosed hollow is only about 3 to 4 km wide and fits an eroded or breached cone amphitheatre better than a caldera.\"}]}"
+}

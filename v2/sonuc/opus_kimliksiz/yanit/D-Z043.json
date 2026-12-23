@@ -1,0 +1,31 @@
+{
+ "kol": "D",
+ "kod": "Z043",
+ "parti": "msgbatch_01V3Fcw5cWzn9AzqqJQQT3Bv",
+ "ileti": "msg_011CiGZ5KpGPfop8RTpUJpNo",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019904,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 578,
+  "output_tokens_details": {
+   "thinking_tokens": 560
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 12,
+  "candidates": []
+ },
+ "ham": "{\"window_score\":12,\"candidates\":[]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z080",
+ "parti": "msgbatch_01V3Fcw5cWzn9AzqqJQQT3Bv",
+ "ileti": "msg_011CiGZ5L2uZsmRWUxePHfsW",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024168,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1004,
+  "output_tokens_details": {
+   "thinking_tokens": 661
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 545,
+    "y": 715,
+    "major": 470,
+    "minor": 430,
+    "angle": 75,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "The western massif crest curves concave to the east from about (460,490) through (340,650) to (500,940), with long dissected outer slopes to the west and a shorter, steeper inner face above a low lava-covered floor.",
+    "against": "There is no matching eastern rim, and the arc could be the eroded or faulted flank of overlapping stratovolcanoes with young lava flows and cones on an open plain."
+   },
+   {
+    "x": 1420,
+    "y": 1020,
+    "major": 400,
+    "minor": 330,
+    "angle": 90,
+    "score": 20,
+    "form": "depression",
+    "evidence": "A broad, subdued high-level basin lies between high summit masses to the north near y=820 and south near y=1220, and drains west through incised valleys.",
+    "against": "No continuous inward-facing scarp is visible, the eastern side is cut by the window edge, and the basin may be only a saddle between separate volcanoes."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":545,\"y\":715,\"major\":470,\"minor\":430,\"angle\":75,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"The western massif crest curves concave to the east from about (460,490) through (340,650) to (500,940), with long dissected outer slopes to the west and a shorter, steeper inner face above a low lava-covered floor.\",\"against\":\"There is no matching eastern rim, and the arc could be the eroded or faulted flank of overlapping stratovolcanoes with young lava flows and cones on an open plain.\"},{\"x\":1420,\"y\":1020,\"major\":400,\"minor\":330,\"angle\":90,\"score\":20,\"form\":\"depression\",\"evidence\":\"A broad, subdued high-level basin lies between high summit masses to the north near y=820 and south near y=1220, and drains west through incised valleys.\",\"against\":\"No continuous inward-facing scarp is visible, the eastern side is cut by the window edge, and the basin may be only a saddle between separate volcanoes.\"}]}"
+}

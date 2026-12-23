@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E058",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWh9SimjdfALCEhRY",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022208,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 808,
+  "output_tokens_details": {
+   "thinking_tokens": 616
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 885,
+    "y": 455,
+    "major": 450,
+    "minor": 400,
+    "angle": 10,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "An arcuate ridge with a steep inner face curves from about (685,375) through (740,295) to (950,265), enclosing a lower bench and moat around a large central volcanic massif near (930,480).",
+    "against": "Only the north-west to north arc is clear; the south and east are covered by lava flows and cones, so it could be a sector-collapse scar or the eroded flank of an older volcano."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":885,\"y\":455,\"major\":450,\"minor\":400,\"angle\":10,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"An arcuate ridge with a steep inner face curves from about (685,375) through (740,295) to (950,265), enclosing a lower bench and moat around a large central volcanic massif near (930,480).\",\"against\":\"Only the north-west to north arc is clear; the south and east are covered by lava flows and cones, so it could be a sector-collapse scar or the eroded flank of an older volcano.\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E057",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM44eU1dt5aJXJtW1i",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023088,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 896,
+  "output_tokens_details": {
+   "thinking_tokens": 437
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 172,
+    "y": 520,
+    "major": 250,
+    "minor": 195,
+    "angle": 35,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "High ridges curve around the west, north and northeast of a lower interior about 7-9 km across, with outward-radiating spurs and a single drainage outlet to the southeast.",
+    "against": "The southeast side is open and the interior is deeply dissected, so it could be an erosional amphitheatre cut into an old volcano or upland."
+   },
+   {
+    "x": 1075,
+    "y": 610,
+    "major": 265,
+    "minor": 165,
+    "angle": 82,
+    "score": 30,
+    "form": "dome_and_moat",
+    "evidence": "An isolated oval upland with radial spurs is wrapped on its west and east sides by deep curved valleys that converge at its southern tip.",
+    "against": "No outer inward-facing rim is clear, and the two valleys may simply be ordinary streams joining around a resistant pluton or residual massif."
+   },
+   {
+    "x": 145,
+    "y": 1305,
+    "major": 290,
+    "minor": 190,
+    "angle": 118,
+    "score": 17,
+    "form": "inverted_relief",
+    "evidence": "A smooth, raised, saucer-like plateau is bounded on the east by concentric arcuate ridges and valleys, as resistant fill might be.",
+    "against": "The long parallel strike ridges on the east side look more like a perched syncline or tilted layered strata than a collapse margin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":172,\"y\":520,\"major\":250,\"minor\":195,\"angle\":35,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"High ridges curve around the west, north and northeast of a lower interior about 7-9 km across, with outward-radiating spurs and a single drainage outlet to the southeast.\",\"against\":\"The southeast side is open and the interior is deeply dissected, so it could be an erosional amphitheatre cut into an old volcano or upland.\"},{\"x\":1075,\"y\":610,\"major\":265,\"minor\":165,\"angle\":82,\"score\":30,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated oval upland with radial spurs is wrapped on its west and east sides by deep curved valleys that converge at its southern tip.\",\"against\":\"No outer inward-facing rim is clear, and the two valleys may simply be ordinary streams joining around a resistant pluton or residual massif.\"},{\"x\":145,\"y\":1305,\"major\":290,\"minor\":190,\"angle\":118,\"score\":17,\"form\":\"inverted_relief\",\"evidence\":\"A smooth, raised, saucer-like plateau is bounded on the east by concentric arcuate ridges and valleys, as resistant fill might be.\",\"against\":\"The long parallel strike ridges on the east side look more like a perched syncline or tilted layered strata than a collapse margin.\"}]}"
+}

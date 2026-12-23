@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P094",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCoEcynWn64EVWSGcM",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020278,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 615,
+  "output_tokens_details": {
+   "thinking_tokens": 319
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 85,
+  "candidates": [
+   {
+    "x": 1328,
+    "y": 885,
+    "major": 170,
+    "minor": 125,
+    "angle": 28,
+    "score": 82,
+    "form": "depression",
+    "evidence": "A broad oval basin about 6 km across has a raised scalloped rim, gullied outer slopes radiating away from it, and a single breach draining to the southeast.",
+    "against": "The floor is dissected and the rim is low and uneven, so erosional enlargement of a smaller crater is possible."
+   },
+   {
+    "x": 1448,
+    "y": 874,
+    "major": 128,
+    "minor": 95,
+    "angle": 85,
+    "score": 74,
+    "form": "depression",
+    "evidence": "A sharply bounded, flat-floored, near-circular depression has a steep inner wall and sits on the crest of a broad, radially drained volcanic upland.",
+    "against": "At roughly 4 to 5 km across it is near or below the size limit and could be a large maar or explosion crater."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":85,\"candidates\":[{\"x\":1328,\"y\":885,\"major\":170,\"minor\":125,\"angle\":28,\"score\":82,\"form\":\"depression\",\"evidence\":\"A broad oval basin about 6 km across has a raised scalloped rim, gullied outer slopes radiating away from it, and a single breach draining to the southeast.\",\"against\":\"The floor is dissected and the rim is low and uneven, so erosional enlargement of a smaller crater is possible.\"},{\"x\":1448,\"y\":874,\"major\":128,\"minor\":95,\"angle\":85,\"score\":74,\"form\":\"depression\",\"evidence\":\"A sharply bounded, flat-floored, near-circular depression has a steep inner wall and sits on the crest of a broad, radially drained volcanic upland.\",\"against\":\"At roughly 4 to 5 km across it is near or below the size limit and could be a large maar or explosion crater.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P095",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjiuvKbU5sfXLjXNUE",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026798,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1267,
+  "output_tokens_details": {
+   "thinking_tokens": 945
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 882,
+    "y": -8,
+    "major": 165,
+    "minor": 125,
+    "angle": 0,
+    "score": 42,
+    "form": "depression",
+    "evidence": "A high isolated edifice at the top edge has a smooth curved rim about 6 km wide, convex to the south, with lower ground inside it and radial drainage on its outer flanks.",
+    "against": "Only the southern part is visible, and it could be an ordinary summit crater or an ice-capped or plateau-like cone top."
+   },
+   {
+    "x": 1040,
+    "y": 1030,
+    "major": 180,
+    "minor": 155,
+    "angle": 120,
+    "score": 24,
+    "form": "dome_and_moat",
+    "evidence": "A rounded hill near (1030,990) is partly enclosed by an arcuate ridge to the southeast and by a river that bends around its northern and eastern sides.",
+    "against": "It is small, has no closed rim or full moat, and could be an exhumed pluton, a landslide mass or a resistant block deflecting the river."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":882,\"y\":-8,\"major\":165,\"minor\":125,\"angle\":0,\"score\":42,\"form\":\"depression\",\"evidence\":\"A high isolated edifice at the top edge has a smooth curved rim about 6 km wide, convex to the south, with lower ground inside it and radial drainage on its outer flanks.\",\"against\":\"Only the southern part is visible, and it could be an ordinary summit crater or an ice-capped or plateau-like cone top.\"},{\"x\":1040,\"y\":1030,\"major\":180,\"minor\":155,\"angle\":120,\"score\":24,\"form\":\"dome_and_moat\",\"evidence\":\"A rounded hill near (1030,990) is partly enclosed by an arcuate ridge to the southeast and by a river that bends around its northern and eastern sides.\",\"against\":\"It is small, has no closed rim or full moat, and could be an exhumed pluton, a landslide mass or a resistant block deflecting the river.\"}]}"
+}

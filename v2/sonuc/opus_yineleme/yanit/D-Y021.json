@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y021",
+ "parti": "msgbatch_01Em7cUTqxhhB19EJDZE5m2F",
+ "ileti": "msg_011CiGhc6a5eFejsZQcPEiJw",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025524,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1140,
+  "output_tokens_details": {
+   "thinking_tokens": 825
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 920,
+    "y": 390,
+    "major": 240,
+    "minor": 190,
+    "angle": 100,
+    "score": 29,
+    "form": "arcuate_drainage",
+    "evidence": "A compact high massif has curved inner ridges and valleys, and is partly wrapped by arcuate drainage on its left and lower sides, unlike the more linear ridges to the left.",
+    "against": "The ring is incomplete, there is no clear moat or continuous rim, and glacial cirques and ordinary valley erosion could produce the same curved ridges."
+   },
+   {
+    "x": 745,
+    "y": 910,
+    "major": 290,
+    "minor": 230,
+    "angle": 0,
+    "score": 14,
+    "form": "other",
+    "evidence": "Valleys and ridges radiate from a high central massif, suggesting a deeply eroded volcanic centre.",
+    "against": "The radial pattern fits an eroded stratovolcano with glacial valley heads, and no enclosing collapse margin or annular moat is visible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":920,\"y\":390,\"major\":240,\"minor\":190,\"angle\":100,\"score\":29,\"form\":\"arcuate_drainage\",\"evidence\":\"A compact high massif has curved inner ridges and valleys, and is partly wrapped by arcuate drainage on its left and lower sides, unlike the more linear ridges to the left.\",\"against\":\"The ring is incomplete, there is no clear moat or continuous rim, and glacial cirques and ordinary valley erosion could produce the same curved ridges.\"},{\"x\":745,\"y\":910,\"major\":290,\"minor\":230,\"angle\":0,\"score\":14,\"form\":\"other\",\"evidence\":\"Valleys and ridges radiate from a high central massif, suggesting a deeply eroded volcanic centre.\",\"against\":\"The radial pattern fits an eroded stratovolcano with glacial valley heads, and no enclosing collapse margin or annular moat is visible.\"}]}"
+}

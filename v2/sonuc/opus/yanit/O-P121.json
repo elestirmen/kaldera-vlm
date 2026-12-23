@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P121",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkHgN1E2gWPnFSttY",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026378,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1225,
+  "output_tokens_details": {
+   "thinking_tokens": 899
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 46,
+  "candidates": [
+   {
+    "x": 680,
+    "y": 305,
+    "major": 650,
+    "minor": 450,
+    "angle": 5,
+    "score": 44,
+    "form": "dome_and_moat",
+    "evidence": "A broad arcuate, inward-facing scarp on the north and northeast encloses a low basin with converging drainage around an isolated central upland near (740,310), and higher ground partly closes the south side.",
+    "against": "The western side follows a linear, probably fault-controlled range front and the southern rim is low and irregular, so a tectonic basin with headward-eroded scarps is plausible."
+   },
+   {
+    "x": 645,
+    "y": 590,
+    "major": 230,
+    "minor": 190,
+    "angle": 70,
+    "score": 15,
+    "form": "partial_ring",
+    "evidence": "A curved ridge wraps the north, west and south sides of a small bowl about 8 km across that opens eastward.",
+    "against": "The bowl is small, breached and drained by a single outlet with gullied walls, which fits an erosional amphitheatre or tilted fault block."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":46,\"candidates\":[{\"x\":680,\"y\":305,\"major\":650,\"minor\":450,\"angle\":5,\"score\":44,\"form\":\"dome_and_moat\",\"evidence\":\"A broad arcuate, inward-facing scarp on the north and northeast encloses a low basin with converging drainage around an isolated central upland near (740,310), and higher ground partly closes the south side.\",\"against\":\"The western side follows a linear, probably fault-controlled range front and the southern rim is low and irregular, so a tectonic basin with headward-eroded scarps is plausible.\"},{\"x\":645,\"y\":590,\"major\":230,\"minor\":190,\"angle\":70,\"score\":15,\"form\":\"partial_ring\",\"evidence\":\"A curved ridge wraps the north, west and south sides of a small bowl about 8 km across that opens eastward.\",\"against\":\"The bowl is small, breached and drained by a single outlet with gullied walls, which fits an erosional amphitheatre or tilted fault block.\"}]}"
+}

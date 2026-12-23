@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z018",
+ "parti": "msgbatch_0177QWSN3M2e6yGQDz2tCE2y",
+ "ileti": "msg_011CiGYXL5FNW9Z5jTSMux7n",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023288,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 916,
+  "output_tokens_details": {
+   "thinking_tokens": 728
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 665,
+    "y": 1245,
+    "major": 330,
+    "minor": 270,
+    "angle": 80,
+    "score": 21,
+    "form": "partial_ring",
+    "evidence": "A relatively subdued, intermediate-level upland floor is partly enclosed by steep volcanic hills to the west, south and east, with incised drainage curving around its eastern side.",
+    "against": "The surrounding hills look like separate dissected volcanic edifices with radial spurs, and there is no continuous inward-facing scarp, so this may only be an inter-volcano basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":665,\"y\":1245,\"major\":330,\"minor\":270,\"angle\":80,\"score\":21,\"form\":\"partial_ring\",\"evidence\":\"A relatively subdued, intermediate-level upland floor is partly enclosed by steep volcanic hills to the west, south and east, with incised drainage curving around its eastern side.\",\"against\":\"The surrounding hills look like separate dissected volcanic edifices with radial spurs, and there is no continuous inward-facing scarp, so this may only be an inter-volcano basin.\"}]}"
+}

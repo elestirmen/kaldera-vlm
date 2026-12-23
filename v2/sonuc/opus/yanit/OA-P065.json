@@ -1,0 +1,43 @@
+{
+ "kol": "OA",
+ "kod": "P065",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCoQHoFETzfdENb5zg",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021298,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 717,
+  "output_tokens_details": {
+   "thinking_tokens": 553
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 6,
+  "candidates": [
+   {
+    "x": 905,
+    "y": 850,
+    "major": 260,
+    "minor": 230,
+    "angle": 20,
+    "score": 5,
+    "form": "partial_ring",
+    "evidence": "A high arcuate crest on the south side and lower hills to the north and east partly enclose a dissected basin with converging valleys.",
+    "against": "The basin drains through ordinary headwater valleys and looks like an erosional or glacial amphitheatre, with no continuous ring scarp, moat or central dome."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":6,\"candidates\":[{\"x\":905,\"y\":850,\"major\":260,\"minor\":230,\"angle\":20,\"score\":5,\"form\":\"partial_ring\",\"evidence\":\"A high arcuate crest on the south side and lower hills to the north and east partly enclose a dissected basin with converging valleys.\",\"against\":\"The basin drains through ordinary headwater valleys and looks like an erosional or glacial amphitheatre, with no continuous ring scarp, moat or central dome.\"}]}"
+}

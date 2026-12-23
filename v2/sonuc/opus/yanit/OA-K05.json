@@ -1,0 +1,65 @@
+{
+ "kol": "OA",
+ "kod": "K05",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2bsbwMZc6TmxRFTc",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.031648,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1752,
+  "output_tokens_details": {
+   "thinking_tokens": 1244
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 862,
+    "y": 1368,
+    "major": 300,
+    "minor": 255,
+    "angle": 80,
+    "score": 38,
+    "form": "depression",
+    "evidence": "A flat-floored, roughly equant basin about 10 to 12 km across sits high within a volcanic massif, enclosed by steep highlands to the west, a dissected plateau to the north and a radially drained edifice to the southeast, with a narrow outlet to the northeast.",
+    "against": "No continuous arcuate inner scarp is visible, and the flat floor could simply be sediment ponded between separate volcanoes or in a fault-bounded basin."
+   },
+   {
+    "x": 880,
+    "y": 1120,
+    "major": 440,
+    "minor": 330,
+    "angle": 10,
+    "score": 24,
+    "form": "dome_ring",
+    "evidence": "A broad dissected volcanic upland carries high lava domes and coulees on its west and east sides, around a lower plateau, with valleys draining outward to the north and south.",
+    "against": "The interior is a raised, dissected plateau with no moat or bounding ring scarp, so it may be only a cluster of overlapping domes and flows."
+   },
+   {
+    "x": 590,
+    "y": 590,
+    "major": 290,
+    "minor": 190,
+    "angle": 5,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "An isolated massif has a steep, slightly curved south-facing scarp and long north-draining valleys, with low ground on both its north and south sides.",
+    "against": "The nearly straight scarp and northward-tilted surface fit a tilted fault block or eroded volcano better than a collapse rim."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":862,\"y\":1368,\"major\":300,\"minor\":255,\"angle\":80,\"score\":38,\"form\":\"depression\",\"evidence\":\"A flat-floored, roughly equant basin about 10 to 12 km across sits high within a volcanic massif, enclosed by steep highlands to the west, a dissected plateau to the north and a radially drained edifice to the southeast, with a narrow outlet to the northeast.\",\"against\":\"No continuous arcuate inner scarp is visible, and the flat floor could simply be sediment ponded between separate volcanoes or in a fault-bounded basin.\"},{\"x\":880,\"y\":1120,\"major\":440,\"minor\":330,\"angle\":10,\"score\":24,\"form\":\"dome_ring\",\"evidence\":\"A broad dissected volcanic upland carries high lava domes and coulees on its west and east sides, around a lower plateau, with valleys draining outward to the north and south.\",\"against\":\"The interior is a raised, dissected plateau with no moat or bounding ring scarp, so it may be only a cluster of overlapping domes and flows.\"},{\"x\":590,\"y\":590,\"major\":290,\"minor\":190,\"angle\":5,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"An isolated massif has a steep, slightly curved south-facing scarp and long north-draining valleys, with low ground on both its north and south sides.\",\"against\":\"The nearly straight scarp and northward-tilted surface fit a tilted fault block or eroded volcano better than a collapse rim.\"}]}"
+}

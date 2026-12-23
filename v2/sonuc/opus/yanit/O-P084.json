@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P084",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN42W3w6eQLyA3Jc1B",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019338,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 521,
+  "output_tokens_details": {
+   "thinking_tokens": 312
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 1028,
+    "y": 1302,
+    "major": 268,
+    "minor": 220,
+    "angle": 62,
+    "score": 50,
+    "form": "partial_ring",
+    "evidence": "An isolated, near-circular hill mass about 9-10 km across has a curved southern ridge, a narrow arcuate northeast ridge and eastern hills enclosing low interior basins around a high central to northwestern massif.",
+    "against": "The window is dominated by plunging folds and scattered isolated hills, so this could be an eroded intrusive dome with upturned strata; the ring is broken and has no clear outer volcanic flanks."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":1028,\"y\":1302,\"major\":268,\"minor\":220,\"angle\":62,\"score\":50,\"form\":\"partial_ring\",\"evidence\":\"An isolated, near-circular hill mass about 9-10 km across has a curved southern ridge, a narrow arcuate northeast ridge and eastern hills enclosing low interior basins around a high central to northwestern massif.\",\"against\":\"The window is dominated by plunging folds and scattered isolated hills, so this could be an eroded intrusive dome with upturned strata; the ring is broken and has no clear outer volcanic flanks.\"}]}"
+}

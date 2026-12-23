@@ -1,0 +1,143 @@
+{
+ "kol": "V",
+ "kod": "V090",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6sv5fyYhjXpPiX5R59",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025866,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 1201,
+  "output_tokens_details": {
+   "thinking_tokens": 363
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1388,
+    "y": 1188,
+    "diameter": 100,
+    "type": "maar",
+    "score": 82,
+    "evidence": "Circular low rim enclosing moat and central rugged mound"
+   },
+   {
+    "x": 1379,
+    "y": 1185,
+    "diameter": 60,
+    "type": "lava_dome",
+    "score": 77,
+    "evidence": "Steep rough-surfaced mound nested inside circular crater"
+   },
+   {
+    "x": 355,
+    "y": 725,
+    "diameter": 125,
+    "type": "scoria_cone",
+    "score": 76,
+    "evidence": "Steep cone breached northward, feeding thick lobate lava flow"
+   },
+   {
+    "x": 460,
+    "y": 858,
+    "diameter": 135,
+    "type": "lava_dome",
+    "score": 58,
+    "evidence": "Smooth, round, steep-sided isolated bulbous mound"
+   },
+   {
+    "x": 575,
+    "y": 800,
+    "diameter": 240,
+    "type": "lava_dome",
+    "score": 38,
+    "evidence": "High steep massif with radiating ridges, partly eroded"
+   },
+   {
+    "x": 1098,
+    "y": 741,
+    "diameter": 62,
+    "type": "scoria_cone",
+    "score": 60,
+    "evidence": "Small isolated steep cone with notch on plain"
+   },
+   {
+    "x": 1268,
+    "y": 1366,
+    "diameter": 70,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Small isolated conical hill on smooth plain"
+   },
+   {
+    "x": 1212,
+    "y": 1482,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Small steep conical hill, aligned with neighbouring cone"
+   },
+   {
+    "x": 1305,
+    "y": 1069,
+    "diameter": 65,
+    "type": "maar",
+    "score": 36,
+    "evidence": "Rounded flat-floored depression with arcuate rim, near ring"
+   },
+   {
+    "x": 1194,
+    "y": 1040,
+    "diameter": 60,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Small isolated steep hill, elongated and irregular"
+   },
+   {
+    "x": 15,
+    "y": 850,
+    "diameter": 170,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Large smooth steep mound truncated by window edge"
+   },
+   {
+    "x": 377,
+    "y": 592,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small mound rising on lobate lava flow surface"
+   },
+   {
+    "x": 56,
+    "y": 1036,
+    "diameter": 60,
+    "type": "scoria_cone",
+    "score": 24,
+    "evidence": "Small knob atop broad gently sloping upland"
+   },
+   {
+    "x": 1505,
+    "y": 1270,
+    "diameter": 45,
+    "type": "maar",
+    "score": 22,
+    "evidence": "Arcuate steep-walled depression cut by window edge"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1388,\"y\":1188,\"diameter\":100,\"type\":\"maar\",\"score\":82,\"evidence\":\"Circular low rim enclosing moat and central rugged mound\"},{\"x\":1379,\"y\":1185,\"diameter\":60,\"type\":\"lava_dome\",\"score\":77,\"evidence\":\"Steep rough-surfaced mound nested inside circular crater\"},{\"x\":355,\"y\":725,\"diameter\":125,\"type\":\"scoria_cone\",\"score\":76,\"evidence\":\"Steep cone breached northward, feeding thick lobate lava flow\"},{\"x\":460,\"y\":858,\"diameter\":135,\"type\":\"lava_dome\",\"score\":58,\"evidence\":\"Smooth, round, steep-sided isolated bulbous mound\"},{\"x\":575,\"y\":800,\"diameter\":240,\"type\":\"lava_dome\",\"score\":38,\"evidence\":\"High steep massif with radiating ridges, partly eroded\"},{\"x\":1098,\"y\":741,\"diameter\":62,\"type\":\"scoria_cone\",\"score\":60,\"evidence\":\"Small isolated steep cone with notch on plain\"},{\"x\":1268,\"y\":1366,\"diameter\":70,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Small isolated conical hill on smooth plain\"},{\"x\":1212,\"y\":1482,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Small steep conical hill, aligned with neighbouring cone\"},{\"x\":1305,\"y\":1069,\"diameter\":65,\"type\":\"maar\",\"score\":36,\"evidence\":\"Rounded flat-floored depression with arcuate rim, near ring\"},{\"x\":1194,\"y\":1040,\"diameter\":60,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Small isolated steep hill, elongated and irregular\"},{\"x\":15,\"y\":850,\"diameter\":170,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Large smooth steep mound truncated by window edge\"},{\"x\":377,\"y\":592,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small mound rising on lobate lava flow surface\"},{\"x\":56,\"y\":1036,\"diameter\":60,\"type\":\"scoria_cone\",\"score\":24,\"evidence\":\"Small knob atop broad gently sloping upland\"},{\"x\":1505,\"y\":1270,\"diameter\":45,\"type\":\"maar\",\"score\":22,\"evidence\":\"Arcuate steep-walled depression cut by window edge\"}]}"
+}

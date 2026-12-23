@@ -1,0 +1,65 @@
+{
+ "kol": "OA",
+ "kod": "P058",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCoHbogbvz61n7pj6Q",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025398,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1127,
+  "output_tokens_details": {
+   "thinking_tokens": 685
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 505,
+    "y": 345,
+    "major": 300,
+    "minor": 215,
+    "angle": 12,
+    "score": 48,
+    "form": "partial_ring",
+    "evidence": "A sharp arcuate ridge bounds the north and east sides, with a steep inner wall and a curved valley separating it from a broad, raised, dome-like interior block.",
+    "against": "The west and south sides have no clear rim, so river incision into a tilted lava plateau could have produced the arc and the central block."
+   },
+   {
+    "x": 882,
+    "y": 432,
+    "major": 235,
+    "minor": 215,
+    "angle": 80,
+    "score": 32,
+    "form": "partial_ring",
+    "evidence": "Rugged hills curve around the west and north of a low, dissected interior, with a weaker arcuate ridge on the east side.",
+    "against": "The ring is irregular and low in the southeast, and may be an eroded volcanic cone or an erosional amphitheatre opening to the basin."
+   },
+   {
+    "x": 885,
+    "y": 1050,
+    "major": 220,
+    "minor": 190,
+    "angle": 100,
+    "score": 14,
+    "form": "arcuate_drainage",
+    "evidence": "A curved ridge on the west and spurs to the north and south partly enclose a low area with concentric-looking drainage.",
+    "against": "The eastern half is missing beneath flat basin fill, and the curve is consistent with headward erosion or tilted strata at a basin margin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":505,\"y\":345,\"major\":300,\"minor\":215,\"angle\":12,\"score\":48,\"form\":\"partial_ring\",\"evidence\":\"A sharp arcuate ridge bounds the north and east sides, with a steep inner wall and a curved valley separating it from a broad, raised, dome-like interior block.\",\"against\":\"The west and south sides have no clear rim, so river incision into a tilted lava plateau could have produced the arc and the central block.\"},{\"x\":882,\"y\":432,\"major\":235,\"minor\":215,\"angle\":80,\"score\":32,\"form\":\"partial_ring\",\"evidence\":\"Rugged hills curve around the west and north of a low, dissected interior, with a weaker arcuate ridge on the east side.\",\"against\":\"The ring is irregular and low in the southeast, and may be an eroded volcanic cone or an erosional amphitheatre opening to the basin.\"},{\"x\":885,\"y\":1050,\"major\":220,\"minor\":190,\"angle\":100,\"score\":14,\"form\":\"arcuate_drainage\",\"evidence\":\"A curved ridge on the west and spurs to the north and south partly enclose a low area with concentric-looking drainage.\",\"against\":\"The eastern half is missing beneath flat basin fill, and the curve is consistent with headward erosion or tilted strata at a basin margin.\"}]}"
+}

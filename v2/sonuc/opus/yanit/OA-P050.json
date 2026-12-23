@@ -1,0 +1,43 @@
+{
+ "kol": "OA",
+ "kod": "P050",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCocSWx6iLWozjzpiR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.016268,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 214,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 93,
+  "candidates": [
+   {
+    "x": 612,
+    "y": 752,
+    "major": 375,
+    "minor": 215,
+    "angle": 8,
+    "score": 93,
+    "form": "depression",
+    "evidence": "An elliptical, flat-floored summit basin about 15 by 8 km sits on a broad shield-like volcanic massif, enclosed by steep arcuate ridges to the north and south and a raised eastern rim, with many small cones and lobate flows on the flanks.",
+    "against": "The western rim is irregular and partly obscured by missing data and younger constructional peaks, and rift faults trending into the massif could have shaped part of the basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\": 93, \"candidates\": [{\"x\": 612, \"y\": 752, \"major\": 375, \"minor\": 215, \"angle\": 8, \"score\": 93, \"form\": \"depression\", \"evidence\": \"An elliptical, flat-floored summit basin about 15 by 8 km sits on a broad shield-like volcanic massif, enclosed by steep arcuate ridges to the north and south and a raised eastern rim, with many small cones and lobate flows on the flanks.\", \"against\": \"The western rim is irregular and partly obscured by missing data and younger constructional peaks, and rift faults trending into the massif could have shaped part of the basin.\"}]}"
+}

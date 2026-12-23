@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P005",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCoE88ZT3L8GUaPtsw",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023628,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 950,
+  "output_tokens_details": {
+   "thinking_tokens": 617
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 500,
+    "y": 1000,
+    "major": 400,
+    "minor": 320,
+    "angle": 90,
+    "score": 20,
+    "form": "inverted_relief",
+    "evidence": "A smooth, high-standing plateau contrasts with the finely dissected ground around it, has a steep eastern scarp, and is partly wrapped by curving valleys on the south and west.",
+    "against": "There is no closed ring or inward-facing wall, and the smooth slopes with outward drainage fit an eroded shield volcano or lava-capped plateau equally well."
+   },
+   {
+    "x": 960,
+    "y": 1330,
+    "major": 440,
+    "minor": 310,
+    "angle": 10,
+    "score": 9,
+    "form": "arcuate_drainage",
+    "evidence": "Trunk valleys curve around the west and north sides of a rugged high massif, forming a partial annular drainage pattern.",
+    "against": "The interior is ordinary glacially carved ridges and valleys with no distinct fill or rim, so the curves are probably drainage bends around a resistant massif."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":500,\"y\":1000,\"major\":400,\"minor\":320,\"angle\":90,\"score\":20,\"form\":\"inverted_relief\",\"evidence\":\"A smooth, high-standing plateau contrasts with the finely dissected ground around it, has a steep eastern scarp, and is partly wrapped by curving valleys on the south and west.\",\"against\":\"There is no closed ring or inward-facing wall, and the smooth slopes with outward drainage fit an eroded shield volcano or lava-capped plateau equally well.\"},{\"x\":960,\"y\":1330,\"major\":440,\"minor\":310,\"angle\":10,\"score\":9,\"form\":\"arcuate_drainage\",\"evidence\":\"Trunk valleys curve around the west and north sides of a rugged high massif, forming a partial annular drainage pattern.\",\"against\":\"The interior is ordinary glacially carved ridges and valleys with no distinct fill or rim, so the curves are probably drainage bends around a resistant massif.\"}]}"
+}

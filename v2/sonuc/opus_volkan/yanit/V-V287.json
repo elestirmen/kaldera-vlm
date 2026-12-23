@@ -1,0 +1,63 @@
+{
+ "kol": "V",
+ "kod": "V287",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6surnKW657nPvfsff5",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023396,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 954,
+  "output_tokens_details": {
+   "thinking_tokens": 692
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1410,
+    "y": 467,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Isolated, small, symmetric steep cone on smooth slope"
+   },
+   {
+    "x": 1440,
+    "y": 740,
+    "diameter": 210,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Steep-sided high mass with rough, ribbed surface; cut by edge"
+   },
+   {
+    "x": 1465,
+    "y": 1010,
+    "diameter": 130,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Bulbous lobate mound with steep margins and rough surface"
+   },
+   {
+    "x": 940,
+    "y": 210,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 24,
+    "evidence": "Isolated rounded steep hill on plain; no clear crater"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1410,\"y\":467,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Isolated, small, symmetric steep cone on smooth slope\"},{\"x\":1440,\"y\":740,\"diameter\":210,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Steep-sided high mass with rough, ribbed surface; cut by edge\"},{\"x\":1465,\"y\":1010,\"diameter\":130,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Bulbous lobate mound with steep margins and rough surface\"},{\"x\":940,\"y\":210,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":24,\"evidence\":\"Isolated rounded steep hill on plain; no clear crater\"}]}"
+}

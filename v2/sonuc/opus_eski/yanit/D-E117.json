@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E117",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryfW7hJB4TV6E9xDvP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023198,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 907,
+  "output_tokens_details": {
+   "thinking_tokens": 593
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 735,
+    "y": 800,
+    "major": 370,
+    "minor": 290,
+    "angle": 125,
+    "score": 18,
+    "form": "partial_ring",
+    "evidence": "A low, smooth-floored basin about 10 to 13 km across is partly enclosed by dissected hills on the west and a high, steep ridge on the southeast and east.",
+    "against": "The eastern wall is a long, straight, northeast-trending range that continues past the basin, which suggests fault-block or pediment erosion rather than collapse."
+   },
+   {
+    "x": 745,
+    "y": 110,
+    "major": 290,
+    "minor": 240,
+    "angle": 110,
+    "score": 12,
+    "form": "dome_and_moat",
+    "evidence": "A compact, high, radially dissected massif is flanked on its west and east sides by deep valleys that partly encircle it.",
+    "against": "The flanking valleys are fairly straight and continue downstream across fans, with no outer rim, so an uplifted block or pluton is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":735,\"y\":800,\"major\":370,\"minor\":290,\"angle\":125,\"score\":18,\"form\":\"partial_ring\",\"evidence\":\"A low, smooth-floored basin about 10 to 13 km across is partly enclosed by dissected hills on the west and a high, steep ridge on the southeast and east.\",\"against\":\"The eastern wall is a long, straight, northeast-trending range that continues past the basin, which suggests fault-block or pediment erosion rather than collapse.\"},{\"x\":745,\"y\":110,\"major\":290,\"minor\":240,\"angle\":110,\"score\":12,\"form\":\"dome_and_moat\",\"evidence\":\"A compact, high, radially dissected massif is flanked on its west and east sides by deep valleys that partly encircle it.\",\"against\":\"The flanking valleys are fairly straight and continue downstream across fans, with no outer rim, so an uplifted block or pluton is more likely.\"}]}"
+}

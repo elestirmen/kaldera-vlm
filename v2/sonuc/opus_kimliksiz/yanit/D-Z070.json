@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z070",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3dbeifGgmQa2AHqbs",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023024,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 890,
+  "output_tokens_details": {
+   "thinking_tokens": 695
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 17,
+  "candidates": [
+   {
+    "x": 770,
+    "y": 1220,
+    "major": 600,
+    "minor": 500,
+    "angle": 40,
+    "score": 12,
+    "form": "dome_ring",
+    "evidence": "Several steep, rugged lava-dome-like hills near (600,940), (700,1060), (935,1300) and (650,1440) loosely surround a smoother upland, with small tuff-ring-like craters on the east side.",
+    "against": "The domes fit a northwest-southeast alignment better than a ring, no continuous scarp or moat is visible, and straight drainage crosses the area undeflected."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":17,\"candidates\":[{\"x\":770,\"y\":1220,\"major\":600,\"minor\":500,\"angle\":40,\"score\":12,\"form\":\"dome_ring\",\"evidence\":\"Several steep, rugged lava-dome-like hills near (600,940), (700,1060), (935,1300) and (650,1440) loosely surround a smoother upland, with small tuff-ring-like craters on the east side.\",\"against\":\"The domes fit a northwest-southeast alignment better than a ring, no continuous scarp or moat is visible, and straight drainage crosses the area undeflected.\"}]}"
+}

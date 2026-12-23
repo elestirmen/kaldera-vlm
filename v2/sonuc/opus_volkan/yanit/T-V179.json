@@ -1,0 +1,34 @@
+{
+ "kol": "T",
+ "kod": "V179",
+ "parti": "msgbatch_011nAxGkHkMv6CuFwXupxfhB",
+ "ileti": "msg_011CiH7zx6XqjJPNK2896pxS",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.035746,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6418,
+  "output_tokens": 2291,
+  "output_tokens_details": {
+   "thinking_tokens": 2204
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Mount Erciyes (Erciyes Dağı), southwest flank with the Dikkartın dome and lava flow, Kayseri Province",
+  "country": "Turkey",
+  "latitude": 38.483,
+  "longitude": 35.408,
+  "confidence": 80
+ },
+ "ham": "{\"place\":\"Mount Erciyes (Erciyes Dağı), southwest flank with the Dikkartın dome and lava flow, Kayseri Province\",\"country\":\"Turkey\",\"latitude\":38.483,\"longitude\":35.408,\"confidence\":80}"
+}

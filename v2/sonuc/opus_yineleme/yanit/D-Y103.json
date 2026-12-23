@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y103",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqLnbLiZdoefmHtHMp",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027458,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1333,
+  "output_tokens_details": {
+   "thinking_tokens": 1006
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 515,
+    "y": 215,
+    "major": 190,
+    "minor": 135,
+    "angle": 90,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "Two facing high ridges enclose a central north-south valley, while long ridges and smooth fan-like slopes radiate outward to the east and southwest, like a gutted volcanic edifice.",
+    "against": "The central low is a narrow through-going valley aligned with a long linear valley to the south, so fault-guided erosion of a volcano explains it without collapse."
+   },
+   {
+    "x": 715,
+    "y": 850,
+    "major": 220,
+    "minor": 150,
+    "angle": -30,
+    "score": 10,
+    "form": "depression",
+    "evidence": "A locally widened basin with converging streams lies beneath a high arcuate ridge on its east and southeast sides and drains through a narrow outlet to the west.",
+    "against": "The walls are deeply branched and irregular, which fits an erosional amphitheatre at the head of a river catchment better than a collapse rim."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":515,\"y\":215,\"major\":190,\"minor\":135,\"angle\":90,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"Two facing high ridges enclose a central north-south valley, while long ridges and smooth fan-like slopes radiate outward to the east and southwest, like a gutted volcanic edifice.\",\"against\":\"The central low is a narrow through-going valley aligned with a long linear valley to the south, so fault-guided erosion of a volcano explains it without collapse.\"},{\"x\":715,\"y\":850,\"major\":220,\"minor\":150,\"angle\":-30,\"score\":10,\"form\":\"depression\",\"evidence\":\"A locally widened basin with converging streams lies beneath a high arcuate ridge on its east and southeast sides and drains through a narrow outlet to the west.\",\"against\":\"The walls are deeply branched and irregular, which fits an erosional amphitheatre at the head of a river catchment better than a collapse rim.\"}]}"
+}

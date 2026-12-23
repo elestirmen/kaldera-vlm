@@ -1,0 +1,34 @@
+{
+ "kol": "T",
+ "kod": "P069",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCoCe712io4Ejy1fMK",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.016084,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 327,
+  "output_tokens_details": {
+   "thinking_tokens": 246
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Southern Kenya Rift Valley between Mount Longonot and Mount Suswa, south of Lake Naivasha",
+  "country": "Kenya",
+  "latitude": -1.047,
+  "longitude": 36.434,
+  "confidence": 98
+ },
+ "ham": "{\"place\":\"Southern Kenya Rift Valley between Mount Longonot and Mount Suswa, south of Lake Naivasha\",\"country\":\"Kenya\",\"latitude\":-1.047,\"longitude\":36.434,\"confidence\":98}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z079",
+ "parti": "msgbatch_01AjwpUmV1uJ6VL1wKVMr2gD",
+ "ileti": "msg_011CiGYEXbKJRSg1AMSAaqvY",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026598,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1247,
+  "output_tokens_details": {
+   "thinking_tokens": 914
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 455,
+    "y": 580,
+    "major": 350,
+    "minor": 285,
+    "angle": 110,
+    "score": 60,
+    "form": "partial_ring",
+    "evidence": "An east-facing arcuate scarp near (320,650) and a low rim near (300,430) enclose a low floor with steep domes, while dissected sheet-like slopes drain radially outward to the west and northwest.",
+    "against": "The northern and northeastern margin is open and the eastern side is only the foot of an older range, so a fault-bounded basin or eroded shield flank is possible."
+   },
+   {
+    "x": 745,
+    "y": 915,
+    "major": 430,
+    "minor": 350,
+    "angle": 125,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "A steep, concave, southeast-facing range front from (740,760) to (590,1020) partly encloses a low floor with a young cone and lava flows.",
+    "against": "There is no matching rim to the south or east, and the scarp fits a fault, flank collapse or erosional amphitheatre equally well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":455,\"y\":580,\"major\":350,\"minor\":285,\"angle\":110,\"score\":60,\"form\":\"partial_ring\",\"evidence\":\"An east-facing arcuate scarp near (320,650) and a low rim near (300,430) enclose a low floor with steep domes, while dissected sheet-like slopes drain radially outward to the west and northwest.\",\"against\":\"The northern and northeastern margin is open and the eastern side is only the foot of an older range, so a fault-bounded basin or eroded shield flank is possible.\"},{\"x\":745,\"y\":915,\"major\":430,\"minor\":350,\"angle\":125,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"A steep, concave, southeast-facing range front from (740,760) to (590,1020) partly encloses a low floor with a young cone and lava flows.\",\"against\":\"There is no matching rim to the south or east, and the scarp fits a fault, flank collapse or erosional amphitheatre equally well.\"}]}"
+}

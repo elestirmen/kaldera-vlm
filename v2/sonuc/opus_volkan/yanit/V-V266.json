@@ -1,0 +1,39 @@
+{
+ "kol": "V",
+ "kod": "V266",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6sur3BGbStpEkY9YkH",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018496,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 464,
+  "output_tokens_details": {
+   "thinking_tokens": 386
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 872,
+    "y": 300,
+    "diameter": 210,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Smooth steep summit, horseshoe crater breached south, possible flow tongue"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":872,\"y\":300,\"diameter\":210,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Smooth steep summit, horseshoe crater breached south, possible flow tongue\"}]}"
+}

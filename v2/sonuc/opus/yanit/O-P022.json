@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "P022",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN3vYypaitZ6B31m3d",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018748,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 462,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 99,
+  "candidates": [
+   {
+    "x": 966,
+    "y": 532,
+    "major": 560,
+    "minor": 460,
+    "angle": 146,
+    "score": 99,
+    "form": "depression",
+    "evidence": "Large closed flat-floored basin about 20 km across with a nearly continuous scalloped inward-facing scarp, small cones on the floor and outward radial drainage on the outer flanks.",
+    "against": "The northeast rim is low and buried by younger deposits, and rift faults clip the northwest wall."
+   },
+   {
+    "x": 1176,
+    "y": 87,
+    "major": 172,
+    "minor": 160,
+    "angle": 30,
+    "score": 93,
+    "form": "depression",
+    "evidence": "Near-circular steep rim about 6.5 km across encloses a flat floor with a small central cone at the summit of a broad radially drained volcano.",
+    "against": "The floor stands high and is only shallowly enclosed, with a breach on the east side, and the size is close to the 5 km limit."
+   },
+   {
+    "x": 392,
+    "y": 500,
+    "major": 250,
+    "minor": 215,
+    "angle": 80,
+    "score": 40,
+    "form": "dome_and_moat",
+    "evidence": "A dissected central peak is separated from an arcuate western ridge by a curved moat-like valley, on a broad radially drained edifice.",
+    "against": "The western scarp is fairly straight and continues north and south as a rift fault, and no matching eastern rim is visible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\": 99, \"candidates\": [{\"x\": 966, \"y\": 532, \"major\": 560, \"minor\": 460, \"angle\": 146, \"score\": 99, \"form\": \"depression\", \"evidence\": \"Large closed flat-floored basin about 20 km across with a nearly continuous scalloped inward-facing scarp, small cones on the floor and outward radial drainage on the outer flanks.\", \"against\": \"The northeast rim is low and buried by younger deposits, and rift faults clip the northwest wall.\"}, {\"x\": 1176, \"y\": 87, \"major\": 172, \"minor\": 160, \"angle\": 30, \"score\": 93, \"form\": \"depression\", \"evidence\": \"Near-circular steep rim about 6.5 km across encloses a flat floor with a small central cone at the summit of a broad radially drained volcano.\", \"against\": \"The floor stands high and is only shallowly enclosed, with a breach on the east side, and the size is close to the 5 km limit.\"}, {\"x\": 392, \"y\": 500, \"major\": 250, \"minor\": 215, \"angle\": 80, \"score\": 40, \"form\": \"dome_and_moat\", \"evidence\": \"A dissected central peak is separated from an arcuate western ridge by a curved moat-like valley, on a broad radially drained edifice.\", \"against\": \"The western scarp is fairly straight and continues north and south as a rift fault, and no matching eastern rim is visible.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P066",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN42zquFFtoD29nU9a",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022628,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 850,
+  "output_tokens_details": {
+   "thinking_tokens": 531
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 1122,
+    "y": 2,
+    "major": 128,
+    "minor": 112,
+    "angle": 0,
+    "score": 50,
+    "form": "partial_ring",
+    "evidence": "A sharp, high arcuate rim encloses a lower floor at the top edge, with a smooth constructional apron sloping away to the south, like a summit collapse on a volcanic edifice.",
+    "against": "Only the southern half is visible, and the rim is only about 5 km across, so it could be a large summit crater or an eroded cone breached to the north."
+   },
+   {
+    "x": 580,
+    "y": 350,
+    "major": 225,
+    "minor": 205,
+    "angle": 70,
+    "score": 12,
+    "form": "dome_and_moat",
+    "evidence": "An isolated rugged central high is surrounded by lower ground, with valleys curving around its northern, eastern and southern sides.",
+    "against": "There is no inward-facing outer scarp or ring of hills, so a single eroded cone or intrusion deflecting drainage explains it better."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":1122,\"y\":2,\"major\":128,\"minor\":112,\"angle\":0,\"score\":50,\"form\":\"partial_ring\",\"evidence\":\"A sharp, high arcuate rim encloses a lower floor at the top edge, with a smooth constructional apron sloping away to the south, like a summit collapse on a volcanic edifice.\",\"against\":\"Only the southern half is visible, and the rim is only about 5 km across, so it could be a large summit crater or an eroded cone breached to the north.\"},{\"x\":580,\"y\":350,\"major\":225,\"minor\":205,\"angle\":70,\"score\":12,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated rugged central high is surrounded by lower ground, with valleys curving around its northern, eastern and southern sides.\",\"against\":\"There is no inward-facing outer scarp or ring of hills, so a single eroded cone or intrusion deflecting drainage explains it better.\"}]}"
+}

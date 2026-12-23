@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y086",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzDEZbdz15XaKr9HX",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023258,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 913,
+  "output_tokens_details": {
+   "thinking_tokens": 735
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 455,
+    "y": 1275,
+    "major": 390,
+    "minor": 290,
+    "angle": 15,
+    "score": 10,
+    "form": "arcuate_drainage",
+    "evidence": "A high massif with radial spurs is partly wrapped on its north and east sides by deeply cut, curving valleys that could mark an eroded moat.",
+    "against": "The valleys are branching and fairly straight, with no inward-facing scarp or closed ring, so ordinary dissection of a volcanic or intrusive highland explains them better."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":455,\"y\":1275,\"major\":390,\"minor\":290,\"angle\":15,\"score\":10,\"form\":\"arcuate_drainage\",\"evidence\":\"A high massif with radial spurs is partly wrapped on its north and east sides by deeply cut, curving valleys that could mark an eroded moat.\",\"against\":\"The valleys are branching and fairly straight, with no inward-facing scarp or closed ring, so ordinary dissection of a volcanic or intrusive highland explains them better.\"}]}"
+}

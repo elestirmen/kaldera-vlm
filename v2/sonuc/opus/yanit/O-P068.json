@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P068",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkDiYEk12S7wQ1LkR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025388,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1126,
+  "output_tokens_details": {
+   "thinking_tokens": 787
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 45,
+  "candidates": [
+   {
+    "x": 1195,
+    "y": 1265,
+    "major": 270,
+    "minor": 210,
+    "angle": -20,
+    "score": 43,
+    "form": "partial_ring",
+    "evidence": "A steep arcuate scarp cuts the summit of a broad, gently sloping volcanic edifice on its north and east sides, enclosing a deep curved valley around an interior dissected high and opening to the southwest.",
+    "against": "The southern rim is missing and the hollow narrows into a river valley, so headward erosion or flank collapse of a dissected volcano could explain it."
+   },
+   {
+    "x": 1345,
+    "y": 425,
+    "major": 135,
+    "minor": 115,
+    "angle": 60,
+    "score": 24,
+    "form": "depression",
+    "evidence": "A sharp, smooth crescent-shaped wall encloses a summit hollow with small interior mounds on a fresh-looking volcanic cone.",
+    "against": "It is open to the east with hummocky ground downslope and is only about 4 to 5 km wide, which fits a sector-collapse scar better than a caldera."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":45,\"candidates\":[{\"x\":1195,\"y\":1265,\"major\":270,\"minor\":210,\"angle\":-20,\"score\":43,\"form\":\"partial_ring\",\"evidence\":\"A steep arcuate scarp cuts the summit of a broad, gently sloping volcanic edifice on its north and east sides, enclosing a deep curved valley around an interior dissected high and opening to the southwest.\",\"against\":\"The southern rim is missing and the hollow narrows into a river valley, so headward erosion or flank collapse of a dissected volcano could explain it.\"},{\"x\":1345,\"y\":425,\"major\":135,\"minor\":115,\"angle\":60,\"score\":24,\"form\":\"depression\",\"evidence\":\"A sharp, smooth crescent-shaped wall encloses a summit hollow with small interior mounds on a fresh-looking volcanic cone.\",\"against\":\"It is open to the east with hummocky ground downslope and is only about 4 to 5 km wide, which fits a sector-collapse scar better than a caldera.\"}]}"
+}

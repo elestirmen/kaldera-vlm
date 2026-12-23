@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "Z029",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3fdw9sBbnfQPo5c6C",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024844,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1072,
+  "output_tokens_details": {
+   "thinking_tokens": 609
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 32,
+  "candidates": [
+   {
+    "x": 715,
+    "y": 925,
+    "major": 350,
+    "minor": 260,
+    "angle": -10,
+    "score": 29,
+    "form": "depression",
+    "evidence": "A deep basin with steep inner walls sits at the centre of a strongly radially dissected volcanic massif, enclosed by curved ridges to the north, east and south and breached to the west.",
+    "against": "The floor is a branching V-shaped valley with no flat fill or moat, and the size is marginal, so an erosional amphitheatre enlarged from a summit crater is more likely."
+   },
+   {
+    "x": 45,
+    "y": 870,
+    "major": 350,
+    "minor": 230,
+    "angle": -70,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "A scalloped arcuate scarp bounds a relatively flat, high-standing floor on the north and east, with a steep ridge closing the southern side.",
+    "against": "The structure is cut off by the window edge, its visible part is under 5 km across, and it may be a ponded lava field or a small summit crater."
+   },
+   {
+    "x": 1360,
+    "y": 505,
+    "major": 400,
+    "minor": 310,
+    "angle": 15,
+    "score": 17,
+    "form": "depression",
+    "evidence": "High curved divides surround a deep basin whose tributaries converge and drain through a single western outlet.",
+    "against": "Dendritic valleys, internal spurs and sharp headwalls with no preserved floor point to headward erosion between coalesced volcanic edifices."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":32,\"candidates\":[{\"x\":715,\"y\":925,\"major\":350,\"minor\":260,\"angle\":-10,\"score\":29,\"form\":\"depression\",\"evidence\":\"A deep basin with steep inner walls sits at the centre of a strongly radially dissected volcanic massif, enclosed by curved ridges to the north, east and south and breached to the west.\",\"against\":\"The floor is a branching V-shaped valley with no flat fill or moat, and the size is marginal, so an erosional amphitheatre enlarged from a summit crater is more likely.\"},{\"x\":45,\"y\":870,\"major\":350,\"minor\":230,\"angle\":-70,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"A scalloped arcuate scarp bounds a relatively flat, high-standing floor on the north and east, with a steep ridge closing the southern side.\",\"against\":\"The structure is cut off by the window edge, its visible part is under 5 km across, and it may be a ponded lava field or a small summit crater.\"},{\"x\":1360,\"y\":505,\"major\":400,\"minor\":310,\"angle\":15,\"score\":17,\"form\":\"depression\",\"evidence\":\"High curved divides surround a deep basin whose tributaries converge and drain through a single western outlet.\",\"against\":\"Dendritic valleys, internal spurs and sharp headwalls with no preserved floor point to headward erosion between coalesced volcanic edifices.\"}]}"
+}

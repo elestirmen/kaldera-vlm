@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E172",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYbcWFHXaaS2ZwoMS",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024228,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1010,
+  "output_tokens_details": {
+   "thinking_tokens": 676
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": -28,
+    "y": 880,
+    "major": 170,
+    "minor": 155,
+    "angle": 90,
+    "score": 62,
+    "form": "depression",
+    "evidence": "At the left edge, a steep, smoothly curved inner wall encloses a deep flat-floored depression at the top of a large, radially gullied volcanic edifice, and the arc projects to about 5.5 to 6 km across.",
+    "against": "Only the eastern part of the rim lies in the window, so the diameter is extrapolated and it could be a smaller summit crater or an eroded valley head."
+   },
+   {
+    "x": 1062,
+    "y": 1360,
+    "major": 190,
+    "minor": 170,
+    "angle": 30,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "A subcircular upland about 6 km wide has a curved western ridge, an inner arcuate low and a drainage that bends around its eastern side.",
+    "against": "It sits among strongly curved, banded ridges that look like folded basement, with no volcanic flanks or continuous collapse wall."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":-28,\"y\":880,\"major\":170,\"minor\":155,\"angle\":90,\"score\":62,\"form\":\"depression\",\"evidence\":\"At the left edge, a steep, smoothly curved inner wall encloses a deep flat-floored depression at the top of a large, radially gullied volcanic edifice, and the arc projects to about 5.5 to 6 km across.\",\"against\":\"Only the eastern part of the rim lies in the window, so the diameter is extrapolated and it could be a smaller summit crater or an eroded valley head.\"},{\"x\":1062,\"y\":1360,\"major\":190,\"minor\":170,\"angle\":30,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"A subcircular upland about 6 km wide has a curved western ridge, an inner arcuate low and a drainage that bends around its eastern side.\",\"against\":\"It sits among strongly curved, banded ridges that look like folded basement, with no volcanic flanks or continuous collapse wall.\"}]}"
+}

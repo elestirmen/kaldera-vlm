@@ -1,0 +1,135 @@
+﻿saha,kod,ad,tur,grup,ma,ozgun,kimliksiz,isabet,genislik_km,ozgun_hata_km,kimliksiz_hata_km,kimliksiz_yer,guven
+K066,P001,Timber Mountain,P,G3,11.6,72,,,94.2,0.7,0.5,"Timber Mountain caldera, Nevada Test Site (Nevada National Security Site), with Yucca Flat, Pahute Mesa and Yucca Mountain, Nye County, Nevada",96
+K058,P002,Amealco,C,G3,4.7,50,24.0,False,34.2,1.0,54.7,"Trans-Mexican Volcanic Belt, Aculco–Amealco area",7
+K062,P003,Amazcala,C,G3,6.949999999999999,14,36.0,False,42.5,3.1,19.2,"Michoacán-Guanajuato volcanic field, Zacapu-Cuitzeo area (Trans-Mexican Volcanic Belt)",9
+K024,P004,Crater Lake,P,G1,0.0077,97,98.0,True,35.3,0.1,0.0,"Crater Lake (Mount Mazama caldera), Oregon, with the view rotated so north is not up",97
+K077,P005,Uncompahgre,P,G4,28.5,20,17.0,False,61.0,0.6,10628.4,"Southern slope of the Greater Caucasus, Aragvi valley and Keli Highland region",4
+K017,P006,Deriba ,C,G1,0.004,62,32.0,False,24.0,1140.8,1771.6,"Todra volcanic field, southern Aïr Mountains",22
+K044,P007,Akan,P,G2,0.185,93,93.0,False,59.7,0.8,0.2,"Akan volcanic area (Mount Meakan, Lake Akan and Mount Oakan), eastern Hokkaido, shown rotated with south up",95
+K049,P008,Chacana,C,G2,0.5,24,27.0,False,100.0,0.5,1.3,"Chimborazo and Carihuairazo volcanoes, Riobamba basin, Ecuadorian Andes (window appears rotated, west roughly up)",93
+K015,P009,Aso  IV (fourth cycle),P,G1,0.047,99,99.0,True,76.8,0.1,0.4,"Mount Aso caldera, Kyushu (window rotated, with west at the top)",97
+K004,P010,Mashu,C,G1,0.0085,4,12.0,False,24.0,1.0,16.0,"Saru River valley and Hidaka foothills, Hokkaido",7
+K046,P011,Long Valley,P,G2,0.73,96,93.0,True,61.6,0.8,0.2,"Long Valley Caldera and Mammoth Lakes area, eastern Sierra Nevada, California",96
+K089,P012,Eagle Mountains,C,G4,36.5,14,14.0,False,28.0,13.4,9541.3,Saharan Atlas fold ridges,4
+K087,P013,Paisano Pass,C,G4,36.0,22,36.0,False,24.0,381.7,11508.9,"Isolated desert massif with pediments and dissected basins, Gobi Desert (Ömnögovi region)",6
+K061,P014,Cerro Panizos,P,G3,6.7,84,68.0,True,53.1,7.6,305.2,"Los Frailes volcanic plateau (Cordillera de los Frailes), Potosí",8
+K030,P015,Los Humeros,C,G2,0.46,7,4.0,False,63.4,2.2,9852.2,"Ziban mountains and Hodna basin margin, western Aurès foreland (tentative guess)",3
+K088,P016,Tomochic,C,G4,36.0,36,36.0,True,54.2,125.1,226.2,"Sierra Madre Occidental plateau and barrancas, western Durango",9
+K044,P017,Akan,C,G2,0.185,36,36.0,False,59.7,1.7,7923.2,"Intermontane basin and dissected mountains, eastern Anatolia (Bingöl area)",3
+K058,P018,Amealco,P,G3,4.7,96,95.0,True,34.2,0.1,9.3,"Amealco caldera region, Trans-Mexican Volcanic Belt",8
+K006,P019,Villarrica,C,G1,0.013949999999999999,10,17.0,True,24.0,0.7,1024.8,"Upper Baker River area, southwest of Lago Bertrand, Aysén, Patagonian Andes",6
+K083,P020,Pine Canyon,C,G4,33.0,5,7.0,False,24.0,13387.3,13289.4,"Fold ridges and alluvial plain in the Loralai region, Sulaiman fold belt, Balochistan",12
+K077,P021,Uncompahgre,C,G4,28.5,24,36.0,False,61.0,1.8,10834.3,"Eastern Kungey Alatau and Kegen basin, northern Tian Shan",4
+K042,P022,Ngorongoro,P,G2,2.14,99,98.0,True,52.2,1.0,1.7,"Ngorongoro Crater, Crater Highlands (window appears rotated, with Olmoti, Loolmalasin and Oldeani volcanoes around it)",93
+K019,P023,Taupo,P,G1,0.0265,84,72.0,False,64.0,0.2,1.4,"Lake Taupo, Taupo Volcanic Zone, North Island (window appears transposed, with north to the right and east at the top)",95
+K015,P024,Aso  IV (fourth cycle),C,G1,0.047,42,50.0,False,76.8,1.3,0.5,"Southeastern Kyushu Mountains near Saito/Nishimera, Miyazaki Prefecture, Kyushu (window appears rotated 180°, with the Kirishima volcanoes at upper right, the Miyazaki Plain at upper left and the Hitoyoshi Basin at right)",96
+K076,P025,Nogal Canyon,C,G4,28.4,33,30.0,False,53.6,1.6,11333.5,"Volcanic plateau north of the Bingöl Mountains, Eastern Anatolia",4
+K081,P026,Borovitsa,C,G4,32.5,27,6.0,False,62.0,1.9,7056.9,"Yuxian–Guangling basin (Huliu River valley), between the Sanggan River basin and the Taihang/Xiaowutai ranges",10
+K036,P027,Corbetti,P,G2,0.5,96,84.0,True,38.2,0.5,3.3,"Corbetti Caldera and Lake Hawassa (Awasa), Main Ethiopian Rift",88
+K088,P028,Tomochic,P,G4,36.0,28,36.0,False,54.2,1604.1,4409.4,"Upper Patía basin and Colombian Massif, south of Popayán, Cauca",5
+K028,P029,Okataina II,P,G1,0.062,93,93.0,True,81.4,0.4,0.9,"Okataina Volcanic Centre / Mount Tarawera and the Rotorua Lakes, Bay of Plenty (window appears mirrored/rotated)",96
+K051,P030,Kulshan,P,G2,1.15,24,12.0,False,24.0,0.3,11448.0,"Volcán Macá area, Aysén Region (Northern Patagonian Andes)",6
+K051,P031,Kulshan,C,G2,1.15,12,17.0,False,24.0,2.0,2.8,"Botanie Valley and the Clear Range between the Fraser and Thompson rivers, north of Lytton and west of Spences Bridge, British Columbia",84
+K056,P032,Acoculco,P,G2,0.97,50,50.0,True,48.0,0.7,269.6,"Volcanic highland at the dissected southern margin of the Trans-Mexican Volcanic Belt, eastern Michoacán (tentative guess)",4
+K055,P033,Chalupas,C,G2,0.211,27,14.0,True,47.6,0.8,17176.9,"Yalong River basin, Hengduan Mountains, southwestern Sichuan",4
+K043,P034,Miravalles,C,G2,0.5,8,36.0,False,48.4,0.4,16321.9,"Western flank of Mount Apo and the Cotabato plain, Mindanao",4
+K046,P035,Long Valley,C,G2,0.73,12,50.0,True,61.6,0.8,0.4,"Bodie Hills, between Bridgeport Valley, Mono Lake and the Wassuk Range (California-Nevada border)",95
+K084,P036,Grizzly Peak,P,G4,34.0,42,30.0,False,54.4,7233.3,3072.7,"Selwyn Mountains near Macmillan Pass, Yukon–Northwest Territories border",9
+K017,P037,Deriba ,P,G1,0.004,98,97.0,True,24.0,1.2,1.7,"Deriba Caldera, Jebel Marra (Marrah Mountains), Darfur",62
+K069,P038,Mc Dermitt caldera complex,C,G3,15.7,15,42.0,False,100.0,0.4,11614.3,"Basin-and-range terrain of the Urumieh-Dokhtar belt, Golpayegan-Delijan area (tentative guess)",4
+K042,P039,Ngorongoro,C,G2,2.14,7,6.0,False,52.2,4.9,12659.1,"Richardson Mountains / Aklavik Range, western edge of the Mackenzie Delta",14
+K075,P040,South River,P,G4,27.38,95,92.0,False,54.4,0.4,0.6,"Rio Grande valley between Creede (Snowshoe Mountain / Creede caldera), Wagon Wheel Gap and South Fork, San Juan Mountains, Colorado",90
+K010,P041,Wakamiko,P,G1,0.025,95,86.0,False,24.0,0.2,0.4,"Sakurajima volcano, Kagoshima Bay (Aira Caldera), Kyushu; window appears rotated with west at the top",96
+K073,P042,Cochetopa Park,C,G4,26.9,46,30.0,False,81.7,0.7,0.9,"Cheesman Reservoir area, South Platte River canyon, southern Front Range / Pike National Forest, Colorado (window appears mirrored and slightly rotated)",94
+K053,P043,Cordillera Nevada,P,G2,0.15,77,77.0,True,26.0,0.5,7.8,"Cordón Caulle and Cordillera Nevada caldera, Puyehue-Cordón Caulle volcanic complex",96
+K005,P044,Towada I,C,G1,0.01334,18,12.0,False,35.5,0.4,471.2,"Sorachi River valley between Ashibetsu and the Furano Basin, Hokkaido",12
+K075,P045,South River,C,G4,27.38,24,34.0,False,54.4,0.8,0.7,"West Elk Mountains and Ohio Creek valley, north-west of Gunnison, Colorado (window appears rotated, with south toward the upper right)",93
+K070,P046,Mount Belknap,P,G3,19.0,50,60.0,True,52.9,2.0,1.7,"Tushar Mountains, Utah (between Beaver, Cove Fort and Marysvale)",90
+K029,P047,Ranau,C,G2,0.55,30,32.0,False,67.6,0.5,324.7,"Mount Kerinci, Barisan Mountains, Sumatra",4
+K047,P048,Ohakuri,C,G2,0.24,22,30.0,True,28.4,1.0,11126.0,Central Oregon Coast Range (Siuslaw–Umpqua headwaters),8
+K043,P049,Miravalles,P,G2,0.5,85,86.0,True,48.4,1.3,0.6,"Miravalles Volcano and Guayabo caldera, Cordillera de Guanacaste (between Tenorio and Rincón de la Vieja; image appears mirrored east-west)",93
+K034,P050,Medicine Lake,P,G2,0.21,93,88.0,False,27.7,0.1,12.1,"Medicine Lake Volcano, California",12
+K082,P051,Chinati Mountains Caldera ,C,G4,32.5,14,52.0,False,94.6,10.5,22.4,"Basin-and-range terrain near Chihuahua and Aldama, Chihuahua state",8
+K073,P052,Cochetopa Park,P,G4,26.9,42,74.0,True,81.7,66.0,10806.1,"Bingöl Mountains area, Eastern Anatolia (low-confidence guess)",3
+K060,P053,Guacha,C,G3,5.9,6,7.0,False,72.0,103.7,54.1,"Eastern Cordillera and Altiplano margin near Tupiza, southern Bolivia (uncertain guess)",4
+K084,P054,Grizzly Peak,C,G4,34.0,30,6.0,False,54.4,0.4,8518.7,"Lower Engadine, Zernez area (Central Alps)",3
+K063,P055,Pastos Grandes,P,G3,8.0,57,72.0,True,100.0,0.4,11.0,"Western Cordillera volcanic highlands near Pastos Grandes, Sud Lípez (Altiplano-Puna)",22
+K047,P056,Ohakuri,P,G2,0.24,50,50.0,False,28.4,1.1,2.0,"Atiamuri, Waikato River, between the Mamaku Plateau/Horohoro and the Maroa domes, Taupō Volcanic Zone",90
+K053,P057,Cordillera Nevada,C,G2,0.15,32,8.0,False,26.0,141.9,448.2,"Glaciated valleys and outwash plain in the Aysén region, Patagonian Andes",3
+K039,P058,Emi Koussi,C,G2,1.32,50,72.0,False,52.5,1007.4,105.2,"Tarso Mouskorbé / Tarso Aozi area, eastern Tibesti Mountains",57
+K081,P059,Borovitsa,P,G4,32.5,50,20.0,False,62.0,1.0,545.3,"Northern Menteşe Mountains, Aydın region (low-confidence guess)",3
+K079,P060,Gila Cliff Dwellings,P,G4,29.5,42,42.0,False,69.7,11380.8,11194.5,"Upper Kura valley and Borjomi gorge region, Lesser Caucasus (Samtskhe-Javakheti)",6
+K052,P061,Vico,C,G2,0.1505,4,10.0,False,25.6,1.1,9447.5,"Babame River valley and Gojome, east of the Hachirogata polder, Akita Prefecture",42
+K025,P062,Somma-Vesuvius III,C,G1,0.0034,30,24.0,False,24.0,1.3,12059.5,"Petorca River valley at the Estero Las Palmas confluence near Pedegua, north of Cabildo, Valparaíso Region",66
+K036,P063,Corbetti,C,G2,0.5,42,12.0,False,38.2,0.3,5222.0,"Upper Sebou gorges, Middle Atlas near Sefrou",4
+K085,P064,Tilzapotla,P,G4,34.5,62,15.0,True,86.3,1.3,12309.8,Eastern Anatolian highlands (upper Euphrates region),4
+K086,P065,Bonanza,C,G4,34.6,6,17.0,False,38.4,1.9,4984.6,"Upper Magdalena Valley foothills, Tolima (Ortega–San Luis area)",6
+K065,P066,Pairique,C,G3,11.5,50,38.0,False,26.8,14.1,7718.8,"Huerfano Park and Sangre de Cristo foothills, Colorado",6
+K040,P067,Newberry,P,G2,0.4,97,97.0,False,27.6,0.6,2.5,"Newberry Volcano (south flank and caldera with Paulina Lake and East Lake), Oregon; the window appears transposed, with east at the top",91
+K029,P068,Ranau,P,G2,0.55,45,42.0,False,67.6,3.6,53.5,"Barisan Mountains and Bengkulu coast, Sumatra (tentative guess)",4
+K041,P069,Suswa,P,G2,0.24,97,98.0,True,25.8,0.2,3.3,"Mount Suswa (Ol Doinyo Onyoke) volcano, double caldera with ring trench and island block, southern Kenya Rift Valley",96
+K034,P070,Medicine Lake,C,G2,0.21,12,6.0,False,27.7,1.5,9427.7,Habra–Mina plains and Mostaganem plateau margin (tentative),3
+K030,P071,Los Humeros,P,G2,0.46,93,93.0,True,63.4,0.1,3.2,"Los Humeros caldera, Puebla/Veracruz, eastern Trans-Mexican Volcanic Belt (window appears mirrored east-west, with Cofre de Perote at lower left)",93
+K038,P072,"Tengger, Ngadisari",C,G2,0.152,36,50.0,False,53.0,0.1,0.3,"Iyang-Argapura (Argopuro) volcanic massif, East Java, with Lamongan volcano and its maars near the corner (window appears rotated from north-up)",90
+K063,P073,Pastos Grandes,C,G3,8.0,36,62.0,False,100.0,1622.3,6006.3,"Trans-Mexican Volcanic Belt, northern Michoacán / Querétaro highlands",4
+K056,P074,Acoculco,C,G2,0.97,22,14.0,True,48.0,0.7,12556.5,"Eastern Taurus Mountains, Hakkari region",4
+K040,P075,Newberry,C,G2,0.4,30,50.0,False,27.6,1.2,3217.5,"Acambay graben and surrounding volcanic highlands, Trans-Mexican Volcanic Belt",8
+K062,P076,Amazcala,P,G3,6.949999999999999,62,24.0,True,42.5,0.4,36.7,"San Juan del Río plain and surrounding volcanic hills, Querétaro, central Mexican Plateau",6
+K038,P077,"Tengger, Ngadisari",P,G2,0.152,97,97.0,True,53.0,0.6,0.1,"Tengger Caldera (Bromo) and Semeru volcano, East Java",95
+K074,P078,Turkey Creek,C,G4,26.9,30,22.0,True,73.5,10.0,154.7,"Galiuro–Winchester Mountains between the San Pedro Valley and Willcox Playa, Arizona",6
+K031,P079,Gadamsa,P,G2,0.2,97,97.0,True,31.7,1.0,1.7,"Gedemsa caldera and Lake Koka, Main Ethiopian Rift (view appears mirrored and rotated)",90
+K071,P080,Kari Kari,P,G3,20.0,14,66.0,True,66.1,0.2,18016.5,"Nianbaoyuze (Nyenbo Yurtse) massif, eastern Tibetan Plateau",12
+K071,P081,Kari Kari,C,G3,20.0,14,10.0,False,66.1,4.4,12680.6,"Fault-controlled valley and dissected plateau basins, Eastern Anatolia (Malatya-Ovacik fault region)",4
+K032,P082,Roccamonfina,P,G2,0.385,97,96.0,True,24.0,0.5,0.9,"Roccamonfina volcano, northern Campania (window appears vertically flipped, with Monte Camino, Monte Cesima and the Presenzano reservoirs to the north)",93
+K080,P083,Platoro,P,G4,29.5,36,38.0,True,64.8,1.4,6924.4,"Eastern foothills of the Sredinny Range and Central Kamchatka Depression, Kamchatka",12
+K078,P084,Santana,C,G4,28.5,50,58.0,False,100.0,2.2,11597.8,Eastern Anatolian volcanic plateau and fold belt (tentative guess),4
+K072,P085,Elevenmile Canyon,P,G4,24.5,32,6.0,False,59.4,7.7,9844.8,Gobi Altai ranges and intermontane basins,6
+K055,P086,Chalupas,P,G2,0.211,85,90.0,True,47.6,0.1,7.7,"Chalupas caldera with Quilindaña volcano, south-southeast of Cotopaxi",96
+K089,P087,Eagle Mountains,P,G4,36.5,9,10.0,False,28.0,0.4,11347.0,"Aj Bogd Uul massif, Gobi-Altai",12
+K068,P088,Kane Spring Wash,P,G3,14.0,22,22.0,False,51.1,4.7,10963.4,"Charyn–Shelek river region, northern Tien Shan",6
+K074,P089,Turkey Creek,P,G4,26.9,24,23.0,False,73.5,12734.5,2.8,"Chiricahua Mountains, Cochise County, Arizona (with Sulphur Springs Valley, Swisshelm Mountains and San Bernardino volcanic field)",88
+K083,P090,Pine Canyon,P,G4,33.0,36,46.0,True,24.0,6.8,1369.6,"Kingston Range, Mojave Desert, California",6
+K049,P091,Chacana,P,G2,0.5,66,62.0,True,100.0,1.1,1.4,"Quito–Guayllabamba basin, northern Ecuadorian Andes (Pichincha, Cotopaxi, Antisana, Cayambe, Mojanda; view appears mirrored and rotated)",95
+K024,P092,Crater Lake,C,G1,0.0077,42,24.0,False,35.3,0.3,10298.0,"Zhinvali Reservoir area, Aragvi valley, southern Greater Caucasus (tentative guess)",4
+K019,P093,Taupo,C,G1,0.0265,24,33.0,False,64.0,0.5,3.3,"Southeast of Mount Ruapehu: Waiouru, Ohakune and Taihape area, Central Plateau, North Island (window appears rotated, with east at the top)",93
+K032,P094,Roccamonfina,C,G2,0.385,88,10.0,False,24.0,0.7,9581.8,"River valley and dissected foothills below a snow-country mountain range, possibly the Mogami River area, Yamagata, Tohoku",4
+K070,P095,Mount Belknap,C,G3,19.0,42,6.0,False,52.9,0.7,424.9,"Southwestern San Juan Mountains foothills near Pagosa Springs, Colorado",4
+K004,P096,Mashu,P,G1,0.0085,98,98.0,True,24.0,1.1,0.8,"Lake Mashu caldera and Kamuinupuri (Mount Mashu), eastern Hokkaido (window appears rotated about 180 degrees)",95
+K065,P097,Pairique,P,G3,11.5,50,42.0,False,26.8,799.3,61.2,"Cerro Guacha caldera resurgent dome area, Altiplano-Puna volcanic complex",8
+K087,P098,Paisano Pass,P,G4,36.0,36,42.0,False,24.0,15324.0,958.5,"El Arco area, central Baja California peninsula (peninsular divide above the Vizcaíno Desert)",42
+K020,P099,Narugo,P,G1,0.000837,90,77.0,True,24.0,0.8,0.9,"Naruko volcano (Katanuma crater lake), Naruko Gorge and Onikobe caldera, Osaki, Miyagi Prefecture (window appears mirrored north-south)",93
+K020,P100,Narugo,C,G1,0.000837,34,10.0,False,24.0,0.5,5.0,"Abukuma River valley and western Abukuma Highlands, near Nihonmatsu, Fukushima",6
+K072,P101,Elevenmile Canyon,C,G4,24.5,14,22.0,False,59.4,2.7,21.5,"Black Rock Desert region (Lake Lahontan basin), northwestern Nevada",6
+K086,P102,Bonanza,P,G4,34.6,46,36.0,False,38.4,2.0,10837.9,"Mountain front and alluvial basin, possibly in Anatolia (uncertain)",3
+K035,P103,Copahue,C,G2,0.5,20,14.0,False,26.9,1.6,18437.9,"Eastern Nyenchen Tanglha Mountains, near Lhari / Gongbo'gyamda, Tibet",14
+K031,P104,Gadamsa,C,G2,0.2,30,4.0,False,31.7,6779.5,1979.1,"Western piedmont of Jebel Marra, near Zalingei, Darfur",8
+K018,P105,Prahu,C,G1,0.0196875,46,32.0,False,24.0,0.6,42.1,"Volcanic highlands on the edge of the Bandung Basin, West Java",7
+K061,P106,Cerro Panizos,C,G3,6.7,42,42.0,False,53.1,0.9,233.5,Western Cordillera volcanic complex on the Altiplano margin (Isluga–Cabaray area),8
+K045,P107,Narioka,C,G2,1.5,22,50.0,False,30.0,0.3,1.5,"Mogami River gorge between the Nagai Basin and Asahi town, with the Asahi Mountains to the west and Mt. Shirataka to the east, Yamagata Prefecture (window appears mirrored and rotated)",88
+K080,P108,Platoro,C,G4,29.5,6,6.0,False,64.8,1.0,1.4,"Southern foothills of the La Plata Mountains near Hesperus, between Durango and Mesa Verde, Colorado (window appears rotated from north-up)",88
+K041,P109,Suswa,C,G2,0.24,42,27.0,False,25.8,1077.8,3376.7,"Otjipatera Mountains / Swakop River area near Otjimbingwe, Erongo Region",14
+K052,P110,Vico,P,G2,0.1505,97,98.0,True,25.6,0.4,2.1,"Lago di Vico caldera with Monte Venere and Monte Cimino (Cimini Hills, Lazio); the window appears mirrored/rotated",90
+K076,P111,Nogal Canyon,P,G4,28.4,14,20.0,False,53.6,0.7,12633.3,"Musa Qala - Baghran foothills, northern Helmand",4
+K054,P112,Diamante,C,G2,0.47,12,14.0,False,55.9,16410.2,18660.5,"Kangri Garpo ranges, Medog–Zayul area, southeastern Tibet",6
+K006,P113,Villarrica,P,G1,0.013949999999999999,62,66.0,False,24.0,0.2,16026.2,"Opala volcano, southern Kamchatka",17
+K025,P114,Somma-Vesuvius III,P,G1,0.0034,90,82.0,True,24.0,0.2,0.3,"Mount Vesuvius and Monte Somma, Bay of Naples (window rotated, centred near Torre del Greco)",97
+K082,P115,Chinati Mountains Caldera ,P,G4,32.5,36,50.0,False,94.6,2.1,8269.5,"Neuquén Basin fold belt and Andean foreland, northern Patagonia",4
+K028,P116,Okataina II,C,G1,0.062,42,22.0,False,81.4,14678.9,7284.8,"Eastern Mindanao coast, Surigao del Sur (tentative guess)",3
+K037,P117,Kakuto,C,G2,0.11,22,14.0,True,41.3,0.6,0.7,"Asakura area, Chikugo River plain with the Minou Mountains and Hita Basin, northern Kyushu (view appears mirrored and rotated)",92
+K054,P118,Diamante,P,G2,0.47,96,95.0,True,55.9,0.6,3.4,Maipo volcano and Diamante caldera (Laguna del Diamante),50
+K067,P119,Luingo,C,G3,12.8,24,22.0,False,46.7,12315.6,31.9,"Salar de Antofalla and Antofalla volcanic complex, Puna plateau",6
+K078,P120,Santana,P,G4,28.5,36,66.0,True,100.0,12129.1,217.1,"Basin-and-range and volcanic uplands on the eastern flank of the Sierra Madre Occidental, Chihuahua",4
+K069,P121,Mc Dermitt caldera complex,P,G3,15.7,46,42.0,True,100.0,2.9,10496.8,Western Anatolian graben and horst region (Gediz-Büyük Menderes area),6
+K039,P122,Emi Koussi,P,G2,1.32,99,99.0,False,52.5,4.9,17.3,"Emi Koussi volcano, southeastern flank, Tibesti Mountains",95
+K079,P123,Gila Cliff Dwellings,C,G4,29.5,22,42.0,False,69.7,11336.1,11346.0,"Upper Peri River valley and Bingöl highlands, Eastern Anatolia",3
+K067,P124,Luingo,P,G3,12.8,42,42.0,False,46.7,13514.5,13286.2,Eastern Anatolian highland basins near Karlıova and Erzurum (low-confidence guess),3
+K037,P125,Kakuto,P,G2,0.11,86,72.0,True,41.3,0.7,1.3,"Kirishima volcanic group and Ebino-Kobayashi basin, Kyushu (window appears rotated, with north toward the bottom)",93
+K045,P126,Narioka,P,G2,1.5,66,33.0,False,30.0,0.5,7.5,"Volcanic range and intermontane basin, possibly the Nasu volcanic area in northeastern Honshu",4
+K005,P127,Towada I,P,G1,0.01334,96,97.0,False,35.5,0.7,0.8,"Lake Towada (Towada caldera), Aomori/Akita, with the Hakkoda Mountains nearby; window appears rotated from north-up",96
+K060,P128,Guacha,P,G3,5.9,30,80.0,True,72.0,561.3,23.8,Resurgent caldera and salar basins in the Altiplano-Puna volcanic complex (Sur Lípez region),10
+K018,P129,Prahu,P,G1,0.0196875,56,42.0,True,24.0,0.5,1032.4,"Mount Masurai volcanic complex, Jambi, Sumatra",12
+K066,P130,Timber Mountain,C,G3,11.6,17,70.0,False,94.2,0.9,1.5,"Sarcobatus Flat / Gold Point–Slate Ridge area, northeast of northern Death Valley (Ubehebe Crater, Grapevine Mountains, Stonewall Mountain), Nevada–California; window appears mirrored and rotated",88
+K068,P131,Kane Spring Wash,C,G3,14.0,4,9.0,True,51.1,2.4,9907.9,Aurès Mountains and adjoining basins (Atlas fold belt),4
+K010,P132,Wakamiko,C,G1,0.025,12,3.0,False,24.0,0.8,1756.2,"Rong River plain west of Jieyang, Chaoshan region, Guangdong",30
+K085,P133,Tilzapotla,C,G4,34.5,9,20.0,False,86.3,8910.5,12699.3,"Kaokoveld highlands near the Baynes Mountains, Kunene Region",3
+K035,P134,Copahue,P,G2,0.5,93,72.0,False,26.9,0.4,0.9,"Copahue volcano and Lake Caviahue area, southern Andes",8

@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z022",
+ "parti": "msgbatch_019GgxdyfWAzV1yPFwXKVgiw",
+ "ileti": "msg_011CiGZn2R9hh4aDWAvZsN4E",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025508,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1138,
+  "output_tokens_details": {
+   "thinking_tokens": 941
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 77,
+  "candidates": [
+   {
+    "x": 765,
+    "y": 560,
+    "major": 470,
+    "minor": 395,
+    "angle": 30,
+    "score": 76,
+    "form": "partial_ring",
+    "evidence": "An arcuate inward-facing scarp on the west and north, with dissected slopes draining radially outward to the northwest and north, encloses a low basin holding a rugged central dome complex, a further dome on its southeast side and small vents.",
+    "against": "The eastern rim is missing or buried, and the southern side is the eroded front of a high range, so the basin could partly be an erosional or fault-bounded embayment."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":77,\"candidates\":[{\"x\":765,\"y\":560,\"major\":470,\"minor\":395,\"angle\":30,\"score\":76,\"form\":\"partial_ring\",\"evidence\":\"An arcuate inward-facing scarp on the west and north, with dissected slopes draining radially outward to the northwest and north, encloses a low basin holding a rugged central dome complex, a further dome on its southeast side and small vents.\",\"against\":\"The eastern rim is missing or buried, and the southern side is the eroded front of a high range, so the basin could partly be an erosional or fault-bounded embayment.\"}]}"
+}

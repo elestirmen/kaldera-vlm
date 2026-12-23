@@ -1,0 +1,15 @@
+{
+ "PROTOKOL_ESKI.md": "b6858873957692c2dc75c2dbae72ea054cc941d51e3a6b4e3bc8f7f921de1cda",
+ "sonuc/eski_yanardag.csv": "af4ff9e739d9fe22d842f225d1149c53dceb029ca351488b7a035e8cfd840e77",
+ "sonuc/eski_saha.json": "b06a43bf947cb985e79a9853b9e707f924332eeed41a2abbbbddb65205ff7ab6",
+ "sonuc/eski_pencere.json": "82dfadcd95e9cf30e591604ff3ef67721b42d200729f5856c09780a1fe98dc9d",
+ "kod/eski.py": "423adcb46a52b9f5021852859472fc48e4eb152d22fe18db855e02ff7e543d9d",
+ "kod/opus_eski.py": "e0ffff7f8507358e60dbb2a2ed3b8e60917c1005f1c09969882662fe56b304bf",
+ "kod/analiz_eski.py": "9841f12b65f71cfcfd6c3233c5613fd5ce9c6a440bd8ed0719482a3a417a902e",
+ "kod/kimliksiz.py": "bb9e5556348c86a6f43dd722baf55415ca2880b7d3ca2c354003274b978082b6",
+ "kod/opus.py": "fee594b1646518ee45492b62aa365a48784f3c6f966291076f21bc7889ce7bee",
+ "kod/analiz_opus.py": "c98ae8728404e0ca798995c25d95d72cb1ac7f70fb9e2e9d474d49cccbf3abef",
+ "goruntuler_576": "6c299ac0ff01ac31d5e627431a26ac67627179b8b1553e0f9f1247ed37700d3c",
+ "utc": "2026-12-22T13:23:42.636996+00:00",
+ "not": "eski kaldera / eski yanardag kiyasinin ilk Opus cagrisindan once"
+}

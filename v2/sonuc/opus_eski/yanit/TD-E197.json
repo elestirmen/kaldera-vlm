@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E197",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryfKCwxQSvBydxFt8k",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.106144,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 9333,
+  "output_tokens_details": {
+   "thinking_tokens": 9262
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Skeena River and Bulkley Ranges, Hazelton Mountains, British Columbia",
+  "country": "Canada",
+  "latitude": 54.8,
+  "longitude": -127.8,
+  "confidence": 7
+ },
+ "ham": "{\"place\":\"Skeena River and Bulkley Ranges, Hazelton Mountains, British Columbia\",\"country\":\"Canada\",\"latitude\":54.8,\"longitude\":-127.8,\"confidence\":7}"
+}

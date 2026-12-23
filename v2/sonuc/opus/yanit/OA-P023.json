@@ -1,0 +1,43 @@
+{
+ "kol": "OA",
+ "kod": "P023",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjiNBN7sw2DU96XaxW",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024538,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1041,
+  "output_tokens_details": {
+   "thinking_tokens": 839
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 80,
+  "candidates": [
+   {
+    "x": 1085,
+    "y": 490,
+    "major": 810,
+    "minor": 670,
+    "angle": 15,
+    "score": 79,
+    "form": "depression",
+    "evidence": "Gently sloping dissected plateaus on the north, east and southwest are cut off abruptly by steep inward-facing scarps around a broad low, with isolated dome-like hills and short ridges on the north and east margins.",
+    "against": "The basin floor is hidden by missing data, and the linear ridges and aligned scarps to the north and southeast could reflect a fault-bounded rift basin, so the southern limit is uncertain."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":80,\"candidates\":[{\"x\":1085,\"y\":490,\"major\":810,\"minor\":670,\"angle\":15,\"score\":79,\"form\":\"depression\",\"evidence\":\"Gently sloping dissected plateaus on the north, east and southwest are cut off abruptly by steep inward-facing scarps around a broad low, with isolated dome-like hills and short ridges on the north and east margins.\",\"against\":\"The basin floor is hidden by missing data, and the linear ridges and aligned scarps to the north and southeast could reflect a fault-bounded rift basin, so the southern limit is uncertain.\"}]}"
+}

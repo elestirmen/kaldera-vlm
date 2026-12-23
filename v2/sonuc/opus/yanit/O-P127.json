@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "P127",
+ "parti": "msgbatch_01MMcZUjacYsu8t2xKcEDRG2",
+ "ileti": "msg_011CiGVBFR3dyGBXRwmVt6eV",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022758,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 863,
+  "output_tokens_details": {
+   "thinking_tokens": 391
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 96,
+  "candidates": [
+   {
+    "x": 898,
+    "y": 714,
+    "major": 304,
+    "minor": 282,
+    "angle": 40,
+    "score": 96,
+    "form": "depression",
+    "evidence": "A nearly continuous steep inward-facing scarp encloses a deep basin about 12 km wide, with gentle dissected aprons sloping away to the north and south and a dome and a nested arcuate ridge inside.",
+    "against": "The east and west walls merge with older rugged mountains, and the outline is somewhat angular, so the exact outer margin is uncertain there."
+   },
+   {
+    "x": 582,
+    "y": 375,
+    "major": 345,
+    "minor": 235,
+    "angle": 80,
+    "score": 48,
+    "form": "arcuate_drainage",
+    "evidence": "Deeply cut valleys curve around the north, west and south of an isolated cluster of high hills, resembling a moat around a dissected central dome.",
+    "against": "There is no clear inward-facing rim, the east side is buried by volcano flanks, and the curved valleys could be ordinary river bends around resistant hills."
+   },
+   {
+    "x": 945,
+    "y": 105,
+    "major": 290,
+    "minor": 250,
+    "angle": 90,
+    "score": 36,
+    "form": "partial_ring",
+    "evidence": "A flat, low basin floor lies between a curved eastern hill margin and a cluster of younger cones that may fill the western part of a collapse.",
+    "against": "Only the eastern arc is visible, and the flat ground could simply be a basin dammed between volcanic cones and older hills."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":96,\"candidates\":[{\"x\":898,\"y\":714,\"major\":304,\"minor\":282,\"angle\":40,\"score\":96,\"form\":\"depression\",\"evidence\":\"A nearly continuous steep inward-facing scarp encloses a deep basin about 12 km wide, with gentle dissected aprons sloping away to the north and south and a dome and a nested arcuate ridge inside.\",\"against\":\"The east and west walls merge with older rugged mountains, and the outline is somewhat angular, so the exact outer margin is uncertain there.\"},{\"x\":582,\"y\":375,\"major\":345,\"minor\":235,\"angle\":80,\"score\":48,\"form\":\"arcuate_drainage\",\"evidence\":\"Deeply cut valleys curve around the north, west and south of an isolated cluster of high hills, resembling a moat around a dissected central dome.\",\"against\":\"There is no clear inward-facing rim, the east side is buried by volcano flanks, and the curved valleys could be ordinary river bends around resistant hills.\"},{\"x\":945,\"y\":105,\"major\":290,\"minor\":250,\"angle\":90,\"score\":36,\"form\":\"partial_ring\",\"evidence\":\"A flat, low basin floor lies between a curved eastern hill margin and a cluster of younger cones that may fill the western part of a collapse.\",\"against\":\"Only the eastern arc is visible, and the flat ground could simply be a basin dammed between volcanic cones and older hills.\"}]}"
+}

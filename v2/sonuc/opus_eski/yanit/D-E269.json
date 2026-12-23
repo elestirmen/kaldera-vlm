@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E269",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1rrRo7icmyiXoZttB",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023318,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 919,
+  "output_tokens_details": {
+   "thinking_tokens": 582
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 975,
+    "y": 560,
+    "major": 260,
+    "minor": 215,
+    "angle": 80,
+    "score": 27,
+    "form": "depression",
+    "evidence": "A smooth, gently sloping basin floor is bounded on the west by a curved, dissected high ridge, and its streams converge on a single outlet gorge near the southeast edge.",
+    "against": "The eastern and northern sides lack a clear inward-facing scarp and merge into a dissected piedmont, so an erosional or fault-bounded upland basin is plausible."
+   },
+   {
+    "x": 1365,
+    "y": 850,
+    "major": 310,
+    "minor": 230,
+    "angle": 100,
+    "score": 22,
+    "form": "dome_and_moat",
+    "evidence": "A central cluster of hills is partly enclosed by smooth lower ground and by curved ridges to the west and east, with drainage skirting the outside.",
+    "against": "The flanking ridges are low, unequal and nearly straight on the east, so they may be lava flows, fault blocks or tilted strata around a small volcanic centre."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":975,\"y\":560,\"major\":260,\"minor\":215,\"angle\":80,\"score\":27,\"form\":\"depression\",\"evidence\":\"A smooth, gently sloping basin floor is bounded on the west by a curved, dissected high ridge, and its streams converge on a single outlet gorge near the southeast edge.\",\"against\":\"The eastern and northern sides lack a clear inward-facing scarp and merge into a dissected piedmont, so an erosional or fault-bounded upland basin is plausible.\"},{\"x\":1365,\"y\":850,\"major\":310,\"minor\":230,\"angle\":100,\"score\":22,\"form\":\"dome_and_moat\",\"evidence\":\"A central cluster of hills is partly enclosed by smooth lower ground and by curved ridges to the west and east, with drainage skirting the outside.\",\"against\":\"The flanking ridges are low, unequal and nearly straight on the east, so they may be lava flows, fault blocks or tilted strata around a small volcanic centre.\"}]}"
+}

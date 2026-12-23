@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "Y068",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzRszeWnuNCsKp4WA",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023358,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 923,
+  "output_tokens_details": {
+   "thinking_tokens": 451
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 85,
+  "candidates": [
+   {
+    "x": 688,
+    "y": 1362,
+    "major": 208,
+    "minor": 188,
+    "angle": 135,
+    "score": 86,
+    "form": "dome_and_moat",
+    "evidence": "A near-circular rim about 8 km across, with a steep arcuate inner wall on the east and south and a low scarp on the northwest, encloses an elongate central dome and a curved moat.",
+    "against": "The western rim is low and partly open, and the structure is small enough to be a large breached cone or crater with later domes inside."
+   },
+   {
+    "x": 802,
+    "y": 1040,
+    "major": 350,
+    "minor": 300,
+    "angle": 160,
+    "score": 36,
+    "form": "partial_ring",
+    "evidence": "A high, continuous U-shaped ridge wraps the west, south and east sides of a lower interior that holds a lobate central high near its southern wall.",
+    "against": "The north side is fully open and the ridge continues northeast as a volcanic chain, so coalesced volcanoes with inward-flowing lavas or an erosional amphitheatre could explain it."
+   },
+   {
+    "x": 655,
+    "y": 1118,
+    "major": 150,
+    "minor": 115,
+    "angle": 50,
+    "score": 25,
+    "form": "depression",
+    "evidence": "An oval summit basin about 5 to 6 km long is enclosed by a sharp, high rim with radial outer flanks.",
+    "against": "It is near the minimum caldera size, has an irregular floor with data gaps, and may be a glacially enlarged summit crater or merged cirques."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":85,\"candidates\":[{\"x\":688,\"y\":1362,\"major\":208,\"minor\":188,\"angle\":135,\"score\":86,\"form\":\"dome_and_moat\",\"evidence\":\"A near-circular rim about 8 km across, with a steep arcuate inner wall on the east and south and a low scarp on the northwest, encloses an elongate central dome and a curved moat.\",\"against\":\"The western rim is low and partly open, and the structure is small enough to be a large breached cone or crater with later domes inside.\"},{\"x\":802,\"y\":1040,\"major\":350,\"minor\":300,\"angle\":160,\"score\":36,\"form\":\"partial_ring\",\"evidence\":\"A high, continuous U-shaped ridge wraps the west, south and east sides of a lower interior that holds a lobate central high near its southern wall.\",\"against\":\"The north side is fully open and the ridge continues northeast as a volcanic chain, so coalesced volcanoes with inward-flowing lavas or an erosional amphitheatre could explain it.\"},{\"x\":655,\"y\":1118,\"major\":150,\"minor\":115,\"angle\":50,\"score\":25,\"form\":\"depression\",\"evidence\":\"An oval summit basin about 5 to 6 km long is enclosed by a sharp, high rim with radial outer flanks.\",\"against\":\"It is near the minimum caldera size, has an irregular floor with data gaps, and may be a glacially enlarged summit crater or merged cirques.\"}]}"
+}

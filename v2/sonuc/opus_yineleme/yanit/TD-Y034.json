@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y034",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzKRo3TAAjgkWHDhW",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026704,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 1389,
+  "output_tokens_details": {
+   "thinking_tokens": 1292
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Laugarvatn–Skjaldbreiður highlands, between Þingvallavatn and Langjökull, southwest Iceland (image appears flipped, south at top)",
+  "country": "Iceland",
+  "latitude": 64.28,
+  "longitude": -20.56,
+  "confidence": 94
+ },
+ "ham": "{\"place\":\"Laugarvatn–Skjaldbreiður highlands, between Þingvallavatn and Langjökull, southwest Iceland (image appears flipped, south at top)\",\"country\":\"Iceland\",\"latitude\":64.28,\"longitude\":-20.56,\"confidence\":94}"
+}

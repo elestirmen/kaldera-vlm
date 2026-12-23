@@ -1,0 +1,111 @@
+{
+ "kol": "V",
+ "kod": "V202",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78jEUw8Sh8PgBjQsUT",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022576,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 872,
+  "output_tokens_details": {
+   "thinking_tokens": 269
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1305,
+    "y": 1000,
+    "diameter": 330,
+    "type": "composite_volcano",
+    "score": 50,
+    "evidence": "Large high edifice, radial smooth flanks, rugged multi-peaked summit"
+   },
+   {
+    "x": 1180,
+    "y": 910,
+    "diameter": 120,
+    "type": "scoria_cone",
+    "score": 57,
+    "evidence": "Isolated smooth rounded cone on flank of larger edifice"
+   },
+   {
+    "x": 1272,
+    "y": 945,
+    "diameter": 100,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Rounded steep knob adjoining main summit"
+   },
+   {
+    "x": 1277,
+    "y": 895,
+    "diameter": 100,
+    "type": "lava_dome",
+    "score": 30,
+    "evidence": "Smooth bulbous mound on northern flank"
+   },
+   {
+    "x": 1320,
+    "y": 1055,
+    "diameter": 120,
+    "type": "lava_dome",
+    "score": 30,
+    "evidence": "Steep rounded summit south of main peak"
+   },
+   {
+    "x": 632,
+    "y": 225,
+    "diameter": 230,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Steep isolated massif with radial drainage, deeply dissected"
+   },
+   {
+    "x": 622,
+    "y": 362,
+    "diameter": 120,
+    "type": "lava_dome",
+    "score": 28,
+    "evidence": "Separate steep rugged mound beside larger massif"
+   },
+   {
+    "x": 195,
+    "y": 1360,
+    "diameter": 130,
+    "type": "lava_dome",
+    "score": 33,
+    "evidence": "Isolated steep rough mound rising from gentle apron"
+   },
+   {
+    "x": 1122,
+    "y": 672,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 27,
+    "evidence": "Small isolated rounded knob on broad gentle rise"
+   },
+   {
+    "x": 1382,
+    "y": 583,
+    "diameter": 32,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Small isolated conical knob on flat plateau"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1305,\"y\":1000,\"diameter\":330,\"type\":\"composite_volcano\",\"score\":50,\"evidence\":\"Large high edifice, radial smooth flanks, rugged multi-peaked summit\"},{\"x\":1180,\"y\":910,\"diameter\":120,\"type\":\"scoria_cone\",\"score\":57,\"evidence\":\"Isolated smooth rounded cone on flank of larger edifice\"},{\"x\":1272,\"y\":945,\"diameter\":100,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Rounded steep knob adjoining main summit\"},{\"x\":1277,\"y\":895,\"diameter\":100,\"type\":\"lava_dome\",\"score\":30,\"evidence\":\"Smooth bulbous mound on northern flank\"},{\"x\":1320,\"y\":1055,\"diameter\":120,\"type\":\"lava_dome\",\"score\":30,\"evidence\":\"Steep rounded summit south of main peak\"},{\"x\":632,\"y\":225,\"diameter\":230,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Steep isolated massif with radial drainage, deeply dissected\"},{\"x\":622,\"y\":362,\"diameter\":120,\"type\":\"lava_dome\",\"score\":28,\"evidence\":\"Separate steep rugged mound beside larger massif\"},{\"x\":195,\"y\":1360,\"diameter\":130,\"type\":\"lava_dome\",\"score\":33,\"evidence\":\"Isolated steep rough mound rising from gentle apron\"},{\"x\":1122,\"y\":672,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":27,\"evidence\":\"Small isolated rounded knob on broad gentle rise\"},{\"x\":1382,\"y\":583,\"diameter\":32,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Small isolated conical knob on flat plateau\"}]}"
+}

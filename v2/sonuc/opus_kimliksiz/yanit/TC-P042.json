@@ -1,0 +1,34 @@
+{
+ "kol": "TC",
+ "kod": "P042",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3fUm97J7PyBQvHnpE",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.036784,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 2397,
+  "output_tokens_details": {
+   "thinking_tokens": 2311
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "South Platte River canyon and Tarryall Mountains area, near Lake George, between South Park and Pikes Peak, Colorado Front Range",
+  "country": "United States",
+  "latitude": 39.07,
+  "longitude": -105.32,
+  "confidence": 96
+ },
+ "ham": "{\"place\":\"South Platte River canyon and Tarryall Mountains area, near Lake George, between South Park and Pikes Peak, Colorado Front Range\",\"country\":\"United States\",\"latitude\":39.07,\"longitude\":-105.32,\"confidence\":96}"
+}

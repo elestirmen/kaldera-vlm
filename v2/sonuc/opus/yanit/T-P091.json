@@ -1,0 +1,34 @@
+{
+ "kol": "T",
+ "kod": "P091",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjgHAXSc2QQy2n8FFM",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018144,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 533,
+  "output_tokens_details": {
+   "thinking_tokens": 451
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Chacana caldera / Papallacta region, Cordillera Real east of Quito, with Antisana volcano to the south",
+  "country": "Ecuador",
+  "latitude": -0.29,
+  "longitude": -78.125,
+  "confidence": 95
+ },
+ "ham": "{\"place\":\"Chacana caldera / Papallacta region, Cordillera Real east of Quito, with Antisana volcano to the south\",\"country\":\"Ecuador\",\"latitude\":-0.29,\"longitude\":-78.125,\"confidence\":95}"
+}

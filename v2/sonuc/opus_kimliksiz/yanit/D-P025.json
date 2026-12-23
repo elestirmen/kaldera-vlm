@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P025",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3dfNZVbXo51Lypx9U",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024068,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 994,
+  "output_tokens_details": {
+   "thinking_tokens": 679
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 1050,
+    "y": 1415,
+    "major": 270,
+    "minor": 190,
+    "angle": -15,
+    "score": 27,
+    "form": "depression",
+    "evidence": "The summit of a large, radially dissected volcano holds a broad hollow enclosed by high ridges on the west, north and south, draining east through one deep breach.",
+    "against": "The hollow may be a glacially or fluvially enlarged valley head or a small crater, and missing data hides much of its floor and rim."
+   },
+   {
+    "x": 470,
+    "y": 580,
+    "major": 720,
+    "minor": 540,
+    "angle": 25,
+    "score": 20,
+    "form": "dome_and_moat",
+    "evidence": "A broad, high, radially drained massif is bordered on the south and southeast by a curving flat-floored lowland and an arcuate river course.",
+    "against": "No outer inward-facing rim encloses the lowland, and the north and west sides fall straight to deep valleys, which fits an uplifted basement block or pluton."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":1050,\"y\":1415,\"major\":270,\"minor\":190,\"angle\":-15,\"score\":27,\"form\":\"depression\",\"evidence\":\"The summit of a large, radially dissected volcano holds a broad hollow enclosed by high ridges on the west, north and south, draining east through one deep breach.\",\"against\":\"The hollow may be a glacially or fluvially enlarged valley head or a small crater, and missing data hides much of its floor and rim.\"},{\"x\":470,\"y\":580,\"major\":720,\"minor\":540,\"angle\":25,\"score\":20,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, high, radially drained massif is bordered on the south and southeast by a curving flat-floored lowland and an arcuate river course.\",\"against\":\"No outer inward-facing rim encloses the lowland, and the north and west sides fall straight to deep valleys, which fits an uplifted basement block or pluton.\"}]}"
+}

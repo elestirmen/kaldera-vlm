@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z084",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZsVHqZSig4x24YAn2",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023628,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 950,
+  "output_tokens_details": {
+   "thinking_tokens": 613
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 1050,
+    "y": 850,
+    "major": 350,
+    "minor": 270,
+    "angle": -30,
+    "score": 20,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, elongated smooth-flanked dome with a sharp crest is wrapped by curved valleys on its west, north-east and south-east sides, resembling a resurgent dome in a drained moat.",
+    "against": "There is no inward-facing outer scarp or matching ring of hills, and the smooth radial apron fits a single fissure-fed volcano or lava dome that has diverted the trunk river."
+   },
+   {
+    "x": 975,
+    "y": 85,
+    "major": 210,
+    "minor": 170,
+    "angle": 60,
+    "score": 12,
+    "form": "depression",
+    "evidence": "A bowl-shaped low with converging drainage is partly enclosed by high ground to the east, south and south-west.",
+    "against": "The bowl is open to the north, dendritically dissected and only about 5 to 7 km wide, which fits an erosional amphitheatre at a valley head."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":1050,\"y\":850,\"major\":350,\"minor\":270,\"angle\":-30,\"score\":20,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated, elongated smooth-flanked dome with a sharp crest is wrapped by curved valleys on its west, north-east and south-east sides, resembling a resurgent dome in a drained moat.\",\"against\":\"There is no inward-facing outer scarp or matching ring of hills, and the smooth radial apron fits a single fissure-fed volcano or lava dome that has diverted the trunk river.\"},{\"x\":975,\"y\":85,\"major\":210,\"minor\":170,\"angle\":60,\"score\":12,\"form\":\"depression\",\"evidence\":\"A bowl-shaped low with converging drainage is partly enclosed by high ground to the east, south and south-west.\",\"against\":\"The bowl is open to the north, dendritically dissected and only about 5 to 7 km wide, which fits an erosional amphitheatre at a valley head.\"}]}"
+}

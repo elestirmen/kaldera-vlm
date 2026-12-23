@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y056",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqLTkEmLWpaCEkQiKZ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.072434,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 5962,
+  "output_tokens_details": {
+   "thinking_tokens": 5891
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Wheelwright and Laguna Amarga calderas, Central Andes volcanic zone",
+  "country": "Chile",
+  "latitude": -26.8,
+  "longitude": -68.6,
+  "confidence": 8
+ },
+ "ham": "{\"place\":\"Wheelwright and Laguna Amarga calderas, Central Andes volcanic zone\",\"country\":\"Chile\",\"latitude\":-26.8,\"longitude\":-68.6,\"confidence\":8}"
+}

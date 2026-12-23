@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P030",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN3ymqh5yCwVg2oCNn",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021618,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 749,
+  "output_tokens_details": {
+   "thinking_tokens": 454
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 895,
+    "y": 1045,
+    "major": 220,
+    "minor": 135,
+    "angle": -40,
+    "score": 23,
+    "form": "other",
+    "evidence": "Northeast of the large radial cone, a patch of lower, finely dissected and irregular terrain interrupts the regional ridge pattern, with streams heading outward from it and higher ridges partly around it.",
+    "against": "There is no continuous rim or closed basin, and glacial cirques and valley heads next to the younger cone could produce the same texture."
+   },
+   {
+    "x": 1265,
+    "y": 885,
+    "major": 190,
+    "minor": 110,
+    "angle": -35,
+    "score": 9,
+    "form": "other",
+    "evidence": "Several deep valleys head around a compact, slightly subdued divide area with short curved ridge segments.",
+    "against": "The valleys look like ordinary glacial troughs meeting at a divide, with no clear ring, moat or dome."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":895,\"y\":1045,\"major\":220,\"minor\":135,\"angle\":-40,\"score\":23,\"form\":\"other\",\"evidence\":\"Northeast of the large radial cone, a patch of lower, finely dissected and irregular terrain interrupts the regional ridge pattern, with streams heading outward from it and higher ridges partly around it.\",\"against\":\"There is no continuous rim or closed basin, and glacial cirques and valley heads next to the younger cone could produce the same texture.\"},{\"x\":1265,\"y\":885,\"major\":190,\"minor\":110,\"angle\":-35,\"score\":9,\"form\":\"other\",\"evidence\":\"Several deep valleys head around a compact, slightly subdued divide area with short curved ridge segments.\",\"against\":\"The valleys look like ordinary glacial troughs meeting at a divide, with no clear ring, moat or dome.\"}]}"
+}

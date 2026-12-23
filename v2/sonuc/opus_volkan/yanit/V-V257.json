@@ -1,0 +1,55 @@
+{
+ "kol": "V",
+ "kod": "V257",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7KnwnAxiewVtdjWJhK",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018276,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 442,
+  "output_tokens_details": {
+   "thinking_tokens": 245
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1284,
+    "y": 1048,
+    "diameter": 36,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Small round mound with ring-like rim on ridge crest"
+   },
+   {
+    "x": 750,
+    "y": 566,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 27,
+    "evidence": "Isolated steep rounded hill on valley floor, no clear crater"
+   },
+   {
+    "x": 724,
+    "y": 636,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Isolated small steep hill beside similar mound, possibly erosional"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1284,\"y\":1048,\"diameter\":36,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Small round mound with ring-like rim on ridge crest\"},{\"x\":750,\"y\":566,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":27,\"evidence\":\"Isolated steep rounded hill on valley floor, no clear crater\"},{\"x\":724,\"y\":636,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Isolated small steep hill beside similar mound, possibly erosional\"}]}"
+}

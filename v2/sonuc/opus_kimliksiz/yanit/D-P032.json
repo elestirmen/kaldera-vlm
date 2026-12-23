@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P032",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwob1xvswnJv9YcEvz",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025514,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1139,
+  "output_tokens_details": {
+   "thinking_tokens": 808
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 290,
+    "y": 400,
+    "major": 560,
+    "minor": 490,
+    "angle": 90,
+    "score": 48,
+    "form": "dome_ring",
+    "evidence": "A broad, dissected volcanic highland with a subdued interior is partly encircled by curving valleys on its east, north-east and south-west sides, with steep-sided lava domes and flows clustered around its margin.",
+    "against": "No continuous inward-facing rim or closed basin is visible, so it could be an eroded volcanic or uplifted massif with younger domes and flows around it."
+   },
+   {
+    "x": 850,
+    "y": 930,
+    "major": 330,
+    "minor": 290,
+    "angle": 45,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "A steep arcuate scarp cuts the summit of a broad volcanic shield and encloses a deep hollow open to the south-east.",
+    "against": "The scalloped headwall, branching gullies and deep outlet valley fit an erosional amphitheatre or flank collapse better than a caldera."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":290,\"y\":400,\"major\":560,\"minor\":490,\"angle\":90,\"score\":48,\"form\":\"dome_ring\",\"evidence\":\"A broad, dissected volcanic highland with a subdued interior is partly encircled by curving valleys on its east, north-east and south-west sides, with steep-sided lava domes and flows clustered around its margin.\",\"against\":\"No continuous inward-facing rim or closed basin is visible, so it could be an eroded volcanic or uplifted massif with younger domes and flows around it.\"},{\"x\":850,\"y\":930,\"major\":330,\"minor\":290,\"angle\":45,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"A steep arcuate scarp cuts the summit of a broad volcanic shield and encloses a deep hollow open to the south-east.\",\"against\":\"The scalloped headwall, branching gullies and deep outlet valley fit an erosional amphitheatre or flank collapse better than a caldera.\"}]}"
+}

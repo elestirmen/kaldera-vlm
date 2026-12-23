@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "P112",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZtSbLruHx21859VvB",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020628,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 650,
+  "output_tokens_details": {
+   "thinking_tokens": 453
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 610,
+    "y": 660,
+    "major": 430,
+    "minor": 390,
+    "angle": 60,
+    "score": 12,
+    "form": "arcuate_drainage",
+    "evidence": "A flat-floored, lake-filled valley curves around the north and east of a dissected massif, and a deep gorge bounds its west side, giving a partial annular drainage around high ground.",
+    "against": "The valley bend is angular and continues into long straight troughs, the south side is open, and there is no inward-facing scarp or coherent dome, which fits fault-guided glacial or fluvial erosion better."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":610,\"y\":660,\"major\":430,\"minor\":390,\"angle\":60,\"score\":12,\"form\":\"arcuate_drainage\",\"evidence\":\"A flat-floored, lake-filled valley curves around the north and east of a dissected massif, and a deep gorge bounds its west side, giving a partial annular drainage around high ground.\",\"against\":\"The valley bend is angular and continues into long straight troughs, the south side is open, and there is no inward-facing scarp or coherent dome, which fits fault-guided glacial or fluvial erosion better.\"}]}"
+}

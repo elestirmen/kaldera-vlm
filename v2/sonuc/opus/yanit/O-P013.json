@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "P013",
+ "parti": "msgbatch_01MMcZUjacYsu8t2xKcEDRG2",
+ "ileti": "msg_011CiGVBFTXS9wbi6sEZ2N3g",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021968,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 784,
+  "output_tokens_details": {
+   "thinking_tokens": 360
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 335,
+    "y": 905,
+    "major": 290,
+    "minor": 190,
+    "angle": 75,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "A curved high eastern ridge and a lower western ridge enclose a dissected interior with a central high spur and inward-draining valleys, about 11 by 8 km.",
+    "against": "The interior is open to the north and drains through ordinary valleys, so erosion of a tilted or faulted range block explains it equally well."
+   },
+   {
+    "x": 1208,
+    "y": 962,
+    "major": 150,
+    "minor": 120,
+    "angle": 10,
+    "score": 14,
+    "form": "arcuate_drainage",
+    "evidence": "An isolated, nearly circular patch of low knobby hills about 6 km across is skirted by curved drainage on its north and west sides.",
+    "against": "Uniform low knobby relief with no raised rim or distinct moat fits an eroded pluton better than a collapse structure."
+   },
+   {
+    "x": 350,
+    "y": 645,
+    "major": 170,
+    "minor": 140,
+    "angle": 20,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "Small steep hills form a rough arc on the north and east sides around a lower, partly buried interior.",
+    "against": "The hills are scattered and the arc is discontinuous, consistent with random inselbergs on a pediment."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":335,\"y\":905,\"major\":290,\"minor\":190,\"angle\":75,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"A curved high eastern ridge and a lower western ridge enclose a dissected interior with a central high spur and inward-draining valleys, about 11 by 8 km.\",\"against\":\"The interior is open to the north and drains through ordinary valleys, so erosion of a tilted or faulted range block explains it equally well.\"},{\"x\":1208,\"y\":962,\"major\":150,\"minor\":120,\"angle\":10,\"score\":14,\"form\":\"arcuate_drainage\",\"evidence\":\"An isolated, nearly circular patch of low knobby hills about 6 km across is skirted by curved drainage on its north and west sides.\",\"against\":\"Uniform low knobby relief with no raised rim or distinct moat fits an eroded pluton better than a collapse structure.\"},{\"x\":350,\"y\":645,\"major\":170,\"minor\":140,\"angle\":20,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"Small steep hills form a rough arc on the north and east sides around a lower, partly buried interior.\",\"against\":\"The hills are scattered and the arc is discontinuous, consistent with random inselbergs on a pediment.\"}]}"
+}

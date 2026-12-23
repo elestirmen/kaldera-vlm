@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P057",
+ "parti": "msgbatch_0177QWSN3M2e6yGQDz2tCE2y",
+ "ileti": "msg_011CiGYXLYmruMs1vrUJRx6o",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.08478,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 7197,
+  "output_tokens_details": {
+   "thinking_tokens": 7126
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Glaciated valleys and outwash plain in the Aysén region, Patagonian Andes",
+  "country": "Chile",
+  "latitude": -45.9,
+  "longitude": -72.1,
+  "confidence": 3
+ },
+ "ham": "{\"place\":\"Glaciated valleys and outwash plain in the Aysén region, Patagonian Andes\",\"country\":\"Chile\",\"latitude\":-45.9,\"longitude\":-72.1,\"confidence\":3}"
+}

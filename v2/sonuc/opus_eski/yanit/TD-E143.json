@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E143",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYad1s44s4VsakRyR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.071004,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 5819,
+  "output_tokens_details": {
+   "thinking_tokens": 5748
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Selwyn / Mackenzie Mountains, Yukon–Northwest Territories border region",
+  "country": "Canada",
+  "latitude": 62.9,
+  "longitude": -129.0,
+  "confidence": 9
+ },
+ "ham": "{\"place\":\"Selwyn / Mackenzie Mountains, Yukon–Northwest Territories border region\",\"country\":\"Canada\",\"latitude\":62.9,\"longitude\":-129.0,\"confidence\":9}"
+}

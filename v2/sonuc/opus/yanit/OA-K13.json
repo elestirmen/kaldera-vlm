@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "K13",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjiqx4khf3y5DNGtWn",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027688,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1356,
+  "output_tokens_details": {
+   "thinking_tokens": 1033
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 985,
+    "y": 1035,
+    "major": 350,
+    "minor": 310,
+    "angle": 20,
+    "score": 22,
+    "form": "arcuate_drainage",
+    "evidence": "A broad shallow bowl has fan-like streams converging from a curved eastern rim toward one northern gorge, with isolated steep hills on its northern and western margins.",
+    "against": "The rim is low and discontinuous with no steep inward scarp, so headward erosion or a gentle tectonic basin explains it equally well."
+   },
+   {
+    "x": 1255,
+    "y": 1130,
+    "major": 300,
+    "minor": 230,
+    "angle": 10,
+    "score": 15,
+    "form": "dome_and_moat",
+    "evidence": "A low flat basin holds a steep central hill and a lobate, dome-like flow, bounded by a high massif to the south and an arcuate ridge to the west.",
+    "against": "The basin is open to the east and north-east, and the southern massif slopes into it by long eroded valleys rather than a collapse wall."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":985,\"y\":1035,\"major\":350,\"minor\":310,\"angle\":20,\"score\":22,\"form\":\"arcuate_drainage\",\"evidence\":\"A broad shallow bowl has fan-like streams converging from a curved eastern rim toward one northern gorge, with isolated steep hills on its northern and western margins.\",\"against\":\"The rim is low and discontinuous with no steep inward scarp, so headward erosion or a gentle tectonic basin explains it equally well.\"},{\"x\":1255,\"y\":1130,\"major\":300,\"minor\":230,\"angle\":10,\"score\":15,\"form\":\"dome_and_moat\",\"evidence\":\"A low flat basin holds a steep central hill and a lobate, dome-like flow, bounded by a high massif to the south and an arcuate ridge to the west.\",\"against\":\"The basin is open to the east and north-east, and the southern massif slopes into it by long eroded valleys rather than a collapse wall.\"}]}"
+}

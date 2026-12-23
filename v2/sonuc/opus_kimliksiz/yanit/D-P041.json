@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "P041",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3eidAgSYssXSBeR11",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025304,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1118,
+  "output_tokens_details": {
+   "thinking_tokens": 928
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 86,
+  "candidates": [
+   {
+    "x": 1030,
+    "y": 1170,
+    "major": 1270,
+    "minor": 1200,
+    "angle": 20,
+    "score": 84,
+    "form": "partial_ring",
+    "evidence": "Steep, high scarps on the northeast and southwest land blocks face inward to a common low, with dissected plateau surfaces sloping away outside them and a large young composite cone standing on the margin.",
+    "against": "The floor is flooded and the southern and eastern margins are missing or outside the window, so the scarps could partly be tectonic graben walls and the outline is uncertain."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":86,\"candidates\":[{\"x\":1030,\"y\":1170,\"major\":1270,\"minor\":1200,\"angle\":20,\"score\":84,\"form\":\"partial_ring\",\"evidence\":\"Steep, high scarps on the northeast and southwest land blocks face inward to a common low, with dissected plateau surfaces sloping away outside them and a large young composite cone standing on the margin.\",\"against\":\"The floor is flooded and the southern and eastern margins are missing or outside the window, so the scarps could partly be tectonic graben walls and the outline is uncertain.\"}]}"
+}

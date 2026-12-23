@@ -1,0 +1,79 @@
+{
+ "kol": "V",
+ "kod": "V170",
+ "parti": "msgbatch_011nAxGkHkMv6CuFwXupxfhB",
+ "ileti": "msg_011CiH7zwhiqmCaZhXcuKi6u",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021276,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 742,
+  "output_tokens_details": {
+   "thinking_tokens": 363
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1430,
+    "y": 168,
+    "diameter": 50,
+    "type": "scoria_cone",
+    "score": 86,
+    "evidence": "Small steep isolated cone, breached summit crater, flow-like ridges downslope"
+   },
+   {
+    "x": 1284,
+    "y": 543,
+    "diameter": 95,
+    "type": "maar",
+    "score": 62,
+    "evidence": "Closed rounded crater, flat floor, raised rim on flank"
+   },
+   {
+    "x": 1283,
+    "y": 692,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 42,
+    "evidence": "Rounded, steep-sided, flat-topped mound beside crater"
+   },
+   {
+    "x": 985,
+    "y": 882,
+    "diameter": 100,
+    "type": "scoria_cone",
+    "score": 24,
+    "evidence": "Isolated steep conical hill, small summit, radial slopes"
+   },
+   {
+    "x": 1036,
+    "y": 751,
+    "diameter": 80,
+    "type": "scoria_cone",
+    "score": 20,
+    "evidence": "Small rounded isolated conical hill, no clear crater"
+   },
+   {
+    "x": 1266,
+    "y": 981,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small round knob with possible summit notch and tail"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1430,\"y\":168,\"diameter\":50,\"type\":\"scoria_cone\",\"score\":86,\"evidence\":\"Small steep isolated cone, breached summit crater, flow-like ridges downslope\"},{\"x\":1284,\"y\":543,\"diameter\":95,\"type\":\"maar\",\"score\":62,\"evidence\":\"Closed rounded crater, flat floor, raised rim on flank\"},{\"x\":1283,\"y\":692,\"diameter\":150,\"type\":\"lava_dome\",\"score\":42,\"evidence\":\"Rounded, steep-sided, flat-topped mound beside crater\"},{\"x\":985,\"y\":882,\"diameter\":100,\"type\":\"scoria_cone\",\"score\":24,\"evidence\":\"Isolated steep conical hill, small summit, radial slopes\"},{\"x\":1036,\"y\":751,\"diameter\":80,\"type\":\"scoria_cone\",\"score\":20,\"evidence\":\"Small rounded isolated conical hill, no clear crater\"},{\"x\":1266,\"y\":981,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small round knob with possible summit notch and tail\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P059",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2asunyaYNwCgujgk",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022198,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 807,
+  "output_tokens_details": {
+   "thinking_tokens": 473
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 905,
+    "y": 555,
+    "major": 375,
+    "minor": 315,
+    "angle": 15,
+    "score": 50,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, roughly circular highland about 14 km across has hill masses on its north, west, south and east sides around an arcuate inner valley and a central arched ridge, with gentle dissected aprons sloping away to the west and northwest.",
+    "against": "The ring is uneven and cut by through-going valleys, and its southeast side merges with the mountain front, so an eroded fault block or pluton with differential erosion is possible."
+   },
+   {
+    "x": 1070,
+    "y": 865,
+    "major": 205,
+    "minor": 195,
+    "angle": 0,
+    "score": 12,
+    "form": "arcuate_drainage",
+    "evidence": "Deep valleys curve around the west, north and east sides of a compact, rugged upland about 8 km across.",
+    "against": "The valleys belong to the regional dendritic network, and there is no distinct rim, moat floor or outward-dipping apron."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":905,\"y\":555,\"major\":375,\"minor\":315,\"angle\":15,\"score\":50,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated, roughly circular highland about 14 km across has hill masses on its north, west, south and east sides around an arcuate inner valley and a central arched ridge, with gentle dissected aprons sloping away to the west and northwest.\",\"against\":\"The ring is uneven and cut by through-going valleys, and its southeast side merges with the mountain front, so an eroded fault block or pluton with differential erosion is possible.\"},{\"x\":1070,\"y\":865,\"major\":205,\"minor\":195,\"angle\":0,\"score\":12,\"form\":\"arcuate_drainage\",\"evidence\":\"Deep valleys curve around the west, north and east sides of a compact, rugged upland about 8 km across.\",\"against\":\"The valleys belong to the regional dendritic network, and there is no distinct rim, moat floor or outward-dipping apron.\"}]}"
+}

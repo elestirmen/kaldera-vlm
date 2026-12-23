@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E055",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoX6DAmpQRk1EWEhmt",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.02904,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 1623,
+  "output_tokens_details": {
+   "thinking_tokens": 1538
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Yamsay Mountain and Walker Rim area, with Winter Ridge/Summer Lake to the southeast, south-central Oregon",
+  "country": "United States",
+  "latitude": 43.08,
+  "longitude": -121.39,
+  "confidence": 96
+ },
+ "ham": "{\"place\":\"Yamsay Mountain and Walker Rim area, with Winter Ridge/Summer Lake to the southeast, south-central Oregon\",\"country\":\"United States\",\"latitude\":43.08,\"longitude\":-121.39,\"confidence\":96}"
+}

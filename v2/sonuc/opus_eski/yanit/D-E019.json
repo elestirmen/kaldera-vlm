@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E019",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM3ko3BhpWavMmezXZ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026668,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1254,
+  "output_tokens_details": {
+   "thinking_tokens": 938
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 33,
+  "candidates": [
+   {
+    "x": 1010,
+    "y": 420,
+    "major": 430,
+    "minor": 350,
+    "angle": 15,
+    "score": 29,
+    "form": "partial_ring",
+    "evidence": "A low basin is partly enclosed by steep inward-facing scarps near (840,420), (900,385) and (1140,420), with dissected planar slopes descending outward to the north-west and north.",
+    "against": "The ring is discontinuous and drains through deep northern valleys, so headward erosion between separate old volcanoes could explain it."
+   },
+   {
+    "x": 990,
+    "y": 960,
+    "major": 760,
+    "minor": 600,
+    "angle": 15,
+    "score": 24,
+    "form": "depression",
+    "evidence": "A broad, smooth, canyon-cut plain resembling ponded volcanic fill is surrounded by high volcanic edifices to the west, north-east and south-east.",
+    "against": "There is no continuous inward-facing scarp, and the plain may simply be an intermontane basin filled between independent cones."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":33,\"candidates\":[{\"x\":1010,\"y\":420,\"major\":430,\"minor\":350,\"angle\":15,\"score\":29,\"form\":\"partial_ring\",\"evidence\":\"A low basin is partly enclosed by steep inward-facing scarps near (840,420), (900,385) and (1140,420), with dissected planar slopes descending outward to the north-west and north.\",\"against\":\"The ring is discontinuous and drains through deep northern valleys, so headward erosion between separate old volcanoes could explain it.\"},{\"x\":990,\"y\":960,\"major\":760,\"minor\":600,\"angle\":15,\"score\":24,\"form\":\"depression\",\"evidence\":\"A broad, smooth, canyon-cut plain resembling ponded volcanic fill is surrounded by high volcanic edifices to the west, north-east and south-east.\",\"against\":\"There is no continuous inward-facing scarp, and the plain may simply be an intermontane basin filled between independent cones.\"}]}"
+}

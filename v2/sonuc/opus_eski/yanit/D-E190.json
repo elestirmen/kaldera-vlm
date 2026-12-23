@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E190",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWuJLWzaqZYNsSSo3",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021158,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 703,
+  "output_tokens_details": {
+   "thinking_tokens": 485
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 665,
+    "y": 575,
+    "major": 440,
+    "minor": 370,
+    "angle": 95,
+    "score": 62,
+    "form": "dome_and_moat",
+    "evidence": "A flat-floored, roughly equant basin about 20 km across wraps around an isolated steep central massif near (710,560), with an arcuate northern highland, a southern volcanic ridge, eastern hills and a narrow outlet gorge to the southeast.",
+    "against": "The western side is overlapped by a sloping plateau tongue and the rim is uneven, so this could be a basin dammed between separate volcanoes or a tectonic basin with a later cone in it."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":665,\"y\":575,\"major\":440,\"minor\":370,\"angle\":95,\"score\":62,\"form\":\"dome_and_moat\",\"evidence\":\"A flat-floored, roughly equant basin about 20 km across wraps around an isolated steep central massif near (710,560), with an arcuate northern highland, a southern volcanic ridge, eastern hills and a narrow outlet gorge to the southeast.\",\"against\":\"The western side is overlapped by a sloping plateau tongue and the rim is uneven, so this could be a basin dammed between separate volcanoes or a tectonic basin with a later cone in it.\"}]}"
+}

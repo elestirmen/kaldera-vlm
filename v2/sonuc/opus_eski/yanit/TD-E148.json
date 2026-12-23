@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E148",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZ1Azd3z1SJGBgP1E",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.029534,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 1672,
+  "output_tokens_details": {
+   "thinking_tokens": 1584
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Ngan-Ha (Nganha) volcanic massif, northern edge of the Adamawa Plateau, east of Ngaoundéré",
+  "country": "Cameroon",
+  "latitude": 7.4,
+  "longitude": 13.97,
+  "confidence": 50
+ },
+ "ham": "{\"place\": \"Ngan-Ha (Nganha) volcanic massif, northern edge of the Adamawa Plateau, east of Ngaoundéré\",\"country\":\"Cameroon\",\"latitude\":7.4,\"longitude\":13.97,\"confidence\":50}"
+}

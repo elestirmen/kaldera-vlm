@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E050",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWzkYWxt81PRqHYn5",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024534,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1041,
+  "output_tokens_details": {
+   "thinking_tokens": 560
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 77,
+  "candidates": [
+   {
+    "x": 704,
+    "y": 268,
+    "major": 242,
+    "minor": 196,
+    "angle": 8,
+    "score": 74,
+    "form": "depression",
+    "evidence": "A broad flat-floored basin about 15 km wide is enclosed on the west, south and southeast by a smooth, continuous arcuate ridge with a steep inner face, amid many volcanic cones.",
+    "against": "The northern side has no clear scarp and is a dissected slope feeding sediment into the basin, so it could be a basin dammed by volcanoes or faulting."
+   },
+   {
+    "x": 169,
+    "y": 786,
+    "major": 84,
+    "minor": 78,
+    "angle": 0,
+    "score": 60,
+    "form": "dome_and_moat",
+    "evidence": "A near-circular rim with an inward-facing scarp encloses an annular moat and a central cone or dome, at the summit of a broad, low shield with radial drainage.",
+    "against": "The ring is only about 5 km across, near the minimum size, and could be a large tuff ring or summit crater with a later cone; its eastern rim is subdued."
+   },
+   {
+    "x": 540,
+    "y": 1096,
+    "major": 138,
+    "minor": 92,
+    "angle": 100,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "An oval ring of steep hills surrounds a lower interior, with a strong curved western wall beside the flat basin.",
+    "against": "The ring is irregular and aligned with a neighbouring fault-like ridge, so erosion of a tilted block or a breached cone could explain it."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":77,\"candidates\":[{\"x\":704,\"y\":268,\"major\":242,\"minor\":196,\"angle\":8,\"score\":74,\"form\":\"depression\",\"evidence\":\"A broad flat-floored basin about 15 km wide is enclosed on the west, south and southeast by a smooth, continuous arcuate ridge with a steep inner face, amid many volcanic cones.\",\"against\":\"The northern side has no clear scarp and is a dissected slope feeding sediment into the basin, so it could be a basin dammed by volcanoes or faulting.\"},{\"x\":169,\"y\":786,\"major\":84,\"minor\":78,\"angle\":0,\"score\":60,\"form\":\"dome_and_moat\",\"evidence\":\"A near-circular rim with an inward-facing scarp encloses an annular moat and a central cone or dome, at the summit of a broad, low shield with radial drainage.\",\"against\":\"The ring is only about 5 km across, near the minimum size, and could be a large tuff ring or summit crater with a later cone; its eastern rim is subdued.\"},{\"x\":540,\"y\":1096,\"major\":138,\"minor\":92,\"angle\":100,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"An oval ring of steep hills surrounds a lower interior, with a strong curved western wall beside the flat basin.\",\"against\":\"The ring is irregular and aligned with a neighbouring fault-like ridge, so erosion of a tilted block or a breached cone could explain it.\"}]}"
+}

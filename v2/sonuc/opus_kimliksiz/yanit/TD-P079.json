@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P079",
+ "parti": "msgbatch_01AjwpUmV1uJ6VL1wKVMr2gD",
+ "ileti": "msg_011CiGYEXcoyr6jqihuA8c3z",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027834,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 1502,
+  "output_tokens_details": {
+   "thinking_tokens": 1419
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Gedemsa caldera and Lake Koka, Main Ethiopian Rift (view appears mirrored and rotated)",
+  "country": "Ethiopia",
+  "latitude": 8.36,
+  "longitude": 39.155,
+  "confidence": 90
+ },
+ "ham": "{\"place\":\"Gedemsa caldera and Lake Koka, Main Ethiopian Rift (view appears mirrored and rotated)\",\"country\":\"Ethiopia\",\"latitude\":8.36,\"longitude\":39.155,\"confidence\":90}"
+}

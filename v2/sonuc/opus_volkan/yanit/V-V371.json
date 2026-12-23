@@ -1,0 +1,103 @@
+{
+ "kol": "V",
+ "kod": "V371",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78jGiCQXCYULkryfsa",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022526,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 867,
+  "output_tokens_details": {
+   "thinking_tokens": 326
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 352,
+    "y": 1195,
+    "diameter": 520,
+    "type": "composite_volcano",
+    "score": 46,
+    "evidence": "Large conical edifice, radial ridges and drainage, smooth surrounding apron"
+   },
+   {
+    "x": 572,
+    "y": 810,
+    "diameter": 390,
+    "type": "composite_volcano",
+    "score": 42,
+    "evidence": "Isolated dissected cone with strongly radial drainage"
+   },
+   {
+    "x": 190,
+    "y": 735,
+    "diameter": 290,
+    "type": "composite_volcano",
+    "score": 27,
+    "evidence": "Eroded conical massif with radial spurs"
+   },
+   {
+    "x": 440,
+    "y": 1108,
+    "diameter": 100,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Small closed crater-like depression with raised rim on flank"
+   },
+   {
+    "x": 1095,
+    "y": 533,
+    "diameter": 38,
+    "type": "scoria_cone",
+    "score": 27,
+    "evidence": "Small isolated crescent mound on plain, possibly breached"
+   },
+   {
+    "x": 946,
+    "y": 780,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Small isolated rounded mound on gentle plain"
+   },
+   {
+    "x": 100,
+    "y": 612,
+    "diameter": 110,
+    "type": "lava_dome",
+    "score": 26,
+    "evidence": "Isolated steep conical hill above smooth slopes"
+   },
+   {
+    "x": 308,
+    "y": 1478,
+    "diameter": 120,
+    "type": "lava_dome",
+    "score": 22,
+    "evidence": "Compact conical summit with gentle radial apron"
+   },
+   {
+    "x": 385,
+    "y": 1375,
+    "diameter": 65,
+    "type": "scoria_cone",
+    "score": 20,
+    "evidence": "Small isolated knob on lower edifice flank"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":352,\"y\":1195,\"diameter\":520,\"type\":\"composite_volcano\",\"score\":46,\"evidence\":\"Large conical edifice, radial ridges and drainage, smooth surrounding apron\"},{\"x\":572,\"y\":810,\"diameter\":390,\"type\":\"composite_volcano\",\"score\":42,\"evidence\":\"Isolated dissected cone with strongly radial drainage\"},{\"x\":190,\"y\":735,\"diameter\":290,\"type\":\"composite_volcano\",\"score\":27,\"evidence\":\"Eroded conical massif with radial spurs\"},{\"x\":440,\"y\":1108,\"diameter\":100,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Small closed crater-like depression with raised rim on flank\"},{\"x\":1095,\"y\":533,\"diameter\":38,\"type\":\"scoria_cone\",\"score\":27,\"evidence\":\"Small isolated crescent mound on plain, possibly breached\"},{\"x\":946,\"y\":780,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Small isolated rounded mound on gentle plain\"},{\"x\":100,\"y\":612,\"diameter\":110,\"type\":\"lava_dome\",\"score\":26,\"evidence\":\"Isolated steep conical hill above smooth slopes\"},{\"x\":308,\"y\":1478,\"diameter\":120,\"type\":\"lava_dome\",\"score\":22,\"evidence\":\"Compact conical summit with gentle radial apron\"},{\"x\":385,\"y\":1375,\"diameter\":65,\"type\":\"scoria_cone\",\"score\":20,\"evidence\":\"Small isolated knob on lower edifice flank\"}]}"
+}

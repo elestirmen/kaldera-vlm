@@ -1,0 +1,55 @@
+{
+ "kol": "V",
+ "kod": "V037",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78jCznzTiR44XrdBnb",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018196,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 434,
+  "output_tokens_details": {
+   "thinking_tokens": 240
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 360,
+    "y": 1412,
+    "diameter": 95,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Isolated rounded conical hill on smooth upland; possibly erosional"
+   },
+   {
+    "x": 572,
+    "y": 1392,
+    "diameter": 110,
+    "type": "lava_dome",
+    "score": 24,
+    "evidence": "Isolated steep mound with radial slopes, no crater"
+   },
+   {
+    "x": 632,
+    "y": 1335,
+    "diameter": 80,
+    "type": "lava_dome",
+    "score": 20,
+    "evidence": "Small knob near similar mounds; may be erosional remnant"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":360,\"y\":1412,\"diameter\":95,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Isolated rounded conical hill on smooth upland; possibly erosional\"},{\"x\":572,\"y\":1392,\"diameter\":110,\"type\":\"lava_dome\",\"score\":24,\"evidence\":\"Isolated steep mound with radial slopes, no crater\"},{\"x\":632,\"y\":1335,\"diameter\":80,\"type\":\"lava_dome\",\"score\":20,\"evidence\":\"Small knob near similar mounds; may be erosional remnant\"}]}"
+}

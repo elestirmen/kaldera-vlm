@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E067",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoXLazYBqCYYeaARKf",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020728,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 660,
+  "output_tokens_details": {
+   "thinking_tokens": 498
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 9,
+  "candidates": [
+   {
+    "x": 8,
+    "y": 380,
+    "major": 115,
+    "minor": 100,
+    "angle": 90,
+    "score": 8,
+    "form": "partial_ring",
+    "evidence": "A high, sharp-crested arcuate ridge at the left edge partly encloses a low hollow, with smooth fan-like slopes descending to the northeast.",
+    "against": "Only part of the feature is visible, and its small size fits a summit crater or erosional amphitheatre as well as a caldera."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":9,\"candidates\":[{\"x\":8,\"y\":380,\"major\":115,\"minor\":100,\"angle\":90,\"score\":8,\"form\":\"partial_ring\",\"evidence\":\"A high, sharp-crested arcuate ridge at the left edge partly encloses a low hollow, with smooth fan-like slopes descending to the northeast.\",\"against\":\"Only part of the feature is visible, and its small size fits a summit crater or erosional amphitheatre as well as a caldera.\"}]}"
+}

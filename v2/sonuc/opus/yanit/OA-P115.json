@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P115",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCo6ghzBSWabnbCsdk",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025238,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1111,
+  "output_tokens_details": {
+   "thinking_tokens": 769
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 1172,
+    "y": 1075,
+    "major": 250,
+    "minor": 215,
+    "angle": 135,
+    "score": 38,
+    "form": "partial_ring",
+    "evidence": "An isolated, near-circular high massif about 9-10 km across has high rim segments on the west, south and northeast around a dissected interior that drains through a single eastern breach.",
+    "against": "The interior low is a branching canyon system, so a resistant pluton or uplifted fault block with a headward-eroded basin could look the same."
+   },
+   {
+    "x": 975,
+    "y": 620,
+    "major": 400,
+    "minor": 350,
+    "angle": 60,
+    "score": 30,
+    "form": "dome_and_moat",
+    "evidence": "An isolated central hill cluster stands inside a broad dissected lowland, enclosed on the north and east by an arcuate inward-facing scarp with long outer slopes draining away to the northwest.",
+    "against": "The south side is open and the scarp is ragged with dendritic headwaters, which fits an erosional amphitheatre cut into a tilted plateau with residual hills."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":1172,\"y\":1075,\"major\":250,\"minor\":215,\"angle\":135,\"score\":38,\"form\":\"partial_ring\",\"evidence\":\"An isolated, near-circular high massif about 9-10 km across has high rim segments on the west, south and northeast around a dissected interior that drains through a single eastern breach.\",\"against\":\"The interior low is a branching canyon system, so a resistant pluton or uplifted fault block with a headward-eroded basin could look the same.\"},{\"x\":975,\"y\":620,\"major\":400,\"minor\":350,\"angle\":60,\"score\":30,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated central hill cluster stands inside a broad dissected lowland, enclosed on the north and east by an arcuate inward-facing scarp with long outer slopes draining away to the northwest.\",\"against\":\"The south side is open and the scarp is ragged with dendritic headwaters, which fits an erosional amphitheatre cut into a tilted plateau with residual hills.\"}]}"
+}

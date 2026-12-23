@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E184",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoXZEUTAidrZviCrkw",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025094,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1097,
+  "output_tokens_details": {
+   "thinking_tokens": 786
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 18,
+  "candidates": [
+   {
+    "x": 898,
+    "y": 1356,
+    "major": 115,
+    "minor": 95,
+    "angle": 15,
+    "score": 16,
+    "form": "depression",
+    "evidence": "A broad isolated volcanic edifice has an irregular summit hollow ringed by discontinuous high peaks, with radial slopes and a lobate lava-like apron outside.",
+    "against": "The enclosed summit hollow is only about 3 km wide, more like a summit crater or eroded vent area than a collapse at least 5 km across."
+   },
+   {
+    "x": 905,
+    "y": 795,
+    "major": 190,
+    "minor": 135,
+    "angle": -10,
+    "score": 10,
+    "form": "partial_ring",
+    "evidence": "A large volcanic massif has a curved high crest around a central hollow that opens to the southeast.",
+    "against": "The hollow drains through a valley and has no flat floor or bounding ring scarp, so an erosional amphitheatre or flank failure on a single volcano is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":18,\"candidates\":[{\"x\":898,\"y\":1356,\"major\":115,\"minor\":95,\"angle\":15,\"score\":16,\"form\":\"depression\",\"evidence\":\"A broad isolated volcanic edifice has an irregular summit hollow ringed by discontinuous high peaks, with radial slopes and a lobate lava-like apron outside.\",\"against\":\"The enclosed summit hollow is only about 3 km wide, more like a summit crater or eroded vent area than a collapse at least 5 km across.\"},{\"x\":905,\"y\":795,\"major\":190,\"minor\":135,\"angle\":-10,\"score\":10,\"form\":\"partial_ring\",\"evidence\":\"A large volcanic massif has a curved high crest around a central hollow that opens to the southeast.\",\"against\":\"The hollow drains through a valley and has no flat floor or bounding ring scarp, so an erosional amphitheatre or flank failure on a single volcano is more likely.\"}]}"
+}

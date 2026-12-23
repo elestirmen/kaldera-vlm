@@ -1,0 +1,151 @@
+{
+ "kol": "V",
+ "kod": "W003",
+ "parti": "msgbatch_01XdnGQ9unnSGgPp6FDryxhL",
+ "ileti": "msg_011CiH5wYwBnb64prbpgK8Qy",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022666,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 881,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 279,
+    "y": 1122,
+    "diameter": 100,
+    "type": "scoria_cone",
+    "score": 97,
+    "evidence": "Isolated steep symmetrical cone with circular summit crater"
+   },
+   {
+    "x": 780,
+    "y": 795,
+    "diameter": 84,
+    "type": "scoria_cone",
+    "score": 96,
+    "evidence": "Steep cone with summit crater amid lava flow field"
+   },
+   {
+    "x": 806,
+    "y": 836,
+    "diameter": 54,
+    "type": "maar",
+    "score": 85,
+    "evidence": "Deep crater cut into surface beside cone, low rim"
+   },
+   {
+    "x": 950,
+    "y": 757,
+    "diameter": 102,
+    "type": "maar",
+    "score": 94,
+    "evidence": "Broad steep-walled crater below surroundings with central cone"
+   },
+   {
+    "x": 952,
+    "y": 760,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 90,
+    "evidence": "Small cratered cone nested inside maar floor"
+   },
+   {
+    "x": 1149,
+    "y": 610,
+    "diameter": 94,
+    "type": "maar",
+    "score": 88,
+    "evidence": "Deep crater with raised outward-sloping rim, cut into plain"
+   },
+   {
+    "x": 858,
+    "y": 599,
+    "diameter": 88,
+    "type": "scoria_cone",
+    "score": 92,
+    "evidence": "Ring-shaped cone with wide crater and surrounding lava flows"
+   },
+   {
+    "x": 877,
+    "y": 797,
+    "diameter": 20,
+    "type": "maar",
+    "score": 50,
+    "evidence": "Small pit crater between cone and larger maar"
+   },
+   {
+    "x": 1036,
+    "y": 680,
+    "diameter": 60,
+    "type": "scoria_cone",
+    "score": 60,
+    "evidence": "Low breached arcuate rim open to the east"
+   },
+   {
+    "x": 966,
+    "y": 1267,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 62,
+    "evidence": "Rough mound with central depression at lava flow source"
+   },
+   {
+    "x": 1040,
+    "y": 845,
+    "diameter": 95,
+    "type": "lava_dome",
+    "score": 35,
+    "evidence": "Thick lobate steep-margined mound with concentric surface texture"
+   },
+   {
+    "x": 264,
+    "y": 1058,
+    "diameter": 28,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Small paired mounds on flank of larger cone"
+   },
+   {
+    "x": 857,
+    "y": 443,
+    "diameter": 24,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Tiny isolated mound with small central pit"
+   },
+   {
+    "x": 1138,
+    "y": 1110,
+    "diameter": 38,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Small isolated steep mound, asymmetrical, possibly cone remnant"
+   },
+   {
+    "x": 974,
+    "y": 641,
+    "diameter": 20,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small knob on low lava mound between craters"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":279,\"y\":1122,\"diameter\":100,\"type\":\"scoria_cone\",\"score\":97,\"evidence\":\"Isolated steep symmetrical cone with circular summit crater\"},{\"x\":780,\"y\":795,\"diameter\":84,\"type\":\"scoria_cone\",\"score\":96,\"evidence\":\"Steep cone with summit crater amid lava flow field\"},{\"x\":806,\"y\":836,\"diameter\":54,\"type\":\"maar\",\"score\":85,\"evidence\":\"Deep crater cut into surface beside cone, low rim\"},{\"x\":950,\"y\":757,\"diameter\":102,\"type\":\"maar\",\"score\":94,\"evidence\":\"Broad steep-walled crater below surroundings with central cone\"},{\"x\":952,\"y\":760,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":90,\"evidence\":\"Small cratered cone nested inside maar floor\"},{\"x\":1149,\"y\":610,\"diameter\":94,\"type\":\"maar\",\"score\":88,\"evidence\":\"Deep crater with raised outward-sloping rim, cut into plain\"},{\"x\":858,\"y\":599,\"diameter\":88,\"type\":\"scoria_cone\",\"score\":92,\"evidence\":\"Ring-shaped cone with wide crater and surrounding lava flows\"},{\"x\":877,\"y\":797,\"diameter\":20,\"type\":\"maar\",\"score\":50,\"evidence\":\"Small pit crater between cone and larger maar\"},{\"x\":1036,\"y\":680,\"diameter\":60,\"type\":\"scoria_cone\",\"score\":60,\"evidence\":\"Low breached arcuate rim open to the east\"},{\"x\":966,\"y\":1267,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":62,\"evidence\":\"Rough mound with central depression at lava flow source\"},{\"x\":1040,\"y\":845,\"diameter\":95,\"type\":\"lava_dome\",\"score\":35,\"evidence\":\"Thick lobate steep-margined mound with concentric surface texture\"},{\"x\":264,\"y\":1058,\"diameter\":28,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Small paired mounds on flank of larger cone\"},{\"x\":857,\"y\":443,\"diameter\":24,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Tiny isolated mound with small central pit\"},{\"x\":1138,\"y\":1110,\"diameter\":38,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Small isolated steep mound, asymmetrical, possibly cone remnant\"},{\"x\":974,\"y\":641,\"diameter\":20,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small knob on low lava mound between craters\"}]}"
+}

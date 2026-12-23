@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y088",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzAG2nNyPrkjE1bHu",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020038,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 591,
+  "output_tokens_details": {
+   "thinking_tokens": 411
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 77,
+  "candidates": [
+   {
+    "x": 762,
+    "y": 695,
+    "major": 136,
+    "minor": 120,
+    "angle": 10,
+    "score": 77,
+    "form": "partial_ring",
+    "evidence": "An isolated, nearly circular ring of high rugged hills about 8 km across encloses an annular low and a central hill mass, with gentle outer slopes and a single drainage breach to the north.",
+    "against": "The ring is small and deeply eroded, so it could be a differentially eroded ring intrusion or an enlarged erosional crater of a single volcano."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":77,\"candidates\":[{\"x\":762,\"y\":695,\"major\":136,\"minor\":120,\"angle\":10,\"score\":77,\"form\":\"partial_ring\",\"evidence\":\"An isolated, nearly circular ring of high rugged hills about 8 km across encloses an annular low and a central hill mass, with gentle outer slopes and a single drainage breach to the north.\",\"against\":\"The ring is small and deeply eroded, so it could be a differentially eroded ring intrusion or an enlarged erosional crater of a single volcano.\"}]}"
+}

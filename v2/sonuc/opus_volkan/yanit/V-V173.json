@@ -1,0 +1,167 @@
+{
+ "kol": "V",
+ "kod": "V173",
+ "parti": "msgbatch_01KKgAFCzT8bBpbU4GBtQV8w",
+ "ileti": "msg_011CiH7aK3AYRThVKon1PdXQ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.029132,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6851,
+  "output_tokens": 1543,
+  "output_tokens_details": {
+   "thinking_tokens": 484
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1110,
+    "y": 1228,
+    "diameter": 170,
+    "type": "composite_volcano",
+    "score": 66,
+    "evidence": "High steep edifice with summit crater and radial flank valleys"
+   },
+   {
+    "x": 1400,
+    "y": 1170,
+    "diameter": 230,
+    "type": "composite_volcano",
+    "score": 64,
+    "evidence": "High broad summit, radial ridges and valleys, dissected flanks"
+   },
+   {
+    "x": 1060,
+    "y": 1375,
+    "diameter": 240,
+    "type": "composite_volcano",
+    "score": 52,
+    "evidence": "Large dissected massif with radiating ridges and high summit"
+   },
+   {
+    "x": 1000,
+    "y": 655,
+    "diameter": 290,
+    "type": "composite_volcano",
+    "score": 50,
+    "evidence": "Isolated, deeply dissected massif, radial valleys, steep southern scarp"
+   },
+   {
+    "x": 72,
+    "y": 500,
+    "diameter": 200,
+    "type": "composite_volcano",
+    "score": 50,
+    "evidence": "Prominent summit on broad, gently sloping radial apron"
+   },
+   {
+    "x": 1165,
+    "y": 1250,
+    "diameter": 130,
+    "type": "dome_complex",
+    "score": 40,
+    "evidence": "Overlapping steep lobes with thick, blunt southern flow front"
+   },
+   {
+    "x": 330,
+    "y": 955,
+    "diameter": 200,
+    "type": "composite_volcano",
+    "score": 36,
+    "evidence": "Low broad shield-like edifice with central summit, radial drainage"
+   },
+   {
+    "x": 1300,
+    "y": 1080,
+    "diameter": 140,
+    "type": "composite_volcano",
+    "score": 32,
+    "evidence": "Peaked edifice with radiating ridges beside young craters"
+   },
+   {
+    "x": 152,
+    "y": 1110,
+    "diameter": 130,
+    "type": "composite_volcano",
+    "score": 32,
+    "evidence": "Isolated broad cone with radial ridges and gentle apron"
+   },
+   {
+    "x": 522,
+    "y": 1090,
+    "diameter": 120,
+    "type": "composite_volcano",
+    "score": 30,
+    "evidence": "Broad conical shield with summit vent, cut by scarp"
+   },
+   {
+    "x": 965,
+    "y": 440,
+    "diameter": 105,
+    "type": "dome_complex",
+    "score": 36,
+    "evidence": "Clustered steep rugged domes forming an isolated massif"
+   },
+   {
+    "x": 430,
+    "y": 705,
+    "diameter": 130,
+    "type": "composite_volcano",
+    "score": 25,
+    "evidence": "Gentle shield-like rise with small steep summit cone"
+   },
+   {
+    "x": 1110,
+    "y": 1455,
+    "diameter": 170,
+    "type": "composite_volcano",
+    "score": 25,
+    "evidence": "High dissected massif with radiating spurs, adjoining larger edifice"
+   },
+   {
+    "x": 860,
+    "y": 700,
+    "diameter": 130,
+    "type": "composite_volcano",
+    "score": 22,
+    "evidence": "Steep eroded peak with radiating spurs beside larger massif"
+   },
+   {
+    "x": 700,
+    "y": 245,
+    "diameter": 110,
+    "type": "composite_volcano",
+    "score": 22,
+    "evidence": "Isolated dissected high with radial gullies"
+   },
+   {
+    "x": 1355,
+    "y": 295,
+    "diameter": 130,
+    "type": "dome_complex",
+    "score": 24,
+    "evidence": "Clustered rounded hills with adjoining lobate flow"
+   },
+   {
+    "x": 1290,
+    "y": 1200,
+    "diameter": 330,
+    "type": "caldera",
+    "score": 20,
+    "evidence": "Broad rugged upland ringed by high volcanic peaks"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1110,\"y\":1228,\"diameter\":170,\"type\":\"composite_volcano\",\"score\":66,\"evidence\":\"High steep edifice with summit crater and radial flank valleys\"},{\"x\":1400,\"y\":1170,\"diameter\":230,\"type\":\"composite_volcano\",\"score\":64,\"evidence\":\"High broad summit, radial ridges and valleys, dissected flanks\"},{\"x\":1060,\"y\":1375,\"diameter\":240,\"type\":\"composite_volcano\",\"score\":52,\"evidence\":\"Large dissected massif with radiating ridges and high summit\"},{\"x\":1000,\"y\":655,\"diameter\":290,\"type\":\"composite_volcano\",\"score\":50,\"evidence\":\"Isolated, deeply dissected massif, radial valleys, steep southern scarp\"},{\"x\":72,\"y\":500,\"diameter\":200,\"type\":\"composite_volcano\",\"score\":50,\"evidence\":\"Prominent summit on broad, gently sloping radial apron\"},{\"x\":1165,\"y\":1250,\"diameter\":130,\"type\":\"dome_complex\",\"score\":40,\"evidence\":\"Overlapping steep lobes with thick, blunt southern flow front\"},{\"x\":330,\"y\":955,\"diameter\":200,\"type\":\"composite_volcano\",\"score\":36,\"evidence\":\"Low broad shield-like edifice with central summit, radial drainage\"},{\"x\":1300,\"y\":1080,\"diameter\":140,\"type\":\"composite_volcano\",\"score\":32,\"evidence\":\"Peaked edifice with radiating ridges beside young craters\"},{\"x\":152,\"y\":1110,\"diameter\":130,\"type\":\"composite_volcano\",\"score\":32,\"evidence\":\"Isolated broad cone with radial ridges and gentle apron\"},{\"x\":522,\"y\":1090,\"diameter\":120,\"type\":\"composite_volcano\",\"score\":30,\"evidence\":\"Broad conical shield with summit vent, cut by scarp\"},{\"x\":965,\"y\":440,\"diameter\":105,\"type\":\"dome_complex\",\"score\":36,\"evidence\":\"Clustered steep rugged domes forming an isolated massif\"},{\"x\":430,\"y\":705,\"diameter\":130,\"type\":\"composite_volcano\",\"score\":25,\"evidence\":\"Gentle shield-like rise with small steep summit cone\"},{\"x\":1110,\"y\":1455,\"diameter\":170,\"type\":\"composite_volcano\",\"score\":25,\"evidence\":\"High dissected massif with radiating spurs, adjoining larger edifice\"},{\"x\":860,\"y\":700,\"diameter\":130,\"type\":\"composite_volcano\",\"score\":22,\"evidence\":\"Steep eroded peak with radiating spurs beside larger massif\"},{\"x\":700,\"y\":245,\"diameter\":110,\"type\":\"composite_volcano\",\"score\":22,\"evidence\":\"Isolated dissected high with radial gullies\"},{\"x\":1355,\"y\":295,\"diameter\":130,\"type\":\"dome_complex\",\"score\":24,\"evidence\":\"Clustered rounded hills with adjoining lobate flow\"},{\"x\":1290,\"y\":1200,\"diameter\":330,\"type\":\"caldera\",\"score\":20,\"evidence\":\"Broad rugged upland ringed by high volcanic peaks\"}]}"
+}

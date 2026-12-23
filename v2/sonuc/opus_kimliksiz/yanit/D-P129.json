@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P129",
+ "parti": "msgbatch_0177QWSN3M2e6yGQDz2tCE2y",
+ "ileti": "msg_011CiGYXL9TvhGEGMo34Lhtv",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023624,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 950,
+  "output_tokens_details": {
+   "thinking_tokens": 625
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 935,
+    "y": 575,
+    "major": 440,
+    "minor": 360,
+    "angle": 80,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "A long, steep, east-facing scarp truncates the large western cone and faces a high, flat to hummocky floor that holds a cluster of younger craters and domes.",
+    "against": "Only the western wall is clear; the northern, eastern and southern margins are separate cones, so the scarp could be a sector collapse or fault and the floor a saddle filled between volcanoes."
+   },
+   {
+    "x": 1090,
+    "y": 1050,
+    "major": 400,
+    "minor": 330,
+    "angle": 60,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "Eroded ridges to the west and north and a line of cratered cones to the east loosely enclose a high interior sector.",
+    "against": "The deep western hollow drains through a breached valley and looks like an erosional amphitheatre, with no continuous inward-facing rim or coherent floor."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":935,\"y\":575,\"major\":440,\"minor\":360,\"angle\":80,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"A long, steep, east-facing scarp truncates the large western cone and faces a high, flat to hummocky floor that holds a cluster of younger craters and domes.\",\"against\":\"Only the western wall is clear; the northern, eastern and southern margins are separate cones, so the scarp could be a sector collapse or fault and the floor a saddle filled between volcanoes.\"},{\"x\":1090,\"y\":1050,\"major\":400,\"minor\":330,\"angle\":60,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"Eroded ridges to the west and north and a line of cratered cones to the east loosely enclose a high interior sector.\",\"against\":\"The deep western hollow drains through a breached valley and looks like an erosional amphitheatre, with no continuous inward-facing rim or coherent floor.\"}]}"
+}

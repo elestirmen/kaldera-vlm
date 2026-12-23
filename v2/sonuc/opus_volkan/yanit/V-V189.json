@@ -1,0 +1,47 @@
+{
+ "kol": "V",
+ "kod": "V189",
+ "parti": "msgbatch_011nAxGkHkMv6CuFwXupxfhB",
+ "ileti": "msg_011CiH7zwDhQRMYJ4aVvcTDQ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020366,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 651,
+  "output_tokens_details": {
+   "thinking_tokens": 509
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 85,
+    "y": 450,
+    "diameter": 210,
+    "type": "lava_dome",
+    "score": 24,
+    "evidence": "Steep-sided elongated bulbous mound with axial cleft, lobate margin"
+   },
+   {
+    "x": 90,
+    "y": 860,
+    "diameter": 270,
+    "type": "lava_dome",
+    "score": 22,
+    "evidence": "Rough, steep lobate mound with wrinkled surface beside flat basin"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":85,\"y\":450,\"diameter\":210,\"type\":\"lava_dome\",\"score\":24,\"evidence\":\"Steep-sided elongated bulbous mound with axial cleft, lobate margin\"},{\"x\":90,\"y\":860,\"diameter\":270,\"type\":\"lava_dome\",\"score\":22,\"evidence\":\"Rough, steep lobate mound with wrinkled surface beside flat basin\"}]}"
+}

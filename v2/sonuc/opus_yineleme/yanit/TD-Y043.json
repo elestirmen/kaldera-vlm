@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y043",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzP9p1RgPtP4HaPJ9",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.08253,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 6972,
+  "output_tokens_details": {
+   "thinking_tokens": 6911
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Sar Cheshmeh copper mine region, Kerman Province",
+  "country": "Iran",
+  "latitude": 30.0,
+  "longitude": 56.1,
+  "confidence": 4
+ },
+ "ham": "{\"place\":\"Sar Cheshmeh copper mine region, Kerman Province\",\"country\":\"Iran\",\"latitude\":30.0,\"longitude\":56.1,\"confidence\":4}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "P123",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZsmfBpbAgNQdpykUD",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024368,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1024,
+  "output_tokens_details": {
+   "thinking_tokens": 538
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 145,
+    "y": 428,
+    "major": 165,
+    "minor": 135,
+    "angle": 20,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "A horseshoe of high crests on the west, north and south encloses a gently sloping lower interior about 6-7 km across that opens east, standing on an isolated upland with steep outer flanks.",
+    "against": "The size is near the lower limit and the interior drains freely east, so it could be an erosional amphitheatre or an enlarged volcano crater."
+   },
+   {
+    "x": 310,
+    "y": 620,
+    "major": 310,
+    "minor": 220,
+    "angle": 100,
+    "score": 33,
+    "form": "arcuate_drainage",
+    "evidence": "Deep canyons wrap around the west, south and east sides of an isolated irregular upland, with a smooth shallow basin on its northern side, resembling a dome with peripheral drainage.",
+    "against": "The canyons are parts of through-going regional rivers with angular bends, and no continuous outer rim or inward-facing scarp is visible."
+   },
+   {
+    "x": 1415,
+    "y": 1215,
+    "major": 210,
+    "minor": 170,
+    "angle": 120,
+    "score": 15,
+    "form": "partial_ring",
+    "evidence": "A smooth, subdued arcuate ridge on the north and west partly encloses gently sloping ground on the high plateau beside a radially drained high.",
+    "against": "Relief is very low and the arc is incomplete, so it may be only a broad volcanic shield or plateau surface shaped by headwater erosion."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":145,\"y\":428,\"major\":165,\"minor\":135,\"angle\":20,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"A horseshoe of high crests on the west, north and south encloses a gently sloping lower interior about 6-7 km across that opens east, standing on an isolated upland with steep outer flanks.\",\"against\":\"The size is near the lower limit and the interior drains freely east, so it could be an erosional amphitheatre or an enlarged volcano crater.\"},{\"x\":310,\"y\":620,\"major\":310,\"minor\":220,\"angle\":100,\"score\":33,\"form\":\"arcuate_drainage\",\"evidence\":\"Deep canyons wrap around the west, south and east sides of an isolated irregular upland, with a smooth shallow basin on its northern side, resembling a dome with peripheral drainage.\",\"against\":\"The canyons are parts of through-going regional rivers with angular bends, and no continuous outer rim or inward-facing scarp is visible.\"},{\"x\":1415,\"y\":1215,\"major\":210,\"minor\":170,\"angle\":120,\"score\":15,\"form\":\"partial_ring\",\"evidence\":\"A smooth, subdued arcuate ridge on the north and west partly encloses gently sloping ground on the high plateau beside a radially drained high.\",\"against\":\"Relief is very low and the arc is incomplete, so it may be only a broad volcanic shield or plateau surface shaped by headwater erosion.\"}]}"
+}

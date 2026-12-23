@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "P120",
+ "parti": "msgbatch_019GgxdyfWAzV1yPFwXKVgiw",
+ "ileti": "msg_011CiGZn2T8RgM6JtggnEzCR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024324,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1020,
+  "output_tokens_details": {
+   "thinking_tokens": 591
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 775,
+    "y": 595,
+    "major": 490,
+    "minor": 430,
+    "angle": 80,
+    "score": 66,
+    "form": "dome_and_moat",
+    "evidence": "A broad dissected central upland is wrapped on its east and south by a smooth, continuous arcuate valley, with concentric inner ridges and an outer curved range at the northeast.",
+    "against": "The western margin is lost in high ground, and the curved layered ridges could instead mark a structural dome, pluton or fold with strike-valley drainage."
+   },
+   {
+    "x": 485,
+    "y": 215,
+    "major": 330,
+    "minor": 270,
+    "angle": 70,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "An arcuate chain of ridges curves around the north and east of a low basin that holds a small, radially dissected central rise.",
+    "against": "The west side is open and the ridges are segmented, so an eroded fold or breached dome is equally plausible."
+   },
+   {
+    "x": 1490,
+    "y": 585,
+    "major": 240,
+    "minor": 200,
+    "angle": 90,
+    "score": 22,
+    "form": "arcuate_drainage",
+    "evidence": "A rounded upland with a raised curved western rim is bounded on the north and west by an arcuate valley.",
+    "against": "The window edge cuts off the eastern half, and the form may be an exhumed intrusion or eroded plateau."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":775,\"y\":595,\"major\":490,\"minor\":430,\"angle\":80,\"score\":66,\"form\":\"dome_and_moat\",\"evidence\":\"A broad dissected central upland is wrapped on its east and south by a smooth, continuous arcuate valley, with concentric inner ridges and an outer curved range at the northeast.\",\"against\":\"The western margin is lost in high ground, and the curved layered ridges could instead mark a structural dome, pluton or fold with strike-valley drainage.\"},{\"x\":485,\"y\":215,\"major\":330,\"minor\":270,\"angle\":70,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"An arcuate chain of ridges curves around the north and east of a low basin that holds a small, radially dissected central rise.\",\"against\":\"The west side is open and the ridges are segmented, so an eroded fold or breached dome is equally plausible.\"},{\"x\":1490,\"y\":585,\"major\":240,\"minor\":200,\"angle\":90,\"score\":22,\"form\":\"arcuate_drainage\",\"evidence\":\"A rounded upland with a raised curved western rim is bounded on the north and west by an arcuate valley.\",\"against\":\"The window edge cuts off the eastern half, and the form may be an exhumed intrusion or eroded plateau.\"}]}"
+}

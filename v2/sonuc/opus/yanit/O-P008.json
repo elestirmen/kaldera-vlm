@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P008",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkU6RtAU5cJ5KCV7a",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023308,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 918,
+  "output_tokens_details": {
+   "thinking_tokens": 600
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 840,
+    "y": 945,
+    "major": 300,
+    "minor": 205,
+    "angle": 70,
+    "score": 22,
+    "form": "arcuate_drainage",
+    "evidence": "Two opposed curved valleys enclose an oval, moderately high interior upland and converge at its southeast end near (930,1090), resembling a dome with a partial moat.",
+    "against": "The interior ridges are elongate and parallel to the regional north-south grain, and there is no clear outer rim, so ordinary structurally guided drainage is plausible."
+   },
+   {
+    "x": 735,
+    "y": 675,
+    "major": 190,
+    "minor": 170,
+    "angle": 70,
+    "score": 13,
+    "form": "arcuate_drainage",
+    "evidence": "Valleys curve around the north, east and south sides of a dissected upland, with high ridges closing the west side.",
+    "against": "Radiating glacial-looking valleys and headward erosion from a high divide explain the pattern without collapse, and no continuous scarp is visible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":840,\"y\":945,\"major\":300,\"minor\":205,\"angle\":70,\"score\":22,\"form\":\"arcuate_drainage\",\"evidence\":\"Two opposed curved valleys enclose an oval, moderately high interior upland and converge at its southeast end near (930,1090), resembling a dome with a partial moat.\",\"against\":\"The interior ridges are elongate and parallel to the regional north-south grain, and there is no clear outer rim, so ordinary structurally guided drainage is plausible.\"},{\"x\":735,\"y\":675,\"major\":190,\"minor\":170,\"angle\":70,\"score\":13,\"form\":\"arcuate_drainage\",\"evidence\":\"Valleys curve around the north, east and south sides of a dissected upland, with high ridges closing the west side.\",\"against\":\"Radiating glacial-looking valleys and headward erosion from a high divide explain the pattern without collapse, and no continuous scarp is visible.\"}]}"
+}

@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y017",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqKe8uAQqQELLxe8C2",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021124,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 700,
+  "output_tokens_details": {
+   "thinking_tokens": 504
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 855,
+    "y": 940,
+    "major": 98,
+    "minor": 78,
+    "angle": -12,
+    "score": 50,
+    "form": "dome_ring",
+    "evidence": "An isolated elliptical massif about 6 by 5 km rises abruptly from the rift floor, with a near-continuous raised rim enclosing an elongated summit depression and steep, radially gullied outer flanks.",
+    "against": "The enclosed summit basin is only about 3 km long, so this may be a single volcano or an intrusion-uplifted dome with a small summit collapse or eroded core."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":855,\"y\":940,\"major\":98,\"minor\":78,\"angle\":-12,\"score\":50,\"form\":\"dome_ring\",\"evidence\":\"An isolated elliptical massif about 6 by 5 km rises abruptly from the rift floor, with a near-continuous raised rim enclosing an elongated summit depression and steep, radially gullied outer flanks.\",\"against\":\"The enclosed summit basin is only about 3 km long, so this may be a single volcano or an intrusion-uplifted dome with a small summit collapse or eroded core.\"}]}"
+}

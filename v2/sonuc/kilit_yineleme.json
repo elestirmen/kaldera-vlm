@@ -1,0 +1,15 @@
+{
+ "PROTOKOL_YINELEME.md": "e09ca56fe1152e1b3829adc659f49659242e6e20ee0f86d37e79412a84122acd",
+ "sonuc/yineleme_yasli.csv": "da0b7387cbaff5e07bb77517220ee9c2a73c5f634425e54ad7793c4df1cee560",
+ "sonuc/yineleme_saha.json": "3dfc94c43d44a06fb6630824196663c7d354eb5f7bf362859df8d27165765b0d",
+ "sonuc/yineleme_pencere.json": "36ea30786874dbd991b7f0117203c6ac17b4f957ee154ed86f8ff577968e383f",
+ "kod/yineleme.py": "728f34ad7dc2cc5b51aed059ac1294ceb0f338f447b75a249879e0533ee1dabc",
+ "kod/opus_yineleme.py": "7d7e78d3b109915571b32665a1d9079b30cf85177c834a54e6882397b28d0d7b",
+ "kod/analiz_yineleme.py": "7c97e9dcb1ed9ca3dd7093a0dab9616c3cb12de5beb45942a15fc78993c5c59e",
+ "kod/kimliksiz.py": "bb9e5556348c86a6f43dd722baf55415ca2880b7d3ca2c354003274b978082b6",
+ "kod/opus.py": "fee594b1646518ee45492b62aa365a48784f3c6f966291076f21bc7889ce7bee",
+ "kod/analiz_opus.py": "c98ae8728404e0ca798995c25d95d72cb1ac7f70fb9e2e9d474d49cccbf3abef",
+ "goruntuler_234": "b839a7da637b2dd18bba1cfce8fada4c268354c29ce43a7baea24c8aaa174918",
+ "utc": "2026-12-22T11:25:48.167143+00:00",
+ "not": "yinelemenin ilk Opus cagrisindan once"
+}

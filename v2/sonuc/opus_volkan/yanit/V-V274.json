@@ -1,0 +1,47 @@
+{
+ "kol": "V",
+ "kod": "V274",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7KpMcKjy6p2PwTbk2G",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018296,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 444,
+  "output_tokens_details": {
+   "thinking_tokens": 304
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 866,
+    "y": 478,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 30,
+    "evidence": "Isolated steep twin-peaked mound on plain, radial apron, eroded"
+   },
+   {
+    "x": 515,
+    "y": 1325,
+    "diameter": 120,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Isolated steep rough hill rising above gentle surrounding slopes"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":866,\"y\":478,\"diameter\":150,\"type\":\"lava_dome\",\"score\":30,\"evidence\":\"Isolated steep twin-peaked mound on plain, radial apron, eroded\"},{\"x\":515,\"y\":1325,\"diameter\":120,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Isolated steep rough hill rising above gentle surrounding slopes\"}]}"
+}

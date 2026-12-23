@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "P024",
+ "parti": "msgbatch_01V3Fcw5cWzn9AzqqJQQT3Bv",
+ "ileti": "msg_011CiGZ5LBqWwTMBGP71LFJc",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.030598,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1647,
+  "output_tokens_details": {
+   "thinking_tokens": 1190
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 1275,
+    "y": 355,
+    "major": 330,
+    "minor": 240,
+    "angle": 10,
+    "score": 48,
+    "form": "partial_ring",
+    "evidence": "A broad, smooth lowland lies between a young crater-topped volcanic cluster to the upper right and an abrupt, scalloped front of dissected hills curving around its left and lower sides.",
+    "against": "The rim is incomplete and the upper side is buried by the volcanoes, so the lowland could be a tectonic or erosional basin filled with volcanic fans."
+   },
+   {
+    "x": 1475,
+    "y": 430,
+    "major": 210,
+    "minor": 130,
+    "angle": 0,
+    "score": 25,
+    "form": "depression",
+    "evidence": "A flat-floored basin beside the volcanic cluster is bounded below by steep hills and a high plateau, and drains through a narrow outlet to the left.",
+    "against": "Only its left end is visible at the window edge, and a straight scarp on the left suggests fault control."
+   },
+   {
+    "x": 330,
+    "y": 970,
+    "major": 330,
+    "minor": 260,
+    "angle": 120,
+    "score": 12,
+    "form": "inverted_relief",
+    "evidence": "An isolated, resistant massif stands high above the coast, with a sharp curved crest and a long, narrow ridge extending to the lower left.",
+    "against": "There is no closed ring or moat, and the relief fits a tilted resistant block or intrusion cut by ordinary valleys."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":1275,\"y\":355,\"major\":330,\"minor\":240,\"angle\":10,\"score\":48,\"form\":\"partial_ring\",\"evidence\":\"A broad, smooth lowland lies between a young crater-topped volcanic cluster to the upper right and an abrupt, scalloped front of dissected hills curving around its left and lower sides.\",\"against\":\"The rim is incomplete and the upper side is buried by the volcanoes, so the lowland could be a tectonic or erosional basin filled with volcanic fans.\"},{\"x\":1475,\"y\":430,\"major\":210,\"minor\":130,\"angle\":0,\"score\":25,\"form\":\"depression\",\"evidence\":\"A flat-floored basin beside the volcanic cluster is bounded below by steep hills and a high plateau, and drains through a narrow outlet to the left.\",\"against\":\"Only its left end is visible at the window edge, and a straight scarp on the left suggests fault control.\"},{\"x\":330,\"y\":970,\"major\":330,\"minor\":260,\"angle\":120,\"score\":12,\"form\":\"inverted_relief\",\"evidence\":\"An isolated, resistant massif stands high above the coast, with a sharp curved crest and a long, narrow ridge extending to the lower left.\",\"against\":\"There is no closed ring or moat, and the relief fits a tilted resistant block or intrusion cut by ordinary valleys.\"}]}"
+}

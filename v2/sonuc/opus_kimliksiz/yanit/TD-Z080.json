@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Z080",
+ "parti": "msgbatch_019GgxdyfWAzV1yPFwXKVgiw",
+ "ileti": "msg_011CiGZn2C1Rrt27VWWSUPy1",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.095744,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 8293,
+  "output_tokens_details": {
+   "thinking_tokens": 8207
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Harras of Dhamar volcanic field (Dhamar-Rada, Jabal Isbil and Jabal al-Lisi area)",
+  "country": "Yemen",
+  "latitude": 14.55,
+  "longitude": 44.67,
+  "confidence": 18
+ },
+ "ham": "{\"place\":\"Harras of Dhamar volcanic field (Dhamar-Rada, Jabal Isbil and Jabal al-Lisi area)\",\"country\":\"Yemen\",\"latitude\":14.55,\"longitude\":44.67,\"confidence\":18}"
+}

@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E124",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryfNgLbN2YsdXHDo2U",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.02958,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 1677,
+  "output_tokens_details": {
+   "thinking_tokens": 1578
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Eastern Rhodope Mountains and Upper Thracian Plain between Asenovgrad, Haskovo and Kardzhali (window appears mirrored east-west)",
+  "country": "Bulgaria",
+  "latitude": 41.89,
+  "longitude": 25.25,
+  "confidence": 88
+ },
+ "ham": "{\"place\":\"Eastern Rhodope Mountains and Upper Thracian Plain between Asenovgrad, Haskovo and Kardzhali (window appears mirrored east-west)\",\"country\":\"Bulgaria\",\"latitude\":41.89,\"longitude\":25.25,\"confidence\":88}"
+}

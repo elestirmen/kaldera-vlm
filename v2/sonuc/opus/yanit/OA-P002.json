@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P002",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3HrfXj7HqLsCRq8A",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023008,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 888,
+  "output_tokens_details": {
+   "thinking_tokens": 546
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 955,
+    "y": 252,
+    "major": 165,
+    "minor": 125,
+    "angle": 10,
+    "score": 48,
+    "form": "partial_ring",
+    "evidence": "A steep horseshoe ridge about 5 to 6 km across encloses a deep, low-floored basin open to the west, with radial spurs and valleys on its outer flanks like a dissected volcanic edifice.",
+    "against": "The size is near the 5 km minimum and the western breach has a drainage outlet, so it could be an erosionally enlarged summit crater or a sector-collapse amphitheatre."
+   },
+   {
+    "x": 1095,
+    "y": 1110,
+    "major": 170,
+    "minor": 135,
+    "angle": 70,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "A curved high crest bounds the north, east and south sides of a dissected west-draining basin on the southern part of a large radially drained massif.",
+    "against": "The basin floor is cut by ordinary branching valleys and has no flat fill or closed rim, which fits headward erosion of an old volcano."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":955,\"y\":252,\"major\":165,\"minor\":125,\"angle\":10,\"score\":48,\"form\":\"partial_ring\",\"evidence\":\"A steep horseshoe ridge about 5 to 6 km across encloses a deep, low-floored basin open to the west, with radial spurs and valleys on its outer flanks like a dissected volcanic edifice.\",\"against\":\"The size is near the 5 km minimum and the western breach has a drainage outlet, so it could be an erosionally enlarged summit crater or a sector-collapse amphitheatre.\"},{\"x\":1095,\"y\":1110,\"major\":170,\"minor\":135,\"angle\":70,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"A curved high crest bounds the north, east and south sides of a dissected west-draining basin on the southern part of a large radially drained massif.\",\"against\":\"The basin floor is cut by ordinary branching valleys and has no flat fill or closed rim, which fits headward erosion of an old volcano.\"}]}"
+}

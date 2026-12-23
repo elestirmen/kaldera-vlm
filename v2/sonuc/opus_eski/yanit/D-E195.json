@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E195",
+ "parti": "msgbatch_01ATK9HvApTcw8cmEV8EsMUn",
+ "ileti": "msg_011CiGqZ4XeWCJfjkCqRyxX1",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023498,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 937,
+  "output_tokens_details": {
+   "thinking_tokens": 596
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 32,
+  "candidates": [
+   {
+    "x": 620,
+    "y": 885,
+    "major": 560,
+    "minor": 460,
+    "angle": 80,
+    "score": 30,
+    "form": "partial_ring",
+    "evidence": "A continuous arcuate divide curves around the east side from about (730,660) through (835,820) to (715,1090), with steep inward scarps, smoother outer slopes and a central ridge flanked by two west-draining valleys.",
+    "against": "The west side is open and cut by ordinary branching valleys, so headward glacial or fluvial erosion along a range crest could produce the same amphitheatre."
+   },
+   {
+    "x": 1200,
+    "y": 580,
+    "major": 350,
+    "minor": 290,
+    "angle": -50,
+    "score": 14,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, rugged oval upland stands above smooth low ground, with curved channels wrapping its northern and southern margins.",
+    "against": "No enclosing outer rim or inward-facing scarp is visible, so it may be a bedrock inlier or lava dome partly buried by alluvial fans."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":32,\"candidates\":[{\"x\":620,\"y\":885,\"major\":560,\"minor\":460,\"angle\":80,\"score\":30,\"form\":\"partial_ring\",\"evidence\":\"A continuous arcuate divide curves around the east side from about (730,660) through (835,820) to (715,1090), with steep inward scarps, smoother outer slopes and a central ridge flanked by two west-draining valleys.\",\"against\":\"The west side is open and cut by ordinary branching valleys, so headward glacial or fluvial erosion along a range crest could produce the same amphitheatre.\"},{\"x\":1200,\"y\":580,\"major\":350,\"minor\":290,\"angle\":-50,\"score\":14,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated, rugged oval upland stands above smooth low ground, with curved channels wrapping its northern and southern margins.\",\"against\":\"No enclosing outer rim or inward-facing scarp is visible, so it may be a bedrock inlier or lava dome partly buried by alluvial fans.\"}]}"
+}

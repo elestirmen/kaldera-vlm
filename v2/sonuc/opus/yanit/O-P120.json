@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P120",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkCikRp2yoqoETTAm",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026518,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1239,
+  "output_tokens_details": {
+   "thinking_tokens": 1033
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 805,
+    "y": 715,
+    "major": 690,
+    "minor": 650,
+    "angle": 80,
+    "score": 36,
+    "form": "dome_and_moat",
+    "evidence": "A smooth, broad arcuate valley wraps the north-east, east and south-east sides of a dissected circular upland about 25 km across, with concentric ridges just inside it and higher ground outside to the north and south-east.",
+    "against": "The concentric inner ridges look like outward-dipping strata cut by through-going gorges, which suits an eroded structural dome or pluton-cored uplift, and the western half of the ring is missing."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":805,\"y\":715,\"major\":690,\"minor\":650,\"angle\":80,\"score\":36,\"form\":\"dome_and_moat\",\"evidence\":\"A smooth, broad arcuate valley wraps the north-east, east and south-east sides of a dissected circular upland about 25 km across, with concentric ridges just inside it and higher ground outside to the north and south-east.\",\"against\":\"The concentric inner ridges look like outward-dipping strata cut by through-going gorges, which suits an eroded structural dome or pluton-cored uplift, and the western half of the ring is missing.\"}]}"
+}

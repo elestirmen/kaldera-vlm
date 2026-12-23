@@ -1,0 +1,19 @@
+{
+ "PROTOKOL.md": "ce0e7b1ca12e3f787fbb5fb51f27b15e5da48a9315ed5d4ebc5ec5ebf7687858",
+ "utc": "2026-12-22T08:10:58.951300+00:00",
+ "not": "puanlardan once",
+ "opus_oncesi": {
+  "PROTOKOL.md": "c062c484554136411e35efd4019575487414ffecc84c0f1168429d06e6d53a36",
+  "kod/opus.py": "fee594b1646518ee45492b62aa365a48784f3c6f966291076f21bc7889ce7bee",
+  "kod/analiz_opus.py": "c98ae8728404e0ca798995c25d95d72cb1ac7f70fb9e2e9d474d49cccbf3abef",
+  "utc": "2026-12-22T08:55:37.438072+00:00",
+  "not": "Opus 5.6 cagrilarindan once"
+ },
+ "kimliksiz_oncesi": {
+  "PROTOKOL.md": "0e8870e76c73d5b0931b98fa3ef580cd55a93fbd09f9f2cfc68fd70fe007a0dd",
+  "kod/kimliksiz.py": "bb9e5556348c86a6f43dd722baf55415ca2880b7d3ca2c354003274b978082b6",
+  "kod/opus_kimliksiz.py": "a5e3d128a1d4d5e6f90cba78b9fe29aad834176244eea0e34d770c97f67ac4be",
+  "kod/analiz_kimliksiz.py": "22d6ae2e1b6e8cdf7e9520b3af45cb9c5da9e7fe26af7b801a89c7200bd1df3e",
+  "sonuc/kimliksiz.json": "19f68e5bd4fcdb2d5db14e01fb95287c4b92e9d655cb4ce34b075a68ec3d85c6"
+ }
+}

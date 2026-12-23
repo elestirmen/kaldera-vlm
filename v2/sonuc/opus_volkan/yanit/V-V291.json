@@ -1,0 +1,39 @@
+{
+ "kol": "V",
+ "kod": "V291",
+ "parti": "msgbatch_01S3Cg2CoEzsqd1Hs2Rj3jZ8",
+ "ileti": "msg_011CiH8B6ZoPse9HzxvFNus2",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.017436,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 358,
+  "output_tokens_details": {
+   "thinking_tokens": 283
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 276,
+    "y": 872,
+    "diameter": 100,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Low rounded mound rising above flat lava-capped mesa; no crater"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":276,\"y\":872,\"diameter\":100,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Low rounded mound rising above flat lava-capped mesa; no crater\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "P126",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkXpQL3ZBR37Vhv21",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.029018,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1489,
+  "output_tokens_details": {
+   "thinking_tokens": 1051
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 638,
+    "y": 728,
+    "major": 250,
+    "minor": 220,
+    "angle": 20,
+    "score": 63,
+    "form": "dome_and_moat",
+    "evidence": "A broad low basin about 9-10 km across holds a subdued central hill mass, with low corridors to the west and south and steep dissected ridges to the south and east.",
+    "against": "The rim is open to the northwest, where a through-going river valley and terraces could have produced the same low ground."
+   },
+   {
+    "x": 618,
+    "y": 520,
+    "major": 230,
+    "minor": 200,
+    "angle": 90,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "Low hills and flat valley floor sit inside an incomplete ring of high ridges to the west, north and northeast, with curved low ground along the western foot.",
+    "against": "River gorges cross the area, the southern margin is weak, and differential erosion could explain the isolated ridges."
+   },
+   {
+    "x": 425,
+    "y": 1455,
+    "major": 225,
+    "minor": 180,
+    "angle": 15,
+    "score": 36,
+    "form": "arcuate_drainage",
+    "evidence": "A smooth volcanic-looking upland with a small central knob is wrapped on its north and east by a deep arcuate valley against steep older hills.",
+    "against": "The window edge cuts off the southern half, and the river may simply be deflected around the foot of a volcanic cone or lava apron."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":638,\"y\":728,\"major\":250,\"minor\":220,\"angle\":20,\"score\":63,\"form\":\"dome_and_moat\",\"evidence\":\"A broad low basin about 9-10 km across holds a subdued central hill mass, with low corridors to the west and south and steep dissected ridges to the south and east.\",\"against\":\"The rim is open to the northwest, where a through-going river valley and terraces could have produced the same low ground.\"},{\"x\":618,\"y\":520,\"major\":230,\"minor\":200,\"angle\":90,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"Low hills and flat valley floor sit inside an incomplete ring of high ridges to the west, north and northeast, with curved low ground along the western foot.\",\"against\":\"River gorges cross the area, the southern margin is weak, and differential erosion could explain the isolated ridges.\"},{\"x\":425,\"y\":1455,\"major\":225,\"minor\":180,\"angle\":15,\"score\":36,\"form\":\"arcuate_drainage\",\"evidence\":\"A smooth volcanic-looking upland with a small central knob is wrapped on its north and east by a deep arcuate valley against steep older hills.\",\"against\":\"The window edge cuts off the southern half, and the river may simply be deflected around the foot of a volcanic cone or lava apron.\"}]}"
+}

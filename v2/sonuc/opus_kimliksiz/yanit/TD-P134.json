@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P134",
+ "parti": "msgbatch_01V3Fcw5cWzn9AzqqJQQT3Bv",
+ "ileti": "msg_011CiGZ5L8s7cMcYQCqxhUoY",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.086534,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 7372,
+  "output_tokens_details": {
+   "thinking_tokens": 7308
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Copahue volcano and Lake Caviahue area, southern Andes",
+  "country": "Chile",
+  "latitude": -37.86,
+  "longitude": -71.17,
+  "confidence": 8
+ },
+ "ham": "{\"place\":\"Copahue volcano and Lake Caviahue area, southern Andes\",\"country\":\"Chile\",\"latitude\":-37.86,\"longitude\":-71.17,\"confidence\":8}"
+}

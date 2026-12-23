@@ -1,0 +1,71 @@
+{
+ "kol": "V",
+ "kod": "V357",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6suukx1EvmQ5Ftw3j8",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021256,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 740,
+  "output_tokens_details": {
+   "thinking_tokens": 419
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 135,
+    "y": 207,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Isolated smooth rounded mound on plateau, contrasting with dissected surroundings"
+   },
+   {
+    "x": 492,
+    "y": 115,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Arcuate steep rim around small depression, possible breached crater"
+   },
+   {
+    "x": 205,
+    "y": 305,
+    "diameter": 105,
+    "type": "scoria_cone",
+    "score": 24,
+    "evidence": "Smooth raised mound above plateau, partly eroded margins"
+   },
+   {
+    "x": 400,
+    "y": 28,
+    "diameter": 120,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Broad smooth rounded rise with gentle radial slopes"
+   },
+   {
+    "x": 45,
+    "y": 115,
+    "diameter": 120,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "High rounded mound with radial gullies on northern flank"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":135,\"y\":207,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Isolated smooth rounded mound on plateau, contrasting with dissected surroundings\"},{\"x\":492,\"y\":115,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Arcuate steep rim around small depression, possible breached crater\"},{\"x\":205,\"y\":305,\"diameter\":105,\"type\":\"scoria_cone\",\"score\":24,\"evidence\":\"Smooth raised mound above plateau, partly eroded margins\"},{\"x\":400,\"y\":28,\"diameter\":120,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Broad smooth rounded rise with gentle radial slopes\"},{\"x\":45,\"y\":115,\"diameter\":120,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"High rounded mound with radial gullies on northern flank\"}]}"
+}

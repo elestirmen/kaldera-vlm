@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E005",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWuYKDtvWwFfwPrNx",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020104,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 598,
+  "output_tokens_details": {
+   "thinking_tokens": 399
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 888,
+    "y": 738,
+    "major": 760,
+    "minor": 655,
+    "angle": 112,
+    "score": 50,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, sharply bounded oval massif about 11 km across has a high dissected core, an arcuate low along its west and northwest side, and an outer curved belt of lower ridges facing outward.",
+    "against": "The strong parallel northeast-trending fracture valleys, the lack of a continuous rim or closed moat, and nearby folded ridges also fit an exhumed pluton or intrusive dome."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":888,\"y\":738,\"major\":760,\"minor\":655,\"angle\":112,\"score\":50,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated, sharply bounded oval massif about 11 km across has a high dissected core, an arcuate low along its west and northwest side, and an outer curved belt of lower ridges facing outward.\",\"against\":\"The strong parallel northeast-trending fracture valleys, the lack of a continuous rim or closed moat, and nearby folded ridges also fit an exhumed pluton or intrusive dome.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E264",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWpqT5asvG2X3VpKg",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021224,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 710,
+  "output_tokens_details": {
+   "thinking_tokens": 397
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 132,
+    "y": 232,
+    "major": 245,
+    "minor": 190,
+    "angle": 15,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "An arcuate ridge curves around the north and east of a low interior basin, with lower dissected hills on the west side forming an incomplete ring about 14 km across.",
+    "against": "The southern side is open and poorly defined, there is no clear outer volcanic flank, and an eroded pluton or ring intrusion with pediment embayment could look the same."
+   },
+   {
+    "x": 968,
+    "y": 308,
+    "major": 165,
+    "minor": 145,
+    "angle": 20,
+    "score": 16,
+    "form": "partial_ring",
+    "evidence": "Hills curve around the north and east of a small low basin beside the main valley, giving a roughly circular enclosure about 10 km across.",
+    "against": "The deep central hole looks like an open pit with altered ground around it, and the surrounding hills are irregular and may simply be erosional."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":132,\"y\":232,\"major\":245,\"minor\":190,\"angle\":15,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"An arcuate ridge curves around the north and east of a low interior basin, with lower dissected hills on the west side forming an incomplete ring about 14 km across.\",\"against\":\"The southern side is open and poorly defined, there is no clear outer volcanic flank, and an eroded pluton or ring intrusion with pediment embayment could look the same.\"},{\"x\":968,\"y\":308,\"major\":165,\"minor\":145,\"angle\":20,\"score\":16,\"form\":\"partial_ring\",\"evidence\":\"Hills curve around the north and east of a small low basin beside the main valley, giving a roughly circular enclosure about 10 km across.\",\"against\":\"The deep central hole looks like an open pit with altered ground around it, and the surrounding hills are irregular and may simply be erosional.\"}]}"
+}

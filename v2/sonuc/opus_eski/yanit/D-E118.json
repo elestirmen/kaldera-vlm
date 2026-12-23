@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E118",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZYAnd5zkvCz5RqQ4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022158,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 803,
+  "output_tokens_details": {
+   "thinking_tokens": 463
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 1288,
+    "y": 635,
+    "major": 235,
+    "minor": 195,
+    "angle": 10,
+    "score": 23,
+    "form": "arcuate_drainage",
+    "evidence": "A smoothly curved valley wraps the north and east sides of an elevated, radially dissected block near (1290,620), and a straight valley bounds it on the west, giving a partial moat about 10 km across.",
+    "against": "The southern side opens onto the plain without a rim, and the block has linear east-west ridges, so fault- or lithology-controlled drainage is a plausible explanation."
+   },
+   {
+    "x": 1295,
+    "y": 1488,
+    "major": 190,
+    "minor": 170,
+    "angle": 0,
+    "score": 15,
+    "form": "dome_and_moat",
+    "evidence": "An isolated steep central hill near (1285,1480) is flanked by curved low valleys to the west and northeast, with higher hills outside them.",
+    "against": "The feature is cut off by the window edge, and the valleys look like ordinary branching alluvial valleys around an erosional spur or pluton."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":1288,\"y\":635,\"major\":235,\"minor\":195,\"angle\":10,\"score\":23,\"form\":\"arcuate_drainage\",\"evidence\":\"A smoothly curved valley wraps the north and east sides of an elevated, radially dissected block near (1290,620), and a straight valley bounds it on the west, giving a partial moat about 10 km across.\",\"against\":\"The southern side opens onto the plain without a rim, and the block has linear east-west ridges, so fault- or lithology-controlled drainage is a plausible explanation.\"},{\"x\":1295,\"y\":1488,\"major\":190,\"minor\":170,\"angle\":0,\"score\":15,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated steep central hill near (1285,1480) is flanked by curved low valleys to the west and northeast, with higher hills outside them.\",\"against\":\"The feature is cut off by the window edge, and the valleys look like ordinary branching alluvial valleys around an erosional spur or pluton.\"}]}"
+}

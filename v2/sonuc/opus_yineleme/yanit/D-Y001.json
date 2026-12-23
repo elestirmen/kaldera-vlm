@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y001",
+ "parti": "msgbatch_01L4xdkqLpJWnrumFbRsQ7N2",
+ "ileti": "msg_011CiGh5tLHumwjheMtrVzKD",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023648,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 952,
+  "output_tokens_details": {
+   "thinking_tokens": 618
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 405,
+    "y": 465,
+    "major": 270,
+    "minor": 220,
+    "angle": 25,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "High ridges with outward-radiating spurs curve around the north and east of a deeply dissected low about 13 km across, whose converging drainage exits southwest through a single trunk valley.",
+    "against": "The southwest rim is missing and the low is intricately gullied, so it could be an erosional amphitheatre between several old volcanic centres."
+   },
+   {
+    "x": 848,
+    "y": 1160,
+    "major": 195,
+    "minor": 150,
+    "angle": 20,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "An isolated upland has a curved, steep outer rim enclosing a lower, irregular interior about 9 km across, with a narrow arcuate ridge at its northern end.",
+    "against": "It sits within folded, strike-ridged terrain away from the volcanic cone, so an eroded syncline or resistant block with a hollowed core is equally likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":405,\"y\":465,\"major\":270,\"minor\":220,\"angle\":25,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"High ridges with outward-radiating spurs curve around the north and east of a deeply dissected low about 13 km across, whose converging drainage exits southwest through a single trunk valley.\",\"against\":\"The southwest rim is missing and the low is intricately gullied, so it could be an erosional amphitheatre between several old volcanic centres.\"},{\"x\":848,\"y\":1160,\"major\":195,\"minor\":150,\"angle\":20,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"An isolated upland has a curved, steep outer rim enclosing a lower, irregular interior about 9 km across, with a narrow arcuate ridge at its northern end.\",\"against\":\"It sits within folded, strike-ridged terrain away from the volcanic cone, so an eroded syncline or resistant block with a hollowed core is equally likely.\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "Z048",
+ "parti": "msgbatch_01AjwpUmV1uJ6VL1wKVMr2gD",
+ "ileti": "msg_011CiGYEXZq5L9EBmvfkirVb",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.034418,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 2029,
+  "output_tokens_details": {
+   "thinking_tokens": 1564
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 32,
+  "candidates": [
+   {
+    "x": 1285,
+    "y": 60,
+    "major": 270,
+    "minor": 190,
+    "angle": 0,
+    "score": 30,
+    "form": "partial_ring",
+    "evidence": "A high, arcuate, radially dissected massif with two north-pointing horns partly encloses low ground at the top edge, with isolated dome-like hills and a volcanic-looking cone to the south.",
+    "against": "The enclosure is cut off by the window edge, and the massif could be a dissected volcano or a fault-bounded uplifted block rather than a collapse rim."
+   },
+   {
+    "x": 662,
+    "y": 1392,
+    "major": 185,
+    "minor": 150,
+    "angle": 100,
+    "score": 18,
+    "form": "partial_ring",
+    "evidence": "Rugged ridges surround a lower interior about 7 km across, drained by a single narrow breach to the north, with a smooth apron fanning outward.",
+    "against": "Branching ridges, uneven crest heights and ordinary range-front fans fit an erosional amphitheatre in a mountain block."
+   },
+   {
+    "x": 988,
+    "y": 335,
+    "major": 140,
+    "minor": 115,
+    "angle": 15,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "A compact cluster of rounded hills forms a rough arc around a small lower centre, near other isolated dome-like hills.",
+    "against": "The cluster is small and irregular, with no continuous scarp or moat, so it may simply be eroded hills or coalesced domes."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":32,\"candidates\":[{\"x\":1285,\"y\":60,\"major\":270,\"minor\":190,\"angle\":0,\"score\":30,\"form\":\"partial_ring\",\"evidence\":\"A high, arcuate, radially dissected massif with two north-pointing horns partly encloses low ground at the top edge, with isolated dome-like hills and a volcanic-looking cone to the south.\",\"against\":\"The enclosure is cut off by the window edge, and the massif could be a dissected volcano or a fault-bounded uplifted block rather than a collapse rim.\"},{\"x\":662,\"y\":1392,\"major\":185,\"minor\":150,\"angle\":100,\"score\":18,\"form\":\"partial_ring\",\"evidence\":\"Rugged ridges surround a lower interior about 7 km across, drained by a single narrow breach to the north, with a smooth apron fanning outward.\",\"against\":\"Branching ridges, uneven crest heights and ordinary range-front fans fit an erosional amphitheatre in a mountain block.\"},{\"x\":988,\"y\":335,\"major\":140,\"minor\":115,\"angle\":15,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"A compact cluster of rounded hills forms a rough arc around a small lower centre, near other isolated dome-like hills.\",\"against\":\"The cluster is small and irregular, with no continuous scarp or moat, so it may simply be eroded hills or coalesced domes.\"}]}"
+}

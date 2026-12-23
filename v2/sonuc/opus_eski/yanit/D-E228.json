@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E228",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM3jopazymuf5bAWRr",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019418,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 529,
+  "output_tokens_details": {
+   "thinking_tokens": 323
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 690,
+    "y": 400,
+    "major": 330,
+    "minor": 250,
+    "angle": 35,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "The summit of a broad shield-like volcanic plateau is hollowed out, with inward-facing scarps to the north and northeast, isolated high ridges inside, and rounded dome-like hills on the south rim.",
+    "against": "The low ground consists of broad, U-shaped troughs radiating outward between sharp ridges and cirque-like headwalls, which fits glacial dissection of a central volcano better than a closed collapse ring."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":690,\"y\":400,\"major\":330,\"minor\":250,\"angle\":35,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"The summit of a broad shield-like volcanic plateau is hollowed out, with inward-facing scarps to the north and northeast, isolated high ridges inside, and rounded dome-like hills on the south rim.\",\"against\":\"The low ground consists of broad, U-shaped troughs radiating outward between sharp ridges and cirque-like headwalls, which fits glacial dissection of a central volcano better than a closed collapse ring.\"}]}"
+}

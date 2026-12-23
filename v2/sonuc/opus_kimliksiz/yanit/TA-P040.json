@@ -1,0 +1,34 @@
+{
+ "kol": "TA",
+ "kod": "P040",
+ "parti": "msgbatch_01AjwpUmV1uJ6VL1wKVMr2gD",
+ "ileti": "msg_011CiGYEXmjTXy3VYqMd9Qvi",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.030544,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 1773,
+  "output_tokens_details": {
+   "thinking_tokens": 1672
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Creede caldera and Rio Grande valley between Creede, Wagon Wheel Gap and South Fork, San Juan Mountains, Colorado (window appears mirrored east-west)",
+  "country": "United States",
+  "latitude": 37.74,
+  "longitude": -106.76,
+  "confidence": 95
+ },
+ "ham": "{\"place\":\"Creede caldera and Rio Grande valley between Creede, Wagon Wheel Gap and South Fork, San Juan Mountains, Colorado (window appears mirrored east-west)\",\"country\":\"United States\",\"latitude\":37.74,\"longitude\":-106.76,\"confidence\":95}"
+}

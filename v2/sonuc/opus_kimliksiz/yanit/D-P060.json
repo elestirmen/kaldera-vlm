@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P060",
+ "parti": "msgbatch_01AjwpUmV1uJ6VL1wKVMr2gD",
+ "ileti": "msg_011CiGYEXnEKkVTzbJMBipC9",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023308,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 918,
+  "output_tokens_details": {
+   "thinking_tokens": 594
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 1115,
+    "y": 425,
+    "major": 215,
+    "minor": 190,
+    "angle": 80,
+    "score": 38,
+    "form": "partial_ring",
+    "evidence": "A smooth, gently sloping upland floor is enclosed by an arcuate dissected ridge on the west and north, and its streams converge on a single narrow southern outlet.",
+    "against": "The eastern side has no rim and merges with long slopes from the high massif, so this could be an erosional or fan-filled basin dammed against older ridges."
+   },
+   {
+    "x": 120,
+    "y": 695,
+    "major": 230,
+    "minor": 200,
+    "angle": 70,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "A cluster of eroded peaks forms a rough arc around dissected headwaters, with smooth outer slopes to the east and a breach toward the southern river.",
+    "against": "The ring is irregular and lacks a clear floor or inward scarp, so headward erosion of an old volcanic edifice explains it equally well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":1115,\"y\":425,\"major\":215,\"minor\":190,\"angle\":80,\"score\":38,\"form\":\"partial_ring\",\"evidence\":\"A smooth, gently sloping upland floor is enclosed by an arcuate dissected ridge on the west and north, and its streams converge on a single narrow southern outlet.\",\"against\":\"The eastern side has no rim and merges with long slopes from the high massif, so this could be an erosional or fan-filled basin dammed against older ridges.\"},{\"x\":120,\"y\":695,\"major\":230,\"minor\":200,\"angle\":70,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"A cluster of eroded peaks forms a rough arc around dissected headwaters, with smooth outer slopes to the east and a breach toward the southern river.\",\"against\":\"The ring is irregular and lacks a clear floor or inward scarp, so headward erosion of an old volcanic edifice explains it equally well.\"}]}"
+}

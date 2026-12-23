@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E031",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1qFwBTQLKUaHHJPZs",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027434,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1331,
+  "output_tokens_details": {
+   "thinking_tokens": 847
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 57,
+  "candidates": [
+   {
+    "x": 348,
+    "y": 652,
+    "major": 245,
+    "minor": 195,
+    "angle": 80,
+    "score": 52,
+    "form": "depression",
+    "evidence": "A flat-floored, steep-sided oval basin about 13-16 km across has a smooth arcuate rim on its east and south sides, and gullies converge on it from the surrounding volcanic highland.",
+    "against": "The northern margin is a gullied slope rather than a clear scarp, so the basin could be an erosional or fault-controlled depression dammed by younger volcanic ridges."
+   },
+   {
+    "x": 310,
+    "y": 535,
+    "major": 470,
+    "minor": 410,
+    "angle": 80,
+    "score": 38,
+    "form": "partial_ring",
+    "evidence": "High, rugged volcanic massifs form a broken ring to the north, east, southwest and west around an inward-sloping plateau with centripetal drainage to a low basin.",
+    "against": "The ring is irregular and its western side is cut by a straight, probably fault-controlled scarp, so it may be a cluster of separate volcanoes."
+   },
+   {
+    "x": 920,
+    "y": 835,
+    "major": 265,
+    "minor": 215,
+    "angle": 60,
+    "score": 25,
+    "form": "arcuate_drainage",
+    "evidence": "A broad, dissected edifice has strongly radial outer valleys around a low central area, with an arc of hills on its northern side.",
+    "against": "The small central hollow and deep radial valleys are well explained by erosion of a single old volcano, with no clear collapse scarp or flat floor."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":57,\"candidates\":[{\"x\":348,\"y\":652,\"major\":245,\"minor\":195,\"angle\":80,\"score\":52,\"form\":\"depression\",\"evidence\":\"A flat-floored, steep-sided oval basin about 13-16 km across has a smooth arcuate rim on its east and south sides, and gullies converge on it from the surrounding volcanic highland.\",\"against\":\"The northern margin is a gullied slope rather than a clear scarp, so the basin could be an erosional or fault-controlled depression dammed by younger volcanic ridges.\"},{\"x\":310,\"y\":535,\"major\":470,\"minor\":410,\"angle\":80,\"score\":38,\"form\":\"partial_ring\",\"evidence\":\"High, rugged volcanic massifs form a broken ring to the north, east, southwest and west around an inward-sloping plateau with centripetal drainage to a low basin.\",\"against\":\"The ring is irregular and its western side is cut by a straight, probably fault-controlled scarp, so it may be a cluster of separate volcanoes.\"},{\"x\":920,\"y\":835,\"major\":265,\"minor\":215,\"angle\":60,\"score\":25,\"form\":\"arcuate_drainage\",\"evidence\":\"A broad, dissected edifice has strongly radial outer valleys around a low central area, with an arc of hills on its northern side.\",\"against\":\"The small central hollow and deep radial valleys are well explained by erosion of a single old volcano, with no clear collapse scarp or flat floor.\"}]}"
+}

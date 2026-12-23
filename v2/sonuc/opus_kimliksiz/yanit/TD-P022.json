@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P022",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpnrY9pSEcGcGyxKQC",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.042034,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 2922,
+  "output_tokens_details": {
+   "thinking_tokens": 2826
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Ngorongoro Crater, Crater Highlands (window appears rotated, with Olmoti, Loolmalasin and Oldeani volcanoes around it)",
+  "country": "Tanzania",
+  "latitude": -3.2,
+  "longitude": 35.63,
+  "confidence": 93
+ },
+ "ham": "{\"place\":\"Ngorongoro Crater, Crater Highlands (window appears rotated, with Olmoti, Loolmalasin and Oldeani volcanoes around it)\",\"country\":\"Tanzania\",\"latitude\":-3.2,\"longitude\":35.63,\"confidence\":93}"
+}

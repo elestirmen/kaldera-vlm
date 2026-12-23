@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P008",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3FsXMh8z8UnqkmCu",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.033148,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1902,
+  "output_tokens_details": {
+   "thinking_tokens": 1577
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 27,
+  "candidates": [
+   {
+    "x": 682,
+    "y": 945,
+    "major": 310,
+    "minor": 210,
+    "angle": 108,
+    "score": 25,
+    "form": "arcuate_drainage",
+    "evidence": "Two streams curve around the west and the east to south sides of a broad, smooth-crested upland and join near its southwest corner, suggesting an annular moat around a dissected dome or resistant fill.",
+    "against": "There is no outer rim or inward-facing scarp, the north side is open, and the elongate parallel ridges could be ordinary dissection of a dipping volcanic plateau."
+   },
+   {
+    "x": 655,
+    "y": 1395,
+    "major": 150,
+    "minor": 125,
+    "angle": 110,
+    "score": 10,
+    "form": "arcuate_drainage",
+    "evidence": "Small streams curve around a low, rounded block and converge on its south side, giving a partial ring drainage.",
+    "against": "The feature is barely 5 to 6 km across, has no clear rim, and is similar to other drainage bends in the surrounding hills."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":27,\"candidates\":[{\"x\":682,\"y\":945,\"major\":310,\"minor\":210,\"angle\":108,\"score\":25,\"form\":\"arcuate_drainage\",\"evidence\":\"Two streams curve around the west and the east to south sides of a broad, smooth-crested upland and join near its southwest corner, suggesting an annular moat around a dissected dome or resistant fill.\",\"against\":\"There is no outer rim or inward-facing scarp, the north side is open, and the elongate parallel ridges could be ordinary dissection of a dipping volcanic plateau.\"},{\"x\":655,\"y\":1395,\"major\":150,\"minor\":125,\"angle\":110,\"score\":10,\"form\":\"arcuate_drainage\",\"evidence\":\"Small streams curve around a low, rounded block and converge on its south side, giving a partial ring drainage.\",\"against\":\"The feature is barely 5 to 6 km across, has no clear rim, and is similar to other drainage bends in the surrounding hills.\"}]}"
+}

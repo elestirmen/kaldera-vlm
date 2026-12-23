@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E234",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWtoLJ34zQ4nB5oi2",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023928,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 980,
+  "output_tokens_details": {
+   "thinking_tokens": 668
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 935,
+    "y": 965,
+    "major": 370,
+    "minor": 290,
+    "angle": 110,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "A low, smooth-floored basin about 10 km across lies between an arc of dissected hills on the west and a high, gently curved ridge on the east.",
+    "against": "The eastern ridge is part of a long linear range, and the basin is open to the north and southwest, which fits fault-block relief and pediment erosion."
+   },
+   {
+    "x": 1180,
+    "y": 1425,
+    "major": 250,
+    "minor": 220,
+    "angle": 90,
+    "score": 13,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, roughly equant dissected massif is partly encircled by low ground and valleys, with flat-topped resistant remnants to its west.",
+    "against": "The massif is only about 4 to 5 km wide, has no clear outer rim, and could be an erosional mesa or a small intrusion."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":935,\"y\":965,\"major\":370,\"minor\":290,\"angle\":110,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"A low, smooth-floored basin about 10 km across lies between an arc of dissected hills on the west and a high, gently curved ridge on the east.\",\"against\":\"The eastern ridge is part of a long linear range, and the basin is open to the north and southwest, which fits fault-block relief and pediment erosion.\"},{\"x\":1180,\"y\":1425,\"major\":250,\"minor\":220,\"angle\":90,\"score\":13,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated, roughly equant dissected massif is partly encircled by low ground and valleys, with flat-topped resistant remnants to its west.\",\"against\":\"The massif is only about 4 to 5 km wide, has no clear outer rim, and could be an erosional mesa or a small intrusion.\"}]}"
+}

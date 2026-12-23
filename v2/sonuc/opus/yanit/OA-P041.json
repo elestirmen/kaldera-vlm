@@ -1,0 +1,43 @@
+{
+ "kol": "OA",
+ "kod": "P041",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjhGCTpuwT66Ss4wm8",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019778,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 565,
+  "output_tokens_details": {
+   "thinking_tokens": 361
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 93,
+  "candidates": [
+   {
+    "x": 735,
+    "y": 672,
+    "major": 570,
+    "minor": 510,
+    "angle": 40,
+    "score": 93,
+    "form": "depression",
+    "evidence": "Steep inward-facing scarps curve around the west, southwest and east sides of a basin about 20 km wide, cutting gently outward-sloping dissected plateaus, with a large young volcanic cone on the southern margin.",
+    "against": "The floor is hidden by no-data, the northern rim is embayed by lowland valleys, and the basin lies along an elongated trough that could be partly a tectonic graben."
+   }
+  ]
+ },
+ "ham": "{\"window_score\": 93, \"candidates\": [{\"x\": 735, \"y\": 672, \"major\": 570, \"minor\": 510, \"angle\": 40, \"score\": 93, \"form\": \"depression\", \"evidence\": \"Steep inward-facing scarps curve around the west, southwest and east sides of a basin about 20 km wide, cutting gently outward-sloping dissected plateaus, with a large young volcanic cone on the southern margin.\", \"against\": \"The floor is hidden by no-data, the northern rim is embayed by lowland valleys, and the basin lies along an elongated trough that could be partly a tectonic graben.\"}]}"
+}

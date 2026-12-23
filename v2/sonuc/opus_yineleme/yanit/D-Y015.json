@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y015",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzMfbZyMz8Nh9MXXu",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020774,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 665,
+  "output_tokens_details": {
+   "thinking_tokens": 507
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 9,
+  "candidates": [
+   {
+    "x": 1260,
+    "y": 400,
+    "major": 135,
+    "minor": 115,
+    "angle": 120,
+    "score": 8,
+    "form": "other",
+    "evidence": "An isolated high massif has roughly radial outer drainage and a central valley breached to the southwest between sharp ridges.",
+    "against": "The central hollow is a narrow, linear erosional valley with no closed rim, flat floor or moat, which fits a dissected massif, pluton or single cone better."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":9,\"candidates\":[{\"x\":1260,\"y\":400,\"major\":135,\"minor\":115,\"angle\":120,\"score\":8,\"form\":\"other\",\"evidence\":\"An isolated high massif has roughly radial outer drainage and a central valley breached to the southwest between sharp ridges.\",\"against\":\"The central hollow is a narrow, linear erosional valley with no closed rim, flat floor or moat, which fits a dissected massif, pluton or single cone better.\"}]}"
+}

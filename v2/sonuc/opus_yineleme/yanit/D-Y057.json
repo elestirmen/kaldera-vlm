@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y057",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqLT1JSB8BVXevw5oR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020558,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 643,
+  "output_tokens_details": {
+   "thinking_tokens": 326
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 398,
+    "y": 262,
+    "major": 270,
+    "minor": 225,
+    "angle": 65,
+    "score": 49,
+    "form": "dome_and_moat",
+    "evidence": "An isolated oval massif about 3 by 4 km across stands inside a curved moat-like bench and valley, enclosed by a high arcuate ridge on the east and south.",
+    "against": "The western and northwestern rim is largely missing, and the central massif could be a younger lava dome, an intrusion or an erosional remnant beside a ridge."
+   },
+   {
+    "x": 615,
+    "y": 250,
+    "major": 250,
+    "minor": 215,
+    "angle": 20,
+    "score": 22,
+    "form": "depression",
+    "evidence": "A low dissected basin with converging drainage is bounded by high ridges on the west, south and northwest, with a small isolated hill near its eastern side.",
+    "against": "The basin is open to the northeast and has branching headwater valleys, which fits an erosional amphitheatre between volcanic highs."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":398,\"y\":262,\"major\":270,\"minor\":225,\"angle\":65,\"score\":49,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated oval massif about 3 by 4 km across stands inside a curved moat-like bench and valley, enclosed by a high arcuate ridge on the east and south.\",\"against\":\"The western and northwestern rim is largely missing, and the central massif could be a younger lava dome, an intrusion or an erosional remnant beside a ridge.\"},{\"x\":615,\"y\":250,\"major\":250,\"minor\":215,\"angle\":20,\"score\":22,\"form\":\"depression\",\"evidence\":\"A low dissected basin with converging drainage is bounded by high ridges on the west, south and northwest, with a small isolated hill near its eastern side.\",\"against\":\"The basin is open to the northeast and has branching headwater valleys, which fits an erosional amphitheatre between volcanic highs.\"}]}"
+}

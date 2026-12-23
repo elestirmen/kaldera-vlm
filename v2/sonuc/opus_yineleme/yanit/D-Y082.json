@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y082",
+ "parti": "msgbatch_01L4xdkqLpJWnrumFbRsQ7N2",
+ "ileti": "msg_011CiGh5tQ1UEv6uemheUi5G",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025688,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1156,
+  "output_tokens_details": {
+   "thinking_tokens": 834
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 57,
+  "candidates": [
+   {
+    "x": 1390,
+    "y": 705,
+    "major": 370,
+    "minor": 325,
+    "angle": 60,
+    "score": 56,
+    "form": "dome_ring",
+    "evidence": "A smooth high floor ends at a curved western and southwestern rim above steep, deeply cut outer slopes, with steep domes or cones along its northern and eastern edges and a small water body or data gap against the western margin.",
+    "against": "The floor stands high with little inward-facing wall, so it could be a lava plateau with young cones cut back by headward erosion, and its eastern side is truncated by the window."
+   },
+   {
+    "x": 1355,
+    "y": 1345,
+    "major": 310,
+    "minor": 250,
+    "angle": 60,
+    "score": 15,
+    "form": "depression",
+    "evidence": "A smooth, low-relief floor is partly enclosed by dissected hills and a curved ridge to the southeast.",
+    "against": "The rim is discontinuous and the floor is open to the south, which fits an erosional or infilled valley basin equally well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":57,\"candidates\":[{\"x\":1390,\"y\":705,\"major\":370,\"minor\":325,\"angle\":60,\"score\":56,\"form\":\"dome_ring\",\"evidence\":\"A smooth high floor ends at a curved western and southwestern rim above steep, deeply cut outer slopes, with steep domes or cones along its northern and eastern edges and a small water body or data gap against the western margin.\",\"against\":\"The floor stands high with little inward-facing wall, so it could be a lava plateau with young cones cut back by headward erosion, and its eastern side is truncated by the window.\"},{\"x\":1355,\"y\":1345,\"major\":310,\"minor\":250,\"angle\":60,\"score\":15,\"form\":\"depression\",\"evidence\":\"A smooth, low-relief floor is partly enclosed by dissected hills and a curved ridge to the southeast.\",\"against\":\"The rim is discontinuous and the floor is open to the south, which fits an erosional or infilled valley basin equally well.\"}]}"
+}

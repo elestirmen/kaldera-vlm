@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E076",
+ "parti": "msgbatch_01Jr3cjrhFwRoW58UTeFzmXd",
+ "ileti": "msg_011CiGsXo1TNW2nhfFBwJfy9",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023174,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 905,
+  "output_tokens_details": {
+   "thinking_tokens": 617
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 632,
+    "y": 858,
+    "major": 150,
+    "minor": 120,
+    "angle": 70,
+    "score": 20,
+    "form": "depression",
+    "evidence": "A high massif with strongly radial outer drainage has curved summit ridges around a deeply cut central hollow that drains east through a single valley.",
+    "against": "The hollow is narrow and valley-like with no flat floor or continuous rim, so headward or glacial erosion of a single volcano explains it well."
+   },
+   {
+    "x": 750,
+    "y": 935,
+    "major": 130,
+    "minor": 110,
+    "angle": 100,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "A broad, isolated dome-shaped summit has a horseshoe of high ground around a central trough that opens to the north.",
+    "against": "The trough is small and elongated like an erosional valley head, and there is no clear collapse scarp or enclosed floor."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":632,\"y\":858,\"major\":150,\"minor\":120,\"angle\":70,\"score\":20,\"form\":\"depression\",\"evidence\":\"A high massif with strongly radial outer drainage has curved summit ridges around a deeply cut central hollow that drains east through a single valley.\",\"against\":\"The hollow is narrow and valley-like with no flat floor or continuous rim, so headward or glacial erosion of a single volcano explains it well.\"},{\"x\":750,\"y\":935,\"major\":130,\"minor\":110,\"angle\":100,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"A broad, isolated dome-shaped summit has a horseshoe of high ground around a central trough that opens to the north.\",\"against\":\"The trough is small and elongated like an erosional valley head, and there is no clear collapse scarp or enclosed floor.\"}]}"
+}

@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P086",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkLQsghpJFaVCkNQK",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020618,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 649,
+  "output_tokens_details": {
+   "thinking_tokens": 436
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 85,
+  "candidates": [
+   {
+    "x": 648,
+    "y": 985,
+    "major": 465,
+    "minor": 430,
+    "angle": 90,
+    "score": 85,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, radially dissected central edifice is encircled by a broad, flat, low moat about 17-18 km across, bounded by a west ridge near x=440, southern hills near y=1200 and an eastern dissected massif near x=860.",
+    "against": "The northern rim is low and breached toward the river outlet, and the central peak could be an ordinary stratovolcano in a basin enclosed by older volcanic highlands."
+   }
+  ]
+ },
+ "ham": "{\"window_score\": 85, \"candidates\": [{\"x\": 648, \"y\": 985, \"major\": 465, \"minor\": 430, \"angle\": 90, \"score\": 85, \"form\": \"dome_and_moat\", \"evidence\": \"An isolated, radially dissected central edifice is encircled by a broad, flat, low moat about 17-18 km across, bounded by a west ridge near x=440, southern hills near y=1200 and an eastern dissected massif near x=860.\", \"against\": \"The northern rim is low and breached toward the river outlet, and the central peak could be an ordinary stratovolcano in a basin enclosed by older volcanic highlands.\"}]}"
+}

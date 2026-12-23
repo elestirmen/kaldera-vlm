@@ -1,0 +1,34 @@
+{
+ "kol": "TA",
+ "kod": "P102",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZsazdwF61U57nz6Ms",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.107224,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 9441,
+  "output_tokens_details": {
+   "thinking_tokens": 9367
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Koryak Highlands margin near the Parapolsky lowland, northern Kamchatka",
+  "country": "Russia",
+  "latitude": 61.8,
+  "longitude": 166.0,
+  "confidence": 4
+ },
+ "ham": "{\"place\": \"Koryak Highlands margin near the Parapolsky lowland, northern Kamchatka\", \"country\": \"Russia\", \"latitude\": 61.8, \"longitude\": 166.0, \"confidence\": 4}"
+}

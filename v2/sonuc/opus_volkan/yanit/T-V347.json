@@ -1,0 +1,34 @@
+{
+ "kol": "T",
+ "kod": "V347",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7KpNbmchCnCRa3owge",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.039736,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6418,
+  "output_tokens": 2690,
+  "output_tokens_details": {
+   "thinking_tokens": 2615
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Western slope of the Geghama volcanic highland (cinder cones and lava flows near Azhdahak)",
+  "country": "Armenia",
+  "latitude": 40.24,
+  "longitude": 44.88,
+  "confidence": 32
+ },
+ "ham": "{\"place\":\"Western slope of the Geghama volcanic highland (cinder cones and lava flows near Azhdahak)\",\"country\":\"Armenia\",\"latitude\":40.24,\"longitude\":44.88,\"confidence\":32}"
+}

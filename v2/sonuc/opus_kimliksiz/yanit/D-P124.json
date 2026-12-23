@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P124",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwoGfo3NfSq7Kt3KnP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023048,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 892,
+  "output_tokens_details": {
+   "thinking_tokens": 558
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 690,
+    "y": 668,
+    "major": 390,
+    "minor": 310,
+    "angle": 100,
+    "score": 40,
+    "form": "depression",
+    "evidence": "A flat-floored, nearly closed basin about 10 km across sits high on a broad upland, enclosed by an irregular ring of hills with drainage heading outward to the east, west and south.",
+    "against": "The margin is irregular and embayed with no continuous arcuate scarp, so a sediment-filled tectonic or lava-dammed upland basin is also plausible."
+   },
+   {
+    "x": 685,
+    "y": 260,
+    "major": 215,
+    "minor": 180,
+    "angle": 65,
+    "score": 27,
+    "form": "arcuate_drainage",
+    "evidence": "A curved channel and low moat wrap the north and east sides of an isolated steep hill, with a high volcano-like massif to the west and a small round cone inside the southern part.",
+    "against": "The size is close to the 5 km minimum, and the form could be an eroded volcano flank or separate dome with drainage deflected around it."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":690,\"y\":668,\"major\":390,\"minor\":310,\"angle\":100,\"score\":40,\"form\":\"depression\",\"evidence\":\"A flat-floored, nearly closed basin about 10 km across sits high on a broad upland, enclosed by an irregular ring of hills with drainage heading outward to the east, west and south.\",\"against\":\"The margin is irregular and embayed with no continuous arcuate scarp, so a sediment-filled tectonic or lava-dammed upland basin is also plausible.\"},{\"x\":685,\"y\":260,\"major\":215,\"minor\":180,\"angle\":65,\"score\":27,\"form\":\"arcuate_drainage\",\"evidence\":\"A curved channel and low moat wrap the north and east sides of an isolated steep hill, with a high volcano-like massif to the west and a small round cone inside the southern part.\",\"against\":\"The size is close to the 5 km minimum, and the form could be an eroded volcano flank or separate dome with drainage deflected around it.\"}]}"
+}

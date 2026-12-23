@@ -1,0 +1,321 @@
+{
+ "alan": [
+  547950,
+  718050,
+  4195800,
+  4309200
+ ],
+ "karo": [
+  "37_33",
+  "37_34",
+  "37_35",
+  "38_33",
+  "38_34",
+  "38_35"
+ ],
+ "kaynak_payi": [
+  0.0189,
+  0.0463,
+  0.0256,
+  0.2038,
+  0.4657,
+  0.2338
+ ],
+ "ortusme": {
+  "hucre": 3427136,
+  "km2": 771,
+  "en_buyuk_m": 0.145,
+  "yuzde_99_9_en_buyuk_m": 0.0193
+ },
+ "cizgi_boyunca_basamak": {
+  "x": {
+   "cizgi": 11337,
+   "tam_boy_en_buyuk_m": 0.0069,
+   "tam_boy_en_buyuk_yer": 715410,
+   "parca_km": 7.56,
+   "parca": 169569,
+   "parca_buyuk_0_1": 90,
+   "parca_buyuk_0_25": 1,
+   "parca_en_buyuk_m": 0.344,
+   "uc_parcada_suren": []
+  },
+  "y": {
+   "cizgi": 7557,
+   "tam_boy_en_buyuk_m": 0.0081,
+   "tam_boy_en_buyuk_yer": 4208625,
+   "parca_km": 8.1,
+   "parca": 158202,
+   "parca_buyuk_0_1": 114,
+   "parca_buyuk_0_25": 2,
+   "parca_en_buyuk_m": 0.293,
+   "uc_parcada_suren": [
+    {
+     "yer": 4208640,
+     "parca": 3,
+     "basamak_m": [
+      0.171,
+      0.205,
+      0.293
+     ]
+    }
+   ]
+  }
+ },
+ "glo30": {
+  "glo30_bos_oran": 0.027,
+  "fark_yuzdelik_1_50_99": [
+   -2.63,
+   -0.04,
+   1.49
+  ],
+  "gecis": {
+   "38_33 | 38_34": -0.01,
+   "38_34 | 38_35": 0.03,
+   "37_33 | 38_33": -0.01,
+   "37_34 | 38_34": 0.0,
+   "37_33 | 37_34": 0.02
+  },
+  "blok_30_72km": {
+   "n": 33,
+   "en_kucuk": -0.44,
+   "en_buyuk": 0.08,
+   "ss": 0.09
+  },
+  "profil_10km": {
+   "dogu_bati": [
+    -0.1,
+    0.01
+   ],
+   "kuzey_guney": [
+    -0.09,
+    0.0
+   ]
+  }
+ },
+ "okuma_izi": {
+  "kucuk_pencere": 352,
+  "karo_gecisi_iceren": 109,
+  "sinanan": 12,
+  "sapan_hucre": 3499,
+  "sapma_ortanca_m": 0.23,
+  "sapma_yuzde_90_m": 0.97,
+  "sapma_en_buyuk_m": 3.9,
+  "goruntu_farki_en_buyuk_255": 16,
+  "goruntu_10_duzeyi_asan_piksel_en_cok": 53,
+  "goruntu_piksel": 2286144
+ },
+ "isaret": {
+  "isaret": 337,
+  "kayitsiz": 129,
+  "cizgi": [
+   {
+    "cizgi": "karo gecisi",
+    "uzaklik_m": 500,
+    "alan_payi": 0.0207,
+    "kayitsiz": 4,
+    "kayitsiz_n": 129,
+    "beklenen": 2.7,
+    "p_iki_yonlu": 0.346,
+    "kayitli": 1,
+    "kayitli_n": 208,
+    "ortanca_km_kayitsiz": 13.0,
+    "ortanca_km_kayitli": 32.7,
+    "ortanca_km_alan": 15.1,
+    "mann_whitney_p": 0.0
+   },
+   {
+    "cizgi": "karo gecisi",
+    "uzaklik_m": 1000,
+    "alan_payi": 0.0415,
+    "kayitsiz": 6,
+    "kayitsiz_n": 129,
+    "beklenen": 5.4,
+    "p_iki_yonlu": 0.66,
+    "kayitli": 4,
+    "kayitli_n": 208,
+    "ortanca_km_kayitsiz": 13.0,
+    "ortanca_km_kayitli": 32.7,
+    "ortanca_km_alan": 15.1,
+    "mann_whitney_p": 0.0
+   },
+   {
+    "cizgi": "karo gecisi",
+    "uzaklik_m": 2000,
+    "alan_payi": 0.0813,
+    "kayitsiz": 11,
+    "kayitsiz_n": 129,
+    "beklenen": 10.5,
+    "p_iki_yonlu": 0.871,
+    "kayitli": 9,
+    "kayitli_n": 208,
+    "ortanca_km_kayitsiz": 13.0,
+    "ortanca_km_kayitli": 32.7,
+    "ortanca_km_alan": 15.1,
+    "mann_whitney_p": 0.0
+   },
+   {
+    "cizgi": "bir derece cizgileri",
+    "uzaklik_m": 500,
+    "alan_payi": 0.0205,
+    "kayitsiz": 2,
+    "kayitsiz_n": 129,
+    "beklenen": 2.6,
+    "p_iki_yonlu": 1.0,
+    "kayitli": 2,
+    "kayitli_n": 208,
+    "ortanca_km_kayitsiz": 13.0,
+    "ortanca_km_kayitli": 32.4,
+    "ortanca_km_alan": 14.9,
+    "mann_whitney_p": 0.0
+   },
+   {
+    "cizgi": "bir derece cizgileri",
+    "uzaklik_m": 1000,
+    "alan_payi": 0.0408,
+    "kayitsiz": 7,
+    "kayitsiz_n": 129,
+    "beklenen": 5.3,
+    "p_iki_yonlu": 0.374,
+    "kayitli": 4,
+    "kayitli_n": 208,
+    "ortanca_km_kayitsiz": 13.0,
+    "ortanca_km_kayitli": 32.4,
+    "ortanca_km_alan": 14.9,
+    "mann_whitney_p": 0.0
+   },
+   {
+    "cizgi": "bir derece cizgileri",
+    "uzaklik_m": 2000,
+    "alan_payi": 0.0807,
+    "kayitsiz": 11,
+    "kayitsiz_n": 129,
+    "beklenen": 10.4,
+    "p_iki_yonlu": 0.871,
+    "kayitli": 7,
+    "kayitli_n": 208,
+    "ortanca_km_kayitsiz": 13.0,
+    "ortanca_km_kayitli": 32.4,
+    "ortanca_km_alan": 14.9,
+    "mann_whitney_p": 0.0
+   },
+   {
+    "cizgi": "30,72 km izgara",
+    "uzaklik_m": 500,
+    "alan_payi": 0.0707,
+    "kayitsiz": 7,
+    "kayitsiz_n": 129,
+    "beklenen": 9.1,
+    "p_iki_yonlu": 0.605,
+    "kayitli": 16,
+    "kayitli_n": 208,
+    "ortanca_km_kayitsiz": 5.2,
+    "ortanca_km_kayitli": 3.9,
+    "ortanca_km_alan": 4.2,
+    "mann_whitney_p": 0.032
+   },
+   {
+    "cizgi": "30,72 km izgara",
+    "uzaklik_m": 1000,
+    "alan_payi": 0.1348,
+    "kayitsiz": 16,
+    "kayitsiz_n": 129,
+    "beklenen": 17.4,
+    "p_iki_yonlu": 0.798,
+    "kayitli": 40,
+    "kayitli_n": 208,
+    "ortanca_km_kayitsiz": 5.2,
+    "ortanca_km_kayitli": 3.9,
+    "ortanca_km_alan": 4.2,
+    "mann_whitney_p": 0.032
+   },
+   {
+    "cizgi": "30,72 km izgara",
+    "uzaklik_m": 2000,
+    "alan_payi": 0.2635,
+    "kayitsiz": 27,
+    "kayitsiz_n": 129,
+    "beklenen": 34.0,
+    "p_iki_yonlu": 0.193,
+    "kayitli": 60,
+    "kayitli_n": 208,
+    "ortanca_km_kayitsiz": 5.2,
+    "ortanca_km_kayitli": 3.9,
+    "ortanca_km_alan": 4.2,
+    "mann_whitney_p": 0.032
+   },
+   {
+    "cizgi": "olculen basamak",
+    "uzaklik_m": 500,
+    "alan_payi": 0.0013,
+    "kayitsiz": 0,
+    "kayitsiz_n": 129,
+    "beklenen": 0.2,
+    "p_iki_yonlu": 1.0,
+    "kayitli": 0,
+    "kayitli_n": 208,
+    "ortanca_km_kayitsiz": 65.9,
+    "ortanca_km_kayitli": 63.2,
+    "ortanca_km_alan": 79.1,
+    "mann_whitney_p": 0.99
+   },
+   {
+    "cizgi": "olculen basamak",
+    "uzaklik_m": 1000,
+    "alan_payi": 0.0027,
+    "kayitsiz": 0,
+    "kayitsiz_n": 129,
+    "beklenen": 0.4,
+    "p_iki_yonlu": 1.0,
+    "kayitli": 0,
+    "kayitli_n": 208,
+    "ortanca_km_kayitsiz": 65.9,
+    "ortanca_km_kayitli": 63.2,
+    "ortanca_km_alan": 79.1,
+    "mann_whitney_p": 0.99
+   },
+   {
+    "cizgi": "olculen basamak",
+    "uzaklik_m": 2000,
+    "alan_payi": 0.0057,
+    "kayitsiz": 1,
+    "kayitsiz_n": 129,
+    "beklenen": 0.7,
+    "p_iki_yonlu": 0.523,
+    "kayitli": 0,
+    "kayitli_n": 208,
+    "ortanca_km_kayitsiz": 65.9,
+    "ortanca_km_kayitli": 63.2,
+    "ortanca_km_alan": 79.1,
+    "mann_whitney_p": 0.99
+   }
+  ],
+  "serit_35D": {
+   "geciste": 8,
+   "kaydirilmis_serit": 166,
+   "ortanca": 2.0,
+   "yuzde_90": 7.0,
+   "en_cok": 12,
+   "gecis_kadar_ya_da_cok": 16
+  },
+  "kabartma": {
+   "kayitsiz": {
+    "n": 125,
+    "kabartma_ortanca_gem": 111.0,
+    "kabartma_ortanca_glo": 110.0,
+    "fark_ortanca": 0.3,
+    "fark_en_buyuk_mutlak": 7.5,
+    "r": 1.0,
+    "glo_yarisindan_az": 0
+   },
+   "kayitli": {
+    "n": 205,
+    "kabartma_ortanca_gem": 105.0,
+    "kabartma_ortanca_glo": 103.0,
+    "fark_ortanca": 0.8,
+    "fark_en_buyuk_mutlak": 11.3,
+    "r": 0.9999,
+    "glo_yarisindan_az": 0
+   }
+  }
+ }
+}

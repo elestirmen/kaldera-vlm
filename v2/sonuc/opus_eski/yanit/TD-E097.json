@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E097",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZa9pRBd8QhSgrXDD",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.06178,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 4897,
+  "output_tokens_details": {
+   "thinking_tokens": 4811
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Isolated north-south Basin and Range mountain block flanked by broad alluvial fans (possibly the Mineral Mountains, Utah)",
+  "country": "United States",
+  "latitude": 38.4,
+  "longitude": -112.8,
+  "confidence": 4
+ },
+ "ham": "{\"place\":\"Isolated north-south Basin and Range mountain block flanked by broad alluvial fans (possibly the Mineral Mountains, Utah)\",\"country\":\"United States\",\"latitude\":38.4,\"longitude\":-112.8,\"confidence\":4}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P074",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2d7aiiEYj8mr5VbT",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025078,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1095,
+  "output_tokens_details": {
+   "thinking_tokens": 768
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 835,
+    "y": 275,
+    "major": 500,
+    "minor": 390,
+    "angle": 15,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "A flat-floored basin with isolated inner hills is partly enclosed by ridges to the north, west and south-east, with a steep west-facing scarp on the high eastern massif.",
+    "against": "The floor merges with a broad alluvial or volcaniclastic plain, and the bounding ridges are irregular, dissected spurs that look like buried older relief rather than a collapse rim."
+   },
+   {
+    "x": 785,
+    "y": 945,
+    "major": 330,
+    "minor": 220,
+    "angle": 110,
+    "score": 8,
+    "form": "inverted_relief",
+    "evidence": "A compact, rough-textured upland stands above its surroundings, with deep valleys curving around its eastern and southern sides.",
+    "against": "Its straight western scarp and tilted surface suggest a fault-bounded or resistant bedrock block, and there is no matching outer rim."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":835,\"y\":275,\"major\":500,\"minor\":390,\"angle\":15,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"A flat-floored basin with isolated inner hills is partly enclosed by ridges to the north, west and south-east, with a steep west-facing scarp on the high eastern massif.\",\"against\":\"The floor merges with a broad alluvial or volcaniclastic plain, and the bounding ridges are irregular, dissected spurs that look like buried older relief rather than a collapse rim.\"},{\"x\":785,\"y\":945,\"major\":330,\"minor\":220,\"angle\":110,\"score\":8,\"form\":\"inverted_relief\",\"evidence\":\"A compact, rough-textured upland stands above its surroundings, with deep valleys curving around its eastern and southern sides.\",\"against\":\"Its straight western scarp and tilted surface suggest a fault-bounded or resistant bedrock block, and there is no matching outer rim.\"}]}"
+}

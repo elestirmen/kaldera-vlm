@@ -1,0 +1,71 @@
+{
+ "kol": "V",
+ "kod": "V278",
+ "parti": "msgbatch_01S3Cg2CoEzsqd1Hs2Rj3jZ8",
+ "ileti": "msg_011CiH8B6b39gggiQauxRwv7",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020506,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 665,
+  "output_tokens_details": {
+   "thinking_tokens": 333
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1130,
+    "y": 560,
+    "diameter": 950,
+    "type": "composite_volcano",
+    "score": 50,
+    "evidence": "High smooth summit massif with radial ridges and valleys"
+   },
+   {
+    "x": 820,
+    "y": 110,
+    "diameter": 1000,
+    "type": "composite_volcano",
+    "score": 42,
+    "evidence": "Highest summit, smooth upper northern flanks, deeply eroded southern scarp"
+   },
+   {
+    "x": 1445,
+    "y": 1290,
+    "diameter": 800,
+    "type": "composite_volcano",
+    "score": 32,
+    "evidence": "Isolated peak with radiating ridges and drainage, dissected flanks"
+   },
+   {
+    "x": 120,
+    "y": 300,
+    "diameter": 520,
+    "type": "composite_volcano",
+    "score": 27,
+    "evidence": "Conical peak with radial ridges, partly eroded eastern side"
+   },
+   {
+    "x": 1220,
+    "y": 605,
+    "diameter": 330,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Smooth rounded summit mound on southeastern massif shoulder"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1130,\"y\":560,\"diameter\":950,\"type\":\"composite_volcano\",\"score\":50,\"evidence\":\"High smooth summit massif with radial ridges and valleys\"},{\"x\":820,\"y\":110,\"diameter\":1000,\"type\":\"composite_volcano\",\"score\":42,\"evidence\":\"Highest summit, smooth upper northern flanks, deeply eroded southern scarp\"},{\"x\":1445,\"y\":1290,\"diameter\":800,\"type\":\"composite_volcano\",\"score\":32,\"evidence\":\"Isolated peak with radiating ridges and drainage, dissected flanks\"},{\"x\":120,\"y\":300,\"diameter\":520,\"type\":\"composite_volcano\",\"score\":27,\"evidence\":\"Conical peak with radial ridges, partly eroded eastern side\"},{\"x\":1220,\"y\":605,\"diameter\":330,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Smooth rounded summit mound on southeastern massif shoulder\"}]}"
+}

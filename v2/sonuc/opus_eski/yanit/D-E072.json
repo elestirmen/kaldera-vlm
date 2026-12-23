@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E072",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM3hKje1aPzrkAkPzk",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021888,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 776,
+  "output_tokens_details": {
+   "thinking_tokens": 591
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 1015,
+    "y": 140,
+    "major": 250,
+    "minor": 180,
+    "angle": 110,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "High peaks and ridges on the west, southwest and east flank a deep, elongated central low in the large northeastern volcanic massif, drained by a breach to the south.",
+    "against": "The low is a set of linear, deeply cut valleys between separate radial cones, with no continuous inward-facing scarp, so erosion between overlapping stratovolcanoes explains it better."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":1015,\"y\":140,\"major\":250,\"minor\":180,\"angle\":110,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"High peaks and ridges on the west, southwest and east flank a deep, elongated central low in the large northeastern volcanic massif, drained by a breach to the south.\",\"against\":\"The low is a set of linear, deeply cut valleys between separate radial cones, with no continuous inward-facing scarp, so erosion between overlapping stratovolcanoes explains it better.\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "P029",
+ "parti": "msgbatch_019GgxdyfWAzV1yPFwXKVgiw",
+ "ileti": "msg_011CiGZn2dnzTyyrG91zMRrd",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026928,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1280,
+  "output_tokens_details": {
+   "thinking_tokens": 793
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 93,
+  "candidates": [
+   {
+    "x": 1000,
+    "y": 1180,
+    "major": 350,
+    "minor": 290,
+    "angle": 80,
+    "score": 92,
+    "form": "depression",
+    "evidence": "A near-circular, flat-floored basin about 16-19 km wide is bounded by inward-facing arcuate scarps, with outer slopes draining away and a steep dome-like massif on the southern floor.",
+    "against": "The northern and northeastern rim is low and breached, and the scarps are subdued, so some sagging or fault control is possible."
+   },
+   {
+    "x": 800,
+    "y": 810,
+    "major": 480,
+    "minor": 340,
+    "angle": -8,
+    "score": 87,
+    "form": "dome_and_moat",
+    "evidence": "Two large clusters of lobate, steep-fronted lava domes fill a broad low area, ringed by moat-like lowlands and embayed scarps that cut the surrounding dissected plateau.",
+    "against": "The dome complexes bury most of the floor and the margin is irregular, so the outline is uncertain and could partly reflect rift faulting."
+   },
+   {
+    "x": 285,
+    "y": 1115,
+    "major": 240,
+    "minor": 200,
+    "angle": 0,
+    "score": 32,
+    "form": "depression",
+    "evidence": "A smooth, flat-floored embayment is cut into the edge of a gently sloping plateau, with a curved, gullied scarp along its upper side.",
+    "against": "The basin opens along an elongated tectonic lowland to the lower left and lacks a closed rim, so a fault-bounded basin is a strong alternative."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":93,\"candidates\":[{\"x\":1000,\"y\":1180,\"major\":350,\"minor\":290,\"angle\":80,\"score\":92,\"form\":\"depression\",\"evidence\":\"A near-circular, flat-floored basin about 16-19 km wide is bounded by inward-facing arcuate scarps, with outer slopes draining away and a steep dome-like massif on the southern floor.\",\"against\":\"The northern and northeastern rim is low and breached, and the scarps are subdued, so some sagging or fault control is possible.\"},{\"x\":800,\"y\":810,\"major\":480,\"minor\":340,\"angle\":-8,\"score\":87,\"form\":\"dome_and_moat\",\"evidence\":\"Two large clusters of lobate, steep-fronted lava domes fill a broad low area, ringed by moat-like lowlands and embayed scarps that cut the surrounding dissected plateau.\",\"against\":\"The dome complexes bury most of the floor and the margin is irregular, so the outline is uncertain and could partly reflect rift faulting.\"},{\"x\":285,\"y\":1115,\"major\":240,\"minor\":200,\"angle\":0,\"score\":32,\"form\":\"depression\",\"evidence\":\"A smooth, flat-floored embayment is cut into the edge of a gently sloping plateau, with a curved, gullied scarp along its upper side.\",\"against\":\"The basin opens along an elongated tectonic lowland to the lower left and lacks a closed rim, so a fault-bounded basin is a strong alternative.\"}]}"
+}

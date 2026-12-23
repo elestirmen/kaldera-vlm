@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E247",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYkYFqqsbqWdV4dVi",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026774,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1265,
+  "output_tokens_details": {
+   "thinking_tokens": 977
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 790,
+    "y": 688,
+    "major": 310,
+    "minor": 175,
+    "angle": 14,
+    "score": 27,
+    "form": "depression",
+    "evidence": "An enclosed low basin is ringed by steep inward-facing scarps, with plateau-like surfaces sloping away to the north and northeast.",
+    "against": "The ridges are straight and elongate along the regional fault trend, so a small fault-bounded or erosional basin is equally likely."
+   },
+   {
+    "x": 435,
+    "y": 265,
+    "major": 250,
+    "minor": 150,
+    "angle": 15,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "A curved high ridge wraps the south and east sides of an elevated bowl that opens to the northwest.",
+    "against": "The ridge follows the crest of a long, straight range-front escarpment, which suggests an uplifted fault block with an erosional amphitheatre."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":790,\"y\":688,\"major\":310,\"minor\":175,\"angle\":14,\"score\":27,\"form\":\"depression\",\"evidence\":\"An enclosed low basin is ringed by steep inward-facing scarps, with plateau-like surfaces sloping away to the north and northeast.\",\"against\":\"The ridges are straight and elongate along the regional fault trend, so a small fault-bounded or erosional basin is equally likely.\"},{\"x\":435,\"y\":265,\"major\":250,\"minor\":150,\"angle\":15,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"A curved high ridge wraps the south and east sides of an elevated bowl that opens to the northwest.\",\"against\":\"The ridge follows the crest of a long, straight range-front escarpment, which suggests an uplifted fault block with an erosional amphitheatre.\"}]}"
+}

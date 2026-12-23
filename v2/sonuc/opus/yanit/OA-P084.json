@@ -1,0 +1,43 @@
+{
+ "kol": "OA",
+ "kod": "P084",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2SSxqcgTp2LwFnGV",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021188,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 706,
+  "output_tokens_details": {
+   "thinking_tokens": 495
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 487,
+    "y": 1305,
+    "major": 265,
+    "minor": 215,
+    "angle": 105,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "An arcuate southern ridge continues into curved eastern hills and a broken western ridge, enclosing low basins and a high interior massif in a ring about 9-10 km across that cuts across the regional fold trend.",
+    "against": "The high ground is off-centre and the ring is irregular and open to the west, so an eroded pluton with upturned wall rocks or a ring intrusion could look the same, especially with similar isolated rounded massifs nearby."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":487,\"y\":1305,\"major\":265,\"minor\":215,\"angle\":105,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"An arcuate southern ridge continues into curved eastern hills and a broken western ridge, enclosing low basins and a high interior massif in a ring about 9-10 km across that cuts across the regional fold trend.\",\"against\":\"The high ground is off-centre and the ring is irregular and open to the west, so an eroded pluton with upturned wall rocks or a ring intrusion could look the same, especially with similar isolated rounded massifs nearby.\"}]}"
+}

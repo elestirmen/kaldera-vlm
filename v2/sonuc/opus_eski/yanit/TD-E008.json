@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E008",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCU9J98t5mnCVjuao",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.097094,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 8428,
+  "output_tokens_details": {
+   "thinking_tokens": 8347
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Volcanic highlands of the western Altiplano, near the Lauca River and the Quimsachata volcanic chain",
+  "country": "Bolivia",
+  "latitude": -18.48,
+  "longitude": -68.83,
+  "confidence": 9
+ },
+ "ham": "{\"place\":\"Volcanic highlands of the western Altiplano, near the Lauca River and the Quimsachata volcanic chain\",\"country\":\"Bolivia\",\"latitude\":-18.48,\"longitude\":-68.83,\"confidence\":9}"
+}

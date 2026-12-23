@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z093",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZsEfC4WhWWzABA65S",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018448,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 432,
+  "output_tokens_details": {
+   "thinking_tokens": 261
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 1185,
+    "y": 575,
+    "major": 430,
+    "minor": 350,
+    "angle": 20,
+    "score": 11,
+    "form": "partial_ring",
+    "evidence": "Separate steep hill masses on the south, east and northwest loosely enclose a lower embayment about 7 to 8 km across.",
+    "against": "The low ground is an open, sloping piedmont draining northwest, with no continuous inward-facing scarp, moat or central dome, so erosion between irregular ridges explains it well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":1185,\"y\":575,\"major\":430,\"minor\":350,\"angle\":20,\"score\":11,\"form\":\"partial_ring\",\"evidence\":\"Separate steep hill masses on the south, east and northwest loosely enclose a lower embayment about 7 to 8 km across.\",\"against\":\"The low ground is an open, sloping piedmont draining northwest, with no continuous inward-facing scarp, moat or central dome, so erosion between irregular ridges explains it well.\"}]}"
+}

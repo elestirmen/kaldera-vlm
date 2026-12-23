@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E049",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoXCezgt1r9UAN74k7",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024628,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1050,
+  "output_tokens_details": {
+   "thinking_tokens": 741
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 772,
+    "y": 645,
+    "major": 265,
+    "minor": 235,
+    "angle": 90,
+    "score": 33,
+    "form": "arcuate_drainage",
+    "evidence": "A smooth curved ridge and concentric inner channel wrap the north and west sides of a low, broad central rise, with higher ground closing the east side.",
+    "against": "The relief is subdued and the southern margin is unclear; the arc could be a glacial moraine lobe or a drainage bend beside the deep trunk valley."
+   },
+   {
+    "x": 505,
+    "y": 665,
+    "major": 400,
+    "minor": 290,
+    "angle": 65,
+    "score": 20,
+    "form": "depression",
+    "evidence": "A broad, dissected basin with curving inner drainage and small isolated hills is enclosed on the east by a long arcuate high rim.",
+    "against": "It opens widely westward to the plain and its channels run down a regional slope, which fits an erosional amphitheatre or large landslide scar."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":772,\"y\":645,\"major\":265,\"minor\":235,\"angle\":90,\"score\":33,\"form\":\"arcuate_drainage\",\"evidence\":\"A smooth curved ridge and concentric inner channel wrap the north and west sides of a low, broad central rise, with higher ground closing the east side.\",\"against\":\"The relief is subdued and the southern margin is unclear; the arc could be a glacial moraine lobe or a drainage bend beside the deep trunk valley.\"},{\"x\":505,\"y\":665,\"major\":400,\"minor\":290,\"angle\":65,\"score\":20,\"form\":\"depression\",\"evidence\":\"A broad, dissected basin with curving inner drainage and small isolated hills is enclosed on the east by a long arcuate high rim.\",\"against\":\"It opens widely westward to the plain and its channels run down a regional slope, which fits an erosional amphitheatre or large landslide scar.\"}]}"
+}

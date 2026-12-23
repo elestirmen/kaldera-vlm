@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E021",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM3tEkCkaxw51zfXP8",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.028068,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1394,
+  "output_tokens_details": {
+   "thinking_tokens": 1043
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 125,
+    "y": 825,
+    "major": 430,
+    "minor": 370,
+    "angle": 90,
+    "score": 29,
+    "form": "partial_ring",
+    "evidence": "A high, nearly flat plateau with small mounds is bounded on the east by a curving steep ridge from about (290,620) through (315,730) to (230,920), like a filled caldera with a surviving rim.",
+    "against": "The western margin is indistinct or outside the window, and the ridge may simply be coalesced cones with a north-breached amphitheatre beside a lava plateau."
+   },
+   {
+    "x": 640,
+    "y": 1375,
+    "major": 500,
+    "minor": 440,
+    "angle": 90,
+    "score": 11,
+    "form": "depression",
+    "evidence": "A flat-floored low basin about 7 to 8 km across has a curved northern margin and a steep eastern edge near x=870.",
+    "against": "The northern edge is the smooth fan toe of the large cone, the eastern edge is straight and fault-like, and there is no inward-facing ring scarp, so a volcano-dammed or tectonic basin is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":125,\"y\":825,\"major\":430,\"minor\":370,\"angle\":90,\"score\":29,\"form\":\"partial_ring\",\"evidence\":\"A high, nearly flat plateau with small mounds is bounded on the east by a curving steep ridge from about (290,620) through (315,730) to (230,920), like a filled caldera with a surviving rim.\",\"against\":\"The western margin is indistinct or outside the window, and the ridge may simply be coalesced cones with a north-breached amphitheatre beside a lava plateau.\"},{\"x\":640,\"y\":1375,\"major\":500,\"minor\":440,\"angle\":90,\"score\":11,\"form\":\"depression\",\"evidence\":\"A flat-floored low basin about 7 to 8 km across has a curved northern margin and a steep eastern edge near x=870.\",\"against\":\"The northern edge is the smooth fan toe of the large cone, the eastern edge is straight and fault-like, and there is no inward-facing ring scarp, so a volcano-dammed or tectonic basin is more likely.\"}]}"
+}

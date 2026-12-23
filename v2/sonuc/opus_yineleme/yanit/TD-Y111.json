@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y111",
+ "parti": "msgbatch_01Em7cUTqxhhB19EJDZE5m2F",
+ "ileti": "msg_011CiGhc6YbbJhjLgLQUJufY",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.09041,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 7760,
+  "output_tokens_details": {
+   "thinking_tokens": 7679
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Mount Natib volcano and caldera, Bataan Peninsula, Luzon (view appears mirrored east-west)",
+  "country": "Philippines",
+  "latitude": 14.71,
+  "longitude": 120.37,
+  "confidence": 82
+ },
+ "ham": "{\"place\":\"Mount Natib volcano and caldera, Bataan Peninsula, Luzon (view appears mirrored east-west)\",\"country\":\"Philippines\",\"latitude\":14.71,\"longitude\":120.37,\"confidence\":82}"
+}

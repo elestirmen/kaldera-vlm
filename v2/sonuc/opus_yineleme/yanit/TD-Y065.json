@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y065",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqLcRekuL249RnbJLY",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020864,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 805,
+  "output_tokens_details": {
+   "thinking_tokens": 730
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Valles Caldera, Jemez Mountains, New Mexico (window appears rotated, with east at the top)",
+  "country": "United States",
+  "latitude": 35.92,
+  "longitude": -106.49,
+  "confidence": 95
+ },
+ "ham": "{\"place\":\"Valles Caldera, Jemez Mountains, New Mexico (window appears rotated, with east at the top)\",\"country\":\"United States\",\"latitude\":35.92,\"longitude\":-106.49,\"confidence\":95}"
+}

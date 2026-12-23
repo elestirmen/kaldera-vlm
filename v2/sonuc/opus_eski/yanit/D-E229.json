@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E229",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZfrbwfhjUm1bUbLe",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018188,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 406,
+  "output_tokens_details": {
+   "thinking_tokens": 237
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 9,
+  "candidates": [
+   {
+    "x": 648,
+    "y": 982,
+    "major": 340,
+    "minor": 270,
+    "angle": 0,
+    "score": 8,
+    "form": "arcuate_drainage",
+    "evidence": "A high, compact massif with roughly radial side valleys is enclosed on most sides by connected deep valleys, giving a crude moat-like outline.",
+    "against": "The bounding valleys are straight, glacially carved troughs belonging to a regional branching network, with no inward-facing scarp or concentric ridge."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":9,\"candidates\":[{\"x\":648,\"y\":982,\"major\":340,\"minor\":270,\"angle\":0,\"score\":8,\"form\":\"arcuate_drainage\",\"evidence\":\"A high, compact massif with roughly radial side valleys is enclosed on most sides by connected deep valleys, giving a crude moat-like outline.\",\"against\":\"The bounding valleys are straight, glacially carved troughs belonging to a regional branching network, with no inward-facing scarp or concentric ridge.\"}]}"
+}

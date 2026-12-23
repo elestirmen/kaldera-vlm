@@ -1,0 +1,43 @@
+{
+ "kol": "OA",
+ "kod": "P011",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2WAuUcxNAZSr8bTb",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020438,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 631,
+  "output_tokens_details": {
+   "thinking_tokens": 422
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 96,
+  "candidates": [
+   {
+    "x": 985,
+    "y": 915,
+    "major": 810,
+    "minor": 465,
+    "angle": 176,
+    "score": 96,
+    "form": "dome_and_moat",
+    "evidence": "A steep, scalloped arcuate scarp bounds the north and northeast of a flat-floored elliptical basin about 32 by 18 km, with a faulted central upland near (1060,900) encircled by a low moat and small rounded domes.",
+    "against": "The southern wall coincides with a glaciated, probably fault-bounded mountain front, and the southeast rim is low and breached, so a tectonic basin could account for part of the outline."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":96,\"candidates\":[{\"x\":985,\"y\":915,\"major\":810,\"minor\":465,\"angle\":176,\"score\":96,\"form\":\"dome_and_moat\",\"evidence\":\"A steep, scalloped arcuate scarp bounds the north and northeast of a flat-floored elliptical basin about 32 by 18 km, with a faulted central upland near (1060,900) encircled by a low moat and small rounded domes.\",\"against\":\"The southern wall coincides with a glaciated, probably fault-bounded mountain front, and the southeast rim is low and breached, so a tectonic basin could account for part of the outline.\"}]}"
+}

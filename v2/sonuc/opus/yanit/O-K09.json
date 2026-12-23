@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "K09",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2d7THZFz5t2oWeGu",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.031828,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1770,
+  "output_tokens_details": {
+   "thinking_tokens": 1294
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 1280,
+    "y": 465,
+    "major": 310,
+    "minor": 270,
+    "angle": 80,
+    "score": 44,
+    "form": "dome_ring",
+    "evidence": "A broad, roughly circular volcanic highland about 11-12 km across has a flat-topped, broken interior, clustered domes, a concentric dome on its western side and outward radial drainage.",
+    "against": "There is no continuous rim or closed moat, so it may simply be a dissected cluster of lava domes and flows."
+   },
+   {
+    "x": 560,
+    "y": 1072,
+    "major": 125,
+    "minor": 110,
+    "angle": 90,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "A steep, inward-facing horseshoe scarp crowns a low, broad cone with radial outer flanks and encloses a flat floor that is open and partly buried to the east.",
+    "against": "The preserved arc is only about 4 km across, so it could be a large breached summit crater or a sector-collapse scar below caldera size."
+   },
+   {
+    "x": 1335,
+    "y": 700,
+    "major": 235,
+    "minor": 185,
+    "angle": 105,
+    "score": 20,
+    "form": "depression",
+    "evidence": "A flat-floored basin about 8-9 km long is enclosed by volcanic massifs on several sides and drains through a narrow western outlet.",
+    "against": "The margins are the outer slopes of separate volcanoes with no inward-facing arcuate scarp, which fits an intervolcanic or tectonic basin filled with sediment."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":1280,\"y\":465,\"major\":310,\"minor\":270,\"angle\":80,\"score\":44,\"form\":\"dome_ring\",\"evidence\":\"A broad, roughly circular volcanic highland about 11-12 km across has a flat-topped, broken interior, clustered domes, a concentric dome on its western side and outward radial drainage.\",\"against\":\"There is no continuous rim or closed moat, so it may simply be a dissected cluster of lava domes and flows.\"},{\"x\":560,\"y\":1072,\"major\":125,\"minor\":110,\"angle\":90,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"A steep, inward-facing horseshoe scarp crowns a low, broad cone with radial outer flanks and encloses a flat floor that is open and partly buried to the east.\",\"against\":\"The preserved arc is only about 4 km across, so it could be a large breached summit crater or a sector-collapse scar below caldera size.\"},{\"x\":1335,\"y\":700,\"major\":235,\"minor\":185,\"angle\":105,\"score\":20,\"form\":\"depression\",\"evidence\":\"A flat-floored basin about 8-9 km long is enclosed by volcanic massifs on several sides and drains through a narrow western outlet.\",\"against\":\"The margins are the outer slopes of separate volcanoes with no inward-facing arcuate scarp, which fits an intervolcanic or tectonic basin filled with sediment.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E026",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWwHGkbGNLhYmLuF4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024528,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1040,
+  "output_tokens_details": {
+   "thinking_tokens": 722
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 32,
+  "candidates": [
+   {
+    "x": 560,
+    "y": 650,
+    "major": 500,
+    "minor": 390,
+    "angle": 135,
+    "score": 30,
+    "form": "depression",
+    "evidence": "A deeply dissected basin is enclosed on the northwest and west by a high inward-facing scarp, with long drainages and tilted surfaces falling away outward to the north and west, and by broken hills on the east.",
+    "against": "The main river runs straight through the basin and the northwest scarp is fairly linear, so fault-controlled erosion of a tilted plateau edge explains much of the form."
+   },
+   {
+    "x": 955,
+    "y": 760,
+    "major": 230,
+    "minor": 190,
+    "angle": 20,
+    "score": 13,
+    "form": "depression",
+    "evidence": "A small hummocky low is partly ringed by hills to the northwest and by a curved, dissected plateau edge to the south and east.",
+    "against": "The enclosure is irregular and open to stream valleys, which fits headward erosion into the plateau margin better than collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":32,\"candidates\":[{\"x\":560,\"y\":650,\"major\":500,\"minor\":390,\"angle\":135,\"score\":30,\"form\":\"depression\",\"evidence\":\"A deeply dissected basin is enclosed on the northwest and west by a high inward-facing scarp, with long drainages and tilted surfaces falling away outward to the north and west, and by broken hills on the east.\",\"against\":\"The main river runs straight through the basin and the northwest scarp is fairly linear, so fault-controlled erosion of a tilted plateau edge explains much of the form.\"},{\"x\":955,\"y\":760,\"major\":230,\"minor\":190,\"angle\":20,\"score\":13,\"form\":\"depression\",\"evidence\":\"A small hummocky low is partly ringed by hills to the northwest and by a curved, dissected plateau edge to the south and east.\",\"against\":\"The enclosure is irregular and open to stream valleys, which fits headward erosion into the plateau margin better than collapse.\"}]}"
+}

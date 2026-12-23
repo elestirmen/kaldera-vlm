@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E152",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCjmPmZq25xU4fehQ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022358,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 823,
+  "output_tokens_details": {
+   "thinking_tokens": 487
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 965,
+    "y": 815,
+    "major": 640,
+    "minor": 560,
+    "angle": 15,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "A continuous arcuate, inward-facing scarp curves around the north and northeast of a deeply dissected basin, with gentle outer slopes carrying long subparallel valleys away to the north and converging streams inside.",
+    "against": "The south and southwest rim is missing, and the interior is a branching headwater network, so an erosional amphitheatre cut into a volcanic highland could explain the arc."
+   },
+   {
+    "x": 350,
+    "y": 590,
+    "major": 590,
+    "minor": 500,
+    "angle": 70,
+    "score": 17,
+    "form": "arcuate_drainage",
+    "evidence": "Streams from the west, south and east converge on a central low near a single northward outlet, partly enclosed by high ground.",
+    "against": "The enclosing highs are discontinuous with no clear inward-facing ring scarp, so this looks like an ordinary headwater basin between volcanic highs."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":965,\"y\":815,\"major\":640,\"minor\":560,\"angle\":15,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"A continuous arcuate, inward-facing scarp curves around the north and northeast of a deeply dissected basin, with gentle outer slopes carrying long subparallel valleys away to the north and converging streams inside.\",\"against\":\"The south and southwest rim is missing, and the interior is a branching headwater network, so an erosional amphitheatre cut into a volcanic highland could explain the arc.\"},{\"x\":350,\"y\":590,\"major\":590,\"minor\":500,\"angle\":70,\"score\":17,\"form\":\"arcuate_drainage\",\"evidence\":\"Streams from the west, south and east converge on a central low near a single northward outlet, partly enclosed by high ground.\",\"against\":\"The enclosing highs are discontinuous with no clear inward-facing ring scarp, so this looks like an ordinary headwater basin between volcanic highs.\"}]}"
+}

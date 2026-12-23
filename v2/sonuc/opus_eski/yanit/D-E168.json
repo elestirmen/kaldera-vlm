@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E168",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCPRms2pBxrTT13Sa",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021904,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 778,
+  "output_tokens_details": {
+   "thinking_tokens": 422
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 86,
+  "candidates": [
+   {
+    "x": 1202,
+    "y": 666,
+    "major": 232,
+    "minor": 204,
+    "angle": 100,
+    "score": 86,
+    "form": "depression",
+    "evidence": "A broad, high-standing basin about 8-9 km across is enclosed by a sharp arcuate rim on the north, west and south, with steep inner walls, radial outer valleys to the west, and small cratered dome-like hills near the eastern margin.",
+    "against": "The eastern side is open and dissected by headward-eroding valleys, so part of the basin could be an enlarged erosional amphitheatre."
+   },
+   {
+    "x": 842,
+    "y": 226,
+    "major": 190,
+    "minor": 160,
+    "angle": 10,
+    "score": 32,
+    "form": "partial_ring",
+    "evidence": "An isolated horseshoe of steep hills curves around a flat, partly buried low about 4-6 km wide, with radial gullies on the outer southern flank and a small hill closing part of the north side.",
+    "against": "The ring is small, open to the northwest and flooded by alluvium, so it may be an eroded single volcano or an embayed bedrock hill."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":86,\"candidates\":[{\"x\":1202,\"y\":666,\"major\":232,\"minor\":204,\"angle\":100,\"score\":86,\"form\":\"depression\",\"evidence\":\"A broad, high-standing basin about 8-9 km across is enclosed by a sharp arcuate rim on the north, west and south, with steep inner walls, radial outer valleys to the west, and small cratered dome-like hills near the eastern margin.\",\"against\":\"The eastern side is open and dissected by headward-eroding valleys, so part of the basin could be an enlarged erosional amphitheatre.\"},{\"x\":842,\"y\":226,\"major\":190,\"minor\":160,\"angle\":10,\"score\":32,\"form\":\"partial_ring\",\"evidence\":\"An isolated horseshoe of steep hills curves around a flat, partly buried low about 4-6 km wide, with radial gullies on the outer southern flank and a small hill closing part of the north side.\",\"against\":\"The ring is small, open to the northwest and flooded by alluvium, so it may be an eroded single volcano or an embayed bedrock hill.\"}]}"
+}

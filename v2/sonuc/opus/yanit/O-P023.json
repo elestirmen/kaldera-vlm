@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P023",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN411TembyA4iVw2ZP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024268,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1014,
+  "output_tokens_details": {
+   "thinking_tokens": 811
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 84,
+  "candidates": [
+   {
+    "x": 440,
+    "y": 490,
+    "major": 770,
+    "minor": 620,
+    "angle": 8,
+    "score": 83,
+    "form": "depression",
+    "evidence": "Gently sloping dissected plateaus on the west, north and east rise away from a common central low and are cut by steep inward-facing scarps, with isolated dome-like hills and ridges along the northern, western and southwestern margins.",
+    "against": "The floor is entirely masked, the southern margin is poorly defined, and the linear northeast-trending ridges and a nearby young cone would also fit a fault-controlled volcanic rift basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":84,\"candidates\":[{\"x\":440,\"y\":490,\"major\":770,\"minor\":620,\"angle\":8,\"score\":83,\"form\":\"depression\",\"evidence\":\"Gently sloping dissected plateaus on the west, north and east rise away from a common central low and are cut by steep inward-facing scarps, with isolated dome-like hills and ridges along the northern, western and southwestern margins.\",\"against\":\"The floor is entirely masked, the southern margin is poorly defined, and the linear northeast-trending ridges and a nearby young cone would also fit a fault-controlled volcanic rift basin.\"}]}"
+}

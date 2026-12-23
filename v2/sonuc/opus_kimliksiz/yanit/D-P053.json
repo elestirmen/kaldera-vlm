@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "P053",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3fQnv91ERZMyVbRNy",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018644,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 452,
+  "output_tokens_details": {
+   "thinking_tokens": 260
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 7,
+  "candidates": [
+   {
+    "x": 325,
+    "y": 1435,
+    "major": 210,
+    "minor": 190,
+    "angle": 80,
+    "score": 6,
+    "form": "arcuate_drainage",
+    "evidence": "A roughly equant highland block is bounded to the north by a curved gorge and carries faint concentric arcuate ridges and drainage on its upper surface.",
+    "against": "The block lies in line with parallel linear ranges and fault-bounded valleys, has no closed rim or moat, and is cut off by the window edge, so a folded or uplifted basement block or pluton is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":7,\"candidates\":[{\"x\":325,\"y\":1435,\"major\":210,\"minor\":190,\"angle\":80,\"score\":6,\"form\":\"arcuate_drainage\",\"evidence\":\"A roughly equant highland block is bounded to the north by a curved gorge and carries faint concentric arcuate ridges and drainage on its upper surface.\",\"against\":\"The block lies in line with parallel linear ranges and fault-bounded valleys, has no closed rim or moat, and is cut off by the window edge, so a folded or uplifted basement block or pluton is more likely.\"}]}"
+}

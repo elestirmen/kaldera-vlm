@@ -1,0 +1,119 @@
+{
+ "kol": "V",
+ "kod": "V308",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7Kps7uK5375GJ6jE8j",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023206,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 935,
+  "output_tokens_details": {
+   "thinking_tokens": 273
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 310,
+    "y": 1345,
+    "diameter": 900,
+    "type": "composite_volcano",
+    "score": 50,
+    "evidence": "High summit, radial drainage, long smooth outer flanks, steep eastern scarp"
+   },
+   {
+    "x": 890,
+    "y": 825,
+    "diameter": 170,
+    "type": "lava_dome",
+    "score": 42,
+    "evidence": "Isolated steep rounded mound with radial slopes above plain"
+   },
+   {
+    "x": 683,
+    "y": 880,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Steep compact hill rising abruptly from smooth apron"
+   },
+   {
+    "x": 895,
+    "y": 980,
+    "diameter": 170,
+    "type": "lava_dome",
+    "score": 30,
+    "evidence": "Compact steep mound, gullied, within cluster of similar hills"
+   },
+   {
+    "x": 1010,
+    "y": 1130,
+    "diameter": 170,
+    "type": "lava_dome",
+    "score": 34,
+    "evidence": "Rounded isolated hill with radial spurs"
+   },
+   {
+    "x": 1135,
+    "y": 1142,
+    "diameter": 180,
+    "type": "lava_dome",
+    "score": 33,
+    "evidence": "Smooth rounded isolated mound beside valley"
+   },
+   {
+    "x": 1115,
+    "y": 1330,
+    "diameter": 130,
+    "type": "lava_dome",
+    "score": 33,
+    "evidence": "Small isolated conical mound on low ground"
+   },
+   {
+    "x": 1220,
+    "y": 910,
+    "diameter": 260,
+    "type": "lava_dome",
+    "score": 30,
+    "evidence": "Broad steep hill with radial ridges and drainage"
+   },
+   {
+    "x": 1390,
+    "y": 1005,
+    "diameter": 260,
+    "type": "lava_dome",
+    "score": 26,
+    "evidence": "Broad hill with radiating spurs, strongly dissected"
+   },
+   {
+    "x": 1437,
+    "y": 635,
+    "diameter": 180,
+    "type": "lava_dome",
+    "score": 22,
+    "evidence": "Isolated peak with radial gullies, elongated southward"
+   },
+   {
+    "x": 680,
+    "y": 718,
+    "diameter": 50,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small isolated mound on smooth plain"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":310,\"y\":1345,\"diameter\":900,\"type\":\"composite_volcano\",\"score\":50,\"evidence\":\"High summit, radial drainage, long smooth outer flanks, steep eastern scarp\"},{\"x\":890,\"y\":825,\"diameter\":170,\"type\":\"lava_dome\",\"score\":42,\"evidence\":\"Isolated steep rounded mound with radial slopes above plain\"},{\"x\":683,\"y\":880,\"diameter\":150,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Steep compact hill rising abruptly from smooth apron\"},{\"x\":895,\"y\":980,\"diameter\":170,\"type\":\"lava_dome\",\"score\":30,\"evidence\":\"Compact steep mound, gullied, within cluster of similar hills\"},{\"x\":1010,\"y\":1130,\"diameter\":170,\"type\":\"lava_dome\",\"score\":34,\"evidence\":\"Rounded isolated hill with radial spurs\"},{\"x\":1135,\"y\":1142,\"diameter\":180,\"type\":\"lava_dome\",\"score\":33,\"evidence\":\"Smooth rounded isolated mound beside valley\"},{\"x\":1115,\"y\":1330,\"diameter\":130,\"type\":\"lava_dome\",\"score\":33,\"evidence\":\"Small isolated conical mound on low ground\"},{\"x\":1220,\"y\":910,\"diameter\":260,\"type\":\"lava_dome\",\"score\":30,\"evidence\":\"Broad steep hill with radial ridges and drainage\"},{\"x\":1390,\"y\":1005,\"diameter\":260,\"type\":\"lava_dome\",\"score\":26,\"evidence\":\"Broad hill with radiating spurs, strongly dissected\"},{\"x\":1437,\"y\":635,\"diameter\":180,\"type\":\"lava_dome\",\"score\":22,\"evidence\":\"Isolated peak with radial gullies, elongated southward\"},{\"x\":680,\"y\":718,\"diameter\":50,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small isolated mound on smooth plain\"}]}"
+}

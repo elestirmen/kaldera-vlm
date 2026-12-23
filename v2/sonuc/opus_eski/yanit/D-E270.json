@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E270",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryfLhMWdDGUfHaneYf",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022098,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 797,
+  "output_tokens_details": {
+   "thinking_tokens": 447
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 858,
+    "y": 635,
+    "major": 230,
+    "minor": 150,
+    "angle": 118,
+    "score": 42,
+    "form": "depression",
+    "evidence": "An isolated, roughly circular massif has strongly radial outer ridges and valleys around a deep central hollow, enclosed by high crests to the west, north and east and drained by a breach to the south-southwest.",
+    "against": "The hollow is narrow, elongated and valley-like with no flat floor or clear ring scarp, so it could be headward erosion into an eroded volcanic cone or a plutonic inselberg on the escarpment."
+   },
+   {
+    "x": 805,
+    "y": 1470,
+    "major": 210,
+    "minor": 170,
+    "angle": 30,
+    "score": 10,
+    "form": "partial_ring",
+    "evidence": "A curved ridge on the north and a steep northeast-facing scarp partly bound a raised, concentrically textured upland at the southern window edge.",
+    "against": "The feature is cut off by the window edge, and its layered, tilted surface fits a folded or dipping resistant plateau better than a collapse structure."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":858,\"y\":635,\"major\":230,\"minor\":150,\"angle\":118,\"score\":42,\"form\":\"depression\",\"evidence\":\"An isolated, roughly circular massif has strongly radial outer ridges and valleys around a deep central hollow, enclosed by high crests to the west, north and east and drained by a breach to the south-southwest.\",\"against\":\"The hollow is narrow, elongated and valley-like with no flat floor or clear ring scarp, so it could be headward erosion into an eroded volcanic cone or a plutonic inselberg on the escarpment.\"},{\"x\":805,\"y\":1470,\"major\":210,\"minor\":170,\"angle\":30,\"score\":10,\"form\":\"partial_ring\",\"evidence\":\"A curved ridge on the north and a steep northeast-facing scarp partly bound a raised, concentrically textured upland at the southern window edge.\",\"against\":\"The feature is cut off by the window edge, and its layered, tilted surface fits a folded or dipping resistant plateau better than a collapse structure.\"}]}"
+}

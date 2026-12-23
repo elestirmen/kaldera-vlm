@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P058",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZs3ziqNf8tngkHKUA",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022258,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 813,
+  "output_tokens_details": {
+   "thinking_tokens": 507
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 72,
+  "candidates": [
+   {
+    "x": 1092,
+    "y": 285,
+    "major": 325,
+    "minor": 235,
+    "angle": 15,
+    "score": 72,
+    "form": "depression",
+    "evidence": "A steep arcuate rim curves around the north and east of a lower, gently domed floor about 11 km wide, with a curved stream following the inner foot of the eastern wall like a moat.",
+    "against": "The southern side is open and deeply dissected, so the basin could be an erosional amphitheatre or a landslide scar cut into the plateau edge."
+   },
+   {
+    "x": 25,
+    "y": 942,
+    "major": 125,
+    "minor": 100,
+    "angle": 20,
+    "score": 25,
+    "form": "dome_and_moat",
+    "evidence": "A sharp curved scarp on the high volcanic ridge encloses a flat moat around a rounded central dome.",
+    "against": "It is cut by the window edge and appears only about 4 km across, which fits a summit crater or breached cone better than a caldera."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":72,\"candidates\":[{\"x\":1092,\"y\":285,\"major\":325,\"minor\":235,\"angle\":15,\"score\":72,\"form\":\"depression\",\"evidence\":\"A steep arcuate rim curves around the north and east of a lower, gently domed floor about 11 km wide, with a curved stream following the inner foot of the eastern wall like a moat.\",\"against\":\"The southern side is open and deeply dissected, so the basin could be an erosional amphitheatre or a landslide scar cut into the plateau edge.\"},{\"x\":25,\"y\":942,\"major\":125,\"minor\":100,\"angle\":20,\"score\":25,\"form\":\"dome_and_moat\",\"evidence\":\"A sharp curved scarp on the high volcanic ridge encloses a flat moat around a rounded central dome.\",\"against\":\"It is cut by the window edge and appears only about 4 km across, which fits a summit crater or breached cone better than a caldera.\"}]}"
+}

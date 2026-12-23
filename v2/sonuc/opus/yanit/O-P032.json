@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P032",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkSrgrzyVZZcVCVFc",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023828,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 970,
+  "output_tokens_details": {
+   "thinking_tokens": 778
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 185,
+    "y": 1360,
+    "major": 430,
+    "minor": 380,
+    "angle": 10,
+    "score": 48,
+    "form": "dome_and_moat",
+    "evidence": "A broad, high, dissected massif with a subdued interior low near (100,1370) is wrapped on its north and east sides by curving valleys, with small cones and lobate domes scattered around it on a volcanic plateau.",
+    "against": "There is no continuous topographic rim, the southern and western margins are indistinct, and the massif could be an eroded composite volcano or an uplifted block."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":185,\"y\":1360,\"major\":430,\"minor\":380,\"angle\":10,\"score\":48,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, high, dissected massif with a subdued interior low near (100,1370) is wrapped on its north and east sides by curving valleys, with small cones and lobate domes scattered around it on a volcanic plateau.\",\"against\":\"There is no continuous topographic rim, the southern and western margins are indistinct, and the massif could be an eroded composite volcano or an uplifted block.\"}]}"
+}

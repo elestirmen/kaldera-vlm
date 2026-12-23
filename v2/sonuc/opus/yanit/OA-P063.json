@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P063",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjivR2px6dGwXWq9Cd",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026198,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1207,
+  "output_tokens_details": {
+   "thinking_tokens": 854
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 1335,
+    "y": 1320,
+    "major": 440,
+    "minor": 330,
+    "angle": 45,
+    "score": 50,
+    "form": "partial_ring",
+    "evidence": "A steep inward-facing scarp curves along the northeast and east of the high massif and appears to continue in sharp southern rim peaks, enclosing lower, dissected ground whose ridges and valleys fan out to the northwest.",
+    "against": "The ring is open to the northwest, the scarp is stepped and partly linear, and the floor is uneven, so faulting or headward erosion of a large volcano could explain it."
+   },
+   {
+    "x": 60,
+    "y": 795,
+    "major": 170,
+    "minor": 135,
+    "angle": 20,
+    "score": 18,
+    "form": "partial_ring",
+    "evidence": "A cluster of rugged ridges surrounds a flat-floored crater with a small central cone and nearby vents, suggesting a small volcanic collapse centre.",
+    "against": "The clear closed crater is only about 2 to 3 km wide, and the outer ridges look radial and irregular rather than forming a continuous rim."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":1335,\"y\":1320,\"major\":440,\"minor\":330,\"angle\":45,\"score\":50,\"form\":\"partial_ring\",\"evidence\":\"A steep inward-facing scarp curves along the northeast and east of the high massif and appears to continue in sharp southern rim peaks, enclosing lower, dissected ground whose ridges and valleys fan out to the northwest.\",\"against\":\"The ring is open to the northwest, the scarp is stepped and partly linear, and the floor is uneven, so faulting or headward erosion of a large volcano could explain it.\"},{\"x\":60,\"y\":795,\"major\":170,\"minor\":135,\"angle\":20,\"score\":18,\"form\":\"partial_ring\",\"evidence\":\"A cluster of rugged ridges surrounds a flat-floored crater with a small central cone and nearby vents, suggesting a small volcanic collapse centre.\",\"against\":\"The clear closed crater is only about 2 to 3 km wide, and the outer ridges look radial and irregular rather than forming a continuous rim.\"}]}"
+}

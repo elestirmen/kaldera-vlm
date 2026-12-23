@@ -1,0 +1,65 @@
+{
+ "kol": "OA",
+ "kod": "P097",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2ZPeAjX84QzQmF5b",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025488,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1136,
+  "output_tokens_details": {
+   "thinking_tokens": 683
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 710,
+    "y": 370,
+    "major": 700,
+    "minor": 560,
+    "angle": 10,
+    "score": 35,
+    "form": "dome_and_moat",
+    "evidence": "A broad, smooth oval dome with a sharp crestal ridge is wrapped on the north and east by a flat low moat, with a closed basin to the south and highlands beyond.",
+    "against": "No continuous inward-facing scarp encloses it, and the asymmetric dome and flat basins could be a tilted fault block or fold in a tectonic, partly glaciated basin."
+   },
+   {
+    "x": 1235,
+    "y": 1060,
+    "major": 290,
+    "minor": 260,
+    "angle": 70,
+    "score": 13,
+    "form": "inverted_relief",
+    "evidence": "A roughly equant high plateau with a subdued interior is partly edged by raised ridges on its west and east sides and drains outward to the south.",
+    "against": "The bounding ridges are straight and discontinuous, so an eroded lava or sediment plateau is equally likely."
+   },
+   {
+    "x": 865,
+    "y": 1345,
+    "major": 200,
+    "minor": 170,
+    "angle": -30,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "A curved highland wraps the north and east sides of a flat-floored low, forming a horseshoe open to the southwest.",
+    "against": "The hollow is small and open on one side, consistent with an erosional amphitheatre or a landslide scar."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":710,\"y\":370,\"major\":700,\"minor\":560,\"angle\":10,\"score\":35,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, smooth oval dome with a sharp crestal ridge is wrapped on the north and east by a flat low moat, with a closed basin to the south and highlands beyond.\",\"against\":\"No continuous inward-facing scarp encloses it, and the asymmetric dome and flat basins could be a tilted fault block or fold in a tectonic, partly glaciated basin.\"},{\"x\":1235,\"y\":1060,\"major\":290,\"minor\":260,\"angle\":70,\"score\":13,\"form\":\"inverted_relief\",\"evidence\":\"A roughly equant high plateau with a subdued interior is partly edged by raised ridges on its west and east sides and drains outward to the south.\",\"against\":\"The bounding ridges are straight and discontinuous, so an eroded lava or sediment plateau is equally likely.\"},{\"x\":865,\"y\":1345,\"major\":200,\"minor\":170,\"angle\":-30,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"A curved highland wraps the north and east sides of a flat-floored low, forming a horseshoe open to the southwest.\",\"against\":\"The hollow is small and open on one side, consistent with an erosional amphitheatre or a landslide scar.\"}]}"
+}

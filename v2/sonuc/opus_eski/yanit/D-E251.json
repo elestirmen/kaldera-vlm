@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E251",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryftgg276s4ztzWC1u",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023258,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 913,
+  "output_tokens_details": {
+   "thinking_tokens": 562
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 95,
+  "candidates": [
+   {
+    "x": 1175,
+    "y": 1428,
+    "major": 375,
+    "minor": 345,
+    "angle": 80,
+    "score": 95,
+    "form": "dome_and_moat",
+    "evidence": "A near-circular, radially dissected dome about 13 km wide with a central graben-like valley is wrapped on its west, north and east sides by a flat-floored arcuate river valley below steep outer walls.",
+    "against": "The southern margin is cut off by the window edge, and a river bending around a resistant dome or pluton could give a similar arc."
+   },
+   {
+    "x": 622,
+    "y": 638,
+    "major": 375,
+    "minor": 320,
+    "angle": 60,
+    "score": 83,
+    "form": "dome_and_moat",
+    "evidence": "A subcircular, flat-floored basin about 18 km wide encloses an isolated steep central dome and is ringed by higher dissected ground, with a narrow outlet gorge to the north.",
+    "against": "The eastern rim is interrupted by a tilted plateau tongue and the walls are low, so an erosional or fault-controlled basin around a single volcanic dome is possible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":95,\"candidates\":[{\"x\":1175,\"y\":1428,\"major\":375,\"minor\":345,\"angle\":80,\"score\":95,\"form\":\"dome_and_moat\",\"evidence\":\"A near-circular, radially dissected dome about 13 km wide with a central graben-like valley is wrapped on its west, north and east sides by a flat-floored arcuate river valley below steep outer walls.\",\"against\":\"The southern margin is cut off by the window edge, and a river bending around a resistant dome or pluton could give a similar arc.\"},{\"x\":622,\"y\":638,\"major\":375,\"minor\":320,\"angle\":60,\"score\":83,\"form\":\"dome_and_moat\",\"evidence\":\"A subcircular, flat-floored basin about 18 km wide encloses an isolated steep central dome and is ringed by higher dissected ground, with a narrow outlet gorge to the north.\",\"against\":\"The eastern rim is interrupted by a tilted plateau tongue and the walls are low, so an erosional or fault-controlled basin around a single volcanic dome is possible.\"}]}"
+}

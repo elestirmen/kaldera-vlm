@@ -1,0 +1,71 @@
+{
+ "kol": "V",
+ "kod": "V370",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6surHapRpUqgygXoFS",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021286,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 743,
+  "output_tokens_details": {
+   "thinking_tokens": 410
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 552,
+    "y": 48,
+    "diameter": 240,
+    "type": "scoria_cone",
+    "score": 77,
+    "evidence": "Steep isolated cone with broad circular summit crater and rim"
+   },
+   {
+    "x": 848,
+    "y": 238,
+    "diameter": 275,
+    "type": "lava_dome",
+    "score": 78,
+    "evidence": "Thick steep-fronted lobate mass, rough surface, arcuate flow ridges"
+   },
+   {
+    "x": 1168,
+    "y": 1182,
+    "diameter": 85,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Isolated smooth rounded conical hill beside flat plain"
+   },
+   {
+    "x": 85,
+    "y": 305,
+    "diameter": 130,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Smooth rounded broad mound, contrasting with dissected surrounding ridges"
+   },
+   {
+    "x": 345,
+    "y": 1205,
+    "diameter": 390,
+    "type": "caldera",
+    "score": 27,
+    "evidence": "Arcuate moat around uplifted faulted centre, partial outer rim"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":552,\"y\":48,\"diameter\":240,\"type\":\"scoria_cone\",\"score\":77,\"evidence\":\"Steep isolated cone with broad circular summit crater and rim\"},{\"x\":848,\"y\":238,\"diameter\":275,\"type\":\"lava_dome\",\"score\":78,\"evidence\":\"Thick steep-fronted lobate mass, rough surface, arcuate flow ridges\"},{\"x\":1168,\"y\":1182,\"diameter\":85,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Isolated smooth rounded conical hill beside flat plain\"},{\"x\":85,\"y\":305,\"diameter\":130,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Smooth rounded broad mound, contrasting with dissected surrounding ridges\"},{\"x\":345,\"y\":1205,\"diameter\":390,\"type\":\"caldera\",\"score\":27,\"evidence\":\"Arcuate moat around uplifted faulted centre, partial outer rim\"}]}"
+}

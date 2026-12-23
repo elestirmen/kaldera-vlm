@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Z061",
+ "parti": "msgbatch_0177QWSN3M2e6yGQDz2tCE2y",
+ "ileti": "msg_011CiGYXLDvvZkwQbFU11ieA",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.030574,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 1776,
+  "output_tokens_details": {
+   "thinking_tokens": 1678
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Aksaray Plain and Tuz Gölü fault scarp, west-northwest of Mount Hasan (Hasan Dağı), Central Anatolia",
+  "country": "Turkey",
+  "latitude": 38.255,
+  "longitude": 33.96,
+  "confidence": 88
+ },
+ "ham": "{\"place\": \"Aksaray Plain and Tuz Gölü fault scarp, west-northwest of Mount Hasan (Hasan Dağı), Central Anatolia\", \"country\": \"Turkey\", \"latitude\": 38.255, \"longitude\": 33.96, \"confidence\": 88}"
+}

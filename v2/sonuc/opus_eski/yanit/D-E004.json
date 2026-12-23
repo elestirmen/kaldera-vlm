@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E004",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1wsZ5m2NsgeCnf9Me",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022728,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 860,
+  "output_tokens_details": {
+   "thinking_tokens": 512
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 1040,
+    "y": 565,
+    "major": 330,
+    "minor": 280,
+    "angle": 10,
+    "score": 35,
+    "form": "depression",
+    "evidence": "A deep basin about 11 km wide is enclosed on the north, east and south by a high arcuate crest, with inward-converging drainage and long radial ridges descending the outer north-east and east flanks like a dissected volcanic edifice.",
+    "against": "The basin opens north-west into a through-going valley and has a fully dendritic, spur-filled interior with no flat floor or dome, so headward erosion of a shield flank could explain it."
+   },
+   {
+    "x": 1242,
+    "y": 175,
+    "major": 150,
+    "minor": 135,
+    "angle": 0,
+    "score": 13,
+    "form": "arcuate_drainage",
+    "evidence": "A small rounded hill is encircled by a curved drainage low, with higher ground wrapping its east and south sides.",
+    "against": "The ring is barely 5 km across even at its outer margin and irregular, which fits landslide, intrusion or differential erosion on a dissected plateau edge."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":1040,\"y\":565,\"major\":330,\"minor\":280,\"angle\":10,\"score\":35,\"form\":\"depression\",\"evidence\":\"A deep basin about 11 km wide is enclosed on the north, east and south by a high arcuate crest, with inward-converging drainage and long radial ridges descending the outer north-east and east flanks like a dissected volcanic edifice.\",\"against\":\"The basin opens north-west into a through-going valley and has a fully dendritic, spur-filled interior with no flat floor or dome, so headward erosion of a shield flank could explain it.\"},{\"x\":1242,\"y\":175,\"major\":150,\"minor\":135,\"angle\":0,\"score\":13,\"form\":\"arcuate_drainage\",\"evidence\":\"A small rounded hill is encircled by a curved drainage low, with higher ground wrapping its east and south sides.\",\"against\":\"The ring is barely 5 km across even at its outer margin and irregular, which fits landslide, intrusion or differential erosion on a dissected plateau edge.\"}]}"
+}

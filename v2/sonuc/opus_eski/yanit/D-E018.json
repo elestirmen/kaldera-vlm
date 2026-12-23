@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E018",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWqpta9RCvVesGweu",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023524,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 940,
+  "output_tokens_details": {
+   "thinking_tokens": 753
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 33,
+  "candidates": [
+   {
+    "x": 645,
+    "y": 645,
+    "major": 180,
+    "minor": 150,
+    "angle": 30,
+    "score": 30,
+    "form": "other",
+    "evidence": "Strong radial drainage marks a large eroded volcanic massif, and its core has irregular, dissected ground south and southeast of the summit, partly bordered by arcuate high ridges that could be a degraded collapse margin.",
+    "against": "No continuous rim, flat floor or moat is visible, and headward erosion of a single stratovolcano or dome complex could produce the same rugged core."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":33,\"candidates\":[{\"x\":645,\"y\":645,\"major\":180,\"minor\":150,\"angle\":30,\"score\":30,\"form\":\"other\",\"evidence\":\"Strong radial drainage marks a large eroded volcanic massif, and its core has irregular, dissected ground south and southeast of the summit, partly bordered by arcuate high ridges that could be a degraded collapse margin.\",\"against\":\"No continuous rim, flat floor or moat is visible, and headward erosion of a single stratovolcano or dome complex could produce the same rugged core.\"}]}"
+}

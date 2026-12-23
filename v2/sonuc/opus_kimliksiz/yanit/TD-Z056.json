@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Z056",
+ "parti": "msgbatch_019GgxdyfWAzV1yPFwXKVgiw",
+ "ileti": "msg_011CiGZn21qjiyaF2Feh8HDD",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.09473,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 8192,
+  "output_tokens_details": {
+   "thinking_tokens": 8121
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Western flank of Mount Erciyes and adjacent marshy plain, Central Anatolia",
+  "country": "Turkey",
+  "latitude": 38.52,
+  "longitude": 35.28,
+  "confidence": 14
+ },
+ "ham": "{\"place\":\"Western flank of Mount Erciyes and adjacent marshy plain, Central Anatolia\",\"country\":\"Turkey\",\"latitude\":38.52,\"longitude\":35.28,\"confidence\":14}"
+}

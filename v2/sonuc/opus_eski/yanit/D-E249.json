@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E249",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCMhM1V5vgDezMneo",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022388,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 826,
+  "output_tokens_details": {
+   "thinking_tokens": 495
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 455,
+    "y": 680,
+    "major": 420,
+    "minor": 330,
+    "angle": 10,
+    "score": 20,
+    "form": "arcuate_drainage",
+    "evidence": "A dissected highland about 11 to 14 km across is wrapped by curving valleys on its north, east and south sides, with roughly radial tributaries draining outward.",
+    "against": "The bounding valleys belong to a through-going regional river network, there is no facing outer scarp or ring of hills, and missing data hides the summit."
+   },
+   {
+    "x": 1435,
+    "y": 1215,
+    "major": 165,
+    "minor": 135,
+    "angle": 20,
+    "score": 16,
+    "form": "depression",
+    "evidence": "A small flat-floored basin about 5 km across is nearly enclosed by a curved low ridge to the north and east and by higher ground to the south.",
+    "against": "It sits at the range front beside linear ridges, is barely caldera-sized, and lacks a surrounding volcanic edifice, so a fault-bounded or erosional basin is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":455,\"y\":680,\"major\":420,\"minor\":330,\"angle\":10,\"score\":20,\"form\":\"arcuate_drainage\",\"evidence\":\"A dissected highland about 11 to 14 km across is wrapped by curving valleys on its north, east and south sides, with roughly radial tributaries draining outward.\",\"against\":\"The bounding valleys belong to a through-going regional river network, there is no facing outer scarp or ring of hills, and missing data hides the summit.\"},{\"x\":1435,\"y\":1215,\"major\":165,\"minor\":135,\"angle\":20,\"score\":16,\"form\":\"depression\",\"evidence\":\"A small flat-floored basin about 5 km across is nearly enclosed by a curved low ridge to the north and east and by higher ground to the south.\",\"against\":\"It sits at the range front beside linear ridges, is barely caldera-sized, and lacks a surrounding volcanic edifice, so a fault-bounded or erosional basin is more likely.\"}]}"
+}

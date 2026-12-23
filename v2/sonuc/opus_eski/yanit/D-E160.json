@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E160",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZDpBKDYdHiDD83Jj",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020614,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 649,
+  "output_tokens_details": {
+   "thinking_tokens": 439
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 808,
+    "y": 785,
+    "major": 400,
+    "minor": 345,
+    "angle": 10,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "A steep arcuate scarp and ridge bound the west and south sides of a roughly 25 km dissected basin, with curved inner ridges and drainage on the east and isolated steep dome-like hills along the north side.",
+    "against": "The ring is open to the north and weak on the east, and the southern wall is the edge of a dissected plateau, so an erosional amphitheatre, sedimentary basin with intrusions or an impact structure is also plausible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":808,\"y\":785,\"major\":400,\"minor\":345,\"angle\":10,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"A steep arcuate scarp and ridge bound the west and south sides of a roughly 25 km dissected basin, with curved inner ridges and drainage on the east and isolated steep dome-like hills along the north side.\",\"against\":\"The ring is open to the north and weak on the east, and the southern wall is the edge of a dissected plateau, so an erosional amphitheatre, sedimentary basin with intrusions or an impact structure is also plausible.\"}]}"
+}

@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "P093",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwnyK9KP5K1djp77Pv",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020884,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 676,
+  "output_tokens_details": {
+   "thinking_tokens": 481
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 33,
+  "candidates": [
+   {
+    "x": 708,
+    "y": 650,
+    "major": 195,
+    "minor": 140,
+    "angle": 10,
+    "score": 32,
+    "form": "partial_ring",
+    "evidence": "A flat-floored basin about 5 to 8 km across is enclosed on the west and south by a continuous arcuate ridge, with steep inner slopes and drainage running outward from its southern flank.",
+    "against": "The northern rim is low and broken, and the eastern side is a straight-edged tilted block in line with nearby north-south fault ridges, so a small tectonic or erosional basin is plausible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":33,\"candidates\":[{\"x\":708,\"y\":650,\"major\":195,\"minor\":140,\"angle\":10,\"score\":32,\"form\":\"partial_ring\",\"evidence\":\"A flat-floored basin about 5 to 8 km across is enclosed on the west and south by a continuous arcuate ridge, with steep inner slopes and drainage running outward from its southern flank.\",\"against\":\"The northern rim is low and broken, and the eastern side is a straight-edged tilted block in line with nearby north-south fault ridges, so a small tectonic or erosional basin is plausible.\"}]}"
+}

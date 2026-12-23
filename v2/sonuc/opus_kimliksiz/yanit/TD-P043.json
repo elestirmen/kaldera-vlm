@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P043",
+ "parti": "msgbatch_019GgxdyfWAzV1yPFwXKVgiw",
+ "ileti": "msg_011CiGZn2Czud1mnLEc9JGoh",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.01726,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 445,
+  "output_tokens_details": {
+   "thinking_tokens": 362
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Cordón Caulle and Cordillera Nevada caldera, Puyehue-Cordón Caulle volcanic complex",
+  "country": "Chile",
+  "latitude": -40.521,
+  "longitude": -72.26,
+  "confidence": 96
+ },
+ "ham": "{\"place\":\"Cordón Caulle and Cordillera Nevada caldera, Puyehue-Cordón Caulle volcanic complex\",\"country\":\"Chile\",\"latitude\":-40.521,\"longitude\":-72.26,\"confidence\":96}"
+}

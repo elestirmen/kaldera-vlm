@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z076",
+ "parti": "msgbatch_019GgxdyfWAzV1yPFwXKVgiw",
+ "ileti": "msg_011CiGZn2TsXWHkoymajefcR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021148,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 702,
+  "output_tokens_details": {
+   "thinking_tokens": 519
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 655,
+    "y": 705,
+    "major": 300,
+    "minor": 215,
+    "angle": 8,
+    "score": 22,
+    "form": "arcuate_drainage",
+    "evidence": "An isolated dissected high with radial drainage is wrapped on its west and north sides by a deeply incised, curving river valley, resembling a central dome with a partial moat.",
+    "against": "The river arc is open to the south and east, there is no matching outer ring wall, and an eroded cone or intrusion on a retreating fault escarpment explains the pattern well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":655,\"y\":705,\"major\":300,\"minor\":215,\"angle\":8,\"score\":22,\"form\":\"arcuate_drainage\",\"evidence\":\"An isolated dissected high with radial drainage is wrapped on its west and north sides by a deeply incised, curving river valley, resembling a central dome with a partial moat.\",\"against\":\"The river arc is open to the south and east, there is no matching outer ring wall, and an eroded cone or intrusion on a retreating fault escarpment explains the pattern well.\"}]}"
+}

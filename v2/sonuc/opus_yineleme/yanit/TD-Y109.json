@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y109",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqLLomWt617tmcNvGL",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.103444,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 9063,
+  "output_tokens_details": {
+   "thinking_tokens": 8981
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Las Lajas–Zapala area, Neuquén Basin fold belt and Andean foothills, Neuquén Province",
+  "country": "Argentina",
+  "latitude": -38.6,
+  "longitude": -70.2,
+  "confidence": 9
+ },
+ "ham": "{\"place\":\"Las Lajas–Zapala area, Neuquén Basin fold belt and Andean foothills, Neuquén Province\",\"country\":\"Argentina\",\"latitude\":-38.6,\"longitude\":-70.2,\"confidence\":9}"
+}

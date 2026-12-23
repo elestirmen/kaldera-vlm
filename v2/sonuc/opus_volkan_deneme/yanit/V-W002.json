@@ -1,0 +1,127 @@
+{
+ "kol": "V",
+ "kod": "W002",
+ "parti": "msgbatch_01XdnGQ9unnSGgPp6FDryxhL",
+ "ileti": "msg_011CiH5wYBYTU9DyceGdu6yY",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025656,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 1180,
+  "output_tokens_details": {
+   "thinking_tokens": 449
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 630,
+    "y": 616,
+    "diameter": 68,
+    "type": "scoria_cone",
+    "score": 77,
+    "evidence": "Isolated steep rounded cone on flat ground, notched east side"
+   },
+   {
+    "x": 270,
+    "y": 790,
+    "diameter": 720,
+    "type": "composite_volcano",
+    "score": 62,
+    "evidence": "Large high dissected edifice with radial valleys and ridges"
+   },
+   {
+    "x": 1068,
+    "y": 1345,
+    "diameter": 260,
+    "type": "composite_volcano",
+    "score": 50,
+    "evidence": "Isolated broad edifice, central summit, radial drainage"
+   },
+   {
+    "x": 15,
+    "y": 850,
+    "diameter": 210,
+    "type": "composite_volcano",
+    "score": 42,
+    "evidence": "High smooth-flanked edifice with radial gullies, cut by edge"
+   },
+   {
+    "x": 215,
+    "y": 12,
+    "diameter": 145,
+    "type": "lava_dome",
+    "score": 42,
+    "evidence": "Isolated steep-sided mound rising from plain, cut by edge"
+   },
+   {
+    "x": 368,
+    "y": 1029,
+    "diameter": 48,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Small rounded steep hill standing within valley head"
+   },
+   {
+    "x": 75,
+    "y": 1246,
+    "diameter": 50,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Small rounded mound with concentric curved surface ridges"
+   },
+   {
+    "x": 10,
+    "y": 1335,
+    "diameter": 85,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Steep rounded hill at edge, bulbous outline"
+   },
+   {
+    "x": 16,
+    "y": 1397,
+    "diameter": 50,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Small steep mound adjoining larger rounded hill"
+   },
+   {
+    "x": 1465,
+    "y": 12,
+    "diameter": 80,
+    "type": "scoria_cone",
+    "score": 28,
+    "evidence": "Isolated steep hill above low plain, cut by edge"
+   },
+   {
+    "x": 440,
+    "y": 800,
+    "diameter": 620,
+    "type": "caldera",
+    "score": 22,
+    "evidence": "Arcuate outer ridges facing flat moat around central massif"
+   },
+   {
+    "x": 206,
+    "y": 1476,
+    "diameter": 38,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small isolated rounded hill on gentle lower slope"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":630,\"y\":616,\"diameter\":68,\"type\":\"scoria_cone\",\"score\":77,\"evidence\":\"Isolated steep rounded cone on flat ground, notched east side\"},{\"x\":270,\"y\":790,\"diameter\":720,\"type\":\"composite_volcano\",\"score\":62,\"evidence\":\"Large high dissected edifice with radial valleys and ridges\"},{\"x\":1068,\"y\":1345,\"diameter\":260,\"type\":\"composite_volcano\",\"score\":50,\"evidence\":\"Isolated broad edifice, central summit, radial drainage\"},{\"x\":15,\"y\":850,\"diameter\":210,\"type\":\"composite_volcano\",\"score\":42,\"evidence\":\"High smooth-flanked edifice with radial gullies, cut by edge\"},{\"x\":215,\"y\":12,\"diameter\":145,\"type\":\"lava_dome\",\"score\":42,\"evidence\":\"Isolated steep-sided mound rising from plain, cut by edge\"},{\"x\":368,\"y\":1029,\"diameter\":48,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Small rounded steep hill standing within valley head\"},{\"x\":75,\"y\":1246,\"diameter\":50,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Small rounded mound with concentric curved surface ridges\"},{\"x\":10,\"y\":1335,\"diameter\":85,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Steep rounded hill at edge, bulbous outline\"},{\"x\":16,\"y\":1397,\"diameter\":50,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Small steep mound adjoining larger rounded hill\"},{\"x\":1465,\"y\":12,\"diameter\":80,\"type\":\"scoria_cone\",\"score\":28,\"evidence\":\"Isolated steep hill above low plain, cut by edge\"},{\"x\":440,\"y\":800,\"diameter\":620,\"type\":\"caldera\",\"score\":22,\"evidence\":\"Arcuate outer ridges facing flat moat around central massif\"},{\"x\":206,\"y\":1476,\"diameter\":38,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small isolated rounded hill on gentle lower slope\"}]}"
+}

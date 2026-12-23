@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y058",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNz7n6FTJCTsdAyHX4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026398,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1227,
+  "output_tokens_details": {
+   "thinking_tokens": 1034
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 1175,
+    "y": 205,
+    "major": 290,
+    "minor": 250,
+    "angle": 0,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "Deeply dissected low ground is enclosed on its lower side by a broad curving highland from about (1100,250) through (1230,340) to (1390,270), with streams converging inward and away from it.",
+    "against": "The basin is open toward the top, has no clear moat or continuous rim, and is crossed by ordinary dendritic ridges, so headward erosion of a plateau edge explains it well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":1175,\"y\":205,\"major\":290,\"minor\":250,\"angle\":0,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"Deeply dissected low ground is enclosed on its lower side by a broad curving highland from about (1100,250) through (1230,340) to (1390,270), with streams converging inward and away from it.\",\"against\":\"The basin is open toward the top, has no clear moat or continuous rim, and is crossed by ordinary dendritic ridges, so headward erosion of a plateau edge explains it well.\"}]}"
+}

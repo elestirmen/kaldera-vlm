@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y095",
+ "parti": "msgbatch_01L4xdkqLpJWnrumFbRsQ7N2",
+ "ileti": "msg_011CiGh5tLJ79sFVvxrCaSq5",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022858,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 873,
+  "output_tokens_details": {
+   "thinking_tokens": 541
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 790,
+    "y": 1230,
+    "major": 370,
+    "minor": 280,
+    "angle": 5,
+    "score": 34,
+    "form": "arcuate_drainage",
+    "evidence": "A broad, low-relief hummocky area is framed by curved drainages to the north and south and by an arc of small hills on its western side, at the head of a radiating dissected sheet.",
+    "against": "There is no continuous inward-facing scarp, the eastern side is open, and the curved streams may simply diverge down a gently domed volcanic apron."
+   },
+   {
+    "x": 640,
+    "y": 190,
+    "major": 350,
+    "minor": 290,
+    "angle": 20,
+    "score": 16,
+    "form": "partial_ring",
+    "evidence": "A high basin with converging inner drainage is partly enclosed by volcanic ridges to the north, east and south and by a large edifice to the west.",
+    "against": "The enclosing highs look like separate overlapping cones and an eroded ridge chain, so the basin may be only an intervolcanic, possibly glaciated, hollow."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":790,\"y\":1230,\"major\":370,\"minor\":280,\"angle\":5,\"score\":34,\"form\":\"arcuate_drainage\",\"evidence\":\"A broad, low-relief hummocky area is framed by curved drainages to the north and south and by an arc of small hills on its western side, at the head of a radiating dissected sheet.\",\"against\":\"There is no continuous inward-facing scarp, the eastern side is open, and the curved streams may simply diverge down a gently domed volcanic apron.\"},{\"x\":640,\"y\":190,\"major\":350,\"minor\":290,\"angle\":20,\"score\":16,\"form\":\"partial_ring\",\"evidence\":\"A high basin with converging inner drainage is partly enclosed by volcanic ridges to the north, east and south and by a large edifice to the west.\",\"against\":\"The enclosing highs look like separate overlapping cones and an eroded ridge chain, so the basin may be only an intervolcanic, possibly glaciated, hollow.\"}]}"
+}

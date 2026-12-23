@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P125",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN43zVUSDcuZBUXEnf",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021088,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 696,
+  "output_tokens_details": {
+   "thinking_tokens": 337
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 86,
+  "candidates": [
+   {
+    "x": 722,
+    "y": 722,
+    "major": 405,
+    "minor": 320,
+    "angle": 5,
+    "score": 86,
+    "form": "partial_ring",
+    "evidence": "A flat-floored basin about 16 km wide is enclosed by a steep, scalloped inward-facing wall on the north and west, with a small rim remnant to the east near (900,680) and a young volcanic cluster with craters burying the south side.",
+    "against": "The rather straight north and west walls meet at a near-right angle, which could reflect a fault-bounded basin, and the southern rim is not visible."
+   },
+   {
+    "x": 1075,
+    "y": 925,
+    "major": 340,
+    "minor": 270,
+    "angle": 70,
+    "score": 36,
+    "form": "depression",
+    "evidence": "A low, smooth embayed basin lies against the eastern foot of the volcanic cluster, with a curved lowland margin from about (1040,830) round to (1130,1080) and lava lobes spilling into it.",
+    "against": "There is no continuous steep inward-facing scarp, so it may simply be an alluvial lowland between volcano aprons and dissected hills."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":86,\"candidates\":[{\"x\":722,\"y\":722,\"major\":405,\"minor\":320,\"angle\":5,\"score\":86,\"form\":\"partial_ring\",\"evidence\":\"A flat-floored basin about 16 km wide is enclosed by a steep, scalloped inward-facing wall on the north and west, with a small rim remnant to the east near (900,680) and a young volcanic cluster with craters burying the south side.\",\"against\":\"The rather straight north and west walls meet at a near-right angle, which could reflect a fault-bounded basin, and the southern rim is not visible.\"},{\"x\":1075,\"y\":925,\"major\":340,\"minor\":270,\"angle\":70,\"score\":36,\"form\":\"depression\",\"evidence\":\"A low, smooth embayed basin lies against the eastern foot of the volcanic cluster, with a curved lowland margin from about (1040,830) round to (1130,1080) and lava lobes spilling into it.\",\"against\":\"There is no continuous steep inward-facing scarp, so it may simply be an alluvial lowland between volcano aprons and dissected hills.\"}]}"
+}

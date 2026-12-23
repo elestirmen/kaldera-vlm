@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E060",
+ "parti": "msgbatch_01ATK9HvApTcw8cmEV8EsMUn",
+ "ileti": "msg_011CiGqZ47bYnNpvB2JYkgNj",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023498,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 937,
+  "output_tokens_details": {
+   "thinking_tokens": 571
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 712,
+    "y": 605,
+    "major": 720,
+    "minor": 640,
+    "angle": 90,
+    "score": 46,
+    "form": "partial_ring",
+    "evidence": "A steep inward-facing scarp curves around the south, west and east of a broad low basin, with long radial valleys and planezes falling away outside it and an isolated central massif inside.",
+    "against": "The rim is scalloped and about 30 km across, and it opens to a river lowland in the northwest, which fits an erosional amphitheatre cut into a large shield volcano better than collapse."
+   },
+   {
+    "x": 730,
+    "y": 588,
+    "major": 185,
+    "minor": 165,
+    "angle": 60,
+    "score": 42,
+    "form": "dome_and_moat",
+    "evidence": "A sharp central peak is separated by a curved moat from a smooth arcuate ridge about 8 km across on its south, east and west sides, suggesting a ring intrusion or ring fault at the volcano's core.",
+    "against": "The ring stands high and is broken in the north, so it may be a resistant ring dyke or contact-hardened rim around an exhumed pluton rather than a collapse margin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":712,\"y\":605,\"major\":720,\"minor\":640,\"angle\":90,\"score\":46,\"form\":\"partial_ring\",\"evidence\":\"A steep inward-facing scarp curves around the south, west and east of a broad low basin, with long radial valleys and planezes falling away outside it and an isolated central massif inside.\",\"against\":\"The rim is scalloped and about 30 km across, and it opens to a river lowland in the northwest, which fits an erosional amphitheatre cut into a large shield volcano better than collapse.\"},{\"x\":730,\"y\":588,\"major\":185,\"minor\":165,\"angle\":60,\"score\":42,\"form\":\"dome_and_moat\",\"evidence\":\"A sharp central peak is separated by a curved moat from a smooth arcuate ridge about 8 km across on its south, east and west sides, suggesting a ring intrusion or ring fault at the volcano's core.\",\"against\":\"The ring stands high and is broken in the north, so it may be a resistant ring dyke or contact-hardened rim around an exhumed pluton rather than a collapse margin.\"}]}"
+}

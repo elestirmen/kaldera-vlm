@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E035",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM49rYUBpEW38cKzHd",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025868,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1174,
+  "output_tokens_details": {
+   "thinking_tokens": 852
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 1015,
+    "y": 615,
+    "major": 145,
+    "minor": 125,
+    "angle": 70,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "An isolated rugged massif has high crests curving around the west, north and south of a deep interior basin near (1045,610) that drains east.",
+    "against": "The hollow is small and open to the east, so it may be only a stream-cut amphitheatre in an uplifted or intrusive massif, with no clear outward-dipping volcanic flanks."
+   },
+   {
+    "x": 785,
+    "y": 740,
+    "major": 350,
+    "minor": 300,
+    "angle": 80,
+    "score": 12,
+    "form": "depression",
+    "evidence": "A broad low basin is enclosed by scarps on the west and south and mountains on the east, with isolated hills near (760,780) inside it.",
+    "against": "The scarps are ragged and headward-eroded, and dendritic streams converge northward, which fits an erosional amphitheatre or breached uplift better than collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":1015,\"y\":615,\"major\":145,\"minor\":125,\"angle\":70,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"An isolated rugged massif has high crests curving around the west, north and south of a deep interior basin near (1045,610) that drains east.\",\"against\":\"The hollow is small and open to the east, so it may be only a stream-cut amphitheatre in an uplifted or intrusive massif, with no clear outward-dipping volcanic flanks.\"},{\"x\":785,\"y\":740,\"major\":350,\"minor\":300,\"angle\":80,\"score\":12,\"form\":\"depression\",\"evidence\":\"A broad low basin is enclosed by scarps on the west and south and mountains on the east, with isolated hills near (760,780) inside it.\",\"against\":\"The scarps are ragged and headward-eroded, and dendritic streams converge northward, which fits an erosional amphitheatre or breached uplift better than collapse.\"}]}"
+}

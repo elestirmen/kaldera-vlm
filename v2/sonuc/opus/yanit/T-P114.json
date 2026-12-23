@@ -1,0 +1,34 @@
+{
+ "kol": "T",
+ "kod": "P114",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjhxNWdrkK6VRFzvqH",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.014664,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 185,
+  "output_tokens_details": {
+   "thinking_tokens": 118
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Mount Vesuvius and the Campanian Plain (near Nola, Naples)",
+  "country": "Italy",
+  "latitude": 40.926,
+  "longitude": 14.499,
+  "confidence": 99
+ },
+ "ham": "{\"place\":\"Mount Vesuvius and the Campanian Plain (near Nola, Naples)\",\"country\":\"Italy\",\"latitude\":40.926,\"longitude\":14.499,\"confidence\":99}"
+}

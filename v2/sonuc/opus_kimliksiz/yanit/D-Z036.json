@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z036",
+ "parti": "msgbatch_01V3Fcw5cWzn9AzqqJQQT3Bv",
+ "ileti": "msg_011CiGZ5KuiYkbcLBvAmUhEc",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021784,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 766,
+  "output_tokens_details": {
+   "thinking_tokens": 564
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 565,
+    "y": 905,
+    "major": 390,
+    "minor": 330,
+    "angle": 60,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "A high arcuate crest wraps the north and east sides of a low, dissected interior, with long radial ridges and planar flanks descending outward, lower hills on the west and south, and inner streams converging on one southwest outlet.",
+    "against": "The basin is near the minimum size, has no flat floor or clear moat, and could be an erosional amphitheatre or sector-collapse scar in an old stratovolcano cut by faults."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":565,\"y\":905,\"major\":390,\"minor\":330,\"angle\":60,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"A high arcuate crest wraps the north and east sides of a low, dissected interior, with long radial ridges and planar flanks descending outward, lower hills on the west and south, and inner streams converging on one southwest outlet.\",\"against\":\"The basin is near the minimum size, has no flat floor or clear moat, and could be an erosional amphitheatre or sector-collapse scar in an old stratovolcano cut by faults.\"}]}"
+}

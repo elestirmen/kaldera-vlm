@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E173",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYj3p31t9PTWnX2BP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023004,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 888,
+  "output_tokens_details": {
+   "thinking_tokens": 703
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 1055,
+    "y": 350,
+    "major": 250,
+    "minor": 150,
+    "angle": 62,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "A low interior basin lies between a chain of hills on the west and southwest and steep, inward-facing scarps on the east, whose outer slopes drain radially eastward.",
+    "against": "The enclosure is irregular and open, with no clear dome or annular moat, and the scarps fit tilted resistant layers cut by erosion; the deep pit to the north looks artificial."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":1055,\"y\":350,\"major\":250,\"minor\":150,\"angle\":62,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"A low interior basin lies between a chain of hills on the west and southwest and steep, inward-facing scarps on the east, whose outer slopes drain radially eastward.\",\"against\":\"The enclosure is irregular and open, with no clear dome or annular moat, and the scarps fit tilted resistant layers cut by erosion; the deep pit to the north looks artificial.\"}]}"
+}

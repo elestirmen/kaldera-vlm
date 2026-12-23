@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E146",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1sqxrVCtqD15qpB3d",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022268,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 814,
+  "output_tokens_details": {
+   "thinking_tokens": 626
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 662,
+    "y": 945,
+    "major": 200,
+    "minor": 130,
+    "angle": 165,
+    "score": 34,
+    "form": "depression",
+    "evidence": "A deep basin about 11 by 7 km lies inside a radially dissected, volcano-like massif, enclosed by high crests to the north, east and south and breached to the west-southwest.",
+    "against": "The basin is elongated with branching headwater valleys and no flat floor or clear arcuate scarp, so it may be an erosional amphitheatre cut into a large cone or resistant massif."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":662,\"y\":945,\"major\":200,\"minor\":130,\"angle\":165,\"score\":34,\"form\":\"depression\",\"evidence\":\"A deep basin about 11 by 7 km lies inside a radially dissected, volcano-like massif, enclosed by high crests to the north, east and south and breached to the west-southwest.\",\"against\":\"The basin is elongated with branching headwater valleys and no flat floor or clear arcuate scarp, so it may be an erosional amphitheatre cut into a large cone or resistant massif.\"}]}"
+}

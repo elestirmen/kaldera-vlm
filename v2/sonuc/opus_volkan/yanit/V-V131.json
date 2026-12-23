@@ -1,0 +1,71 @@
+{
+ "kol": "V",
+ "kod": "V131",
+ "parti": "msgbatch_01CSnsESQziop1TuDDYRvzX9",
+ "ileti": "msg_011CiH6hrPQ4zbAQPR1ZhiyD",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019686,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 583,
+  "output_tokens_details": {
+   "thinking_tokens": 267
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 725,
+    "y": 682,
+    "diameter": 300,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Isolated conical hill with radial slopes rising from smooth plain"
+   },
+   {
+    "x": 1243,
+    "y": 250,
+    "diameter": 140,
+    "type": "lava_dome",
+    "score": 36,
+    "evidence": "Isolated steep, roughly circular cone on sloping surface, no crater"
+   },
+   {
+    "x": 1445,
+    "y": 480,
+    "diameter": 260,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Large steep-sided massif with smooth flanks, partly cut off"
+   },
+   {
+    "x": 1405,
+    "y": 815,
+    "diameter": 180,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Compact steep mound standing above surrounding apron"
+   },
+   {
+    "x": 968,
+    "y": 140,
+    "diameter": 130,
+    "type": "lava_dome",
+    "score": 20,
+    "evidence": "Rounded steep peak along ridge, possibly erosional"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":725,\"y\":682,\"diameter\":300,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Isolated conical hill with radial slopes rising from smooth plain\"},{\"x\":1243,\"y\":250,\"diameter\":140,\"type\":\"lava_dome\",\"score\":36,\"evidence\":\"Isolated steep, roughly circular cone on sloping surface, no crater\"},{\"x\":1445,\"y\":480,\"diameter\":260,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Large steep-sided massif with smooth flanks, partly cut off\"},{\"x\":1405,\"y\":815,\"diameter\":180,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Compact steep mound standing above surrounding apron\"},{\"x\":968,\"y\":140,\"diameter\":130,\"type\":\"lava_dome\",\"score\":20,\"evidence\":\"Rounded steep peak along ridge, possibly erosional\"}]}"
+}

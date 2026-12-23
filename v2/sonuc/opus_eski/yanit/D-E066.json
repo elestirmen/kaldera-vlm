@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E066",
+ "parti": "msgbatch_01Jr3cjrhFwRoW58UTeFzmXd",
+ "ileti": "msg_011CiGsXo6uc1goEHCH9JZHq",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.036784,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 2266,
+  "output_tokens_details": {
+   "thinking_tokens": 1924
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 75,
+    "y": 255,
+    "major": 230,
+    "minor": 180,
+    "angle": 25,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "A high, smooth-floored bowl with inward-converging drainage is enclosed by an arcuate, steep-sided ridge on its north, east and southeast sides, and the outer flanks are strongly dissected.",
+    "against": "The southwest side is open and the window edge cuts the form, so a gently folded or tilted resistant plateau or an erosional headwater basin could look the same."
+   },
+   {
+    "x": 1215,
+    "y": 420,
+    "major": 390,
+    "minor": 310,
+    "angle": 15,
+    "score": 19,
+    "form": "arcuate_drainage",
+    "evidence": "An isolated dissected massif has ridges fanning outward to the north and east around an arcuate inner valley and a low, hilly southwestern interior.",
+    "against": "The ridges fan from separate crests rather than one closed rim, which fits an eroded volcanic pile or intrusion with an erosional amphitheatre."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":75,\"y\":255,\"major\":230,\"minor\":180,\"angle\":25,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"A high, smooth-floored bowl with inward-converging drainage is enclosed by an arcuate, steep-sided ridge on its north, east and southeast sides, and the outer flanks are strongly dissected.\",\"against\":\"The southwest side is open and the window edge cuts the form, so a gently folded or tilted resistant plateau or an erosional headwater basin could look the same.\"},{\"x\":1215,\"y\":420,\"major\":390,\"minor\":310,\"angle\":15,\"score\":19,\"form\":\"arcuate_drainage\",\"evidence\":\"An isolated dissected massif has ridges fanning outward to the north and east around an arcuate inner valley and a low, hilly southwestern interior.\",\"against\":\"The ridges fan from separate crests rather than one closed rim, which fits an eroded volcanic pile or intrusion with an erosional amphitheatre.\"}]}"
+}

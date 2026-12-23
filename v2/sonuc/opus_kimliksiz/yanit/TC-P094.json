@@ -1,0 +1,34 @@
+{
+ "kol": "TC",
+ "kod": "P094",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwnkQw4974KSxA4F64",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.017064,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 425,
+  "output_tokens_details": {
+   "thinking_tokens": 325
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Middle Tiber Valley and Sabine Hills near Passo Corese / Fara in Sabina, north-east of Rome (Lazio), with Monte Soratte to the north-west",
+  "country": "Italy",
+  "latitude": 42.16,
+  "longitude": 12.68,
+  "confidence": 97
+ },
+ "ham": "{\"place\":\"Middle Tiber Valley and Sabine Hills near Passo Corese / Fara in Sabina, north-east of Rome (Lazio), with Monte Soratte to the north-west\",\"country\":\"Italy\",\"latitude\":42.16,\"longitude\":12.68,\"confidence\":97}"
+}

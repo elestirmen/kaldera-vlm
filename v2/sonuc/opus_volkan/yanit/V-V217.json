@@ -1,0 +1,87 @@
+{
+ "kol": "V",
+ "kod": "V217",
+ "parti": "msgbatch_01KKgAFCzT8bBpbU4GBtQV8w",
+ "ileti": "msg_011CiH7aK1BWFFitYCf1NQbh",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021046,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 719,
+  "output_tokens_details": {
+   "thinking_tokens": 266
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 930,
+    "y": 802,
+    "diameter": 145,
+    "type": "maar",
+    "score": 88,
+    "evidence": "Circular flat-floored crater with raised smooth tuff-ring rim and apron"
+   },
+   {
+    "x": 1211,
+    "y": 1002,
+    "diameter": 112,
+    "type": "scoria_cone",
+    "score": 80,
+    "evidence": "Isolated steep cone, breached southeast, surrounded by lava flows"
+   },
+   {
+    "x": 1323,
+    "y": 1263,
+    "diameter": 72,
+    "type": "scoria_cone",
+    "score": 56,
+    "evidence": "Small rounded steep mound rising above rough lava field"
+   },
+   {
+    "x": 1425,
+    "y": 165,
+    "diameter": 340,
+    "type": "lava_dome",
+    "score": 42,
+    "evidence": "High bulbous summit mass with steep lobate, ridged flow margins"
+   },
+   {
+    "x": 1123,
+    "y": 216,
+    "diameter": 36,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Small round steep mound, aligned with neighbouring smaller mounds"
+   },
+   {
+    "x": 1487,
+    "y": 1232,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 27,
+    "evidence": "Rounded steep mound at window edge above lava field"
+   },
+   {
+    "x": 1380,
+    "y": 1298,
+    "diameter": 38,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small rounded knob beside larger cone, possible satellite vent"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":930,\"y\":802,\"diameter\":145,\"type\":\"maar\",\"score\":88,\"evidence\":\"Circular flat-floored crater with raised smooth tuff-ring rim and apron\"},{\"x\":1211,\"y\":1002,\"diameter\":112,\"type\":\"scoria_cone\",\"score\":80,\"evidence\":\"Isolated steep cone, breached southeast, surrounded by lava flows\"},{\"x\":1323,\"y\":1263,\"diameter\":72,\"type\":\"scoria_cone\",\"score\":56,\"evidence\":\"Small rounded steep mound rising above rough lava field\"},{\"x\":1425,\"y\":165,\"diameter\":340,\"type\":\"lava_dome\",\"score\":42,\"evidence\":\"High bulbous summit mass with steep lobate, ridged flow margins\"},{\"x\":1123,\"y\":216,\"diameter\":36,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Small round steep mound, aligned with neighbouring smaller mounds\"},{\"x\":1487,\"y\":1232,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":27,\"evidence\":\"Rounded steep mound at window edge above lava field\"},{\"x\":1380,\"y\":1298,\"diameter\":38,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small rounded knob beside larger cone, possible satellite vent\"}]}"
+}

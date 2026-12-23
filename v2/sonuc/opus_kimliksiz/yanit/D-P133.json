@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P133",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3dZv46cEZ9yZze7D4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024478,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1035,
+  "output_tokens_details": {
+   "thinking_tokens": 706
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 410,
+    "y": 430,
+    "major": 400,
+    "minor": 290,
+    "angle": 12,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "A smooth, inward-draining upland basin about 20 km across is enclosed by an arcuate northern rim, a high eastern rim and a chain of hills to the south.",
+    "against": "The northern rim resembles a gently tilted cuesta, and the southern and eastern margins follow straight regional northwest-southeast ridges, which favours a tilted block or synclinal basin."
+   },
+   {
+    "x": 160,
+    "y": 1040,
+    "major": 105,
+    "minor": 90,
+    "angle": 40,
+    "score": 13,
+    "form": "depression",
+    "evidence": "A flat-floored closed-looking low is bordered by a narrow curved ridge on its east and southeast sides and by small hills to the north.",
+    "against": "It is only about 5 to 6 km across, has very low relief and an open western side, and may simply be a plain embayment dammed by low hills or lava."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":410,\"y\":430,\"major\":400,\"minor\":290,\"angle\":12,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"A smooth, inward-draining upland basin about 20 km across is enclosed by an arcuate northern rim, a high eastern rim and a chain of hills to the south.\",\"against\":\"The northern rim resembles a gently tilted cuesta, and the southern and eastern margins follow straight regional northwest-southeast ridges, which favours a tilted block or synclinal basin.\"},{\"x\":160,\"y\":1040,\"major\":105,\"minor\":90,\"angle\":40,\"score\":13,\"form\":\"depression\",\"evidence\":\"A flat-floored closed-looking low is bordered by a narrow curved ridge on its east and southeast sides and by small hills to the north.\",\"against\":\"It is only about 5 to 6 km across, has very low relief and an open western side, and may simply be a plain embayment dammed by low hills or lava.\"}]}"
+}

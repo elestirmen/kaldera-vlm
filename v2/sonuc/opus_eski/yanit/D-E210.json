@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E210",
+ "parti": "msgbatch_01ATK9HvApTcw8cmEV8EsMUn",
+ "ileti": "msg_011CiGqZ4CJUAxXzEQG7wkur",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023148,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 902,
+  "output_tokens_details": {
+   "thinking_tokens": 544
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 27,
+  "candidates": [
+   {
+    "x": 1305,
+    "y": 1125,
+    "major": 440,
+    "minor": 390,
+    "angle": 60,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "An isolated young cone with lobate lava flows stands on a smooth basin floor, partly enclosed by highlands to the north and northeast and by dissected hills to the west and south.",
+    "against": "The northern and eastern highlands are linear, ridge-like ranges with no continuous inward-facing arcuate scarp, so this may be a single cone built in a tectonic or lava-dammed basin."
+   },
+   {
+    "x": 735,
+    "y": 715,
+    "major": 400,
+    "minor": 310,
+    "angle": 10,
+    "score": 13,
+    "form": "inverted_relief",
+    "evidence": "A smooth, flat-topped plateau of apparently resistant fill is bounded by incised drainage on its west and east sides and by higher rugged hills to the north.",
+    "against": "The southern edge is a straight, probably fault-controlled escarpment, and the plateau could be an ordinary dissected ignimbrite or lava sheet with no closed ring."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":27,\"candidates\":[{\"x\":1305,\"y\":1125,\"major\":440,\"minor\":390,\"angle\":60,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"An isolated young cone with lobate lava flows stands on a smooth basin floor, partly enclosed by highlands to the north and northeast and by dissected hills to the west and south.\",\"against\":\"The northern and eastern highlands are linear, ridge-like ranges with no continuous inward-facing arcuate scarp, so this may be a single cone built in a tectonic or lava-dammed basin.\"},{\"x\":735,\"y\":715,\"major\":400,\"minor\":310,\"angle\":10,\"score\":13,\"form\":\"inverted_relief\",\"evidence\":\"A smooth, flat-topped plateau of apparently resistant fill is bounded by incised drainage on its west and east sides and by higher rugged hills to the north.\",\"against\":\"The southern edge is a straight, probably fault-controlled escarpment, and the plateau could be an ordinary dissected ignimbrite or lava sheet with no closed ring.\"}]}"
+}

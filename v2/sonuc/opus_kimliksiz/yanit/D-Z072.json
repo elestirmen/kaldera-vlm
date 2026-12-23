@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z072",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3gJNRnbVVqCZPQt6f",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020294,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 617,
+  "output_tokens_details": {
+   "thinking_tokens": 437
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 15,
+  "candidates": [
+   {
+    "x": 275,
+    "y": 150,
+    "major": 530,
+    "minor": 340,
+    "angle": 5,
+    "score": 12,
+    "form": "dome_ring",
+    "evidence": "Steep, rugged dome-like hills at the west, north and east edges loosely surround a smooth, high plain with further domes inside it, one of them sitting in a small moat.",
+    "against": "There is no continuous scarp, inward-facing wall or closed moat, and the hills are better explained as scattered individual domes and cones on a sloping volcanic plain."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":15,\"candidates\":[{\"x\":275,\"y\":150,\"major\":530,\"minor\":340,\"angle\":5,\"score\":12,\"form\":\"dome_ring\",\"evidence\":\"Steep, rugged dome-like hills at the west, north and east edges loosely surround a smooth, high plain with further domes inside it, one of them sitting in a small moat.\",\"against\":\"There is no continuous scarp, inward-facing wall or closed moat, and the hills are better explained as scattered individual domes and cones on a sloping volcanic plain.\"}]}"
+}

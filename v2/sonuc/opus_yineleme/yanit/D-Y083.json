@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y083",
+ "parti": "msgbatch_01L4xdkqLpJWnrumFbRsQ7N2",
+ "ileti": "msg_011CiGh5tZS4Z1XJoqdNU9Tp",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020788,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 666,
+  "output_tokens_details": {
+   "thinking_tokens": 376
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 345,
+    "y": 1415,
+    "major": 400,
+    "minor": 210,
+    "angle": 5,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "Rugged, separate hill masses form a broken ring around a lower, dissected interior with small hills near the bottom left edge.",
+    "against": "The hills are irregular and partly linear, with no continuous inward-facing scarp or radial outer flanks, so eroded basement or fold blocks fit equally well."
+   },
+   {
+    "x": 150,
+    "y": 590,
+    "major": 240,
+    "minor": 160,
+    "angle": -15,
+    "score": 8,
+    "form": "partial_ring",
+    "evidence": "A curved ridge wraps around the south and east sides of a low embayment that opens to the northwest.",
+    "against": "The ridge looks like tilted strata around a plunging fold nose, and the northern side is only the mountain-front piedmont."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":345,\"y\":1415,\"major\":400,\"minor\":210,\"angle\":5,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"Rugged, separate hill masses form a broken ring around a lower, dissected interior with small hills near the bottom left edge.\",\"against\":\"The hills are irregular and partly linear, with no continuous inward-facing scarp or radial outer flanks, so eroded basement or fold blocks fit equally well.\"},{\"x\":150,\"y\":590,\"major\":240,\"minor\":160,\"angle\":-15,\"score\":8,\"form\":\"partial_ring\",\"evidence\":\"A curved ridge wraps around the south and east sides of a low embayment that opens to the northwest.\",\"against\":\"The ridge looks like tilted strata around a plunging fold nose, and the northern side is only the mountain-front piedmont.\"}]}"
+}

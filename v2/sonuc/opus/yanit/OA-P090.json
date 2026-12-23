@@ -1,0 +1,65 @@
+{
+ "kol": "OA",
+ "kod": "P090",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3R3a9fH8jDwqinfx",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022868,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 874,
+  "output_tokens_details": {
+   "thinking_tokens": 401
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 742,
+    "y": 852,
+    "major": 310,
+    "minor": 255,
+    "angle": 118,
+    "score": 35,
+    "form": "inverted_relief",
+    "evidence": "An isolated, near-circular dissected massif about 11 km across has a sharply curved western margin of outward-facing low ridges around a higher rugged core, suggesting resistant fill or a resurgent centre.",
+    "against": "There is no clear moat or topographic rim, and the outward-dipping flank ridges also fit an eroded intrusive dome or pluton with upturned cover."
+   },
+   {
+    "x": 1265,
+    "y": 965,
+    "major": 350,
+    "minor": 300,
+    "angle": 80,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "A cluster of separate steep hills loosely encircles a higher interior flat with small central cones near (1293, 940), with the largest massif on the southern side.",
+    "against": "The hills are irregular in spacing and height with no continuous inward-facing scarp, so they may be eroded intrusions or remnant volcanic hills."
+   },
+   {
+    "x": 985,
+    "y": 965,
+    "major": 165,
+    "minor": 145,
+    "angle": 35,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "An arcuate ridge curves around the north and east of a smooth raised interior about 6 km across, open to the south.",
+    "against": "The feature is small and low, and the open side with a sloping pediment fits an erosional amphitheatre or a breached fold or dome."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":742,\"y\":852,\"major\":310,\"minor\":255,\"angle\":118,\"score\":35,\"form\":\"inverted_relief\",\"evidence\":\"An isolated, near-circular dissected massif about 11 km across has a sharply curved western margin of outward-facing low ridges around a higher rugged core, suggesting resistant fill or a resurgent centre.\",\"against\":\"There is no clear moat or topographic rim, and the outward-dipping flank ridges also fit an eroded intrusive dome or pluton with upturned cover.\"},{\"x\":1265,\"y\":965,\"major\":350,\"minor\":300,\"angle\":80,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"A cluster of separate steep hills loosely encircles a higher interior flat with small central cones near (1293, 940), with the largest massif on the southern side.\",\"against\":\"The hills are irregular in spacing and height with no continuous inward-facing scarp, so they may be eroded intrusions or remnant volcanic hills.\"},{\"x\":985,\"y\":965,\"major\":165,\"minor\":145,\"angle\":35,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"An arcuate ridge curves around the north and east of a smooth raised interior about 6 km across, open to the south.\",\"against\":\"The feature is small and low, and the open side with a sloping pediment fits an erosional amphitheatre or a breached fold or dome.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y069",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNztfTKbEixjXSAABC",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023164,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 904,
+  "output_tokens_details": {
+   "thinking_tokens": 567
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 1282,
+    "y": 1288,
+    "major": 235,
+    "minor": 195,
+    "angle": 10,
+    "score": 29,
+    "form": "partial_ring",
+    "evidence": "An arcuate ridge curves around the west, south and east of a lower interior about 14 km wide, with scattered hills closing part of the north side and a small cluster of central hills.",
+    "against": "The ring is ragged and open to the north, and similar isolated eroded hills rise from the surrounding pediment, so it may be an eroded pluton or basement inselberg group."
+   },
+   {
+    "x": 1310,
+    "y": 805,
+    "major": 190,
+    "minor": 150,
+    "angle": 20,
+    "score": 17,
+    "form": "other",
+    "evidence": "A broad isolated massif with radial drainage has a scalloped summit crest enclosing steep south-facing valley heads, like an eroded volcanic centre.",
+    "against": "The summit hollows are separate branching valley heads divided by a central spur, which fits ordinary erosional amphitheatres on a massif better than a collapse rim."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":1282,\"y\":1288,\"major\":235,\"minor\":195,\"angle\":10,\"score\":29,\"form\":\"partial_ring\",\"evidence\":\"An arcuate ridge curves around the west, south and east of a lower interior about 14 km wide, with scattered hills closing part of the north side and a small cluster of central hills.\",\"against\":\"The ring is ragged and open to the north, and similar isolated eroded hills rise from the surrounding pediment, so it may be an eroded pluton or basement inselberg group.\"},{\"x\":1310,\"y\":805,\"major\":190,\"minor\":150,\"angle\":20,\"score\":17,\"form\":\"other\",\"evidence\":\"A broad isolated massif with radial drainage has a scalloped summit crest enclosing steep south-facing valley heads, like an eroded volcanic centre.\",\"against\":\"The summit hollows are separate branching valley heads divided by a central spur, which fits ordinary erosional amphitheatres on a massif better than a collapse rim.\"}]}"
+}

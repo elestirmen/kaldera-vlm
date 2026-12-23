@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "K01",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2YecAJBV5BkAbaBs",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021738,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 761,
+  "output_tokens_details": {
+   "thinking_tokens": 466
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 1120,
+    "y": 675,
+    "major": 300,
+    "minor": 240,
+    "angle": 155,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "Rugged peaks and small hills curve around a dissected low from the high southern massif through the eastern peaks to isolated northern knobs.",
+    "against": "The low drains freely northwest through ordinary fan channels and has no continuous inward scarp, so an erosional amphitheatre in a fault-block range is more likely."
+   },
+   {
+    "x": 770,
+    "y": 985,
+    "major": 330,
+    "minor": 270,
+    "angle": 90,
+    "score": 8,
+    "form": "partial_ring",
+    "evidence": "A high ridge forms a west-facing arc around an embayment with an isolated hill near its open side.",
+    "against": "The embayment is floored by pediment and fans that merge into a broad linear basin, which fits range-front erosion and has no western rim."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":1120,\"y\":675,\"major\":300,\"minor\":240,\"angle\":155,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"Rugged peaks and small hills curve around a dissected low from the high southern massif through the eastern peaks to isolated northern knobs.\",\"against\":\"The low drains freely northwest through ordinary fan channels and has no continuous inward scarp, so an erosional amphitheatre in a fault-block range is more likely.\"},{\"x\":770,\"y\":985,\"major\":330,\"minor\":270,\"angle\":90,\"score\":8,\"form\":\"partial_ring\",\"evidence\":\"A high ridge forms a west-facing arc around an embayment with an isolated hill near its open side.\",\"against\":\"The embayment is floored by pediment and fans that merge into a broad linear basin, which fits range-front erosion and has no western rim.\"}]}"
+}

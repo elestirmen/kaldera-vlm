@@ -1,0 +1,79 @@
+{
+ "kol": "V",
+ "kod": "V098",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78iZZ2WcTHTGsLttPW",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021486,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 763,
+  "output_tokens_details": {
+   "thinking_tokens": 384
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 925,
+    "y": 985,
+    "diameter": 900,
+    "type": "composite_volcano",
+    "score": 50,
+    "evidence": "Large isolated edifice, radial ridges and valleys, deeply dissected summit"
+   },
+   {
+    "x": 1166,
+    "y": 880,
+    "diameter": 85,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Smooth rounded mound on lower flank of large edifice"
+   },
+   {
+    "x": 97,
+    "y": 1412,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 27,
+    "evidence": "Small isolated steep rounded hill, paired with neighbour"
+   },
+   {
+    "x": 38,
+    "y": 1412,
+    "diameter": 38,
+    "type": "scoria_cone",
+    "score": 24,
+    "evidence": "Small isolated conical hill beside similar mound"
+   },
+   {
+    "x": 135,
+    "y": 22,
+    "diameter": 95,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Steep-sided, flat-topped rounded mound standing above plain"
+   },
+   {
+    "x": 665,
+    "y": 575,
+    "diameter": 130,
+    "type": "lava_dome",
+    "score": 22,
+    "evidence": "Broad bulbous mound with lobate margin at massif foot"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":925,\"y\":985,\"diameter\":900,\"type\":\"composite_volcano\",\"score\":50,\"evidence\":\"Large isolated edifice, radial ridges and valleys, deeply dissected summit\"},{\"x\":1166,\"y\":880,\"diameter\":85,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Smooth rounded mound on lower flank of large edifice\"},{\"x\":97,\"y\":1412,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":27,\"evidence\":\"Small isolated steep rounded hill, paired with neighbour\"},{\"x\":38,\"y\":1412,\"diameter\":38,\"type\":\"scoria_cone\",\"score\":24,\"evidence\":\"Small isolated conical hill beside similar mound\"},{\"x\":135,\"y\":22,\"diameter\":95,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Steep-sided, flat-topped rounded mound standing above plain\"},{\"x\":665,\"y\":575,\"diameter\":130,\"type\":\"lava_dome\",\"score\":22,\"evidence\":\"Broad bulbous mound with lobate margin at massif foot\"}]}"
+}

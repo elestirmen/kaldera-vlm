@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E182",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYsjAdTt1PRyKMHG5",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023434,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 931,
+  "output_tokens_details": {
+   "thinking_tokens": 591
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 1345,
+    "y": 1186,
+    "major": 155,
+    "minor": 125,
+    "angle": 75,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "A curved, horseshoe-shaped ridge with a smooth convex outer flank rises from the flat high plain and encloses lower, irregular ground about 8-10 km across, close to a large volcano-like cone.",
+    "against": "The western rim is poorly defined and disrupted by data gaps, so this could be a cluster of lava domes or a breached, eroded cone rather than a collapse structure."
+   },
+   {
+    "x": 1110,
+    "y": 385,
+    "major": 230,
+    "minor": 175,
+    "angle": 20,
+    "score": 13,
+    "form": "arcuate_drainage",
+    "evidence": "An isolated high massif with outward-radiating valleys has a curved crest around a lower, dissected southeastern hollow.",
+    "against": "The hollow opens widely to the southeast and has no closing rim or moat, which fits an erosional amphitheatre in an old volcano or pluton."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":1345,\"y\":1186,\"major\":155,\"minor\":125,\"angle\":75,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"A curved, horseshoe-shaped ridge with a smooth convex outer flank rises from the flat high plain and encloses lower, irregular ground about 8-10 km across, close to a large volcano-like cone.\",\"against\":\"The western rim is poorly defined and disrupted by data gaps, so this could be a cluster of lava domes or a breached, eroded cone rather than a collapse structure.\"},{\"x\":1110,\"y\":385,\"major\":230,\"minor\":175,\"angle\":20,\"score\":13,\"form\":\"arcuate_drainage\",\"evidence\":\"An isolated high massif with outward-radiating valleys has a curved crest around a lower, dissected southeastern hollow.\",\"against\":\"The hollow opens widely to the southeast and has no closing rim or moat, which fits an erosional amphitheatre in an old volcano or pluton.\"}]}"
+}

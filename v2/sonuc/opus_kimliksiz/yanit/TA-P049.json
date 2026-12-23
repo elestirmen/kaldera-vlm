@@ -1,0 +1,34 @@
+{
+ "kol": "TA",
+ "kod": "P049",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZsJ8aRte264rBysD3",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.088764,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 7595,
+  "output_tokens_details": {
+   "thinking_tokens": 7484
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Guanacaste Volcanic Range around Miravalles Volcano and the Guayabo caldera, with the Upala plain and southern shore of Lake Nicaragua (image appears mirrored east-west)",
+  "country": "Costa Rica",
+  "latitude": 10.84,
+  "longitude": -85.13,
+  "confidence": 93
+ },
+ "ham": "{\"place\":\"Guanacaste Volcanic Range around Miravalles Volcano and the Guayabo caldera, with the Upala plain and southern shore of Lake Nicaragua (image appears mirrored east-west)\",\"country\":\"Costa Rica\",\"latitude\":10.84,\"longitude\":-85.13,\"confidence\":93}"
+}

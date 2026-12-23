@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y022",
+ "parti": "msgbatch_01L4xdkqLpJWnrumFbRsQ7N2",
+ "ileti": "msg_011CiGh5tWDEzpfZSZSko6XD",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.135874,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 12306,
+  "output_tokens_details": {
+   "thinking_tokens": 12237
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Michinmahuida volcano area, Chaitén, northern Patagonian Andes",
+  "country": "Chile",
+  "latitude": -42.85,
+  "longitude": -72.5,
+  "confidence": 12
+ },
+ "ham": "{\"place\":\"Michinmahuida volcano area, Chaitén, northern Patagonian Andes\",\"country\":\"Chile\",\"latitude\":-42.85,\"longitude\":-72.5,\"confidence\":12}"
+}

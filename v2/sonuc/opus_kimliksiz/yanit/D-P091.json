@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "P091",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwopfKhpnT5rjJ6tmq",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.035474,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 2135,
+  "output_tokens_details": {
+   "thinking_tokens": 1656
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 1110,
+    "y": 770,
+    "major": 500,
+    "minor": 330,
+    "angle": 140,
+    "score": 55,
+    "form": "partial_ring",
+    "evidence": "A broad, high volcanic massif has long outer flanks and curved valleys fanning away to the west and northwest, and they end at a crest around an irregular, hummocky interior basin near (1060,820).",
+    "against": "The eastern and southern margins are deeply cut by valleys and partly missing from the data, and glacial erosion of a volcanic highland could produce similar rough interior ground."
+   },
+   {
+    "x": 325,
+    "y": 642,
+    "major": 95,
+    "minor": 78,
+    "angle": 20,
+    "score": 36,
+    "form": "dome_and_moat",
+    "evidence": "A small isolated dome near (322,630) sits in a low, flat-floored hollow partly enclosed by steep, rugged hills, resembling a dome inside a breached collapse basin.",
+    "against": "The structure is close to the 5 km size limit, and its rim is irregular and could be a cluster of lava domes cut by the adjacent canyon."
+   },
+   {
+    "x": 393,
+    "y": 1030,
+    "major": 88,
+    "minor": 76,
+    "angle": 60,
+    "score": 30,
+    "form": "depression",
+    "evidence": "A broad, radially drained volcano has a truncated summit, with separate peaks around a central low instead of a single apex.",
+    "against": "The summit low is small and partly hidden by missing data, so it may be only a large crater or a gap between overlapping cones."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":1110,\"y\":770,\"major\":500,\"minor\":330,\"angle\":140,\"score\":55,\"form\":\"partial_ring\",\"evidence\":\"A broad, high volcanic massif has long outer flanks and curved valleys fanning away to the west and northwest, and they end at a crest around an irregular, hummocky interior basin near (1060,820).\",\"against\":\"The eastern and southern margins are deeply cut by valleys and partly missing from the data, and glacial erosion of a volcanic highland could produce similar rough interior ground.\"},{\"x\":325,\"y\":642,\"major\":95,\"minor\":78,\"angle\":20,\"score\":36,\"form\":\"dome_and_moat\",\"evidence\":\"A small isolated dome near (322,630) sits in a low, flat-floored hollow partly enclosed by steep, rugged hills, resembling a dome inside a breached collapse basin.\",\"against\":\"The structure is close to the 5 km size limit, and its rim is irregular and could be a cluster of lava domes cut by the adjacent canyon.\"},{\"x\":393,\"y\":1030,\"major\":88,\"minor\":76,\"angle\":60,\"score\":30,\"form\":\"depression\",\"evidence\":\"A broad, radially drained volcano has a truncated summit, with separate peaks around a central low instead of a single apex.\",\"against\":\"The summit low is small and partly hidden by missing data, so it may be only a large crater or a gap between overlapping cones.\"}]}"
+}

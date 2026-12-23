@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E276",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM4JYAmghzwwqtBDLU",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.029878,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1575,
+  "output_tokens_details": {
+   "thinking_tokens": 1133
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 60,
+  "candidates": [
+   {
+    "x": 905,
+    "y": 645,
+    "major": 460,
+    "minor": 370,
+    "angle": 5,
+    "score": 50,
+    "form": "inverted_relief",
+    "evidence": "A compact, high, deeply dissected massif of smooth-sided peaks sheds radial valleys, with curved canyons along its south and north-east sides, consistent with resistant caldera fill now standing high.",
+    "against": "There is no continuous topographic rim, and glacial and fluvial erosion of an uplifted range could produce the same radial valleys."
+   },
+   {
+    "x": 920,
+    "y": 905,
+    "major": 340,
+    "minor": 240,
+    "angle": 15,
+    "score": 36,
+    "form": "depression",
+    "evidence": "A broad, subdued upland basin with converging drainage is enclosed by high ground to the west and north-east and breached by a single narrow canyon to the east.",
+    "against": "It could be an erosional headwater bowl on the gentle back slope of a tilted fault block, and its southern margin is poorly defined."
+   },
+   {
+    "x": 560,
+    "y": 330,
+    "major": 330,
+    "minor": 270,
+    "angle": 20,
+    "score": 18,
+    "form": "arcuate_drainage",
+    "evidence": "Nested curved valleys and ridges sweep around the north and east sides of a lower dissected upland.",
+    "against": "The arc is open to the south and west and may simply reflect tilted layers and ordinary stream bends."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":60,\"candidates\":[{\"x\":905,\"y\":645,\"major\":460,\"minor\":370,\"angle\":5,\"score\":50,\"form\":\"inverted_relief\",\"evidence\":\"A compact, high, deeply dissected massif of smooth-sided peaks sheds radial valleys, with curved canyons along its south and north-east sides, consistent with resistant caldera fill now standing high.\",\"against\":\"There is no continuous topographic rim, and glacial and fluvial erosion of an uplifted range could produce the same radial valleys.\"},{\"x\":920,\"y\":905,\"major\":340,\"minor\":240,\"angle\":15,\"score\":36,\"form\":\"depression\",\"evidence\":\"A broad, subdued upland basin with converging drainage is enclosed by high ground to the west and north-east and breached by a single narrow canyon to the east.\",\"against\":\"It could be an erosional headwater bowl on the gentle back slope of a tilted fault block, and its southern margin is poorly defined.\"},{\"x\":560,\"y\":330,\"major\":330,\"minor\":270,\"angle\":20,\"score\":18,\"form\":\"arcuate_drainage\",\"evidence\":\"Nested curved valleys and ridges sweep around the north and east sides of a lower dissected upland.\",\"against\":\"The arc is open to the south and west and may simply reflect tilted layers and ordinary stream bends.\"}]}"
+}

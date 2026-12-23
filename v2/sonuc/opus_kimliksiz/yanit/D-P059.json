@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P059",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwnjvYmC9bTJtGZGCa",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023024,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 890,
+  "output_tokens_details": {
+   "thinking_tokens": 565
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 425,
+    "y": 640,
+    "major": 330,
+    "minor": 300,
+    "angle": 80,
+    "score": 18,
+    "form": "partial_ring",
+    "evidence": "An isolated cluster of hills rises from the piedmont, with western, northern and eastern ridges loosely enclosing a lower, dissected interior drained by curved valleys.",
+    "against": "The ridges are separate, mostly north-south blocks cut by through-going valleys, with no continuous inward-facing scarp or clear floor, so differential erosion or faulting explains them well."
+   },
+   {
+    "x": 735,
+    "y": 865,
+    "major": 270,
+    "minor": 210,
+    "angle": 10,
+    "score": 12,
+    "form": "arcuate_drainage",
+    "evidence": "Valleys curve around the north, east and south sides of a compact dissected upland about 10 km across.",
+    "against": "The bounding valleys are parts of long, straight regional river trends, and the upland has the same ridge-and-valley texture as its surroundings, with no rim."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":425,\"y\":640,\"major\":330,\"minor\":300,\"angle\":80,\"score\":18,\"form\":\"partial_ring\",\"evidence\":\"An isolated cluster of hills rises from the piedmont, with western, northern and eastern ridges loosely enclosing a lower, dissected interior drained by curved valleys.\",\"against\":\"The ridges are separate, mostly north-south blocks cut by through-going valleys, with no continuous inward-facing scarp or clear floor, so differential erosion or faulting explains them well.\"},{\"x\":735,\"y\":865,\"major\":270,\"minor\":210,\"angle\":10,\"score\":12,\"form\":\"arcuate_drainage\",\"evidence\":\"Valleys curve around the north, east and south sides of a compact dissected upland about 10 km across.\",\"against\":\"The bounding valleys are parts of long, straight regional river trends, and the upland has the same ridge-and-valley texture as its surroundings, with no rim.\"}]}"
+}

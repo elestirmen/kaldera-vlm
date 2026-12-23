@@ -1,0 +1,34 @@
+{
+ "kol": "TA",
+ "kod": "P036",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwo61ZyEwnLKofPmKv",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022084,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 927,
+  "output_tokens_details": {
+   "thinking_tokens": 839
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Sawatch Range near Independence Pass, between Aspen and Twin Lakes, Colorado (window appears mirrored east-west)",
+  "country": "United States",
+  "latitude": 39.1,
+  "longitude": -106.62,
+  "confidence": 93
+ },
+ "ham": "{\"place\": \"Sawatch Range near Independence Pass, between Aspen and Twin Lakes, Colorado (window appears mirrored east-west)\", \"country\": \"United States\", \"latitude\": 39.1, \"longitude\": -106.62, \"confidence\": 93}"
+}

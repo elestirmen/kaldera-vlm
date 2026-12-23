@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E126",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYXPmAwubTrS3MNuC",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.032978,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1885,
+  "output_tokens_details": {
+   "thinking_tokens": 1544
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 46,
+  "candidates": [
+   {
+    "x": 395,
+    "y": 755,
+    "major": 500,
+    "minor": 400,
+    "angle": 75,
+    "score": 44,
+    "form": "inverted_relief",
+    "evidence": "A broad, irregular high massif with several rounded summits is cut by short radial canyons, bounded north by a deep transverse canyon and southwest by an arc of low dissected hills, suggesting eroded thick caldera fill.",
+    "against": "The western front is a straight fault scarp and no continuous rim or closed moat survives, so a tilted fault-block plateau explains much of the relief."
+   },
+   {
+    "x": 65,
+    "y": 1275,
+    "major": 330,
+    "minor": 260,
+    "angle": 10,
+    "score": 24,
+    "form": "inverted_relief",
+    "evidence": "A cluster of very high pale peaks at the left edge has deeply cut valleys radiating outward, consistent with resistant intracaldera fill left standing high.",
+    "against": "The feature is cut by the window edge, and ordinary glacial and fluvial dissection of an uplifted range could give the same pattern."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":46,\"candidates\":[{\"x\":395,\"y\":755,\"major\":500,\"minor\":400,\"angle\":75,\"score\":44,\"form\":\"inverted_relief\",\"evidence\":\"A broad, irregular high massif with several rounded summits is cut by short radial canyons, bounded north by a deep transverse canyon and southwest by an arc of low dissected hills, suggesting eroded thick caldera fill.\",\"against\":\"The western front is a straight fault scarp and no continuous rim or closed moat survives, so a tilted fault-block plateau explains much of the relief.\"},{\"x\":65,\"y\":1275,\"major\":330,\"minor\":260,\"angle\":10,\"score\":24,\"form\":\"inverted_relief\",\"evidence\":\"A cluster of very high pale peaks at the left edge has deeply cut valleys radiating outward, consistent with resistant intracaldera fill left standing high.\",\"against\":\"The feature is cut by the window edge, and ordinary glacial and fluvial dissection of an uplifted range could give the same pattern.\"}]}"
+}

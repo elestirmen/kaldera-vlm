@@ -1,0 +1,87 @@
+{
+ "kol": "V",
+ "kod": "V310",
+ "parti": "msgbatch_01SEeFxiJcD9GXtAdBicsBz8",
+ "ileti": "msg_011CiH7nanHnraiWrN5gyMiG",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021096,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 724,
+  "output_tokens_details": {
+   "thinking_tokens": 267
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 432,
+    "y": 1250,
+    "diameter": 165,
+    "type": "scoria_cone",
+    "score": 62,
+    "evidence": "Isolated steep rounded cone, rough summit, radial flanks above plateau"
+   },
+   {
+    "x": 375,
+    "y": 1342,
+    "diameter": 115,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Elongate steep mound adjoining main cone, possible flank vent"
+   },
+   {
+    "x": 115,
+    "y": 458,
+    "diameter": 105,
+    "type": "scoria_cone",
+    "score": 55,
+    "evidence": "Isolated smooth rounded mound standing on flat lava-like plateau"
+   },
+   {
+    "x": 235,
+    "y": 1238,
+    "diameter": 140,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Smooth raised mound on plateau, aligned beside larger cone"
+   },
+   {
+    "x": 305,
+    "y": 1212,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 20,
+    "evidence": "Secondary rounded high on eastern end of elongate mound"
+   },
+   {
+    "x": 715,
+    "y": 1475,
+    "diameter": 130,
+    "type": "scoria_cone",
+    "score": 36,
+    "evidence": "Rounded steep mound rising above gently sloping plateau"
+   },
+   {
+    "x": 625,
+    "y": 1465,
+    "diameter": 90,
+    "type": "scoria_cone",
+    "score": 27,
+    "evidence": "Smaller mound joined to neighbouring high, gullied northern side"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":432,\"y\":1250,\"diameter\":165,\"type\":\"scoria_cone\",\"score\":62,\"evidence\":\"Isolated steep rounded cone, rough summit, radial flanks above plateau\"},{\"x\":375,\"y\":1342,\"diameter\":115,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Elongate steep mound adjoining main cone, possible flank vent\"},{\"x\":115,\"y\":458,\"diameter\":105,\"type\":\"scoria_cone\",\"score\":55,\"evidence\":\"Isolated smooth rounded mound standing on flat lava-like plateau\"},{\"x\":235,\"y\":1238,\"diameter\":140,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Smooth raised mound on plateau, aligned beside larger cone\"},{\"x\":305,\"y\":1212,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":20,\"evidence\":\"Secondary rounded high on eastern end of elongate mound\"},{\"x\":715,\"y\":1475,\"diameter\":130,\"type\":\"scoria_cone\",\"score\":36,\"evidence\":\"Rounded steep mound rising above gently sloping plateau\"},{\"x\":625,\"y\":1465,\"diameter\":90,\"type\":\"scoria_cone\",\"score\":27,\"evidence\":\"Smaller mound joined to neighbouring high, gullied northern side\"}]}"
+}

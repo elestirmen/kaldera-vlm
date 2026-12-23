@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P126",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpnxEzchF9WAPdajVr",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.028484,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1436,
+  "output_tokens_details": {
+   "thinking_tokens": 1074
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 33,
+  "candidates": [
+   {
+    "x": 590,
+    "y": 950,
+    "major": 500,
+    "minor": 420,
+    "angle": 70,
+    "score": 30,
+    "form": "partial_ring",
+    "evidence": "A young cone with a thick southeast lava flow sits inside a partial ring formed by the high arcuate ridge to the north, the plateau edge to the west and dissected hills to the east, with curved streams wrapping around its western foot.",
+    "against": "The southern rim is missing, and the northern wall could be coalesced erosional valley heads on an older volcano, with streams simply deflected around the later cone."
+   },
+   {
+    "x": 1000,
+    "y": 715,
+    "major": 440,
+    "minor": 350,
+    "angle": 20,
+    "score": 24,
+    "form": "dome_and_moat",
+    "evidence": "A broad, low, radially dissected upland stands within a flat-floored basin, and rivers curve around its northern, eastern and southwestern sides like a moat.",
+    "against": "The basin is open and continues northeast into straight, probably fault-controlled valleys, so the upland may be a tilted or uplifted fan or avalanche deposit in a tectonic basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":33,\"candidates\":[{\"x\":590,\"y\":950,\"major\":500,\"minor\":420,\"angle\":70,\"score\":30,\"form\":\"partial_ring\",\"evidence\":\"A young cone with a thick southeast lava flow sits inside a partial ring formed by the high arcuate ridge to the north, the plateau edge to the west and dissected hills to the east, with curved streams wrapping around its western foot.\",\"against\":\"The southern rim is missing, and the northern wall could be coalesced erosional valley heads on an older volcano, with streams simply deflected around the later cone.\"},{\"x\":1000,\"y\":715,\"major\":440,\"minor\":350,\"angle\":20,\"score\":24,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, low, radially dissected upland stands within a flat-floored basin, and rivers curve around its northern, eastern and southwestern sides like a moat.\",\"against\":\"The basin is open and continues northeast into straight, probably fault-controlled valleys, so the upland may be a tilted or uplifted fan or avalanche deposit in a tectonic basin.\"}]}"
+}

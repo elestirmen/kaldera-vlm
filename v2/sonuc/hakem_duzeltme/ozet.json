@@ -1,0 +1,814 @@
+{
+ "kapadokya": {
+  "rastgele": {
+   "n": 18,
+   "ortusme_gorunum": 6,
+   "gorunum": 72,
+   "ortusen_yer": {
+    "Rastgele 11": 4,
+    "Rastgele 12": 2
+   },
+   "uc_ve_ustu": 1,
+   "tanindi": 32,
+   "hedef_puan_en_yuksek": 34.5,
+   "hedef_puan_sifir": 16,
+   "oneri_cizilen": {
+    "Rastgele 6": {
+     "puan": 41.5,
+     "gorunum": 4,
+     "oneri": "Güzelyurt; Çiftlik",
+     "herhangi": 4
+    },
+    "Rastgele 7": {
+     "puan": 35.8,
+     "gorunum": 3,
+     "oneri": "Keçikalesi",
+     "herhangi": 3
+    },
+    "Rastgele 11": {
+     "puan": 47.5,
+     "gorunum": 1,
+     "oneri": "Genç Acıgöl; Nevşehir–Acıgöl",
+     "herhangi": 3
+    },
+    "Rastgele 13": {
+     "puan": 34.8,
+     "gorunum": 1,
+     "oneri": "Keçikalesi",
+     "herhangi": 2
+    },
+    "Rastgele 14": {
+     "puan": 49.5,
+     "gorunum": 2,
+     "oneri": "Genç Acıgöl; Nevşehir–Acıgöl",
+     "herhangi": 3
+    },
+    "Rastgele 16": {
+     "puan": 21.0,
+     "gorunum": 2,
+     "oneri": "Keçikalesi",
+     "herhangi": 2
+    }
+   },
+   "temiz": {
+    "n": 12,
+    "en_dusuk": 10.0,
+    "en_yuksek": 34.5,
+    "ortanca": 21.8
+   },
+   "oneri_cizilen_ozet": {
+    "n": 6,
+    "en_dusuk": 21.0,
+    "en_yuksek": 49.5,
+    "ortanca": 38.6
+   }
+  },
+  "oneri": {
+   "Nevşehir–Acıgöl": {
+    "puan": 63.0,
+    "ortusme": 1,
+    "hedef_puan": 16.0,
+    "baska_oneri_gorunum": 4,
+    "baska_oneri": "Genç Acıgöl"
+   },
+   "Derinkuyu": {
+    "puan": 44.5,
+    "ortusme": 1,
+    "hedef_puan": 11.5,
+    "baska_oneri_gorunum": 3,
+    "baska_oneri": "Güzelyurt; Çiftlik"
+   },
+   "Çiftlik": {
+    "puan": 40.5,
+    "ortusme": 4,
+    "hedef_puan": 35.8,
+    "baska_oneri_gorunum": 0,
+    "baska_oneri": ""
+   },
+   "Güzelyurt": {
+    "puan": 43.8,
+    "ortusme": 4,
+    "hedef_puan": 40.8,
+    "baska_oneri_gorunum": 0,
+    "baska_oneri": ""
+   },
+   "Misli": {
+    "puan": 23.0,
+    "ortusme": 0,
+    "hedef_puan": 0.0,
+    "baska_oneri_gorunum": 0,
+    "baska_oneri": ""
+   },
+   "Genç Acıgöl": {
+    "puan": 77.0,
+    "ortusme": 4,
+    "hedef_puan": 75.8,
+    "baska_oneri_gorunum": 3,
+    "baska_oneri": "Nevşehir–Acıgöl"
+   },
+   "Keçikalesi": {
+    "puan": 25.8,
+    "ortusme": 4,
+    "hedef_puan": 23.8,
+    "baska_oneri_gorunum": 0,
+    "baska_oneri": ""
+   },
+   "M001": {
+    "puan": 33.2,
+    "ortusme": 4,
+    "hedef_puan": 31.0,
+    "baska_oneri_gorunum": 0,
+    "baska_oneri": ""
+   },
+   "M002": {
+    "puan": 35.0,
+    "ortusme": 4,
+    "hedef_puan": 33.0,
+    "baska_oneri_gorunum": 0,
+    "baska_oneri": ""
+   }
+  },
+  "yedi_oneri": {
+   "ortusme_gorunum": 21,
+   "gorunum": 28,
+   "uc_ve_ustu": 5,
+   "fisher_p": 0.0022,
+   "hedef_puan": {
+    "auc": 0.889,
+    "p": 0.0004
+   },
+   "pencere_puani_hepsi": {
+    "auc": 0.73,
+    "p": 0.0845
+   },
+   "pencere_puani_temiz": {
+    "auc": 0.905,
+    "p": 0.0026
+   },
+   "temizin_ustunde": [
+    "Derinkuyu",
+    "Çiftlik",
+    "Güzelyurt",
+    "M002"
+   ],
+   "rastgelenin_ustunde_hedef": [
+    "Çiftlik",
+    "Güzelyurt"
+   ]
+  },
+  "taninmayan": {
+   "oneri": {
+    "Derinkuyu": [
+     23.0,
+     1,
+     2
+    ],
+    "Güzelyurt": [
+     34.5,
+     2,
+     2
+    ],
+    "Keçikalesi": [
+     23.0,
+     2,
+     2
+    ],
+    "M001": [
+     28.0,
+     3,
+     3
+    ],
+    "M002": [
+     33.0,
+     4,
+     4
+    ],
+    "Misli": [
+     0.0,
+     0,
+     3
+    ],
+    "Çiftlik": [
+     36.0,
+     2,
+     2
+    ]
+   },
+   "rastgele_ortusme": [
+    6,
+    40
+   ],
+   "rastgele_hedef_en_yuksek": 34.5,
+   "hedef_puan": {
+    "auc": 0.876,
+    "p": 0.0014
+   }
+  }
+ },
+ "buyuk_tarama": {
+  "Nevşehir–Acıgöl": [
+   {
+    "tur": "caldera",
+    "puan": 55.0,
+    "puan1": 50.0,
+    "puan2": 60.0,
+    "cap_km": 9.0,
+    "km": 5.7
+   },
+   {
+    "tur": "dome_complex",
+    "puan": 21.0,
+    "puan1": 0.0,
+    "puan2": 42.0,
+    "cap_km": 4.2,
+    "km": 4.4
+   }
+  ],
+  "Derinkuyu": [
+   {
+    "tur": "composite_volcano",
+    "puan": 63.0,
+    "puan1": 60.0,
+    "puan2": 66.0,
+    "cap_km": 7.3,
+    "km": 6.2
+   },
+   {
+    "tur": "dome_complex",
+    "puan": 35.0,
+    "puan1": 35.0,
+    "puan2": 35.0,
+    "cap_km": 5.4,
+    "km": 1.5
+   },
+   {
+    "tur": "dome_complex",
+    "puan": 32.5,
+    "puan1": 30.0,
+    "puan2": 35.0,
+    "cap_km": 11.1,
+    "km": 9.5
+   },
+   {
+    "tur": "composite_volcano",
+    "puan": 28.5,
+    "puan1": 25.0,
+    "puan2": 32.0,
+    "cap_km": 6.0,
+    "km": 9.7
+   },
+   {
+    "tur": "dome_complex",
+    "puan": 24.0,
+    "puan1": 0.0,
+    "puan2": 48.0,
+    "cap_km": 5.6,
+    "km": 7.6
+   },
+   {
+    "tur": "dome_complex",
+    "puan": 15.0,
+    "puan1": 0.0,
+    "puan2": 30.0,
+    "cap_km": 4.0,
+    "km": 8.2
+   },
+   {
+    "tur": "dome_complex",
+    "puan": 15.0,
+    "puan1": 0.0,
+    "puan2": 30.0,
+    "cap_km": 4.0,
+    "km": 9.4
+   }
+  ],
+  "Çiftlik": [
+   {
+    "tur": "caldera",
+    "puan": 30.5,
+    "puan1": 36.0,
+    "puan2": 25.0,
+    "cap_km": 9.7,
+    "km": 0.3
+   }
+  ],
+  "Güzelyurt": [
+   {
+    "tur": "composite_volcano",
+    "puan": 67.0,
+    "puan1": 62.0,
+    "puan2": 72.0,
+    "cap_km": 14.3,
+    "km": 2.8
+   },
+   {
+    "tur": "dome_complex",
+    "puan": 32.5,
+    "puan1": 30.0,
+    "puan2": 35.0,
+    "cap_km": 11.1,
+    "km": 3.0
+   },
+   {
+    "tur": "composite_volcano",
+    "puan": 28.5,
+    "puan1": 25.0,
+    "puan2": 32.0,
+    "cap_km": 6.0,
+    "km": 2.6
+   }
+  ],
+  "Misli": [],
+  "Genç Acıgöl": [
+   {
+    "tur": "caldera",
+    "puan": 55.0,
+    "puan1": 50.0,
+    "puan2": 60.0,
+    "cap_km": 9.0,
+    "km": 1.5
+   },
+   {
+    "tur": "dome_complex",
+    "puan": 21.0,
+    "puan1": 0.0,
+    "puan2": 42.0,
+    "cap_km": 4.2,
+    "km": 0.3
+   }
+  ],
+  "Keçikalesi": [
+   {
+    "tur": "composite_volcano",
+    "puan": 64.0,
+    "puan1": 66.0,
+    "puan2": 62.0,
+    "cap_km": 9.2,
+    "km": 1.9
+   },
+   {
+    "tur": "caldera",
+    "puan": 36.0,
+    "puan1": 42.0,
+    "puan2": 30.0,
+    "cap_km": 4.2,
+    "km": 0.3
+   }
+  ],
+  "M001": [
+   {
+    "tur": "composite_volcano",
+    "puan": 86.5,
+    "puan1": 88.0,
+    "puan2": 85.0,
+    "cap_km": 11.7,
+    "km": 0.8
+   },
+   {
+    "tur": "composite_volcano",
+    "puan": 82.5,
+    "puan1": 78.0,
+    "puan2": 87.0,
+    "cap_km": 12.1,
+    "km": 4.2
+   },
+   {
+    "tur": "composite_volcano",
+    "puan": 43.5,
+    "puan1": 60.0,
+    "puan2": 27.0,
+    "cap_km": 7.9,
+    "km": 4.5
+   }
+  ],
+  "M002": [
+   {
+    "tur": "composite_volcano",
+    "puan": 81.0,
+    "puan1": 77.0,
+    "puan2": 85.0,
+    "cap_km": 14.1,
+    "km": 1.2
+   },
+   {
+    "tur": "caldera",
+    "puan": 20.0,
+    "puan1": 0.0,
+    "puan2": 40.0,
+    "cap_km": 6.7,
+    "km": 1.3
+   }
+  ],
+  "Hasandağ": [
+   {
+    "tur": "composite_volcano",
+    "puan": 94.0,
+    "puan1": 95.0,
+    "puan2": 93.0,
+    "cap_km": 14.2,
+    "km": 1.6
+   },
+   {
+    "tur": "composite_volcano",
+    "puan": 43.5,
+    "puan1": 87.0,
+    "puan2": 0.0,
+    "cap_km": 11.1,
+    "km": 4.7
+   }
+  ],
+  "Koç Dağ": [
+   {
+    "tur": "composite_volcano",
+    "puan": 97.0,
+    "puan1": 97.0,
+    "puan2": 97.0,
+    "cap_km": 31.7,
+    "km": 2.7
+   }
+  ]
+ },
+ "kapsanan_alan": {
+  "model": {
+   "isaret": 266,
+   "kayit": 353,
+   "eslesen": 204,
+   "bulunan": 57.8,
+   "kayitli": 76.7,
+   "F1": 0.659,
+   "F1_ga": "[0.582 0.721]"
+  },
+  "suzgec": {
+   "isaret": 266,
+   "eslesen": 163,
+   "bulunan": 46.2,
+   "kayitli": 61.3,
+   "F1": 0.527,
+   "bulunan_ga": "[0.402 0.52 ]",
+   "kayitli_ga": "[0.496 0.723]",
+   "F1_ga": "[0.463 0.58 ]"
+  },
+  "fark_F1": 0.132,
+  "fark_F1_ga": "[0.074 0.189]",
+  "fark_bulunan_ga": "[0.037 0.191]",
+  "kaydirma_F1": 0.091,
+  "kaydirma_975": 0.116,
+  "butun_alandaki_isaretlerin_kapsam_ici": {
+   "model": 266,
+   "suzgec": 129,
+   "n": 337
+  },
+  "olculmus": {
+   "kayit": 190,
+   "model": 144,
+   "suzgec": 117
+  },
+  "rastgele_tepe_F1": {
+   "1000": 0.249,
+   "2000": 0.147
+  }
+ },
+ "uzaklik": {
+  "150": {
+   "model": 0.389,
+   "model_bulunan": 37.8,
+   "suzgec": 0.213
+  },
+  "250": {
+   "model": 0.513,
+   "model_bulunan": 49.9,
+   "suzgec": 0.245
+  },
+  "300": {
+   "model": 0.524,
+   "model_bulunan": 51.0,
+   "suzgec": 0.251
+  },
+  "500": {
+   "model": 0.599,
+   "model_bulunan": 58.3,
+   "suzgec": 0.256
+  },
+  "750": {
+   "model": 0.62,
+   "model_bulunan": 60.2,
+   "suzgec": 0.259
+  },
+  "1000": {
+   "model": 0.631,
+   "model_bulunan": 61.3,
+   "suzgec": 0.265
+  }
+ },
+ "tur_taban": {
+  "eslesen": 208,
+  "koni": 107,
+  "hepsi_koni_uyum": 51.4
+ },
+ "lojistik_alan": {
+  "EVC": 79,
+  "HKVC": 40,
+  "DVC": 38,
+  "EMF": 21,
+  "NAVC": 15
+ },
+ "lojistik": {
+  "spearman_yuk_cap": 0.84,
+  "n": 193,
+  "yuk": {
+   "aic": 180.6,
+   "yuk": {
+    "katsayi": 1.13,
+    "oran": 3.09,
+    "p": 0.0
+   }
+  },
+  "cap": {
+   "aic": 180.7,
+   "cap": {
+    "katsayi": 1.14,
+    "oran": 3.11,
+    "p": 0.0
+   }
+  },
+  "yuk_cap": {
+   "aic": 179.2,
+   "yuk": {
+    "katsayi": 0.64,
+    "oran": 1.89,
+    "p": 0.0605
+   },
+   "cap": {
+    "katsayi": 0.62,
+    "oran": 1.86,
+    "p": 0.07
+   }
+  },
+  "yuk_cap_tur": {
+   "aic": 169.0,
+   "yuk": {
+    "katsayi": 1.34,
+    "oran": 3.82,
+    "p": 0.001
+   },
+   "cap": {
+    "katsayi": 0.33,
+    "oran": 1.4,
+    "p": 0.3443
+   },
+   "kubbe": {
+    "katsayi": -1.69,
+    "oran": 0.18,
+    "p": 0.0011
+   }
+  },
+  "yuk_cap_tur_alan": {
+   "aic": 167.6,
+   "yuk": {
+    "katsayi": 1.26,
+    "oran": 3.52,
+    "p": 0.0084
+   },
+   "cap": {
+    "katsayi": 0.42,
+    "oran": 1.52,
+    "p": 0.337
+   },
+   "kubbe": {
+    "katsayi": -1.7,
+    "oran": 0.18,
+    "p": 0.0024
+   }
+  }
+ },
+ "sayisallastirma": {
+  "ek_tablo": 265,
+  "haritada_karsiligi_olan": 240,
+  "olmayan": 25,
+  "kalan_ortanca_m": 80,
+  "kalan_yuzde90_m": 221,
+  "kalan_en_cok_m": 493,
+  "tur_ayni": 96.7,
+  "tarama_alaninda": {
+   "ek_tablo": 193,
+   "karsiligi_olan": 173,
+   "kalan_ortanca_m": 59,
+   "kalan_yuzde90_m": 211
+  },
+  "harita": {
+   "simge": 451,
+   "tarama_alaninda": 337,
+   "tur": {
+    "koni": 245,
+    "dom": 184,
+    "maar": 19,
+    "halka": 3
+   }
+  }
+ },
+ "tanima": {
+  "1_genc_C": [
+   12,
+   37
+  ],
+  "1_genc_P": [
+   33,
+   37
+  ],
+  "1_yasli_C": [
+   10,
+   30
+  ],
+  "1_yasli_P": [
+   9,
+   30
+  ],
+  "2_genc_C": [
+   6,
+   21
+  ],
+  "2_genc_P": [
+   18,
+   21
+  ],
+  "2_genc_V": [
+   6,
+   21
+  ],
+  "2_yasli_C": [
+   5,
+   18
+  ],
+  "2_yasli_P": [
+   8,
+   18
+  ],
+  "2_yasli_V": [
+   12,
+   18
+  ],
+  "iki_tur": {
+   "genc_C": [
+    18,
+    58
+   ],
+   "genc_P": [
+    51,
+    58
+   ],
+   "yasli_C": [
+    15,
+    48
+   ],
+   "yasli_P": [
+    17,
+    48
+   ]
+  }
+ },
+ "ortusme": {
+  "1_genc_C": [
+   6,
+   37
+  ],
+  "1_genc_P": [
+   24,
+   37
+  ],
+  "1_yasli_C": [
+   3,
+   30
+  ],
+  "1_yasli_P": [
+   13,
+   29
+  ],
+  "2_genc_C": [
+   0,
+   20
+  ],
+  "2_genc_P": [
+   15,
+   21
+  ],
+  "2_genc_V": [
+   1,
+   21
+  ],
+  "2_yasli_C": [
+   0,
+   18
+  ],
+  "2_yasli_P": [
+   7,
+   18
+  ],
+  "2_yasli_V": [
+   2,
+   18
+  ]
+ },
+ "cift": {
+  "genc_hepsi": {
+   "n": 57,
+   "auc": 0.96,
+   "dogru": 55.0
+  },
+  "genc_ikisi_de_taninmayan": {
+   "n": 4,
+   "auc": 1.0,
+   "dogru": 4.0
+  },
+  "genc_kaldera_taninmayan": {
+   "n": 7,
+   "auc": 0.827,
+   "dogru": 6.0
+  },
+  "genc_kaldera_taninan": {
+   "n": 50,
+   "auc": 0.975,
+   "dogru": 49.0
+  },
+  "yasli_hepsi": {
+   "n": 47,
+   "auc": 0.709,
+   "dogru": 34.0
+  },
+  "yasli_ikisi_de_taninmayan": {
+   "n": 23,
+   "auc": 0.692,
+   "dogru": 16.0
+  },
+  "yasli_kaldera_taninmayan": {
+   "n": 31,
+   "auc": 0.67,
+   "dogru": 20.0
+  },
+  "yasli_kaldera_taninan": {
+   "n": 16,
+   "auc": 0.781,
+   "dogru": 14.0
+  }
+ },
+ "yas_ve_tanima": {
+  "n": 105,
+  "yas": {
+   "yas": {
+    "katsayi": -13.0,
+    "p": 0.0
+   },
+   "r2": 0.35
+  },
+  "yas_tanima": {
+   "yas": {
+    "katsayi": -8.3,
+    "p": 0.0003
+   },
+   "t": {
+    "katsayi": 24.7,
+    "p": 0.0
+   },
+   "r2": 0.47
+  }
+ },
+ "aynali_kol": {
+  "Kuvaterner": {
+   "n": 37,
+   "auc": 0.96,
+   "alt": 0.92,
+   "ust": 0.99
+  },
+  "Kuvaterner öncesi": {
+   "n": 29,
+   "auc": 0.77,
+   "alt": 0.64,
+   "ust": 0.88
+  },
+  "yer_sorusu": [
+   47,
+   67
+  ]
+ },
+ "tarama_tanima_3_24": [
+  4.3,
+  31.0
+ ],
+ "mta": {
+  "I": {
+   "volkanik": 68,
+   "temel": 20,
+   "genç çökel": 5
+  },
+  "K": {
+   "volkanik": 35,
+   "genç çökel": 4,
+   "temel": 1
+  },
+  "R": {
+   "genç çökel": 18,
+   "volkanik": 16,
+   "temel": 5,
+   "karışık": 1
+  }
+ }
+}

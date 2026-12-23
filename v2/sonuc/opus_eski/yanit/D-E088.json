@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E088",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZ3A2hRSaJ6o1dQw4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023854,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 973,
+  "output_tokens_details": {
+   "thinking_tokens": 653
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 398,
+    "y": 605,
+    "major": 340,
+    "minor": 230,
+    "angle": 95,
+    "score": 64,
+    "form": "depression",
+    "evidence": "A deep summit basin about 14 km wide lies between facing inward scarps at the apex of a large shield, with outward-dipping planezes and radial valleys truncated at the west, east and south rims.",
+    "against": "The basin is elongated and drains through a long, deep valley to the north-northeast, so headward erosion of the shield core could explain much of it without collapse."
+   },
+   {
+    "x": 980,
+    "y": 1182,
+    "major": 180,
+    "minor": 155,
+    "angle": 30,
+    "score": 12,
+    "form": "arcuate_drainage",
+    "evidence": "A low rounded rise is partly wrapped by concentric arcuate ridges and channels on its south and southwest sides.",
+    "against": "The relief is subdued and the arcs merge with nearby linear, fold-like strata, so a fold, salt or erosional dome is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":398,\"y\":605,\"major\":340,\"minor\":230,\"angle\":95,\"score\":64,\"form\":\"depression\",\"evidence\":\"A deep summit basin about 14 km wide lies between facing inward scarps at the apex of a large shield, with outward-dipping planezes and radial valleys truncated at the west, east and south rims.\",\"against\":\"The basin is elongated and drains through a long, deep valley to the north-northeast, so headward erosion of the shield core could explain much of it without collapse.\"},{\"x\":980,\"y\":1182,\"major\":180,\"minor\":155,\"angle\":30,\"score\":12,\"form\":\"arcuate_drainage\",\"evidence\":\"A low rounded rise is partly wrapped by concentric arcuate ridges and channels on its south and southwest sides.\",\"against\":\"The relief is subdued and the arcs merge with nearby linear, fold-like strata, so a fold, salt or erosional dome is more likely.\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "Y112",
+ "parti": "msgbatch_01Em7cUTqxhhB19EJDZE5m2F",
+ "ileti": "msg_011CiGhc6JTTRL2TCzkNuzVH",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024698,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1057,
+  "output_tokens_details": {
+   "thinking_tokens": 600
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 27,
+  "candidates": [
+   {
+    "x": 778,
+    "y": 945,
+    "major": 165,
+    "minor": 135,
+    "angle": 115,
+    "score": 25,
+    "form": "depression",
+    "evidence": "The central radially dissected volcano has a hollowed summit, with high ridges curving around an inner valley that drains out through a breach to the south-southwest.",
+    "against": "The hollow is only about 5-6 km across, has no flat floor or continuous rim, and fits erosional or landslide enlargement of a crater on a single cone."
+   },
+   {
+    "x": 675,
+    "y": 775,
+    "major": 150,
+    "minor": 135,
+    "angle": 60,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "A half-cone with drainage radiating west ends abruptly at an east-facing curved edge, with small hills to the northeast partly enclosing a low area.",
+    "against": "The enclosed low is small and irregular, and it may simply be an eroded older cone cut by a fault or buried by younger volcanic aprons."
+   },
+   {
+    "x": 1255,
+    "y": 285,
+    "major": 190,
+    "minor": 140,
+    "angle": 15,
+    "score": 11,
+    "form": "depression",
+    "evidence": "The summit of the large northeastern volcano has steep, scalloped headwalls around valley heads that open south, below a broad radially drained edifice.",
+    "against": "The valleys are separate, deep radial troughs typical of glacial or stream erosion, with no closed basin, ring scarp or moat."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":27,\"candidates\":[{\"x\":778,\"y\":945,\"major\":165,\"minor\":135,\"angle\":115,\"score\":25,\"form\":\"depression\",\"evidence\":\"The central radially dissected volcano has a hollowed summit, with high ridges curving around an inner valley that drains out through a breach to the south-southwest.\",\"against\":\"The hollow is only about 5-6 km across, has no flat floor or continuous rim, and fits erosional or landslide enlargement of a crater on a single cone.\"},{\"x\":675,\"y\":775,\"major\":150,\"minor\":135,\"angle\":60,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"A half-cone with drainage radiating west ends abruptly at an east-facing curved edge, with small hills to the northeast partly enclosing a low area.\",\"against\":\"The enclosed low is small and irregular, and it may simply be an eroded older cone cut by a fault or buried by younger volcanic aprons.\"},{\"x\":1255,\"y\":285,\"major\":190,\"minor\":140,\"angle\":15,\"score\":11,\"form\":\"depression\",\"evidence\":\"The summit of the large northeastern volcano has steep, scalloped headwalls around valley heads that open south, below a broad radially drained edifice.\",\"against\":\"The valleys are separate, deep radial troughs typical of glacial or stream erosion, with no closed basin, ring scarp or moat.\"}]}"
+}

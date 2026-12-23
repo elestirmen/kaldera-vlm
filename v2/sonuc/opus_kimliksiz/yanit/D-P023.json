@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P023",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpmUCLiB4NAKV4EC8y",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.032224,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1810,
+  "output_tokens_details": {
+   "thinking_tokens": 1481
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 72,
+  "candidates": [
+   {
+    "x": 740,
+    "y": 985,
+    "major": 780,
+    "minor": 620,
+    "angle": 90,
+    "score": 70,
+    "form": "depression",
+    "evidence": "Broad, dissected plateau sheets surround a large closed basin on several sides and are cut off abruptly at inward-facing scarps, with steep dome-like hills on the east and southwest margins and volcanic cones nearby.",
+    "against": "The floor is hidden by missing data, the margin is irregular, and linear ridges and scarps to the east suggest rift faulting could account for much of the basin."
+   },
+   {
+    "x": 1040,
+    "y": 335,
+    "major": 210,
+    "minor": 170,
+    "angle": 15,
+    "score": 17,
+    "form": "dome_and_moat",
+    "evidence": "A small rugged dome stands inside a low area bounded by an arcuate scarp on the west and north and by curved ridges on the south.",
+    "against": "The hollow is open to the east and joins incised valleys, so river erosion or landsliding around an isolated dome is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":72,\"candidates\":[{\"x\":740,\"y\":985,\"major\":780,\"minor\":620,\"angle\":90,\"score\":70,\"form\":\"depression\",\"evidence\":\"Broad, dissected plateau sheets surround a large closed basin on several sides and are cut off abruptly at inward-facing scarps, with steep dome-like hills on the east and southwest margins and volcanic cones nearby.\",\"against\":\"The floor is hidden by missing data, the margin is irregular, and linear ridges and scarps to the east suggest rift faulting could account for much of the basin.\"},{\"x\":1040,\"y\":335,\"major\":210,\"minor\":170,\"angle\":15,\"score\":17,\"form\":\"dome_and_moat\",\"evidence\":\"A small rugged dome stands inside a low area bounded by an arcuate scarp on the west and north and by curved ridges on the south.\",\"against\":\"The hollow is open to the east and joins incised valleys, so river erosion or landsliding around an isolated dome is more likely.\"}]}"
+}

@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y012",
+ "parti": "msgbatch_01L4xdkqLpJWnrumFbRsQ7N2",
+ "ileti": "msg_011CiGh5tbv1pk2fAn2MRKWb",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018498,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 437,
+  "output_tokens_details": {
+   "thinking_tokens": 259
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 12,
+  "candidates": [
+   {
+    "x": 310,
+    "y": 110,
+    "major": 430,
+    "minor": 330,
+    "angle": 10,
+    "score": 11,
+    "form": "partial_ring",
+    "evidence": "A smooth, broad U-shaped ridge curves around a lower basin on its west, south and east sides, spanning roughly 7 km.",
+    "against": "The basin is shallow and wide open to the north, with scalloped inner headwalls that fit glacial cirque erosion of an ordinary upland, and there is no dome, moat or annular drainage."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":12,\"candidates\":[{\"x\":310,\"y\":110,\"major\":430,\"minor\":330,\"angle\":10,\"score\":11,\"form\":\"partial_ring\",\"evidence\":\"A smooth, broad U-shaped ridge curves around a lower basin on its west, south and east sides, spanning roughly 7 km.\",\"against\":\"The basin is shallow and wide open to the north, with scalloped inner headwalls that fit glacial cirque erosion of an ordinary upland, and there is no dome, moat or annular drainage.\"}]}"
+}

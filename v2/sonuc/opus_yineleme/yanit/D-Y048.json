@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y048",
+ "parti": "msgbatch_01TzSRKbD7JRixnacCi1GsjP",
+ "ileti": "msg_011CiGgYFyu9bykP6EPxTpSa",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022648,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 852,
+  "output_tokens_details": {
+   "thinking_tokens": 513
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 520,
+    "y": 1235,
+    "major": 300,
+    "minor": 235,
+    "angle": 65,
+    "score": 36,
+    "form": "partial_ring",
+    "evidence": "A curved, sharp-crested ridge wraps the east and south of a deeply dissected basin about 11-14 km across, with long, gentle radial slopes outside and convergent drainage breaching to the northwest.",
+    "against": "The basin has no flat floor or central dome, and its branching valley network could be simple headward erosion of a volcano or ridge into an amphitheatre."
+   },
+   {
+    "x": 1030,
+    "y": 985,
+    "major": 390,
+    "minor": 270,
+    "angle": 80,
+    "score": 14,
+    "form": "dome_and_moat",
+    "evidence": "A broad, smooth oval upland with a raised central plateau is partly wrapped by curved valleys on its west, north and east sides.",
+    "against": "The bounding valleys are incised branches of the regional river system with no outer ring scarp, so a shield, lava-capped plateau or erosional remnant is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":520,\"y\":1235,\"major\":300,\"minor\":235,\"angle\":65,\"score\":36,\"form\":\"partial_ring\",\"evidence\":\"A curved, sharp-crested ridge wraps the east and south of a deeply dissected basin about 11-14 km across, with long, gentle radial slopes outside and convergent drainage breaching to the northwest.\",\"against\":\"The basin has no flat floor or central dome, and its branching valley network could be simple headward erosion of a volcano or ridge into an amphitheatre.\"},{\"x\":1030,\"y\":985,\"major\":390,\"minor\":270,\"angle\":80,\"score\":14,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, smooth oval upland with a raised central plateau is partly wrapped by curved valleys on its west, north and east sides.\",\"against\":\"The bounding valleys are incised branches of the regional river system with no outer ring scarp, so a shield, lava-capped plateau or erosional remnant is more likely.\"}]}"
+}

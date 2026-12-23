@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P064",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkJBJb3C7dGWTg3fb",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022998,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 887,
+  "output_tokens_details": {
+   "thinking_tokens": 681
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 625,
+    "y": 695,
+    "major": 800,
+    "minor": 590,
+    "angle": 35,
+    "score": 62,
+    "form": "dome_and_moat",
+    "evidence": "A broad, elliptical, deeply dissected highland with an internal upland basin is bounded by arcuate valleys and flat-floored lows on its southwest, south and east sides, consistent with a resurgent block inside a partial moat.",
+    "against": "The northwest margin is obscured by a high ridge spur, the ring is incomplete, and the straight northwest-trending edges could mark a fault-bounded or intrusive massif."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":625,\"y\":695,\"major\":800,\"minor\":590,\"angle\":35,\"score\":62,\"form\":\"dome_and_moat\",\"evidence\":\"A broad, elliptical, deeply dissected highland with an internal upland basin is bounded by arcuate valleys and flat-floored lows on its southwest, south and east sides, consistent with a resurgent block inside a partial moat.\",\"against\":\"The northwest margin is obscured by a high ridge spur, the ring is incomplete, and the straight northwest-trending edges could mark a fault-bounded or intrusive massif.\"}]}"
+}

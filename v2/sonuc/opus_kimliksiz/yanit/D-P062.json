@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P062",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXevZF8wFHEjUPhSPXi",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020814,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 669,
+  "output_tokens_details": {
+   "thinking_tokens": 356
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 715,
+    "y": 475,
+    "major": 510,
+    "minor": 440,
+    "angle": 120,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "A low, finely dissected interior is partly enclosed by an arcuate southern ridge, an eastern divide and northern hills, with drainage converging to one outlet in the southwest.",
+    "against": "The rim is discontinuous and uneven in height, and large river valleys cutting around the block can explain its rounded outline as an ordinary erosional catchment."
+   },
+   {
+    "x": 860,
+    "y": 1150,
+    "major": 480,
+    "minor": 390,
+    "angle": 70,
+    "score": 15,
+    "form": "depression",
+    "evidence": "A subdued low-relief basin sits inside a curved highland arc on its north and east sides, with streams gathering southward.",
+    "against": "It is open to the south, has no clear inward-facing scarp or central dome, and resembles an erosional amphitheatre in weaker rock."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":715,\"y\":475,\"major\":510,\"minor\":440,\"angle\":120,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"A low, finely dissected interior is partly enclosed by an arcuate southern ridge, an eastern divide and northern hills, with drainage converging to one outlet in the southwest.\",\"against\":\"The rim is discontinuous and uneven in height, and large river valleys cutting around the block can explain its rounded outline as an ordinary erosional catchment.\"},{\"x\":860,\"y\":1150,\"major\":480,\"minor\":390,\"angle\":70,\"score\":15,\"form\":\"depression\",\"evidence\":\"A subdued low-relief basin sits inside a curved highland arc on its north and east sides, with streams gathering southward.\",\"against\":\"It is open to the south, has no clear inward-facing scarp or central dome, and resembles an erosional amphitheatre in weaker rock.\"}]}"
+}

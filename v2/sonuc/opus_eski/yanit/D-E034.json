@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E034",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1t47EQbjz6Vao6qH8",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026234,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1211,
+  "output_tokens_details": {
+   "thinking_tokens": 858
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 38,
+  "candidates": [
+   {
+    "x": 598,
+    "y": 780,
+    "major": 350,
+    "minor": 290,
+    "angle": 20,
+    "score": 36,
+    "form": "dome_and_moat",
+    "evidence": "An isolated dissected central high near (655,785), flanked by inward-facing curved ridges, sits in a broad low that is partly enclosed by volcanic-looking highs to the west, south and north and by curving drainage on the north and south-west.",
+    "against": "The inner ridges are fairly linear and could be tilted or folded strata, the eastern rim is missing where the main river cuts through, and the western highs follow a straight north-south line suggesting fault control."
+   },
+   {
+    "x": 965,
+    "y": 895,
+    "major": 150,
+    "minor": 125,
+    "angle": 70,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "A smooth, subcircular low-relief surface is bordered by a curved ridge on its south and east sides and drains radially westward into the main valley.",
+    "against": "It has no raised western rim or central dome, and it may simply be a perched erosional basin or plateau remnant between river valleys."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":38,\"candidates\":[{\"x\":598,\"y\":780,\"major\":350,\"minor\":290,\"angle\":20,\"score\":36,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated dissected central high near (655,785), flanked by inward-facing curved ridges, sits in a broad low that is partly enclosed by volcanic-looking highs to the west, south and north and by curving drainage on the north and south-west.\",\"against\":\"The inner ridges are fairly linear and could be tilted or folded strata, the eastern rim is missing where the main river cuts through, and the western highs follow a straight north-south line suggesting fault control.\"},{\"x\":965,\"y\":895,\"major\":150,\"minor\":125,\"angle\":70,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"A smooth, subcircular low-relief surface is bordered by a curved ridge on its south and east sides and drains radially westward into the main valley.\",\"against\":\"It has no raised western rim or central dome, and it may simply be a perched erosional basin or plateau remnant between river valleys.\"}]}"
+}

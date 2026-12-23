@@ -1,0 +1,79 @@
+{
+ "kol": "V",
+ "kod": "V150",
+ "parti": "msgbatch_011nAxGkHkMv6CuFwXupxfhB",
+ "ileti": "msg_011CiH7zyZLqKhKWiPhwJ6pR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020436,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 658,
+  "output_tokens_details": {
+   "thinking_tokens": 273
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 738,
+    "y": 882,
+    "diameter": 80,
+    "type": "scoria_cone",
+    "score": 62,
+    "evidence": "Small steep cone with adjoining lobate lava flow southeast"
+   },
+   {
+    "x": 1390,
+    "y": 1425,
+    "diameter": 235,
+    "type": "lava_dome",
+    "score": 60,
+    "evidence": "Flat-topped steep-sided mound with radial lobate margins"
+   },
+   {
+    "x": 1186,
+    "y": 1040,
+    "diameter": 155,
+    "type": "lava_dome",
+    "score": 50,
+    "evidence": "Isolated steep bulbous hill rising abruptly from flat basin"
+   },
+   {
+    "x": 397,
+    "y": 1441,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Small isolated round symmetrical mound on smooth slope"
+   },
+   {
+    "x": 1437,
+    "y": 1494,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Raised mound with arcuate moat atop lobate flow"
+   },
+   {
+    "x": 1068,
+    "y": 1395,
+    "diameter": 36,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Tiny isolated mound with partial ring on basin floor"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":738,\"y\":882,\"diameter\":80,\"type\":\"scoria_cone\",\"score\":62,\"evidence\":\"Small steep cone with adjoining lobate lava flow southeast\"},{\"x\":1390,\"y\":1425,\"diameter\":235,\"type\":\"lava_dome\",\"score\":60,\"evidence\":\"Flat-topped steep-sided mound with radial lobate margins\"},{\"x\":1186,\"y\":1040,\"diameter\":155,\"type\":\"lava_dome\",\"score\":50,\"evidence\":\"Isolated steep bulbous hill rising abruptly from flat basin\"},{\"x\":397,\"y\":1441,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Small isolated round symmetrical mound on smooth slope\"},{\"x\":1437,\"y\":1494,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Raised mound with arcuate moat atop lobate flow\"},{\"x\":1068,\"y\":1395,\"diameter\":36,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Tiny isolated mound with partial ring on basin floor\"}]}"
+}

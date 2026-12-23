@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E216",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZLGJzACH1tjuWzCw",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025318,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1119,
+  "output_tokens_details": {
+   "thinking_tokens": 653
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 705,
+    "y": 897,
+    "major": 420,
+    "minor": 300,
+    "angle": 14,
+    "score": 35,
+    "form": "arcuate_drainage",
+    "evidence": "Deep valleys curve around the north, east and south of an isolated rugged massif, forming a nearly closed oval about 20 by 14 km with a second concentric arcuate valley inside.",
+    "against": "The valleys are ordinary glacially deepened trunk streams with differing outlets, and there is no clear outer topographic rim or smooth moat fill."
+   },
+   {
+    "x": 437,
+    "y": 480,
+    "major": 360,
+    "minor": 285,
+    "angle": 70,
+    "score": 20,
+    "form": "arcuate_drainage",
+    "evidence": "A broad curved valley wraps the north and east of a high dissected massif, and a second valley closes its west side.",
+    "against": "The western valley is fairly straight, the southern side is open to continuous mountains, and the interior shows normal alpine ridges, so a drainage bend or pluton is plausible."
+   },
+   {
+    "x": 1130,
+    "y": 1375,
+    "major": 190,
+    "minor": 150,
+    "angle": 110,
+    "score": 14,
+    "form": "dome_and_moat",
+    "evidence": "A smooth, rounded upland is wrapped on its west and north by a curved valley, with a smaller curved valley on its east side.",
+    "against": "The feature is small, has no matching outer rim, and could be an erosional remnant or intrusion isolated by stream bends."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":705,\"y\":897,\"major\":420,\"minor\":300,\"angle\":14,\"score\":35,\"form\":\"arcuate_drainage\",\"evidence\":\"Deep valleys curve around the north, east and south of an isolated rugged massif, forming a nearly closed oval about 20 by 14 km with a second concentric arcuate valley inside.\",\"against\":\"The valleys are ordinary glacially deepened trunk streams with differing outlets, and there is no clear outer topographic rim or smooth moat fill.\"},{\"x\":437,\"y\":480,\"major\":360,\"minor\":285,\"angle\":70,\"score\":20,\"form\":\"arcuate_drainage\",\"evidence\":\"A broad curved valley wraps the north and east of a high dissected massif, and a second valley closes its west side.\",\"against\":\"The western valley is fairly straight, the southern side is open to continuous mountains, and the interior shows normal alpine ridges, so a drainage bend or pluton is plausible.\"},{\"x\":1130,\"y\":1375,\"major\":190,\"minor\":150,\"angle\":110,\"score\":14,\"form\":\"dome_and_moat\",\"evidence\":\"A smooth, rounded upland is wrapped on its west and north by a curved valley, with a smaller curved valley on its east side.\",\"against\":\"The feature is small, has no matching outer rim, and could be an erosional remnant or intrusion isolated by stream bends.\"}]}"
+}

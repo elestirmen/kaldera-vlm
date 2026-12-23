@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z052",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMvz3xzzeJFAv6Ksw4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019624,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 550,
+  "output_tokens_details": {
+   "thinking_tokens": 387
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 685,
+    "y": 385,
+    "major": 410,
+    "minor": 350,
+    "angle": 110,
+    "score": 16,
+    "form": "arcuate_drainage",
+    "evidence": "A smoothly curved valley wraps the east and southeast sides of a low area with an isolated central hill, and dissected hills close the west side.",
+    "against": "The curve may be an ordinary river bend around a small residual hill, with no inward-facing scarp or closed rim, and the northern side is open."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":685,\"y\":385,\"major\":410,\"minor\":350,\"angle\":110,\"score\":16,\"form\":\"arcuate_drainage\",\"evidence\":\"A smoothly curved valley wraps the east and southeast sides of a low area with an isolated central hill, and dissected hills close the west side.\",\"against\":\"The curve may be an ordinary river bend around a small residual hill, with no inward-facing scarp or closed rim, and the northern side is open.\"}]}"
+}

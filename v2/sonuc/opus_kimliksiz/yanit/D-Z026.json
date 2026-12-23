@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z026",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwnjgASs658wxjbNPQ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020364,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 624,
+  "output_tokens_details": {
+   "thinking_tokens": 437
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 865,
+    "y": 515,
+    "major": 310,
+    "minor": 230,
+    "angle": 110,
+    "score": 18,
+    "form": "partial_ring",
+    "evidence": "A horseshoe ridge with steep inner walls encloses a low, flat-floored basin open to the northwest, while the outer flanks have radial drainage typical of an old volcanic edifice.",
+    "against": "The basin is only about 3 to 5 km across and breached on one side, which fits an eroded or sector-collapsed summit crater of a single cone better than a true caldera."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":865,\"y\":515,\"major\":310,\"minor\":230,\"angle\":110,\"score\":18,\"form\":\"partial_ring\",\"evidence\":\"A horseshoe ridge with steep inner walls encloses a low, flat-floored basin open to the northwest, while the outer flanks have radial drainage typical of an old volcanic edifice.\",\"against\":\"The basin is only about 3 to 5 km across and breached on one side, which fits an eroded or sector-collapsed summit crater of a single cone better than a true caldera.\"}]}"
+}

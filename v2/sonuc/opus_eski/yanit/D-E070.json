@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E070",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM49cJJQ41fYwwxzE1",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023844,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 972,
+  "output_tokens_details": {
+   "thinking_tokens": 647
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 1083,
+    "y": 1258,
+    "major": 118,
+    "minor": 92,
+    "angle": 135,
+    "score": 64,
+    "form": "depression",
+    "evidence": "A smooth, sharply curved ridge with a steep inner wall encloses a flat-floored basin about 5-7 km wide on top of an isolated, gently flanked edifice within the rift-like lowland.",
+    "against": "The rim is clear mainly on the north and west, the size is near the 5 km limit, and northeast-trending faults could have shaped part of the basin."
+   },
+   {
+    "x": 125,
+    "y": 1435,
+    "major": 175,
+    "minor": 135,
+    "angle": 25,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "High ridges on the north and southeast of a large, radially dissected massif partly encircle an elevated interior that drains west through a single gorge.",
+    "against": "The interior is rugged and the ring incomplete, so headward erosion of a large stratovolcano could produce the same amphitheatre."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":1083,\"y\":1258,\"major\":118,\"minor\":92,\"angle\":135,\"score\":64,\"form\":\"depression\",\"evidence\":\"A smooth, sharply curved ridge with a steep inner wall encloses a flat-floored basin about 5-7 km wide on top of an isolated, gently flanked edifice within the rift-like lowland.\",\"against\":\"The rim is clear mainly on the north and west, the size is near the 5 km limit, and northeast-trending faults could have shaped part of the basin.\"},{\"x\":125,\"y\":1435,\"major\":175,\"minor\":135,\"angle\":25,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"High ridges on the north and southeast of a large, radially dissected massif partly encircle an elevated interior that drains west through a single gorge.\",\"against\":\"The interior is rugged and the ring incomplete, so headward erosion of a large stratovolcano could produce the same amphitheatre.\"}]}"
+}

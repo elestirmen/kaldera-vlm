@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E038",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoX3yWkbjKgvUGZeYr",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024074,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 995,
+  "output_tokens_details": {
+   "thinking_tokens": 526
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 1182,
+    "y": 1363,
+    "major": 130,
+    "minor": 95,
+    "angle": 15,
+    "score": 60,
+    "form": "depression",
+    "evidence": "A sharp arcuate, inward-facing scarp curves around the north and west of a flat-floored basin about 6-8 km wide, set in an isolated broad edifice with outer slopes and nearby volcanic cones.",
+    "against": "The rim is low and indistinct on the east and south-east, so it could be a breached or faulted volcanic high rather than a full collapse ring."
+   },
+   {
+    "x": 102,
+    "y": 895,
+    "major": 205,
+    "minor": 175,
+    "angle": 60,
+    "score": 38,
+    "form": "partial_ring",
+    "evidence": "A curved highland rim wraps the north, east and south-east of a dissected low interior about 12 km across, with a concentric bench along the eastern side.",
+    "against": "The western side is open and the interior is irregularly dissected, so an erosional embayment or folded resistant layers could produce the same curve."
+   },
+   {
+    "x": 1265,
+    "y": 950,
+    "major": 145,
+    "minor": 115,
+    "angle": 20,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "An isolated horseshoe of rugged hills encloses a low central area opening south, resembling an eroded volcanic rim.",
+    "against": "The ridges are strongly gullied with no clear inner scarp or flat floor, which fits an erosional amphitheatre in an old single volcano."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":1182,\"y\":1363,\"major\":130,\"minor\":95,\"angle\":15,\"score\":60,\"form\":\"depression\",\"evidence\":\"A sharp arcuate, inward-facing scarp curves around the north and west of a flat-floored basin about 6-8 km wide, set in an isolated broad edifice with outer slopes and nearby volcanic cones.\",\"against\":\"The rim is low and indistinct on the east and south-east, so it could be a breached or faulted volcanic high rather than a full collapse ring.\"},{\"x\":102,\"y\":895,\"major\":205,\"minor\":175,\"angle\":60,\"score\":38,\"form\":\"partial_ring\",\"evidence\":\"A curved highland rim wraps the north, east and south-east of a dissected low interior about 12 km across, with a concentric bench along the eastern side.\",\"against\":\"The western side is open and the interior is irregularly dissected, so an erosional embayment or folded resistant layers could produce the same curve.\"},{\"x\":1265,\"y\":950,\"major\":145,\"minor\":115,\"angle\":20,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"An isolated horseshoe of rugged hills encloses a low central area opening south, resembling an eroded volcanic rim.\",\"against\":\"The ridges are strongly gullied with no clear inner scarp or flat floor, which fits an erosional amphitheatre in an old single volcano.\"}]}"
+}

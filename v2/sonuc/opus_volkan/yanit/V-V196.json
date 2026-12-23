@@ -1,0 +1,143 @@
+{
+ "kol": "V",
+ "kod": "V196",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78j4K7v6zmMtBXyLLi",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024366,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 1051,
+  "output_tokens_details": {
+   "thinking_tokens": 222
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 310,
+    "y": 310,
+    "diameter": 420,
+    "type": "composite_volcano",
+    "score": 62,
+    "evidence": "Large radial edifice, summit pits, gentle flanks with radial drainage"
+   },
+   {
+    "x": 433,
+    "y": 400,
+    "diameter": 105,
+    "type": "scoria_cone",
+    "score": 77,
+    "evidence": "Isolated, smooth, steep circular cone on volcano flank"
+   },
+   {
+    "x": 290,
+    "y": 310,
+    "diameter": 110,
+    "type": "scoria_cone",
+    "score": 52,
+    "evidence": "Steep summit cone with small crater-like pit"
+   },
+   {
+    "x": 338,
+    "y": 302,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Steep summit mound adjoining main peak"
+   },
+   {
+    "x": 343,
+    "y": 357,
+    "diameter": 80,
+    "type": "scoria_cone",
+    "score": 50,
+    "evidence": "Distinct small steep mound on southern summit flank"
+   },
+   {
+    "x": 335,
+    "y": 407,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 50,
+    "evidence": "Rounded smooth mound on southern flank"
+   },
+   {
+    "x": 97,
+    "y": 307,
+    "diameter": 90,
+    "type": "scoria_cone",
+    "score": 60,
+    "evidence": "Isolated flank cone, apparently breached or gullied"
+   },
+   {
+    "x": 290,
+    "y": 248,
+    "diameter": 100,
+    "type": "scoria_cone",
+    "score": 38,
+    "evidence": "Steep northern summit mound, possibly breached eastward"
+   },
+   {
+    "x": 316,
+    "y": 180,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small gullied mound on northern flank"
+   },
+   {
+    "x": 990,
+    "y": 1070,
+    "diameter": 260,
+    "type": "composite_volcano",
+    "score": 42,
+    "evidence": "Isolated, deeply dissected massif with radial ridges and valleys"
+   },
+   {
+    "x": 997,
+    "y": 948,
+    "diameter": 120,
+    "type": "lava_dome",
+    "score": 32,
+    "evidence": "Steep rough mound adjoining northern side of massif"
+   },
+   {
+    "x": 235,
+    "y": 731,
+    "diameter": 28,
+    "type": "scoria_cone",
+    "score": 28,
+    "evidence": "Tiny isolated circular knob on smooth plateau"
+   },
+   {
+    "x": 493,
+    "y": 642,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 28,
+    "evidence": "Small isolated rounded mound on lava-like plain"
+   },
+   {
+    "x": 605,
+    "y": 988,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Low rounded mound on plateau near canyon rim"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":310,\"y\":310,\"diameter\":420,\"type\":\"composite_volcano\",\"score\":62,\"evidence\":\"Large radial edifice, summit pits, gentle flanks with radial drainage\"},{\"x\":433,\"y\":400,\"diameter\":105,\"type\":\"scoria_cone\",\"score\":77,\"evidence\":\"Isolated, smooth, steep circular cone on volcano flank\"},{\"x\":290,\"y\":310,\"diameter\":110,\"type\":\"scoria_cone\",\"score\":52,\"evidence\":\"Steep summit cone with small crater-like pit\"},{\"x\":338,\"y\":302,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Steep summit mound adjoining main peak\"},{\"x\":343,\"y\":357,\"diameter\":80,\"type\":\"scoria_cone\",\"score\":50,\"evidence\":\"Distinct small steep mound on southern summit flank\"},{\"x\":335,\"y\":407,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":50,\"evidence\":\"Rounded smooth mound on southern flank\"},{\"x\":97,\"y\":307,\"diameter\":90,\"type\":\"scoria_cone\",\"score\":60,\"evidence\":\"Isolated flank cone, apparently breached or gullied\"},{\"x\":290,\"y\":248,\"diameter\":100,\"type\":\"scoria_cone\",\"score\":38,\"evidence\":\"Steep northern summit mound, possibly breached eastward\"},{\"x\":316,\"y\":180,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small gullied mound on northern flank\"},{\"x\":990,\"y\":1070,\"diameter\":260,\"type\":\"composite_volcano\",\"score\":42,\"evidence\":\"Isolated, deeply dissected massif with radial ridges and valleys\"},{\"x\":997,\"y\":948,\"diameter\":120,\"type\":\"lava_dome\",\"score\":32,\"evidence\":\"Steep rough mound adjoining northern side of massif\"},{\"x\":235,\"y\":731,\"diameter\":28,\"type\":\"scoria_cone\",\"score\":28,\"evidence\":\"Tiny isolated circular knob on smooth plateau\"},{\"x\":493,\"y\":642,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":28,\"evidence\":\"Small isolated rounded mound on lava-like plain\"},{\"x\":605,\"y\":988,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Low rounded mound on plateau near canyon rim\"}]}"
+}

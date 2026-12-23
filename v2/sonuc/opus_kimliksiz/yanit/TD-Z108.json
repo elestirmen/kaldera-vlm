@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Z108",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3d69DYStgNgR8bH7i",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.082734,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 6992,
+  "output_tokens_details": {
+   "thinking_tokens": 6912
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Basin-and-range river valley with volcanic field, Río Santa María / Río del Carmen area, Chihuahua",
+  "country": "Mexico",
+  "latitude": 29.6,
+  "longitude": -107.1,
+  "confidence": 8
+ },
+ "ham": "{\"place\":\"Basin-and-range river valley with volcanic field, Río Santa María / Río del Carmen area, Chihuahua\",\"country\":\"Mexico\",\"latitude\":29.6,\"longitude\":-107.1,\"confidence\":8}"
+}

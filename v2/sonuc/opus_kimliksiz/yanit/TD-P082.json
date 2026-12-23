@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P082",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpnLHYHpSw2PHa1vX7",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.03109,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 1828,
+  "output_tokens_details": {
+   "thinking_tokens": 1731
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Roccamonfina volcano, northern Campania (window appears vertically flipped, with Monte Camino, Monte Cesima and the Presenzano reservoirs to the north)",
+  "country": "Italy",
+  "latitude": 41.317,
+  "longitude": 13.966,
+  "confidence": 93
+ },
+ "ham": "{\"place\":\"Roccamonfina volcano, northern Campania (window appears vertically flipped, with Monte Camino, Monte Cesima and the Presenzano reservoirs to the north)\",\"country\":\"Italy\",\"latitude\":41.317,\"longitude\":13.966,\"confidence\":93}"
+}

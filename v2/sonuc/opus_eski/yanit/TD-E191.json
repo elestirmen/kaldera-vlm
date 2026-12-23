@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "E191",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWuYVWLJKzopHeAxt",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.078864,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 6605,
+  "output_tokens_details": {
+   "thinking_tokens": 6536
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Amba Farit massif (Borena-Sayint highlands, South Wollo)",
+  "country": "Ethiopia",
+  "latitude": 10.88,
+  "longitude": 38.85,
+  "confidence": 42
+ },
+ "ham": "{\"place\":\"Amba Farit massif (Borena-Sayint highlands, South Wollo)\",\"country\":\"Ethiopia\",\"latitude\":10.88,\"longitude\":38.85,\"confidence\":42}"
+}

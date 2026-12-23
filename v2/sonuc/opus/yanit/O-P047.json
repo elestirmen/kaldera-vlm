@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "P047",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkQ8PnPxNujEPQRnm",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026128,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1200,
+  "output_tokens_details": {
+   "thinking_tokens": 742
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 575,
+    "y": 215,
+    "major": 330,
+    "minor": 240,
+    "angle": 10,
+    "score": 24,
+    "form": "dome_and_moat",
+    "evidence": "A dissected central highland is partly wrapped by a curved valley on its west side and by deep drainage along its south and east sides, suggesting an eroded dome with a moat.",
+    "against": "The encircling drainage is uneven and has no matching inward-facing outer scarp, so it may simply be erosion between neighbouring old volcanoes."
+   },
+   {
+    "x": 930,
+    "y": 410,
+    "major": 150,
+    "minor": 95,
+    "angle": 75,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "Steep facing walls enclose a north-opening summit hollow on the large cone, with a younger crater on its southeastern rim.",
+    "against": "The hollow is narrow, elongated and open downslope, which fits a flank collapse or erosional amphitheatre better than a caldera at least 5 km across."
+   },
+   {
+    "x": 705,
+    "y": 490,
+    "major": 200,
+    "minor": 190,
+    "angle": 80,
+    "score": 14,
+    "form": "arcuate_drainage",
+    "evidence": "Two high ridges face each other across a deep central valley on a dissected volcano, with curved scarps on the southeastern side.",
+    "against": "Radial drainage and a through-going linear valley indicate an eroded cone with slumped flanks, not a closed collapse ring."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":575,\"y\":215,\"major\":330,\"minor\":240,\"angle\":10,\"score\":24,\"form\":\"dome_and_moat\",\"evidence\":\"A dissected central highland is partly wrapped by a curved valley on its west side and by deep drainage along its south and east sides, suggesting an eroded dome with a moat.\",\"against\":\"The encircling drainage is uneven and has no matching inward-facing outer scarp, so it may simply be erosion between neighbouring old volcanoes.\"},{\"x\":930,\"y\":410,\"major\":150,\"minor\":95,\"angle\":75,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"Steep facing walls enclose a north-opening summit hollow on the large cone, with a younger crater on its southeastern rim.\",\"against\":\"The hollow is narrow, elongated and open downslope, which fits a flank collapse or erosional amphitheatre better than a caldera at least 5 km across.\"},{\"x\":705,\"y\":490,\"major\":200,\"minor\":190,\"angle\":80,\"score\":14,\"form\":\"arcuate_drainage\",\"evidence\":\"Two high ridges face each other across a deep central valley on a dissected volcano, with curved scarps on the southeastern side.\",\"against\":\"Radial drainage and a through-going linear valley indicate an eroded cone with slumped flanks, not a closed collapse ring.\"}]}"
+}

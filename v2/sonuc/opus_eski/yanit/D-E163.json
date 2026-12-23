@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E163",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1q9VVmLNKxxAuvKiu",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019624,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 550,
+  "output_tokens_details": {
+   "thinking_tokens": 361
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 32,
+  "candidates": [
+   {
+    "x": 590,
+    "y": 270,
+    "major": 580,
+    "minor": 470,
+    "angle": 20,
+    "score": 30,
+    "form": "partial_ring",
+    "evidence": "A low, dissected basin about 8 km wide holds isolated conical and knobby hills and is partly enclosed by a high massif to the west, low hills to the south and rugged ridges to the east.",
+    "against": "The basin drains openly to the northwest through a branching valley, the rim is irregular with no continuous inward-facing scarp, and headward erosion between ranges could explain the form."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":32,\"candidates\":[{\"x\":590,\"y\":270,\"major\":580,\"minor\":470,\"angle\":20,\"score\":30,\"form\":\"partial_ring\",\"evidence\":\"A low, dissected basin about 8 km wide holds isolated conical and knobby hills and is partly enclosed by a high massif to the west, low hills to the south and rugged ridges to the east.\",\"against\":\"The basin drains openly to the northwest through a branching valley, the rim is irregular with no continuous inward-facing scarp, and headward erosion between ranges could explain the form.\"}]}"
+}

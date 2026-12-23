@@ -1,0 +1,34 @@
+{
+ "kol": "TA",
+ "kod": "P127",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXew6F1QHNdEGMh52j1",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019874,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 706,
+  "output_tokens_details": {
+   "thinking_tokens": 619
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Lake Towada caldera and Hakkoda Mountains, northern Tohoku (Aomori/Akita); image appears mirrored east-west",
+  "country": "Japan",
+  "latitude": 40.44,
+  "longitude": 140.82,
+  "confidence": 95
+ },
+ "ham": "{\"place\":\"Lake Towada caldera and Hakkoda Mountains, northern Tohoku (Aomori/Akita); image appears mirrored east-west\",\"country\":\"Japan\",\"latitude\":40.44,\"longitude\":140.82,\"confidence\":95}"
+}

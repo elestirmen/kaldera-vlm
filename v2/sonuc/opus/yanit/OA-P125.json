@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P125",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2TSVVHoWHHLFFqmG",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024328,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1020,
+  "output_tokens_details": {
+   "thinking_tokens": 703
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 84,
+  "candidates": [
+   {
+    "x": 797,
+    "y": 712,
+    "major": 410,
+    "minor": 300,
+    "angle": 5,
+    "score": 84,
+    "form": "partial_ring",
+    "evidence": "A flat-floored basin about 16 km wide is bounded by a steep, curving inward-facing scarp on the north and east, with a young multi-cone volcanic field built across its southern side.",
+    "against": "The southern and western margins are buried or open, and the fairly straight north and east walls could partly be fault-controlled."
+   },
+   {
+    "x": 430,
+    "y": 765,
+    "major": 350,
+    "minor": 290,
+    "angle": 0,
+    "score": 35,
+    "form": "partial_ring",
+    "evidence": "A low, smooth-floored embayment beside the volcanic field is partly enclosed by curving mountain fronts to the north and west, with drainage converging on its floor.",
+    "against": "The rim is dissected and discontinuous, the south side is open, and the low could be an ordinary erosional or volcano-dammed basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":84,\"candidates\":[{\"x\":797,\"y\":712,\"major\":410,\"minor\":300,\"angle\":5,\"score\":84,\"form\":\"partial_ring\",\"evidence\":\"A flat-floored basin about 16 km wide is bounded by a steep, curving inward-facing scarp on the north and east, with a young multi-cone volcanic field built across its southern side.\",\"against\":\"The southern and western margins are buried or open, and the fairly straight north and east walls could partly be fault-controlled.\"},{\"x\":430,\"y\":765,\"major\":350,\"minor\":290,\"angle\":0,\"score\":35,\"form\":\"partial_ring\",\"evidence\":\"A low, smooth-floored embayment beside the volcanic field is partly enclosed by curving mountain fronts to the north and west, with drainage converging on its floor.\",\"against\":\"The rim is dissected and discontinuous, the south side is open, and the low could be an ordinary erosional or volcano-dammed basin.\"}]}"
+}

@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E166",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZ3eTmzJE3vTQUtX5",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018388,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 426,
+  "output_tokens_details": {
+   "thinking_tokens": 259
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 12,
+  "candidates": [
+   {
+    "x": 325,
+    "y": 960,
+    "major": 410,
+    "minor": 300,
+    "angle": 15,
+    "score": 10,
+    "form": "arcuate_drainage",
+    "evidence": "A compact, roughly equant dissected massif is nearly encircled by valleys that curve around its north, east and south sides.",
+    "against": "The bounding valleys are straight-sided glacial troughs continuing into a regional fracture-controlled network, with no inward-facing scarp, rim or distinct fill."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":12,\"candidates\":[{\"x\":325,\"y\":960,\"major\":410,\"minor\":300,\"angle\":15,\"score\":10,\"form\":\"arcuate_drainage\",\"evidence\":\"A compact, roughly equant dissected massif is nearly encircled by valleys that curve around its north, east and south sides.\",\"against\":\"The bounding valleys are straight-sided glacial troughs continuing into a regional fracture-controlled network, with no inward-facing scarp, rim or distinct fill.\"}]}"
+}

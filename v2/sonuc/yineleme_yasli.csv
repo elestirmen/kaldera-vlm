@@ -1,0 +1,36 @@
+ad,lat,lon,Dmax,Dmin,ma,liste,karar,gerekce,kaynak
+La Pacana,-23.2197,-67.4661,60,35,4.0,CCDB,al,merkez ansiklopedi maddesinden (CCDB 5 km farklı); çap gravite çalışmasından,https://en.wikipedia.org/wiki/La_Pacana ; https://ui.adsabs.harvard.edu/abs/2010AGUFM.V13C2366D
+Vilama,-22.4,-66.95,37.5,16.5,8.45,CCDB,al,merkez ve çap makale özetinde basılı,https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/523289
+Negra Muerta,-24.4583,-66.2083,12,7,7.6,CCDB,al,CCDB koordinatı kaba; merkez maddeden,https://en.wikipedia.org/wiki/Negra_Muerta_volcanic_complex
+Aguas Calientes,-24.25,-66.5,19,14,10.3,CCDB,al,iki kaynak aynı merkez; çap 2010 makalesinden,https://en.wikipedia.org/wiki/Aguas_Calientes_caldera ; https://ri.conicet.gov.ar/handle/11336/52025
+Monroe Peak,38.4833,-112.0583,20,16,23,CCDB,al,CCDB ile 2 km içinde uyumlu,https://en.wikipedia.org/wiki/Marysvale_volcanic_field
+Bursum,33.5,-108.5,40,30,28.0,CCDB,al,CCDB 15 km batıda ve kaba; madde tablosu alındı (0.1 derece),https://en.wikipedia.org/wiki/Mogollon-Datil_volcanic_field
+Mount Withington,33.8,-107.5,19.8,19.8,27.4,CCDB,al,kaynaklar San Mateo Dağları'nın kuzey yarısı diyor; çap CCDB,https://en.wikipedia.org/wiki/Mogollon-Datil_volcanic_field ; https://nmgs.nmt.edu/meeting/abstracts/view.cfm?aid=2391
+Socorro,34.0,-107.1,24,24,31.9,CCDB,al,CCDB 9 km doğuda ve kaba; madde tablosu alındı (0.1 derece),https://en.wikipedia.org/wiki/Mogollon-Datil_volcanic_field ; https://geoinfo.nmt.edu/staff/chamberlin/abstracts/abs_waning_soc_caldera.html
+Emory,33.0,-107.75,55,25,34.9,CCDB,al,adını aldığı Emory Geçidi ile uyumlu; CCDB 23 km doğuda ve kaba,https://en.wikipedia.org/wiki/Mogollon-Datil_volcanic_field ; https://nmgs.nmt.edu/publications/guidebooks/details.cfml?ID=117951
+San Juan,37.886,-107.537,23,23,28.5,CCDB,al,CCDB koordinatı ayrıntılı; madde tablosuyla 8 km içinde,https://en.wikipedia.org/wiki/San_Juan_volcanic_field
+Uwaigusa,37.509,139.607,9.2,9.2,4.1,CCDB,al,CCDB koordinatı ayrıntılı; gravite çalışması Numazawa'nın kuzeybatısı diyor,https://www2.jpgu.org/meeting/2004/pdf/d005/d005-004_e.pdf
+Hannegan,48.8733,-121.5092,8,3.5,3.72,CCDB,alma,kullanılmış Kulshan'a 15 km uzakta (CCDB koordinatı da 130 km hatalı),https://en.wikipedia.org/wiki/Hannegan_caldera
+Wheelwright,-26.75,-68.625,22,11,4.5,CCDB,al,CCDB ile 6 km içinde uyumlu,https://en.wikipedia.org/wiki/Wheelwright_caldera
+Coranzuli,-23.0,-66.25,16,12,6.6,ek,al,merkez makale özetinde basılı,https://ui.adsabs.harvard.edu/abs/2019JVGR..374....1S ; https://en.wikipedia.org/wiki/Coranzul%C3%AD_(caldera)
+Little Walker,38.3235,-119.4224,18,18,9.5,ek,al,USGS konum tarifiyle uyumlu,https://en.wikipedia.org/wiki/Little_Walker_Caldera ; https://usgs.gov/observatories/calvo/news/californias-calderas
+Los Colorados,-26.09,-68.32,30,30,9.8,ek,al,yaş ve çap AGU özetinde,https://en.wikipedia.org/wiki/Los_Colorados_(caldera) ; https://agu.confex.com/agu/fm14/webprogram/Paper29091.html
+Carrizalillo,-27.583,-69.867,60,30,60,ek,al,çap 2025 çalışmasında; derin aşınmış,https://en.wikipedia.org/wiki/Carrizalillo_(caldera) ; https://docta.ucm.es/entities/publication/4e6c8839-7083-4676-a9e1-7dd557f1c425
+Crooked River,44.3,-120.9,41,27,29.5,ek,al,çeper tarifi (Smith Rock - Prineville) merkezle uyumlu,https://en.wikipedia.org/wiki/Crooked_River_caldera ; https://gsa.confex.com/gsa/2007CD/webprogram/Paper120471.html
+Bennett Lake,60.0247,-135.3259,30,19,50,ek,al,GSC Bulletin 227'deki konum tarifiyle uyumlu,https://en.wikipedia.org/wiki/Bennett_Lake_Volcanic_Complex ; https://open.yukon.ca/information/the-bennett-lake-cauldron-subsidence-complex-british-columbia-and-yukon-territory
+Laguna Amarga,-27.5425,-68.3642,33,33,4,ek,alma,koordinat bağlı olduğu Wheelwright'tan 90 km uzakta,https://en.wikipedia.org/wiki/Laguna_Amarga
+Salar Grande,-26.0,-68.667,50,25,10,ek,alma,ikinci kaynakta kaldera olarak bulunamadı,https://en.wikipedia.org/wiki/Salar_Grande_(caldera)
+Organ,32.5,-106.5,16,16,36.2,CCDB,alma,iki kaynak merkezde 23 km ayrılıyor,https://en.wikipedia.org/wiki/Mogollon-Datil_volcanic_field
+Silent Canyon,37.395,-116.39,17.9,17.9,13.3,CCDB,alma,yüzeyde örtülü ve merkezi doğrulanamadı,https://pubs.usgs.gov/publication/ofr99555
+Mule Creek,33.83,-109.0,10,10,26.9,CCDB,alma,kaynaklar kaldera değil bacalar tarif ediyor,https://geoinfo.nmt.edu/publications/periodicals/nmg/26/n4/nmg_v26_n4_p111.pdf
+Mogollon,33.5,-108.5,15,15,34,CCDB,alma,Bursum'un içinde ve merkezi çelişkili,https://en.wikipedia.org/wiki/Mogollon-Datil_volcanic_field
+Clisbako,52.717,-124.067,60,60,45,ek,alma,çapı pencereye sığmıyor,https://en.wikipedia.org/wiki/Clisbako_Caldera_Complex
+Franklin Glacier,51.333,-125.4,20,6,3,ek,alma,kaldera olduğu tartışmalı,https://en.wikipedia.org/wiki/Franklin_Glacier_Complex
+Vicuna Pampa,-26.833,-67.0,14,14,25,CCDB,alma,aşınma çukuru sayılıyor,https://en.wikipedia.org/wiki/Vicu%C3%B1a_Pampa
+Porco,-19.833,-66.0,5,3,12,ek,alma,5 km'den küçük,https://en.wikipedia.org/wiki/Porco_(caldera)
+Mahogany Mountain,43.235,-117.2559,30,25,15.5,ek,alma,koordinat dağın kendisi; yapı tartışmalı,https://en.wikipedia.org/wiki/Mahogany_Mountain
+Infiernito,30.004,-104.3676,12,12,37,ek,alma,kullanılmış Chinati'ye 30 km'den yakın,https://en.wikipedia.org/wiki/Infernito_Caldera
+La Garita,37.7564,-106.9342,75,35,28,CCDB,alma,kullanılmış South River'a 30 km'den yakın,https://en.wikipedia.org/wiki/La_Garita_Caldera
+Creede,37.76,-106.94,22.4,22.4,26.9,CCDB,alma,kullanılmış South River'a 30 km'den yakın,https://en.wikipedia.org/wiki/San_Juan_volcanic_field
+Kumano,33.75,135.92,41,23,14,CCDB,alma,merkez saptanamadı,https://www2.jpgu.org/meeting/2004/pdf/g017/g017-010_e.pdf
+Blue Creek,44.0,-112.5,32.4,32.4,6,CCDB,alma,gömülü ve merkezi doğrulanamadı,https://www.usgs.gov/media/images/southern-tip-lemhi-range-eastern-snake-river-plain-showing-wall-blue-creek-caldera

@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z002",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMw6W29C2q2QU6phrg",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023488,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 936,
+  "output_tokens_details": {
+   "thinking_tokens": 742
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 735,
+    "y": 572,
+    "major": 380,
+    "minor": 235,
+    "angle": 8,
+    "score": 65,
+    "form": "partial_ring",
+    "evidence": "A low basin sits below the steep, arcuate south-facing scarp of the high massif and a western ridge at about (570,600), with drainage fanning outward to the west and south and a cluster of domes and small craters inside and along its margin.",
+    "against": "The eastern and southeastern rim is low and poorly defined, and the basin could be a fault-bounded or erosional low between separate volcanic edifices."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":735,\"y\":572,\"major\":380,\"minor\":235,\"angle\":8,\"score\":65,\"form\":\"partial_ring\",\"evidence\":\"A low basin sits below the steep, arcuate south-facing scarp of the high massif and a western ridge at about (570,600), with drainage fanning outward to the west and south and a cluster of domes and small craters inside and along its margin.\",\"against\":\"The eastern and southeastern rim is low and poorly defined, and the basin could be a fault-bounded or erosional low between separate volcanic edifices.\"}]}"
+}

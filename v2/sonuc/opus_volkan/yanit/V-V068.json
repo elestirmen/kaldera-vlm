@@ -1,0 +1,183 @@
+{
+ "kol": "V",
+ "kod": "V068",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6suuWZ5a8kxmqGxSnP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.029966,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 1611,
+  "output_tokens_details": {
+   "thinking_tokens": 477
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 310,
+    "y": 116,
+    "diameter": 98,
+    "type": "maar",
+    "score": 90,
+    "evidence": "Circular crater with low raised rim surrounding central mound"
+   },
+   {
+    "x": 314,
+    "y": 106,
+    "diameter": 60,
+    "type": "lava_dome",
+    "score": 85,
+    "evidence": "Steep rough-topped mound nested centrally within circular crater"
+   },
+   {
+    "x": 98,
+    "y": 293,
+    "diameter": 128,
+    "type": "lava_dome",
+    "score": 88,
+    "evidence": "Isolated steep bulbous mound with rough, lobate summit surface"
+   },
+   {
+    "x": 228,
+    "y": 244,
+    "diameter": 46,
+    "type": "maar",
+    "score": 66,
+    "evidence": "Shallow circular flat-floored crater, scalloped rim, overlaps neighbours"
+   },
+   {
+    "x": 170,
+    "y": 242,
+    "diameter": 65,
+    "type": "maar",
+    "score": 58,
+    "evidence": "Shallow rounded depression in overlapping crater cluster beside dome"
+   },
+   {
+    "x": 197,
+    "y": 290,
+    "diameter": 50,
+    "type": "maar",
+    "score": 56,
+    "evidence": "Rounded shallow crater lobe with low southern rim"
+   },
+   {
+    "x": 426,
+    "y": 32,
+    "diameter": 60,
+    "type": "maar",
+    "score": 45,
+    "evidence": "Rounded shallow closed depression cut into plain"
+   },
+   {
+    "x": 652,
+    "y": 386,
+    "diameter": 145,
+    "type": "lava_dome",
+    "score": 88,
+    "evidence": "Steep-sided mound with rough, ridged, lobate surface"
+   },
+   {
+    "x": 680,
+    "y": 290,
+    "diameter": 180,
+    "type": "maar",
+    "score": 42,
+    "evidence": "Arcuate gullied rim partly enclosing basin north of dome"
+   },
+   {
+    "x": 582,
+    "y": 467,
+    "diameter": 68,
+    "type": "maar",
+    "score": 45,
+    "evidence": "Small rounded crater with raised rim beside dome"
+   },
+   {
+    "x": 765,
+    "y": 351,
+    "diameter": 36,
+    "type": "maar",
+    "score": 25,
+    "evidence": "Small circular shallow depression on dome complex flank"
+   },
+   {
+    "x": 910,
+    "y": 365,
+    "diameter": 180,
+    "type": "maar",
+    "score": 68,
+    "evidence": "Broad arcuate gullied tuff-ring rim enclosing low floor"
+   },
+   {
+    "x": 942,
+    "y": 414,
+    "diameter": 120,
+    "type": "scoria_cone",
+    "score": 82,
+    "evidence": "Steep smooth cone with distinct circular summit crater"
+   },
+   {
+    "x": 1093,
+    "y": 525,
+    "diameter": 125,
+    "type": "lava_dome",
+    "score": 80,
+    "evidence": "Isolated steep mound with rough, irregular lobate summit"
+   },
+   {
+    "x": 1122,
+    "y": 465,
+    "diameter": 105,
+    "type": "lava_dome",
+    "score": 42,
+    "evidence": "Adjoining rounded mound with possible summit crater, gullied flanks"
+   },
+   {
+    "x": 416,
+    "y": 650,
+    "diameter": 46,
+    "type": "lava_dome",
+    "score": 50,
+    "evidence": "Small isolated rounded steep mound on smooth plain"
+   },
+   {
+    "x": 108,
+    "y": 1000,
+    "diameter": 215,
+    "type": "lava_dome",
+    "score": 50,
+    "evidence": "Large steep isolated massif with radial gullies, debris apron"
+   },
+   {
+    "x": 190,
+    "y": 830,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 28,
+    "evidence": "Steep dissected mound cluster adjoining larger massif"
+   },
+   {
+    "x": 1028,
+    "y": 1124,
+    "diameter": 60,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Small isolated steep mound, possibly erosional remnant"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":310,\"y\":116,\"diameter\":98,\"type\":\"maar\",\"score\":90,\"evidence\":\"Circular crater with low raised rim surrounding central mound\"},{\"x\":314,\"y\":106,\"diameter\":60,\"type\":\"lava_dome\",\"score\":85,\"evidence\":\"Steep rough-topped mound nested centrally within circular crater\"},{\"x\":98,\"y\":293,\"diameter\":128,\"type\":\"lava_dome\",\"score\":88,\"evidence\":\"Isolated steep bulbous mound with rough, lobate summit surface\"},{\"x\":228,\"y\":244,\"diameter\":46,\"type\":\"maar\",\"score\":66,\"evidence\":\"Shallow circular flat-floored crater, scalloped rim, overlaps neighbours\"},{\"x\":170,\"y\":242,\"diameter\":65,\"type\":\"maar\",\"score\":58,\"evidence\":\"Shallow rounded depression in overlapping crater cluster beside dome\"},{\"x\":197,\"y\":290,\"diameter\":50,\"type\":\"maar\",\"score\":56,\"evidence\":\"Rounded shallow crater lobe with low southern rim\"},{\"x\":426,\"y\":32,\"diameter\":60,\"type\":\"maar\",\"score\":45,\"evidence\":\"Rounded shallow closed depression cut into plain\"},{\"x\":652,\"y\":386,\"diameter\":145,\"type\":\"lava_dome\",\"score\":88,\"evidence\":\"Steep-sided mound with rough, ridged, lobate surface\"},{\"x\":680,\"y\":290,\"diameter\":180,\"type\":\"maar\",\"score\":42,\"evidence\":\"Arcuate gullied rim partly enclosing basin north of dome\"},{\"x\":582,\"y\":467,\"diameter\":68,\"type\":\"maar\",\"score\":45,\"evidence\":\"Small rounded crater with raised rim beside dome\"},{\"x\":765,\"y\":351,\"diameter\":36,\"type\":\"maar\",\"score\":25,\"evidence\":\"Small circular shallow depression on dome complex flank\"},{\"x\":910,\"y\":365,\"diameter\":180,\"type\":\"maar\",\"score\":68,\"evidence\":\"Broad arcuate gullied tuff-ring rim enclosing low floor\"},{\"x\":942,\"y\":414,\"diameter\":120,\"type\":\"scoria_cone\",\"score\":82,\"evidence\":\"Steep smooth cone with distinct circular summit crater\"},{\"x\":1093,\"y\":525,\"diameter\":125,\"type\":\"lava_dome\",\"score\":80,\"evidence\":\"Isolated steep mound with rough, irregular lobate summit\"},{\"x\":1122,\"y\":465,\"diameter\":105,\"type\":\"lava_dome\",\"score\":42,\"evidence\":\"Adjoining rounded mound with possible summit crater, gullied flanks\"},{\"x\":416,\"y\":650,\"diameter\":46,\"type\":\"lava_dome\",\"score\":50,\"evidence\":\"Small isolated rounded steep mound on smooth plain\"},{\"x\":108,\"y\":1000,\"diameter\":215,\"type\":\"lava_dome\",\"score\":50,\"evidence\":\"Large steep isolated massif with radial gullies, debris apron\"},{\"x\":190,\"y\":830,\"diameter\":150,\"type\":\"lava_dome\",\"score\":28,\"evidence\":\"Steep dissected mound cluster adjoining larger massif\"},{\"x\":1028,\"y\":1124,\"diameter\":60,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Small isolated steep mound, possibly erosional remnant\"}]}"
+}

@@ -1,0 +1,34 @@
+{
+ "kol": "TC",
+ "kod": "P019",
+ "parti": "msgbatch_01UGGkWCv1tvmX9oyGAexuXv",
+ "ileti": "msg_011CiGZZuMf7Ah2NjAazn5Gm",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.017074,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 426,
+  "output_tokens_details": {
+   "thinking_tokens": 314
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Andean foothills west of Callaqui volcano and the upper Biobío River (Ralco/Pangue reservoirs), with Tolhuaca volcano at the southern edge, Biobío–Araucanía regions",
+  "country": "Chile",
+  "latitude": -38.04,
+  "longitude": -71.73,
+  "confidence": 96
+ },
+ "ham": "{\"place\":\"Andean foothills west of Callaqui volcano and the upper Biobío River (Ralco/Pangue reservoirs), with Tolhuaca volcano at the southern edge, Biobío–Araucanía regions\",\"country\":\"Chile\",\"latitude\":-38.04,\"longitude\":-71.73,\"confidence\":96}"
+}

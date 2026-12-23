@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Z020",
+ "parti": "msgbatch_019GgxdyfWAzV1yPFwXKVgiw",
+ "ileti": "msg_011CiGZn2MRhYA8afL1U6h1S",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.09644,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 8363,
+  "output_tokens_details": {
+   "thinking_tokens": 8283
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Volcanic rift basin and faulted plateau, possibly the northern Main Ethiopian Rift near Awash",
+  "country": "Ethiopia",
+  "latitude": 9.1,
+  "longitude": 40.1,
+  "confidence": 3
+ },
+ "ham": "{\"place\":\"Volcanic rift basin and faulted plateau, possibly the northern Main Ethiopian Rift near Awash\",\"country\":\"Ethiopia\",\"latitude\":9.1,\"longitude\":40.1,\"confidence\":3}"
+}

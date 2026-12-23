@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E175",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1qT6Nbr62BZVSdcjn",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021738,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 761,
+  "output_tokens_details": {
+   "thinking_tokens": 573
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 624,
+    "y": 943,
+    "major": 170,
+    "minor": 140,
+    "angle": 25,
+    "score": 40,
+    "form": "partial_ring",
+    "evidence": "An isolated, steep, subcircular massif about 10 km across has high rims on its west, north and east sides around a deeply cut interior basin that drains through a narrow breach to the south.",
+    "against": "The interior hollow is small and irregular and could be erosional headwater excavation of a resistant pluton or volcanic pile, with no clear moat or continuous inward-facing scarp."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":624,\"y\":943,\"major\":170,\"minor\":140,\"angle\":25,\"score\":40,\"form\":\"partial_ring\",\"evidence\":\"An isolated, steep, subcircular massif about 10 km across has high rims on its west, north and east sides around a deeply cut interior basin that drains through a narrow breach to the south.\",\"against\":\"The interior hollow is small and irregular and could be erosional headwater excavation of a resistant pluton or volcanic pile, with no clear moat or continuous inward-facing scarp.\"}]}"
+}

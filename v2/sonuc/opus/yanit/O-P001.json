@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P001",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN3v47ihdptama2Frf",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022878,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 875,
+  "output_tokens_details": {
+   "thinking_tokens": 539
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 72,
+  "candidates": [
+   {
+    "x": 475,
+    "y": 198,
+    "major": 320,
+    "minor": 255,
+    "angle": 20,
+    "score": 70,
+    "form": "dome_and_moat",
+    "evidence": "A steep central massif with an inner arcuate ridge sits in a low annular moat, bounded by a curved scarp on the north-east, east and south and drained by streams breaching the southern rim.",
+    "against": "The western rim is poorly defined and merges with neighbouring hills, and the eastern scarp is fairly straight, so a large cone beside fault scarps is possible."
+   },
+   {
+    "x": 1268,
+    "y": 436,
+    "major": 270,
+    "minor": 205,
+    "angle": 20,
+    "score": 42,
+    "form": "depression",
+    "evidence": "A steep-walled, flat-floored basin about 10 km wide is cut into the high plateau edge, with scarps on three sides and isolated dome-like hills on its floor.",
+    "against": "It opens southward and has angular walls, so it could be an erosional or landslide amphitheatre or a fault-bounded embayment."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":72,\"candidates\":[{\"x\":475,\"y\":198,\"major\":320,\"minor\":255,\"angle\":20,\"score\":70,\"form\":\"dome_and_moat\",\"evidence\":\"A steep central massif with an inner arcuate ridge sits in a low annular moat, bounded by a curved scarp on the north-east, east and south and drained by streams breaching the southern rim.\",\"against\":\"The western rim is poorly defined and merges with neighbouring hills, and the eastern scarp is fairly straight, so a large cone beside fault scarps is possible.\"},{\"x\":1268,\"y\":436,\"major\":270,\"minor\":205,\"angle\":20,\"score\":42,\"form\":\"depression\",\"evidence\":\"A steep-walled, flat-floored basin about 10 km wide is cut into the high plateau edge, with scarps on three sides and isolated dome-like hills on its floor.\",\"against\":\"It opens southward and has angular walls, so it could be an erosional or landslide amphitheatre or a fault-bounded embayment.\"}]}"
+}

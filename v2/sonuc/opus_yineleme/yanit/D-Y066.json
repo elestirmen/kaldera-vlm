@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y066",
+ "parti": "msgbatch_01Em7cUTqxhhB19EJDZE5m2F",
+ "ileti": "msg_011CiGhc6RA5r53XAi1uirGv",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.030124,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1600,
+  "output_tokens_details": {
+   "thinking_tokens": 1252
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 900,
+    "y": 900,
+    "major": 860,
+    "minor": 740,
+    "angle": 25,
+    "score": 36,
+    "form": "partial_ring",
+    "evidence": "A steep inward-facing scarp on the west, backed by a long outward-sloping dissected apron, and southern and eastern hills partly enclose a low area with young cones, domes and rough lava flows, drained through narrow southwest gorges.",
+    "against": "The western scarp is straight to convex toward the basin rather than concave, the northern margin is unclear, and overlapping cones with a fault-controlled valley could produce the same pattern."
+   },
+   {
+    "x": 1110,
+    "y": 1400,
+    "major": 350,
+    "minor": 320,
+    "angle": 70,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "A horseshoe of high ridges on the north and east encloses a low basin floor with inward-converging drainage, about 5 km across.",
+    "against": "Deeply branched headwalls and an open southern side fit an erosional amphitheatre cut into an old volcano, and the size is marginal."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":900,\"y\":900,\"major\":860,\"minor\":740,\"angle\":25,\"score\":36,\"form\":\"partial_ring\",\"evidence\":\"A steep inward-facing scarp on the west, backed by a long outward-sloping dissected apron, and southern and eastern hills partly enclose a low area with young cones, domes and rough lava flows, drained through narrow southwest gorges.\",\"against\":\"The western scarp is straight to convex toward the basin rather than concave, the northern margin is unclear, and overlapping cones with a fault-controlled valley could produce the same pattern.\"},{\"x\":1110,\"y\":1400,\"major\":350,\"minor\":320,\"angle\":70,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"A horseshoe of high ridges on the north and east encloses a low basin floor with inward-converging drainage, about 5 km across.\",\"against\":\"Deeply branched headwalls and an open southern side fit an erosional amphitheatre cut into an old volcano, and the size is marginal.\"}]}"
+}

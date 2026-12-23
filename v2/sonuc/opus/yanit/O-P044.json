@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P044",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN3wnsGfcLUVyrKnFa",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021678,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 755,
+  "output_tokens_details": {
+   "thinking_tokens": 578
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 18,
+  "candidates": [
+   {
+    "x": 1325,
+    "y": 300,
+    "major": 370,
+    "minor": 320,
+    "angle": 75,
+    "score": 17,
+    "form": "depression",
+    "evidence": "A roughly oval, finely dissected basin about 13 km across is enclosed by high arcuate ridges to the north, east and west, with converging inner drainage.",
+    "against": "The subdued, finely dissected floor and the high rim resemble a deeply weathered pluton inside resistant contact rocks, with no outer volcanic flanks or central dome."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":18,\"candidates\":[{\"x\":1325,\"y\":300,\"major\":370,\"minor\":320,\"angle\":75,\"score\":17,\"form\":\"depression\",\"evidence\":\"A roughly oval, finely dissected basin about 13 km across is enclosed by high arcuate ridges to the north, east and west, with converging inner drainage.\",\"against\":\"The subdued, finely dissected floor and the high rim resemble a deeply weathered pluton inside resistant contact rocks, with no outer volcanic flanks or central dome.\"}]}"
+}

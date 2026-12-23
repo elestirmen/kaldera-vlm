@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E225",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGYd6tQzwqnxYdGVnE",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023778,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 965,
+  "output_tokens_details": {
+   "thinking_tokens": 751
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 57,
+  "candidates": [
+   {
+    "x": 1225,
+    "y": 1085,
+    "major": 650,
+    "minor": 430,
+    "angle": 135,
+    "score": 56,
+    "form": "partial_ring",
+    "evidence": "A curving ridge with steep scarps facing east and southeast and long, gently dissected outer slopes encloses a broad, low, hummocky floor, with an isolated ridge massif in the south that could be a resurgent or post-collapse centre.",
+    "against": "The rim is scalloped and irregular, the eastern and southern margins are poorly defined, and the basin could instead be volcano flank collapse or a valley dammed between separate volcanic edifices."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":57,\"candidates\":[{\"x\":1225,\"y\":1085,\"major\":650,\"minor\":430,\"angle\":135,\"score\":56,\"form\":\"partial_ring\",\"evidence\":\"A curving ridge with steep scarps facing east and southeast and long, gently dissected outer slopes encloses a broad, low, hummocky floor, with an isolated ridge massif in the south that could be a resurgent or post-collapse centre.\",\"against\":\"The rim is scalloped and irregular, the eastern and southern margins are poorly defined, and the basin could instead be volcano flank collapse or a valley dammed between separate volcanic edifices.\"}]}"
+}

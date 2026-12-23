@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P099",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3oN9GhoFVoAp9TJy",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021918,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 779,
+  "output_tokens_details": {
+   "thinking_tokens": 451
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 90,
+  "candidates": [
+   {
+    "x": 1160,
+    "y": 798,
+    "major": 312,
+    "minor": 258,
+    "angle": 25,
+    "score": 91,
+    "form": "dome_and_moat",
+    "evidence": "A radially dissected central upland near (1130,770) is encircled by a low annular valley and a flat eastern basin floor, bounded by steep arcuate walls to the east and south and drained by a single gorge at the southwest.",
+    "against": "The western rim is low and subdued, and the straight eastern range front could partly reflect faulting rather than collapse."
+   },
+   {
+    "x": 1030,
+    "y": 1042,
+    "major": 190,
+    "minor": 135,
+    "angle": 5,
+    "score": 42,
+    "form": "dome_and_moat",
+    "evidence": "A small isolated hill cluster near (1035,1045) sits inside a low basin, with the main river bending in an arc around its northern and eastern sides.",
+    "against": "The basin is small, open to the west and lacks a continuous rim, so it could be a river-widened valley around a single volcanic dome."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":90,\"candidates\":[{\"x\":1160,\"y\":798,\"major\":312,\"minor\":258,\"angle\":25,\"score\":91,\"form\":\"dome_and_moat\",\"evidence\":\"A radially dissected central upland near (1130,770) is encircled by a low annular valley and a flat eastern basin floor, bounded by steep arcuate walls to the east and south and drained by a single gorge at the southwest.\",\"against\":\"The western rim is low and subdued, and the straight eastern range front could partly reflect faulting rather than collapse.\"},{\"x\":1030,\"y\":1042,\"major\":190,\"minor\":135,\"angle\":5,\"score\":42,\"form\":\"dome_and_moat\",\"evidence\":\"A small isolated hill cluster near (1035,1045) sits inside a low basin, with the main river bending in an arc around its northern and eastern sides.\",\"against\":\"The basin is small, open to the west and lacks a continuous rim, so it could be a river-widened valley around a single volcanic dome.\"}]}"
+}

@@ -1,0 +1,71 @@
+{
+ "kol": "V",
+ "kod": "V002",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6surHgnpMe5mfe6vWT",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020866,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 701,
+  "output_tokens_details": {
+   "thinking_tokens": 376
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1270,
+    "y": 20,
+    "diameter": 1350,
+    "type": "composite_volcano",
+    "score": 77,
+    "evidence": "High flank, radial gullies, thick leveed lava flows; summit cropped"
+   },
+   {
+    "x": 650,
+    "y": 730,
+    "diameter": 860,
+    "type": "composite_volcano",
+    "score": 72,
+    "evidence": "Eroded broad cone, radial valleys, large central breached crater"
+   },
+   {
+    "x": 825,
+    "y": 670,
+    "diameter": 345,
+    "type": "caldera",
+    "score": 50,
+    "evidence": "Steep arcuate inward scarp, 3 km wide, breached east"
+   },
+   {
+    "x": 990,
+    "y": 682,
+    "diameter": 58,
+    "type": "lava_dome",
+    "score": 22,
+    "evidence": "Small isolated steep mound on smooth volcanic apron"
+   },
+   {
+    "x": 835,
+    "y": 840,
+    "diameter": 190,
+    "type": "lava_dome",
+    "score": 20,
+    "evidence": "Steep bulbous hill at southern crater margin, possibly rim remnant"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1270,\"y\":20,\"diameter\":1350,\"type\":\"composite_volcano\",\"score\":77,\"evidence\":\"High flank, radial gullies, thick leveed lava flows; summit cropped\"},{\"x\":650,\"y\":730,\"diameter\":860,\"type\":\"composite_volcano\",\"score\":72,\"evidence\":\"Eroded broad cone, radial valleys, large central breached crater\"},{\"x\":825,\"y\":670,\"diameter\":345,\"type\":\"caldera\",\"score\":50,\"evidence\":\"Steep arcuate inward scarp, 3 km wide, breached east\"},{\"x\":990,\"y\":682,\"diameter\":58,\"type\":\"lava_dome\",\"score\":22,\"evidence\":\"Small isolated steep mound on smooth volcanic apron\"},{\"x\":835,\"y\":840,\"diameter\":190,\"type\":\"lava_dome\",\"score\":20,\"evidence\":\"Steep bulbous hill at southern crater margin, possibly rim remnant\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E101",
+ "parti": "msgbatch_01AosbgD6n4rFMKWVSCPFG49",
+ "ileti": "msg_011CiGreCMCaoM8JvNGVxKmG",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023918,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 979,
+  "output_tokens_details": {
+   "thinking_tokens": 668
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 680,
+    "y": 780,
+    "major": 480,
+    "minor": 350,
+    "angle": 5,
+    "score": 24,
+    "form": "partial_ring",
+    "evidence": "A curved ridge chain wraps the west, south and southeast sides of a low moat, with two steep volcanic cones standing inside its northern part.",
+    "against": "The northern rim is missing, and the ridges may be folded or faulted hills that are simply overlapped by the aprons of two younger stratocones."
+   },
+   {
+    "x": 1020,
+    "y": 880,
+    "major": 430,
+    "minor": 290,
+    "angle": -10,
+    "score": 17,
+    "form": "depression",
+    "evidence": "A smooth, high-standing basin floor with a lake is partly enclosed by hills to the west, north and east and by a volcanic ridge to the south.",
+    "against": "The margins are irregular with no continuous inward-facing scarp, so ponding between volcanoes or a fault-bounded basin explains it equally well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":680,\"y\":780,\"major\":480,\"minor\":350,\"angle\":5,\"score\":24,\"form\":\"partial_ring\",\"evidence\":\"A curved ridge chain wraps the west, south and southeast sides of a low moat, with two steep volcanic cones standing inside its northern part.\",\"against\":\"The northern rim is missing, and the ridges may be folded or faulted hills that are simply overlapped by the aprons of two younger stratocones.\"},{\"x\":1020,\"y\":880,\"major\":430,\"minor\":290,\"angle\":-10,\"score\":17,\"form\":\"depression\",\"evidence\":\"A smooth, high-standing basin floor with a lake is partly enclosed by hills to the west, north and east and by a volcanic ridge to the south.\",\"against\":\"The margins are irregular with no continuous inward-facing scarp, so ponding between volcanoes or a fault-bounded basin explains it equally well.\"}]}"
+}

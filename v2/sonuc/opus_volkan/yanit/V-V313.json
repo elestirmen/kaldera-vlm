@@ -1,0 +1,39 @@
+{
+ "kol": "V",
+ "kod": "V313",
+ "parti": "msgbatch_01SEeFxiJcD9GXtAdBicsBz8",
+ "ileti": "msg_011CiH7nah5zJn3whEuMYPtR",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018436,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 458,
+  "output_tokens_details": {
+   "thinking_tokens": 383
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1102,
+    "y": 487,
+    "diameter": 60,
+    "type": "scoria_cone",
+    "score": 20,
+    "evidence": "Small isolated steep mound with elongated ring-like crest, central depression"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1102,\"y\":487,\"diameter\":60,\"type\":\"scoria_cone\",\"score\":20,\"evidence\":\"Small isolated steep mound with elongated ring-like crest, central depression\"}]}"
+}

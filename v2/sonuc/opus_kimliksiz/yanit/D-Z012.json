@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "Z012",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXerrkDpbx8Hbu6w8p6",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026658,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1253,
+  "output_tokens_details": {
+   "thinking_tokens": 786
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 885,
+    "y": 640,
+    "major": 400,
+    "minor": 350,
+    "angle": 100,
+    "score": 36,
+    "form": "depression",
+    "evidence": "A flat-floored, roughly equant basin about 9-10 km across is enclosed by volcanic highlands and domes, with a narrow outlet to the southeast.",
+    "against": "The margin is irregular with no continuous inward scarp, so it may simply be an intermontane basin dammed and filled between separate volcanoes."
+   },
+   {
+    "x": 290,
+    "y": 800,
+    "major": 370,
+    "minor": 310,
+    "angle": 0,
+    "score": 30,
+    "form": "partial_ring",
+    "evidence": "A steep south-facing headwall and flanking ridges form a horseshoe about 8-9 km wide, cut into a large volcano whose smooth outer flanks dip radially away.",
+    "against": "Deep branching valleys and central spurs drain straight south with no preserved floor, which fits erosional amphitheatres or flank collapse."
+   },
+   {
+    "x": 745,
+    "y": 1050,
+    "major": 240,
+    "minor": 190,
+    "angle": 80,
+    "score": 23,
+    "form": "partial_ring",
+    "evidence": "A sharp arcuate ridge with radial outer valleys encloses a deep curved hollow at the summit of the southern volcano, breached to the southeast.",
+    "against": "The clear arc is only about 4 km wide and open on one side, consistent with an eroded summit crater or amphitheatre."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":885,\"y\":640,\"major\":400,\"minor\":350,\"angle\":100,\"score\":36,\"form\":\"depression\",\"evidence\":\"A flat-floored, roughly equant basin about 9-10 km across is enclosed by volcanic highlands and domes, with a narrow outlet to the southeast.\",\"against\":\"The margin is irregular with no continuous inward scarp, so it may simply be an intermontane basin dammed and filled between separate volcanoes.\"},{\"x\":290,\"y\":800,\"major\":370,\"minor\":310,\"angle\":0,\"score\":30,\"form\":\"partial_ring\",\"evidence\":\"A steep south-facing headwall and flanking ridges form a horseshoe about 8-9 km wide, cut into a large volcano whose smooth outer flanks dip radially away.\",\"against\":\"Deep branching valleys and central spurs drain straight south with no preserved floor, which fits erosional amphitheatres or flank collapse.\"},{\"x\":745,\"y\":1050,\"major\":240,\"minor\":190,\"angle\":80,\"score\":23,\"form\":\"partial_ring\",\"evidence\":\"A sharp arcuate ridge with radial outer valleys encloses a deep curved hollow at the summit of the southern volcano, breached to the southeast.\",\"against\":\"The clear arc is only about 4 km wide and open on one side, consistent with an eroded summit crater or amphitheatre.\"}]}"
+}

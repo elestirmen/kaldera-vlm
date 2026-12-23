@@ -1,0 +1,30 @@
+{
+ "kol": "V",
+ "kod": "V356",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6sut2EPXzMFqY41K7t",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.016616,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 276,
+  "output_tokens_details": {
+   "thinking_tokens": 266
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": []
+ },
+ "ham": "{\"structures\":[]}"
+}

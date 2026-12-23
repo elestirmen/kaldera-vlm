@@ -1,0 +1,34 @@
+{
+ "kol": "TC",
+ "kod": "P006",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMwADaCXMY5prVAnvt",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.058174,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 4536,
+  "output_tokens_details": {
+   "thinking_tokens": 4466
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Jabal Nuqay (Jabal Eghei), northeastern Tibesti foothills",
+  "country": "Libya",
+  "latitude": 22.8,
+  "longitude": 19.4,
+  "confidence": 22
+ },
+ "ham": "{\"place\":\"Jabal Nuqay (Jabal Eghei), northeastern Tibesti foothills\",\"country\":\"Libya\",\"latitude\":22.8,\"longitude\":19.4,\"confidence\":22}"
+}

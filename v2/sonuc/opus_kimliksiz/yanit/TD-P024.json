@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P024",
+ "parti": "msgbatch_01V3Fcw5cWzn9AzqqJQQT3Bv",
+ "ileti": "msg_011CiGZ5L3QTXoxRMZ3P2RvL",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021364,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 855,
+  "output_tokens_details": {
+   "thinking_tokens": 716
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Southeastern Kyushu Mountains near Saito/Nishimera, Miyazaki Prefecture, Kyushu (window appears rotated 180°, with the Kirishima volcanoes at upper right, the Miyazaki Plain at upper left and the Hitoyoshi Basin at right)",
+  "country": "Japan",
+  "latitude": 32.19,
+  "longitude": 131.225,
+  "confidence": 96
+ },
+ "ham": "{\"place\":\"Southeastern Kyushu Mountains near Saito/Nishimera, Miyazaki Prefecture, Kyushu (window appears rotated 180°, with the Kirishima volcanoes at upper right, the Miyazaki Plain at upper left and the Hitoyoshi Basin at right)\",\"country\":\"Japan\",\"latitude\":32.19,\"longitude\":131.225,\"confidence\":96}"
+}

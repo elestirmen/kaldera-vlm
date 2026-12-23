@@ -1,0 +1,71 @@
+{
+ "kol": "V",
+ "kod": "V267",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6sv8QX2ymgj3qqg9U8",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022116,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 826,
+  "output_tokens_details": {
+   "thinking_tokens": 497
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 795,
+    "y": 172,
+    "diameter": 130,
+    "type": "scoria_cone",
+    "score": 45,
+    "evidence": "Breached twin-peaked mound at head of lobate lava-like plateau"
+   },
+   {
+    "x": 915,
+    "y": 62,
+    "diameter": 170,
+    "type": "lava_dome",
+    "score": 40,
+    "evidence": "Isolated, smooth, steep-sided rounded mound with roughly circular base"
+   },
+   {
+    "x": 885,
+    "y": 690,
+    "diameter": 620,
+    "type": "composite_volcano",
+    "score": 32,
+    "evidence": "Large isolated edifice, radial drainage, west-opening eroded amphitheatre"
+   },
+   {
+    "x": 1440,
+    "y": 1020,
+    "diameter": 150,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Isolated rounded steep mound with smooth radial apron"
+   },
+   {
+    "x": 1095,
+    "y": 470,
+    "diameter": 110,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small conical summit on broad smooth plateau high"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":795,\"y\":172,\"diameter\":130,\"type\":\"scoria_cone\",\"score\":45,\"evidence\":\"Breached twin-peaked mound at head of lobate lava-like plateau\"},{\"x\":915,\"y\":62,\"diameter\":170,\"type\":\"lava_dome\",\"score\":40,\"evidence\":\"Isolated, smooth, steep-sided rounded mound with roughly circular base\"},{\"x\":885,\"y\":690,\"diameter\":620,\"type\":\"composite_volcano\",\"score\":32,\"evidence\":\"Large isolated edifice, radial drainage, west-opening eroded amphitheatre\"},{\"x\":1440,\"y\":1020,\"diameter\":150,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Isolated rounded steep mound with smooth radial apron\"},{\"x\":1095,\"y\":470,\"diameter\":110,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small conical summit on broad smooth plateau high\"}]}"
+}

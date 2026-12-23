@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P121",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2Z9YgWAYjhqUQmmA",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025418,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1129,
+  "output_tokens_details": {
+   "thinking_tokens": 810
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 825,
+    "y": 390,
+    "major": 690,
+    "minor": 590,
+    "angle": 10,
+    "score": 47,
+    "form": "dome_and_moat",
+    "evidence": "A curved, inward-facing northern wall and eastern high ground enclose a low, dissected moat with converging drainage, which wraps around central uplands near (780,300) and (800,490).",
+    "against": "The southern and western margins are poorly closed, and the basin could be a fault-bounded, erosionally enlarged intermontane basin with tilted blocks."
+   },
+   {
+    "x": 860,
+    "y": 580,
+    "major": 255,
+    "minor": 205,
+    "angle": 80,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "A horseshoe of hills surrounds a smooth low floor about 5 km or more across, with short radial gullies draining inward and an outlet on the west side.",
+    "against": "The rim is irregular and breached, so an erosional amphitheatre in soft rock is equally plausible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":825,\"y\":390,\"major\":690,\"minor\":590,\"angle\":10,\"score\":47,\"form\":\"dome_and_moat\",\"evidence\":\"A curved, inward-facing northern wall and eastern high ground enclose a low, dissected moat with converging drainage, which wraps around central uplands near (780,300) and (800,490).\",\"against\":\"The southern and western margins are poorly closed, and the basin could be a fault-bounded, erosionally enlarged intermontane basin with tilted blocks.\"},{\"x\":860,\"y\":580,\"major\":255,\"minor\":205,\"angle\":80,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"A horseshoe of hills surrounds a smooth low floor about 5 km or more across, with short radial gullies draining inward and an outlet on the west side.\",\"against\":\"The rim is irregular and breached, so an erosional amphitheatre in soft rock is equally plausible.\"}]}"
+}

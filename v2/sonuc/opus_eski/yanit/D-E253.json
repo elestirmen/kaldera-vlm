@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E253",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM3mHyG1zW8UL995P1",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022598,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 847,
+  "output_tokens_details": {
+   "thinking_tokens": 544
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 1450,
+    "y": 1165,
+    "major": 165,
+    "minor": 135,
+    "angle": -40,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "A high arcuate ridge curves around the north and west of a lower, dissected interior near the summit of an isolated volcanic massif, opening toward the east.",
+    "against": "The hollow is barely 5 km across, cut by the window edge, and could be an erosional amphitheatre or enlarged summit crater."
+   },
+   {
+    "x": 1140,
+    "y": 335,
+    "major": 190,
+    "minor": 150,
+    "angle": 25,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "High ridges on the west, south and east enclose a smooth, sloping embayment on the north side of the deeply dissected massif.",
+    "against": "The embayment drains freely north, has no closed rim or annular moat, and fits a valley head between two eroded volcanic ridges."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":1450,\"y\":1165,\"major\":165,\"minor\":135,\"angle\":-40,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"A high arcuate ridge curves around the north and west of a lower, dissected interior near the summit of an isolated volcanic massif, opening toward the east.\",\"against\":\"The hollow is barely 5 km across, cut by the window edge, and could be an erosional amphitheatre or enlarged summit crater.\"},{\"x\":1140,\"y\":335,\"major\":190,\"minor\":150,\"angle\":25,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"High ridges on the west, south and east enclose a smooth, sloping embayment on the north side of the deeply dissected massif.\",\"against\":\"The embayment drains freely north, has no closed rim or annular moat, and fits a valley head between two eroded volcanic ridges.\"}]}"
+}

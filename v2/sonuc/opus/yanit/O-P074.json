@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P074",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkAVB1p36MUPtSKth",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022618,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 849,
+  "output_tokens_details": {
+   "thinking_tokens": 516
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 645,
+    "y": 665,
+    "major": 300,
+    "minor": 170,
+    "angle": 75,
+    "score": 17,
+    "form": "arcuate_drainage",
+    "evidence": "A high elongated massif is wrapped on its west, north and east sides by a deeply incised curved valley, with outer ridges facing it across the moat.",
+    "against": "The massif is strongly elongated with linear ridges parallel to regional structure, so an incised river bend around a resistant block or fold explains it well."
+   },
+   {
+    "x": 660,
+    "y": 290,
+    "major": 470,
+    "minor": 350,
+    "angle": 35,
+    "score": 14,
+    "form": "depression",
+    "evidence": "A flat-floored basin about 15 km wide is partly enclosed by steep dissected highlands to the west and hill groups to the north, east and south, with isolated hills on its floor.",
+    "against": "The margin is irregular and embayed with long spurs, and the floor merges with alluvial valleys, which suggests erosional relief buried by valley fill and not a collapse scarp."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":645,\"y\":665,\"major\":300,\"minor\":170,\"angle\":75,\"score\":17,\"form\":\"arcuate_drainage\",\"evidence\":\"A high elongated massif is wrapped on its west, north and east sides by a deeply incised curved valley, with outer ridges facing it across the moat.\",\"against\":\"The massif is strongly elongated with linear ridges parallel to regional structure, so an incised river bend around a resistant block or fold explains it well.\"},{\"x\":660,\"y\":290,\"major\":470,\"minor\":350,\"angle\":35,\"score\":14,\"form\":\"depression\",\"evidence\":\"A flat-floored basin about 15 km wide is partly enclosed by steep dissected highlands to the west and hill groups to the north, east and south, with isolated hills on its floor.\",\"against\":\"The margin is irregular and embayed with long spurs, and the floor merges with alluvial valleys, which suggests erosional relief buried by valley fill and not a collapse scarp.\"}]}"
+}

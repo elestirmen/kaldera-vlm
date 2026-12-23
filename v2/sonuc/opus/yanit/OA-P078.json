@@ -1,0 +1,54 @@
+{
+ "kol": "OA",
+ "kod": "P078",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3PJjUvaHZXDYk7Lr",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025268,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1114,
+  "output_tokens_details": {
+   "thinking_tokens": 806
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 335,
+    "y": 1040,
+    "major": 600,
+    "minor": 500,
+    "angle": 70,
+    "score": 21,
+    "form": "partial_ring",
+    "evidence": "High ridges to the west, south and east partly enclose a lower, dissected interior with smooth, tilted plateau remnants near (480,1130) and deeply incised converging streams.",
+    "against": "The enclosure is irregular and open to the north, has no clear inward scarp, and fits an uplifted, eroded intermontane basin equally well."
+   },
+   {
+    "x": 595,
+    "y": 705,
+    "major": 350,
+    "minor": 260,
+    "angle": 15,
+    "score": 14,
+    "form": "dome_and_moat",
+    "evidence": "A compact rugged massif stands between low ground and through-going drainages that curve around its northern and southern sides.",
+    "against": "No outer rim encloses the lows, and the massif could be a resistant intrusion or fault block isolated by two ordinary rivers."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":335,\"y\":1040,\"major\":600,\"minor\":500,\"angle\":70,\"score\":21,\"form\":\"partial_ring\",\"evidence\":\"High ridges to the west, south and east partly enclose a lower, dissected interior with smooth, tilted plateau remnants near (480,1130) and deeply incised converging streams.\",\"against\":\"The enclosure is irregular and open to the north, has no clear inward scarp, and fits an uplifted, eroded intermontane basin equally well.\"},{\"x\":595,\"y\":705,\"major\":350,\"minor\":260,\"angle\":15,\"score\":14,\"form\":\"dome_and_moat\",\"evidence\":\"A compact rugged massif stands between low ground and through-going drainages that curve around its northern and southern sides.\",\"against\":\"No outer rim encloses the lows, and the massif could be a resistant intrusion or fault block isolated by two ordinary rivers.\"}]}"
+}

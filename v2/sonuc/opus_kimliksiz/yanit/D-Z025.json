@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z025",
+ "parti": "msgbatch_01V3Fcw5cWzn9AzqqJQQT3Bv",
+ "ileti": "msg_011CiGZ5LSDuH6998zLAj3Nz",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021504,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 738,
+  "output_tokens_details": {
+   "thinking_tokens": 538
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 545,
+    "y": 915,
+    "major": 270,
+    "minor": 215,
+    "angle": 10,
+    "score": 28,
+    "form": "partial_ring",
+    "evidence": "A horseshoe-shaped, inward-facing scarp encloses a low floor on an older dissected shield-like edifice, with radial valleys draining outward from the rim to the north and west.",
+    "against": "The rim is only about 4 km across and is open to the south, so an erosional amphitheatre, enlarged crater or flank-collapse scar on a single volcano is more likely than a caldera at least 5 km wide."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":545,\"y\":915,\"major\":270,\"minor\":215,\"angle\":10,\"score\":28,\"form\":\"partial_ring\",\"evidence\":\"A horseshoe-shaped, inward-facing scarp encloses a low floor on an older dissected shield-like edifice, with radial valleys draining outward from the rim to the north and west.\",\"against\":\"The rim is only about 4 km across and is open to the south, so an erosional amphitheatre, enlarged crater or flank-collapse scar on a single volcano is more likely than a caldera at least 5 km wide.\"}]}"
+}

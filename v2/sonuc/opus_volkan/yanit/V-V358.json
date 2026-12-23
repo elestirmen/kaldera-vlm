@@ -1,0 +1,87 @@
+{
+ "kol": "V",
+ "kod": "V358",
+ "parti": "msgbatch_01S3Cg2CoEzsqd1Hs2Rj3jZ8",
+ "ileti": "msg_011CiH8B6DTsrqbyRiV9yYAj",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022312,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6851,
+  "output_tokens": 861,
+  "output_tokens_details": {
+   "thinking_tokens": 431
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1140,
+    "y": 785,
+    "diameter": 350,
+    "type": "composite_volcano",
+    "score": 56,
+    "evidence": "Large isolated massif, radial drainage on smooth northern apron"
+   },
+   {
+    "x": 820,
+    "y": 1010,
+    "diameter": 215,
+    "type": "composite_volcano",
+    "score": 36,
+    "evidence": "Isolated elongated edifice, smooth flanks with radiating gullies"
+   },
+   {
+    "x": 1372,
+    "y": 555,
+    "diameter": 200,
+    "type": "composite_volcano",
+    "score": 32,
+    "evidence": "High dissected peak with radiating spurs and aprons"
+   },
+   {
+    "x": 1030,
+    "y": 885,
+    "diameter": 140,
+    "type": "dome_complex",
+    "score": 28,
+    "evidence": "Cluster of steep rounded knobs beside large massif"
+   },
+   {
+    "x": 1035,
+    "y": 1010,
+    "diameter": 120,
+    "type": "dome_complex",
+    "score": 24,
+    "evidence": "Clustered steep hills forming a compact massif"
+   },
+   {
+    "x": 1390,
+    "y": 690,
+    "diameter": 190,
+    "type": "dome_complex",
+    "score": 24,
+    "evidence": "Overlapping steep peaks forming irregular high massif"
+   },
+   {
+    "x": 975,
+    "y": 1145,
+    "diameter": 190,
+    "type": "composite_volcano",
+    "score": 22,
+    "evidence": "Broad dissected high with partly radial drainage"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1140,\"y\":785,\"diameter\":350,\"type\":\"composite_volcano\",\"score\":56,\"evidence\":\"Large isolated massif, radial drainage on smooth northern apron\"},{\"x\":820,\"y\":1010,\"diameter\":215,\"type\":\"composite_volcano\",\"score\":36,\"evidence\":\"Isolated elongated edifice, smooth flanks with radiating gullies\"},{\"x\":1372,\"y\":555,\"diameter\":200,\"type\":\"composite_volcano\",\"score\":32,\"evidence\":\"High dissected peak with radiating spurs and aprons\"},{\"x\":1030,\"y\":885,\"diameter\":140,\"type\":\"dome_complex\",\"score\":28,\"evidence\":\"Cluster of steep rounded knobs beside large massif\"},{\"x\":1035,\"y\":1010,\"diameter\":120,\"type\":\"dome_complex\",\"score\":24,\"evidence\":\"Clustered steep hills forming a compact massif\"},{\"x\":1390,\"y\":690,\"diameter\":190,\"type\":\"dome_complex\",\"score\":24,\"evidence\":\"Overlapping steep peaks forming irregular high massif\"},{\"x\":975,\"y\":1145,\"diameter\":190,\"type\":\"composite_volcano\",\"score\":22,\"evidence\":\"Broad dissected high with partly radial drainage\"}]}"
+}

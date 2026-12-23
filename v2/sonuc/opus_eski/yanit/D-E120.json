@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E120",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWk7rdy1JULD8nYF7",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022238,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 811,
+  "output_tokens_details": {
+   "thinking_tokens": 358
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 748,
+    "y": 510,
+    "major": 265,
+    "minor": 180,
+    "angle": 80,
+    "score": 40,
+    "form": "depression",
+    "evidence": "A high horseshoe ridge with steep inner walls encloses an elongated low about 6 by 9 km, drained by a single breach to the south, with radial valleys on the outer northern flanks.",
+    "against": "The narrow, elongated floor with a through-going axial stream could be an erosional amphitheatre cut into a dissected volcano."
+   },
+   {
+    "x": 605,
+    "y": 545,
+    "major": 270,
+    "minor": 210,
+    "angle": 20,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "A smooth, perched high basin is partly enclosed by peaks to the northeast, southeast and west, suggesting partly buried collapse fill.",
+    "against": "The smooth surface looks like a fan or lava apron ponded between two neighbouring massifs, and there is no continuous inward-facing scarp."
+   },
+   {
+    "x": 655,
+    "y": 880,
+    "major": 300,
+    "minor": 270,
+    "angle": 90,
+    "score": 15,
+    "form": "arcuate_drainage",
+    "evidence": "Curved ridges and valleys form a roughly circular dissected upland with arcuate segments on its northern and western sides.",
+    "against": "The arcs are discontinuous and the drainage is mostly dendritic, consistent with ordinary dissection of an upland."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":748,\"y\":510,\"major\":265,\"minor\":180,\"angle\":80,\"score\":40,\"form\":\"depression\",\"evidence\":\"A high horseshoe ridge with steep inner walls encloses an elongated low about 6 by 9 km, drained by a single breach to the south, with radial valleys on the outer northern flanks.\",\"against\":\"The narrow, elongated floor with a through-going axial stream could be an erosional amphitheatre cut into a dissected volcano.\"},{\"x\":605,\"y\":545,\"major\":270,\"minor\":210,\"angle\":20,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"A smooth, perched high basin is partly enclosed by peaks to the northeast, southeast and west, suggesting partly buried collapse fill.\",\"against\":\"The smooth surface looks like a fan or lava apron ponded between two neighbouring massifs, and there is no continuous inward-facing scarp.\"},{\"x\":655,\"y\":880,\"major\":300,\"minor\":270,\"angle\":90,\"score\":15,\"form\":\"arcuate_drainage\",\"evidence\":\"Curved ridges and valleys form a roughly circular dissected upland with arcuate segments on its northern and western sides.\",\"against\":\"The arcs are discontinuous and the drainage is mostly dendritic, consistent with ordinary dissection of an upland.\"}]}"
+}

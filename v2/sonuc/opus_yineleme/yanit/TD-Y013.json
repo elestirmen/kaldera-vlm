@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y013",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNz8mR5LupRpDTKW2p",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022324,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 951,
+  "output_tokens_details": {
+   "thinking_tokens": 894
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Mount Shasta, Cascade Range, northern California",
+  "country": "United States",
+  "latitude": 41.355,
+  "longitude": -122.16,
+  "confidence": 97
+ },
+ "ham": "{\"place\":\"Mount Shasta, Cascade Range, northern California\",\"country\":\"United States\",\"latitude\":41.355,\"longitude\":-122.16,\"confidence\":97}"
+}

@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "P117",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMvwpKWg4WrmGPJXqT",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021888,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 776,
+  "output_tokens_details": {
+   "thinking_tokens": 602
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 590,
+    "y": 745,
+    "major": 300,
+    "minor": 250,
+    "angle": 80,
+    "score": 12,
+    "form": "arcuate_drainage",
+    "evidence": "A curved western ridge and arcuate valleys to the north and east partly enclose a dissected central upland about 7 to 8 km across.",
+    "against": "The western edge is a straight, probably fault-controlled valley, the ring is discontinuous, and the relief matches ordinary dendritic erosion of the surrounding mountains."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":590,\"y\":745,\"major\":300,\"minor\":250,\"angle\":80,\"score\":12,\"form\":\"arcuate_drainage\",\"evidence\":\"A curved western ridge and arcuate valleys to the north and east partly enclose a dissected central upland about 7 to 8 km across.\",\"against\":\"The western edge is a straight, probably fault-controlled valley, the ring is discontinuous, and the relief matches ordinary dendritic erosion of the surrounding mountains.\"}]}"
+}

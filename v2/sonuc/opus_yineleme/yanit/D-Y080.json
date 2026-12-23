@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Y080",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzEDsrKKYx7TH4FGv",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020758,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 663,
+  "output_tokens_details": {
+   "thinking_tokens": 344
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 27,
+  "candidates": [
+   {
+    "x": 520,
+    "y": 1005,
+    "major": 270,
+    "minor": 225,
+    "angle": 60,
+    "score": 27,
+    "form": "dome_and_moat",
+    "evidence": "A rounded central upland near (505,1030) is nearly encircled by curved incised valleys on its north, west and south sides, with an arcuate outer ridge to the north and east.",
+    "against": "The western side is a through-going river gorge with no matching rim, so the ring could be differential erosion around a pluton or a drainage bend."
+   },
+   {
+    "x": 80,
+    "y": 585,
+    "major": 185,
+    "minor": 165,
+    "angle": 20,
+    "score": 10,
+    "form": "arcuate_drainage",
+    "evidence": "A compact rounded massif is wrapped by curved valleys on its east and south sides, giving a partly annular drainage pattern.",
+    "against": "It has no concentric outer rim, and the surrounding valleys follow the regional glacial and fluvial network, which suggests an isolated erosional hill."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":27,\"candidates\":[{\"x\":520,\"y\":1005,\"major\":270,\"minor\":225,\"angle\":60,\"score\":27,\"form\":\"dome_and_moat\",\"evidence\":\"A rounded central upland near (505,1030) is nearly encircled by curved incised valleys on its north, west and south sides, with an arcuate outer ridge to the north and east.\",\"against\":\"The western side is a through-going river gorge with no matching rim, so the ring could be differential erosion around a pluton or a drainage bend.\"},{\"x\":80,\"y\":585,\"major\":185,\"minor\":165,\"angle\":20,\"score\":10,\"form\":\"arcuate_drainage\",\"evidence\":\"A compact rounded massif is wrapped by curved valleys on its east and south sides, giving a partly annular drainage pattern.\",\"against\":\"It has no concentric outer rim, and the surrounding valleys follow the regional glacial and fluvial network, which suggests an isolated erosional hill.\"}]}"
+}

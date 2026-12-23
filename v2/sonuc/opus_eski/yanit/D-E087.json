@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "E087",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZ6Nv1H1DbPrjLhP8",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026664,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1254,
+  "output_tokens_details": {
+   "thinking_tokens": 794
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 1245,
+    "y": 905,
+    "major": 250,
+    "minor": 205,
+    "angle": 80,
+    "score": 33,
+    "form": "depression",
+    "evidence": "A flat, nearly closed basin sits on top of a broad upland, with a low arcuate rim to the west and south and drainage running outward down the western flank.",
+    "against": "The rim is low and irregular with no clear inner scarp, so the basin could be ponding between lava plateaus and neighbouring volcanoes."
+   },
+   {
+    "x": 745,
+    "y": 1035,
+    "major": 360,
+    "minor": 300,
+    "angle": 70,
+    "score": 25,
+    "form": "partial_ring",
+    "evidence": "A flat-floored lowland about 20 km across is partly encircled by dissected volcanic massifs to the west, east and southeast.",
+    "against": "The surrounding hills are separate cones with their own radial drainage and there is no continuous inward-facing scarp, which fits an intervolcanic or fault-controlled basin."
+   },
+   {
+    "x": 545,
+    "y": 780,
+    "major": 190,
+    "minor": 150,
+    "angle": 80,
+    "score": 18,
+    "form": "partial_ring",
+    "evidence": "Opposed western and eastern ridges enclose a central valley within a large eroded volcanic massif that has radial outer drainage.",
+    "against": "The hollow is narrow and drained by incised valleys, and the massif is cut by a straight fault front, so an erosional amphitheatre is more likely."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":1245,\"y\":905,\"major\":250,\"minor\":205,\"angle\":80,\"score\":33,\"form\":\"depression\",\"evidence\":\"A flat, nearly closed basin sits on top of a broad upland, with a low arcuate rim to the west and south and drainage running outward down the western flank.\",\"against\":\"The rim is low and irregular with no clear inner scarp, so the basin could be ponding between lava plateaus and neighbouring volcanoes.\"},{\"x\":745,\"y\":1035,\"major\":360,\"minor\":300,\"angle\":70,\"score\":25,\"form\":\"partial_ring\",\"evidence\":\"A flat-floored lowland about 20 km across is partly encircled by dissected volcanic massifs to the west, east and southeast.\",\"against\":\"The surrounding hills are separate cones with their own radial drainage and there is no continuous inward-facing scarp, which fits an intervolcanic or fault-controlled basin.\"},{\"x\":545,\"y\":780,\"major\":190,\"minor\":150,\"angle\":80,\"score\":18,\"form\":\"partial_ring\",\"evidence\":\"Opposed western and eastern ridges enclose a central valley within a large eroded volcanic massif that has radial outer drainage.\",\"against\":\"The hollow is narrow and drained by incised valleys, and the massif is cut by a straight fault front, so an erosional amphitheatre is more likely.\"}]}"
+}

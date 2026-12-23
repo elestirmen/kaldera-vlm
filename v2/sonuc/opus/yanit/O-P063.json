@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "P063",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjhSccv2bsMvs5jkFP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.028538,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1441,
+  "output_tokens_details": {
+   "thinking_tokens": 999
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 1458,
+    "y": 797,
+    "major": 165,
+    "minor": 145,
+    "angle": 40,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "Dissected hills curve around the west and south of a low floor and rise again to the northeast, enclosing a flat-floored crater and small interior cones.",
+    "against": "The clearest closed basin is only about 2 km wide, the northern rim is broken, and the hills could be a cluster of overlapping domes and explosion craters."
+   },
+   {
+    "x": 1490,
+    "y": 145,
+    "major": 150,
+    "minor": 130,
+    "angle": 90,
+    "score": 25,
+    "form": "partial_ring",
+    "evidence": "A curved inward-facing scarp on the west side of a large radially drained volcano bounds a smooth high floor north of the summit ridge.",
+    "against": "The structure is cut off by the window edge, and the scarp could be a fault or an erosional or landslide amphitheatre."
+   },
+   {
+    "x": 175,
+    "y": 1375,
+    "major": 370,
+    "minor": 260,
+    "angle": -20,
+    "score": 15,
+    "form": "depression",
+    "evidence": "High ground in the southwest has a curved scarp on its northwest side and a ridge on its south side around a lower dissected floor.",
+    "against": "The scarp continues northeast as a long stepped escarpment, which fits rift faulting and headward erosion better than a closed collapse."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":1458,\"y\":797,\"major\":165,\"minor\":145,\"angle\":40,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"Dissected hills curve around the west and south of a low floor and rise again to the northeast, enclosing a flat-floored crater and small interior cones.\",\"against\":\"The clearest closed basin is only about 2 km wide, the northern rim is broken, and the hills could be a cluster of overlapping domes and explosion craters.\"},{\"x\":1490,\"y\":145,\"major\":150,\"minor\":130,\"angle\":90,\"score\":25,\"form\":\"partial_ring\",\"evidence\":\"A curved inward-facing scarp on the west side of a large radially drained volcano bounds a smooth high floor north of the summit ridge.\",\"against\":\"The structure is cut off by the window edge, and the scarp could be a fault or an erosional or landslide amphitheatre.\"},{\"x\":175,\"y\":1375,\"major\":370,\"minor\":260,\"angle\":-20,\"score\":15,\"form\":\"depression\",\"evidence\":\"High ground in the southwest has a curved scarp on its northwest side and a ridge on its south side around a lower dissected floor.\",\"against\":\"The scarp continues northeast as a long stepped escarpment, which fits rift faulting and headward erosion better than a closed collapse.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P116",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN3uZD5nT1C44bJsQV",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024128,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1000,
+  "output_tokens_details": {
+   "thinking_tokens": 659
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 1185,
+    "y": 565,
+    "major": 350,
+    "minor": 300,
+    "angle": 100,
+    "score": 37,
+    "form": "partial_ring",
+    "evidence": "High arcuate ridges on the east (1300,600) and south (1130,660) face inward around a dissected interior with central peaks, while smoother slopes descend outward to the east and southeast.",
+    "against": "The ring is broken to the north and west, and the ridges may simply be erosional remnants or valley heads of a deeply dissected volcanic massif."
+   },
+   {
+    "x": 715,
+    "y": 430,
+    "major": 470,
+    "minor": 390,
+    "angle": 90,
+    "score": 30,
+    "form": "arcuate_drainage",
+    "evidence": "A broad dissected upland about 16 km across is wrapped by curving incised rivers on its west, south and east sides, with concentric arcuate ridges outside the southwest margin.",
+    "against": "There is no inward-facing collapse scarp, the north side fades into a lowland, and the curved ridges could be cuestas around a fold or tilted block."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":1185,\"y\":565,\"major\":350,\"minor\":300,\"angle\":100,\"score\":37,\"form\":\"partial_ring\",\"evidence\":\"High arcuate ridges on the east (1300,600) and south (1130,660) face inward around a dissected interior with central peaks, while smoother slopes descend outward to the east and southeast.\",\"against\":\"The ring is broken to the north and west, and the ridges may simply be erosional remnants or valley heads of a deeply dissected volcanic massif.\"},{\"x\":715,\"y\":430,\"major\":470,\"minor\":390,\"angle\":90,\"score\":30,\"form\":\"arcuate_drainage\",\"evidence\":\"A broad dissected upland about 16 km across is wrapped by curving incised rivers on its west, south and east sides, with concentric arcuate ridges outside the southwest margin.\",\"against\":\"There is no inward-facing collapse scarp, the north side fades into a lowland, and the curved ridges could be cuestas around a fold or tilted block.\"}]}"
+}

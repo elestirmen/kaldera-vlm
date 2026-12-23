@@ -1,0 +1,111 @@
+{
+ "kol": "V",
+ "kod": "V091",
+ "parti": "msgbatch_01SEeFxiJcD9GXtAdBicsBz8",
+ "ileti": "msg_011CiH7nayT4uAsM4FUWER8o",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020086,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 623,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 654,
+    "y": 1074,
+    "diameter": 62,
+    "type": "scoria_cone",
+    "score": 88,
+    "evidence": "Small circular cone with ring-shaped summit crater on lava field"
+   },
+   {
+    "x": 1447,
+    "y": 1386,
+    "diameter": 118,
+    "type": "lava_dome",
+    "score": 80,
+    "evidence": "Steep-sided bulbous isolated mound with rough, lobate summit"
+   },
+   {
+    "x": 1474,
+    "y": 762,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 50,
+    "evidence": "Rounded cone with apparent summit crater on range flank"
+   },
+   {
+    "x": 220,
+    "y": 880,
+    "diameter": 68,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Isolated small steep mound rising from lava-textured plain"
+   },
+   {
+    "x": 452,
+    "y": 1172,
+    "diameter": 160,
+    "type": "scoria_cone",
+    "score": 45,
+    "evidence": "Broad low mound with small summit pit, lava plain"
+   },
+   {
+    "x": 802,
+    "y": 657,
+    "diameter": 30,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Tiny isolated circular mound with flat or cratered top"
+   },
+   {
+    "x": 1195,
+    "y": 296,
+    "diameter": 50,
+    "type": "scoria_cone",
+    "score": 42,
+    "evidence": "Small steep mound breached to south, near rough flow"
+   },
+   {
+    "x": 148,
+    "y": 380,
+    "diameter": 48,
+    "type": "scoria_cone",
+    "score": 28,
+    "evidence": "Small isolated mound aligned with neighbour on lava plain"
+   },
+   {
+    "x": 176,
+    "y": 430,
+    "diameter": 38,
+    "type": "scoria_cone",
+    "score": 20,
+    "evidence": "Small low mound adjacent to another, possible vent alignment"
+   },
+   {
+    "x": 1418,
+    "y": 995,
+    "diameter": 55,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Arcuate crescent ridge resembling breached cone beside rough flow"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":654,\"y\":1074,\"diameter\":62,\"type\":\"scoria_cone\",\"score\":88,\"evidence\":\"Small circular cone with ring-shaped summit crater on lava field\"},{\"x\":1447,\"y\":1386,\"diameter\":118,\"type\":\"lava_dome\",\"score\":80,\"evidence\":\"Steep-sided bulbous isolated mound with rough, lobate summit\"},{\"x\":1474,\"y\":762,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":50,\"evidence\":\"Rounded cone with apparent summit crater on range flank\"},{\"x\":220,\"y\":880,\"diameter\":68,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Isolated small steep mound rising from lava-textured plain\"},{\"x\":452,\"y\":1172,\"diameter\":160,\"type\":\"scoria_cone\",\"score\":45,\"evidence\":\"Broad low mound with small summit pit, lava plain\"},{\"x\":802,\"y\":657,\"diameter\":30,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Tiny isolated circular mound with flat or cratered top\"},{\"x\":1195,\"y\":296,\"diameter\":50,\"type\":\"scoria_cone\",\"score\":42,\"evidence\":\"Small steep mound breached to south, near rough flow\"},{\"x\":148,\"y\":380,\"diameter\":48,\"type\":\"scoria_cone\",\"score\":28,\"evidence\":\"Small isolated mound aligned with neighbour on lava plain\"},{\"x\":176,\"y\":430,\"diameter\":38,\"type\":\"scoria_cone\",\"score\":20,\"evidence\":\"Small low mound adjacent to another, possible vent alignment\"},{\"x\":1418,\"y\":995,\"diameter\":55,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Arcuate crescent ridge resembling breached cone beside rough flow\"}]}"
+}

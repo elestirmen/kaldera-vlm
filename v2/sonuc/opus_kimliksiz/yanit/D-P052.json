@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P052",
+ "parti": "msgbatch_01PrG6x9tUZ8apCTLkvB5kES",
+ "ileti": "msg_011CiGaFwDtNY9p1gP8zr8KK",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021408,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 728,
+  "output_tokens_details": {
+   "thinking_tokens": 390
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 74,
+  "candidates": [
+   {
+    "x": 808,
+    "y": 520,
+    "major": 430,
+    "minor": 390,
+    "angle": 90,
+    "score": 74,
+    "form": "dome_and_moat",
+    "evidence": "An isolated steep central massif near (820,480) rises from a flat, low, roughly circular basin floor, enclosed by dissected hills to the north, a ridge to the west and a ridge to the east.",
+    "against": "The southern side is open to a tilted plateau and wedge-shaped spur with no clear rim scarp, and the straight north-south flanking ridges could bound a tectonic basin with a residual hill."
+   },
+   {
+    "x": 990,
+    "y": 805,
+    "major": 270,
+    "minor": 190,
+    "angle": 0,
+    "score": 14,
+    "form": "arcuate_drainage",
+    "evidence": "Concentric curved benches and streams bend around a shallow low between the plateau edge to the north and the flat-topped mesa to the south.",
+    "against": "The arcs look like erosion of gently dipping layers at a drainage head, with no closed rim, central dome or moat."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":74,\"candidates\":[{\"x\":808,\"y\":520,\"major\":430,\"minor\":390,\"angle\":90,\"score\":74,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated steep central massif near (820,480) rises from a flat, low, roughly circular basin floor, enclosed by dissected hills to the north, a ridge to the west and a ridge to the east.\",\"against\":\"The southern side is open to a tilted plateau and wedge-shaped spur with no clear rim scarp, and the straight north-south flanking ridges could bound a tectonic basin with a residual hill.\"},{\"x\":990,\"y\":805,\"major\":270,\"minor\":190,\"angle\":0,\"score\":14,\"form\":\"arcuate_drainage\",\"evidence\":\"Concentric curved benches and streams bend around a shallow low between the plateau edge to the north and the flat-topped mesa to the south.\",\"against\":\"The arcs look like erosion of gently dipping layers at a drainage head, with no closed rim, central dome or moat.\"}]}"
+}

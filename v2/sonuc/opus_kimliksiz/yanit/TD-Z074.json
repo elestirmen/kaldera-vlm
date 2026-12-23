@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Z074",
+ "parti": "msgbatch_01PrG6x9tUZ8apCTLkvB5kES",
+ "ileti": "msg_011CiGaFupYofFrvkFtv5f2P",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.101834,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 8902,
+  "output_tokens_details": {
+   "thinking_tokens": 8834
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Western edge of the Konya Plain (volcanic plateau and fault escarpment)",
+  "country": "Turkey",
+  "latitude": 37.7,
+  "longitude": 32.5,
+  "confidence": 4
+ },
+ "ham": "{\"place\":\"Western edge of the Konya Plain (volcanic plateau and fault escarpment)\",\"country\":\"Turkey\",\"latitude\":37.7,\"longitude\":32.5,\"confidence\":4}"
+}

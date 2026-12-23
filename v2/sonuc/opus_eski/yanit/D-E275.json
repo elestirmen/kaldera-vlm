@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E275",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryfRQVjFkguJSkrrqC",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025848,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1172,
+  "output_tokens_details": {
+   "thinking_tokens": 844
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 27,
+  "candidates": [
+   {
+    "x": 955,
+    "y": 818,
+    "major": 215,
+    "minor": 165,
+    "angle": 80,
+    "score": 25,
+    "form": "partial_ring",
+    "evidence": "The highest massif has a horseshoe crest, open to the east, enclosing a deeply cut interior with lower central hills, and its outer flanks slope away like an eroded volcano.",
+    "against": "The hollow drains east through branching valleys and has no flat floor or closed ring, so headward or glacial erosion of a single volcano could explain it."
+   },
+   {
+    "x": 905,
+    "y": 428,
+    "major": 185,
+    "minor": 125,
+    "angle": 25,
+    "score": 21,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, radially dissected hill stands in a low annular area, bounded to the north by a curved scarp and river and to the southwest by a plateau edge.",
+    "against": "The surrounding scarps look like river-cut edges of flat lavas lapping around an older hill, and the enclosure is small and open to the southeast."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":27,\"candidates\":[{\"x\":955,\"y\":818,\"major\":215,\"minor\":165,\"angle\":80,\"score\":25,\"form\":\"partial_ring\",\"evidence\":\"The highest massif has a horseshoe crest, open to the east, enclosing a deeply cut interior with lower central hills, and its outer flanks slope away like an eroded volcano.\",\"against\":\"The hollow drains east through branching valleys and has no flat floor or closed ring, so headward or glacial erosion of a single volcano could explain it.\"},{\"x\":905,\"y\":428,\"major\":185,\"minor\":125,\"angle\":25,\"score\":21,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated, radially dissected hill stands in a low annular area, bounded to the north by a curved scarp and river and to the southwest by a plateau edge.\",\"against\":\"The surrounding scarps look like river-cut edges of flat lavas lapping around an older hill, and the enclosure is small and open to the southeast.\"}]}"
+}

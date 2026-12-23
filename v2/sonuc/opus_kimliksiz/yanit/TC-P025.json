@@ -1,0 +1,34 @@
+{
+ "kol": "TC",
+ "kod": "P025",
+ "parti": "msgbatch_01AjwpUmV1uJ6VL1wKVMr2gD",
+ "ileti": "msg_011CiGYEXd4JXzw9oe2auHty",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.081044,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 6823,
+  "output_tokens_details": {
+   "thinking_tokens": 6755
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "White Mountains (Mount Baldy) and Black River canyon, eastern Arizona",
+  "country": "United States",
+  "latitude": 33.67,
+  "longitude": -109.62,
+  "confidence": 88
+ },
+ "ham": "{\"place\":\"White Mountains (Mount Baldy) and Black River canyon, eastern Arizona\",\"country\":\"United States\",\"latitude\":33.67,\"longitude\":-109.62,\"confidence\":88}"
+}

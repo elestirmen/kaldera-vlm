@@ -1,0 +1,34 @@
+{
+ "kol": "TC",
+ "kod": "P072",
+ "parti": "msgbatch_01EJLdFPstfY1ccW5UkUihRi",
+ "ileti": "msg_011CiGZMwBxWJdF4UGT9t4g8",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.015774,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 296,
+  "output_tokens_details": {
+   "thinking_tokens": 221
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Iyang-Argapura volcanic massif, East Java (Lamongan volcano at western edge)",
+  "country": "Indonesia",
+  "latitude": -8.005,
+  "longitude": 113.606,
+  "confidence": 97
+ },
+ "ham": "{\"place\":\"Iyang-Argapura volcanic massif, East Java (Lamongan volcano at western edge)\",\"country\":\"Indonesia\",\"latitude\":-8.005,\"longitude\":113.606,\"confidence\":97}"
+}

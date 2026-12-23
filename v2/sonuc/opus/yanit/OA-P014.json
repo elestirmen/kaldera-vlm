@@ -1,0 +1,43 @@
+{
+ "kol": "OA",
+ "kod": "P014",
+ "parti": "msgbatch_01G3QBxUmduPYEmnYhinfkbp",
+ "ileti": "msg_011CiGWT3ktPB8pfaNsz3sHS",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021568,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 744,
+  "output_tokens_details": {
+   "thinking_tokens": 546
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 66,
+  "candidates": [
+   {
+    "x": 1025,
+    "y": 975,
+    "major": 450,
+    "minor": 400,
+    "angle": 20,
+    "score": 64,
+    "form": "dome_ring",
+    "evidence": "A cluster of high, steep dome-like massifs forms a crude ring around lower interior ground, at the apex of a broad, gently sloping plateau with radial drainage that resembles an ignimbrite shield.",
+    "against": "The ring is irregular and broken by valleys, with no continuous inward-facing scarp, so it could be an eroded cluster of volcanoes or lava domes built on the plateau."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":66,\"candidates\":[{\"x\":1025,\"y\":975,\"major\":450,\"minor\":400,\"angle\":20,\"score\":64,\"form\":\"dome_ring\",\"evidence\":\"A cluster of high, steep dome-like massifs forms a crude ring around lower interior ground, at the apex of a broad, gently sloping plateau with radial drainage that resembles an ignimbrite shield.\",\"against\":\"The ring is irregular and broken by valleys, with no continuous inward-facing scarp, so it could be an eroded cluster of volcanoes or lava domes built on the plateau.\"}]}"
+}

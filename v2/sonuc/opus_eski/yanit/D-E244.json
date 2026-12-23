@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E244",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWtYwNHLmf3QV2eLh",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025364,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1124,
+  "output_tokens_details": {
+   "thinking_tokens": 802
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 640,
+    "y": 1012,
+    "major": 190,
+    "minor": 160,
+    "angle": 10,
+    "score": 40,
+    "form": "arcuate_drainage",
+    "evidence": "An isolated, deeply dissected volcanic massif has strong radial outer drainage, broad fan-like flanks, and an eroded core with peaks arranged around enlarged inner valleys that open west.",
+    "against": "The high ground converges on a central summit with radial ridges and no closed rim or flat floor, so it may be a single eroded stratovolcano with erosional amphitheatres."
+   },
+   {
+    "x": 1125,
+    "y": 795,
+    "major": 120,
+    "minor": 100,
+    "angle": 100,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "Concentric curved ridges and valleys form a partial arc of about 7 km on the otherwise smooth upland.",
+    "against": "The arcs are low and incomplete on the west, and could be tilted or folded strata or an eroded intrusion."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":640,\"y\":1012,\"major\":190,\"minor\":160,\"angle\":10,\"score\":40,\"form\":\"arcuate_drainage\",\"evidence\":\"An isolated, deeply dissected volcanic massif has strong radial outer drainage, broad fan-like flanks, and an eroded core with peaks arranged around enlarged inner valleys that open west.\",\"against\":\"The high ground converges on a central summit with radial ridges and no closed rim or flat floor, so it may be a single eroded stratovolcano with erosional amphitheatres.\"},{\"x\":1125,\"y\":795,\"major\":120,\"minor\":100,\"angle\":100,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"Concentric curved ridges and valleys form a partial arc of about 7 km on the otherwise smooth upland.\",\"against\":\"The arcs are low and incomplete on the west, and could be tilted or folded strata or an eroded intrusion.\"}]}"
+}

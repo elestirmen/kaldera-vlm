@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E187",
+ "parti": "msgbatch_018ADHJdAQWURNZc5q1XF2Wz",
+ "ileti": "msg_011CiGsGZBaty4JkeEknPURZ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019048,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 492,
+  "output_tokens_details": {
+   "thinking_tokens": 301
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 7,
+  "candidates": [
+   {
+    "x": 678,
+    "y": 722,
+    "major": 320,
+    "minor": 300,
+    "angle": 90,
+    "score": 6,
+    "form": "other",
+    "evidence": "An isolated, nearly circular massif with strongly radial ridges and valleys rises from a broad, round apron about 14 km across, which suggests an eroded volcanic or intrusive centre.",
+    "against": "The drainage is purely radial from a central peak, with no collapse rim, moat or inward-facing scarp, so a single eroded cone or exhumed stock with an alluvial apron fits better."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":7,\"candidates\":[{\"x\":678,\"y\":722,\"major\":320,\"minor\":300,\"angle\":90,\"score\":6,\"form\":\"other\",\"evidence\":\"An isolated, nearly circular massif with strongly radial ridges and valleys rises from a broad, round apron about 14 km across, which suggests an eroded volcanic or intrusive centre.\",\"against\":\"The drainage is purely radial from a central peak, with no collapse rim, moat or inward-facing scarp, so a single eroded cone or exhumed stock with an alluvial apron fits better.\"}]}"
+}

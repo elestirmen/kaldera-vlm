@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P119",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN47i35MbgbAkfq83t",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023578,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 945,
+  "output_tokens_details": {
+   "thinking_tokens": 631
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 765,
+    "y": 845,
+    "major": 300,
+    "minor": 240,
+    "angle": 35,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "High crests curve around the deeply incised, south-draining head of a large massif with radial outer drainage, resembling an eroded and breached volcanic summit collapse.",
+    "against": "The interior is a branching set of V-shaped valleys with no flat floor, moat or continuous scarp, so an erosional amphitheatre in an old volcanic cone fits better."
+   },
+   {
+    "x": 800,
+    "y": 275,
+    "major": 170,
+    "minor": 130,
+    "angle": 120,
+    "score": 10,
+    "form": "depression",
+    "evidence": "A small, closed-looking low basin with a smooth floor is enclosed by higher dissected ground on most sides.",
+    "against": "It sits at the junction of straight northeast and north-south fault valleys and has no raised or arcuate rim, which favours a small tectonic basin."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":765,\"y\":845,\"major\":300,\"minor\":240,\"angle\":35,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"High crests curve around the deeply incised, south-draining head of a large massif with radial outer drainage, resembling an eroded and breached volcanic summit collapse.\",\"against\":\"The interior is a branching set of V-shaped valleys with no flat floor, moat or continuous scarp, so an erosional amphitheatre in an old volcanic cone fits better.\"},{\"x\":800,\"y\":275,\"major\":170,\"minor\":130,\"angle\":120,\"score\":10,\"form\":\"depression\",\"evidence\":\"A small, closed-looking low basin with a smooth floor is enclosed by higher dissected ground on most sides.\",\"against\":\"It sits at the junction of straight northeast and north-south fault valleys and has no raised or arcuate rim, which favours a small tectonic basin.\"}]}"
+}

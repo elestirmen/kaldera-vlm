@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Z062",
+ "parti": "msgbatch_016KKyLHxApDymyb7MSGGSGx",
+ "ileti": "msg_011CiGXetVixzsxUvVLTCMBX",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023118,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 899,
+  "output_tokens_details": {
+   "thinking_tokens": 715
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 15,
+  "candidates": [
+   {
+    "x": 545,
+    "y": 1415,
+    "major": 390,
+    "minor": 310,
+    "angle": -25,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "A high central volcanic massif is partly surrounded by broken arcuate hills and scarps on its west, north and east flanks, with low ground between some of them.",
+    "against": "The massif reads better as an eroded composite cone with radial drainage and lobate lava flows; no continuous inward-facing wall or collapse floor is visible, and the window edge cuts it off."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":15,\"candidates\":[{\"x\":545,\"y\":1415,\"major\":390,\"minor\":310,\"angle\":-25,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"A high central volcanic massif is partly surrounded by broken arcuate hills and scarps on its west, north and east flanks, with low ground between some of them.\",\"against\":\"The massif reads better as an eroded composite cone with radial drainage and lobate lava flows; no continuous inward-facing wall or collapse floor is visible, and the window edge cuts it off.\"}]}"
+}

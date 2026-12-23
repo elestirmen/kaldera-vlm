@@ -1,0 +1,103 @@
+{
+ "kol": "V",
+ "kod": "V147",
+ "parti": "msgbatch_01KKgAFCzT8bBpbU4GBtQV8w",
+ "ileti": "msg_011CiH7aKsGns7VAfE6Dwerd",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023046,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 919,
+  "output_tokens_details": {
+   "thinking_tokens": 362
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1050,
+    "y": 210,
+    "diameter": 1100,
+    "type": "composite_volcano",
+    "score": 66,
+    "evidence": "Large edifice with radial ridges and valleys around summit rim"
+   },
+   {
+    "x": 1040,
+    "y": 95,
+    "diameter": 290,
+    "type": "caldera",
+    "score": 42,
+    "evidence": "Steep arcuate rim enclosing summit basin, drained through northern breach"
+   },
+   {
+    "x": 1390,
+    "y": 960,
+    "diameter": 1150,
+    "type": "composite_volcano",
+    "score": 60,
+    "evidence": "High broad edifice, radial valleys, smooth planar flank remnants"
+   },
+   {
+    "x": 1175,
+    "y": 603,
+    "diameter": 90,
+    "type": "scoria_cone",
+    "score": 35,
+    "evidence": "Isolated small steep rounded mound at edifice foot"
+   },
+   {
+    "x": 975,
+    "y": 1025,
+    "diameter": 120,
+    "type": "lava_dome",
+    "score": 28,
+    "evidence": "Steep knob rising above lower flank ridge"
+   },
+   {
+    "x": 903,
+    "y": 1010,
+    "diameter": 75,
+    "type": "scoria_cone",
+    "score": 27,
+    "evidence": "Small conical knob beside larger mound on lower flank"
+   },
+   {
+    "x": 940,
+    "y": 808,
+    "diameter": 120,
+    "type": "lava_dome",
+    "score": 25,
+    "evidence": "Steep rounded hill protruding at flank base, gullied"
+   },
+   {
+    "x": 50,
+    "y": 360,
+    "diameter": 105,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Isolated smooth rounded steep hill at plain margin"
+   },
+   {
+    "x": 390,
+    "y": 1440,
+    "diameter": 650,
+    "type": "composite_volcano",
+    "score": 27,
+    "evidence": "Deeply dissected massif with ridges radiating from central high"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1050,\"y\":210,\"diameter\":1100,\"type\":\"composite_volcano\",\"score\":66,\"evidence\":\"Large edifice with radial ridges and valleys around summit rim\"},{\"x\":1040,\"y\":95,\"diameter\":290,\"type\":\"caldera\",\"score\":42,\"evidence\":\"Steep arcuate rim enclosing summit basin, drained through northern breach\"},{\"x\":1390,\"y\":960,\"diameter\":1150,\"type\":\"composite_volcano\",\"score\":60,\"evidence\":\"High broad edifice, radial valleys, smooth planar flank remnants\"},{\"x\":1175,\"y\":603,\"diameter\":90,\"type\":\"scoria_cone\",\"score\":35,\"evidence\":\"Isolated small steep rounded mound at edifice foot\"},{\"x\":975,\"y\":1025,\"diameter\":120,\"type\":\"lava_dome\",\"score\":28,\"evidence\":\"Steep knob rising above lower flank ridge\"},{\"x\":903,\"y\":1010,\"diameter\":75,\"type\":\"scoria_cone\",\"score\":27,\"evidence\":\"Small conical knob beside larger mound on lower flank\"},{\"x\":940,\"y\":808,\"diameter\":120,\"type\":\"lava_dome\",\"score\":25,\"evidence\":\"Steep rounded hill protruding at flank base, gullied\"},{\"x\":50,\"y\":360,\"diameter\":105,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Isolated smooth rounded steep hill at plain margin\"},{\"x\":390,\"y\":1440,\"diameter\":650,\"type\":\"composite_volcano\",\"score\":27,\"evidence\":\"Deeply dissected massif with ridges radiating from central high\"}]}"
+}

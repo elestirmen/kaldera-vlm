@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E145",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWoqYC8PDPATgMjN8",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022628,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 850,
+  "output_tokens_details": {
+   "thinking_tokens": 506
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 1325,
+    "y": 555,
+    "major": 185,
+    "minor": 140,
+    "angle": -10,
+    "score": 30,
+    "form": "depression",
+    "evidence": "An isolated oval bowl about 5 km across has a smooth floor, a curved hilly rim on its south and east sides, and a higher ridge wall to the north.",
+    "against": "It is small and sits at a linear range front among parallel ridges, so a fault-bounded or eroded basin in weak rock is equally plausible, and no volcanic flanks are visible."
+   },
+   {
+    "x": 265,
+    "y": 875,
+    "major": 400,
+    "minor": 350,
+    "angle": 90,
+    "score": 15,
+    "form": "arcuate_drainage",
+    "evidence": "Valleys curve around the north, east and south sides of a dissected upland block about 12 km wide, giving a partly annular drainage pattern.",
+    "against": "The interior has roughly north-south parallel ridges and no distinct rim or moat, and the eastern arc is only a reach of a through-going river, so ordinary river bends and structural control fit better."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":1325,\"y\":555,\"major\":185,\"minor\":140,\"angle\":-10,\"score\":30,\"form\":\"depression\",\"evidence\":\"An isolated oval bowl about 5 km across has a smooth floor, a curved hilly rim on its south and east sides, and a higher ridge wall to the north.\",\"against\":\"It is small and sits at a linear range front among parallel ridges, so a fault-bounded or eroded basin in weak rock is equally plausible, and no volcanic flanks are visible.\"},{\"x\":265,\"y\":875,\"major\":400,\"minor\":350,\"angle\":90,\"score\":15,\"form\":\"arcuate_drainage\",\"evidence\":\"Valleys curve around the north, east and south sides of a dissected upland block about 12 km wide, giving a partly annular drainage pattern.\",\"against\":\"The interior has roughly north-south parallel ridges and no distinct rim or moat, and the eastern arc is only a reach of a through-going river, so ordinary river bends and structural control fit better.\"}]}"
+}

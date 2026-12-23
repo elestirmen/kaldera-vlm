@@ -1,0 +1,47 @@
+{
+ "kol": "V",
+ "kod": "V079",
+ "parti": "msgbatch_01CSnsESQziop1TuDDYRvzX9",
+ "ileti": "msg_011CiH6hrPQ41jmCSqaWHGxP",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.016806,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 295,
+  "output_tokens_details": {
+   "thinking_tokens": 157
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 546,
+    "y": 699,
+    "diameter": 66,
+    "type": "lava_dome",
+    "score": 24,
+    "evidence": "Isolated steep roundish mound on basin floor; possibly bedrock inselberg"
+   },
+   {
+    "x": 273,
+    "y": 1408,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 25,
+    "evidence": "Small isolated round smooth mound on fan, no crater"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":546,\"y\":699,\"diameter\":66,\"type\":\"lava_dome\",\"score\":24,\"evidence\":\"Isolated steep roundish mound on basin floor; possibly bedrock inselberg\"},{\"x\":273,\"y\":1408,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":25,\"evidence\":\"Small isolated round smooth mound on fan, no crater\"}]}"
+}

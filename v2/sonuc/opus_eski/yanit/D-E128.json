@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E128",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM3favMnfAaR9My63k",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022544,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 842,
+  "output_tokens_details": {
+   "thinking_tokens": 644
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 412,
+    "y": 1115,
+    "major": 310,
+    "minor": 290,
+    "angle": 90,
+    "score": 29,
+    "form": "partial_ring",
+    "evidence": "A horseshoe ring of dissected hills encloses a low floor with a small central knob, and is partly surrounded by an outer arc of low hills to the northeast and curved drainage to the east.",
+    "against": "The clear hill ring is only about 3 km across, below caldera size, and could be an eroded single volcano, a ring intrusion or an impact or dome structure; the outer margin is faint and incomplete."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":412,\"y\":1115,\"major\":310,\"minor\":290,\"angle\":90,\"score\":29,\"form\":\"partial_ring\",\"evidence\":\"A horseshoe ring of dissected hills encloses a low floor with a small central knob, and is partly surrounded by an outer arc of low hills to the northeast and curved drainage to the east.\",\"against\":\"The clear hill ring is only about 3 km across, below caldera size, and could be an eroded single volcano, a ring intrusion or an impact or dome structure; the outer margin is faint and incomplete.\"}]}"
+}

@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P121",
+ "parti": "msgbatch_0177QWSN3M2e6yGQDz2tCE2y",
+ "ileti": "msg_011CiGYXLQ6eq1q5sJcfFJFG",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.06384,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 5103,
+  "output_tokens_details": {
+   "thinking_tokens": 5034
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Western Anatolian graben and horst region (Gediz-Büyük Menderes area)",
+  "country": "Turkey",
+  "latitude": 38.2,
+  "longitude": 28.6,
+  "confidence": 6
+ },
+ "ham": "{\"place\":\"Western Anatolian graben and horst region (Gediz-Büyük Menderes area)\",\"country\":\"Turkey\",\"latitude\":38.2,\"longitude\":28.6,\"confidence\":6}"
+}

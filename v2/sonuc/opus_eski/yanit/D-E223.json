@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E223",
+ "parti": "msgbatch_01Lpy6biuayWxYXYt9PeLdcu",
+ "ileti": "msg_011CiGr1rDEkpT3HnpicJhdB",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022724,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 860,
+  "output_tokens_details": {
+   "thinking_tokens": 536
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 915,
+    "y": 1190,
+    "major": 900,
+    "minor": 800,
+    "angle": 20,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "Steep inward-facing scarps to the north, east and southwest, with slopes dipping outward, surround a low plain with a small central ring of hills and partly annular drainage.",
+    "against": "The scarps are ragged, widely separated and fluted by gullies, which fits erosional remnants of a large dissected volcano around an exposed intrusive core better than a collapse wall."
+   },
+   {
+    "x": 900,
+    "y": 1180,
+    "major": 165,
+    "minor": 145,
+    "angle": 70,
+    "score": 14,
+    "form": "partial_ring",
+    "evidence": "A sharp horseshoe ridge with radial spurs encloses a low floor with a small central knob and is open to the southeast.",
+    "against": "It is only about 3 km across, below caldera size, and looks like an eroded volcanic neck, small ring intrusion or breached cone."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":915,\"y\":1190,\"major\":900,\"minor\":800,\"angle\":20,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"Steep inward-facing scarps to the north, east and southwest, with slopes dipping outward, surround a low plain with a small central ring of hills and partly annular drainage.\",\"against\":\"The scarps are ragged, widely separated and fluted by gullies, which fits erosional remnants of a large dissected volcano around an exposed intrusive core better than a collapse wall.\"},{\"x\":900,\"y\":1180,\"major\":165,\"minor\":145,\"angle\":70,\"score\":14,\"form\":\"partial_ring\",\"evidence\":\"A sharp horseshoe ridge with radial spurs encloses a low floor with a small central knob and is open to the southeast.\",\"against\":\"It is only about 3 km across, below caldera size, and looks like an eroded volcanic neck, small ring intrusion or breached cone.\"}]}"
+}

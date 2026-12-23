@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y045",
+ "parti": "msgbatch_0186v6DVe6m4385ta8dhcveg",
+ "ileti": "msg_011CiGhNzRPCqLSYzDShyk3s",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019404,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 528,
+  "output_tokens_details": {
+   "thinking_tokens": 336
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 97,
+  "candidates": [
+   {
+    "x": 430,
+    "y": 770,
+    "major": 815,
+    "minor": 585,
+    "angle": 8,
+    "score": 97,
+    "form": "dome_and_moat",
+    "evidence": "A high, continuous arcuate rim with steep inward scarps and gentle radially dissected outer flanks encloses a flat moat around a central cluster of volcanic cones and domes, with drainage curving around the central massif.",
+    "against": "The southern and southeastern rim is irregular and breached by deep converging gorges, so the margin there is uncertain and partly enlarged by erosion."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":97,\"candidates\":[{\"x\":430,\"y\":770,\"major\":815,\"minor\":585,\"angle\":8,\"score\":97,\"form\":\"dome_and_moat\",\"evidence\":\"A high, continuous arcuate rim with steep inward scarps and gentle radially dissected outer flanks encloses a flat moat around a central cluster of volcanic cones and domes, with drainage curving around the central massif.\",\"against\":\"The southern and southeastern rim is irregular and breached by deep converging gorges, so the margin there is uncertain and partly enlarged by erosion.\"}]}"
+}

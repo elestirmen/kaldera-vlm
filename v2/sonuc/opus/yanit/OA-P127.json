@@ -1,0 +1,65 @@
+{
+ "kol": "OA",
+ "kod": "P127",
+ "parti": "msgbatch_01S4upzgU4DUci1wXV5ea8vt",
+ "ileti": "msg_011CiGVx2ebZcn2HAw72Rnq4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018628,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 450,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 97,
+  "candidates": [
+   {
+    "x": 612,
+    "y": 712,
+    "major": 305,
+    "minor": 255,
+    "angle": 65,
+    "score": 97,
+    "form": "depression",
+    "evidence": "A closed steep inward-facing scarp truncates gently outward-sloping dissected flanks on the north and south, with a small dome and arcuate ridges rising inside the basin floor.",
+    "against": "The floor is largely masked by no-data and the east and west walls cut older rugged hills, so the exact structural margin is uncertain."
+   },
+   {
+    "x": 935,
+    "y": 375,
+    "major": 350,
+    "minor": 250,
+    "angle": 70,
+    "score": 36,
+    "form": "arcuate_drainage",
+    "evidence": "Deep valleys curve around the north, east and south of a cluster of isolated high hills, forming a semi-annular moat-like drainage pattern.",
+    "against": "The west side is buried by or merges with younger volcano flanks, and the curved river may simply be deflected around the volcanic pile."
+   },
+   {
+    "x": 455,
+    "y": 985,
+    "major": 290,
+    "minor": 250,
+    "angle": 60,
+    "score": 25,
+    "form": "partial_ring",
+    "evidence": "A smooth, partly filled upland basin with small central hills is bordered by an arc of rugged ridges on the west and south.",
+    "against": "The smooth surface looks like an outflow fan from the northern basin ponded against older eroded hills, with no clear inward scarp on the east."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":97,\"candidates\":[{\"x\":612,\"y\":712,\"major\":305,\"minor\":255,\"angle\":65,\"score\":97,\"form\":\"depression\",\"evidence\":\"A closed steep inward-facing scarp truncates gently outward-sloping dissected flanks on the north and south, with a small dome and arcuate ridges rising inside the basin floor.\",\"against\":\"The floor is largely masked by no-data and the east and west walls cut older rugged hills, so the exact structural margin is uncertain.\"},{\"x\":935,\"y\":375,\"major\":350,\"minor\":250,\"angle\":70,\"score\":36,\"form\":\"arcuate_drainage\",\"evidence\":\"Deep valleys curve around the north, east and south of a cluster of isolated high hills, forming a semi-annular moat-like drainage pattern.\",\"against\":\"The west side is buried by or merges with younger volcano flanks, and the curved river may simply be deflected around the volcanic pile.\"},{\"x\":455,\"y\":985,\"major\":290,\"minor\":250,\"angle\":60,\"score\":25,\"form\":\"partial_ring\",\"evidence\":\"A smooth, partly filled upland basin with small central hills is bordered by an arc of rugged ridges on the west and south.\",\"against\":\"The smooth surface looks like an outflow fan from the northern basin ponded against older eroded hills, with no clear inward scarp on the east.\"}]}"
+}

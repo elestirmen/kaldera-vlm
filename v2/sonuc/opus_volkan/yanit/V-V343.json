@@ -1,0 +1,103 @@
+{
+ "kol": "V",
+ "kod": "V343",
+ "parti": "msgbatch_011nAxGkHkMv6CuFwXupxfhB",
+ "ileti": "msg_011CiH7zwnBcRDbnF3mJ85d8",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024882,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6851,
+  "output_tokens": 1118,
+  "output_tokens_details": {
+   "thinking_tokens": 527
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 860,
+    "y": 30,
+    "diameter": 400,
+    "type": "composite_volcano",
+    "score": 52,
+    "evidence": "Large cone sector, radiating valleys, long smooth western apron, truncated east"
+   },
+   {
+    "x": 1492,
+    "y": 250,
+    "diameter": 290,
+    "type": "composite_volcano",
+    "score": 50,
+    "evidence": "High summit with crater-like hollow, lobate flows descending westward"
+   },
+   {
+    "x": 1030,
+    "y": 1108,
+    "diameter": 130,
+    "type": "composite_volcano",
+    "score": 36,
+    "evidence": "Isolated dissected cone with radial gullies and gentle apron"
+   },
+   {
+    "x": 1185,
+    "y": 1290,
+    "diameter": 140,
+    "type": "composite_volcano",
+    "score": 34,
+    "evidence": "Isolated central peak on broad, gently sloping radial shield"
+   },
+   {
+    "x": 1436,
+    "y": 1388,
+    "diameter": 125,
+    "type": "composite_volcano",
+    "score": 34,
+    "evidence": "Steep symmetrical cone with smooth concave apron on plateau"
+   },
+   {
+    "x": 1502,
+    "y": 1160,
+    "diameter": 130,
+    "type": "caldera",
+    "score": 22,
+    "evidence": "Steep-walled, scalloped depression in plateau, cut by window edge"
+   },
+   {
+    "x": 1420,
+    "y": 985,
+    "diameter": 110,
+    "type": "dome_complex",
+    "score": 22,
+    "evidence": "Smooth, steep-sided rounded massif with neighbouring bulbous highs"
+   },
+   {
+    "x": 1290,
+    "y": 985,
+    "diameter": 120,
+    "type": "dome_complex",
+    "score": 22,
+    "evidence": "Clustered rounded, steep-sided highs rising above plateau edge"
+   },
+   {
+    "x": 1050,
+    "y": 1480,
+    "diameter": 110,
+    "type": "composite_volcano",
+    "score": 20,
+    "evidence": "Low isolated edifice with small peaks and radiating slopes"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":860,\"y\":30,\"diameter\":400,\"type\":\"composite_volcano\",\"score\":52,\"evidence\":\"Large cone sector, radiating valleys, long smooth western apron, truncated east\"},{\"x\":1492,\"y\":250,\"diameter\":290,\"type\":\"composite_volcano\",\"score\":50,\"evidence\":\"High summit with crater-like hollow, lobate flows descending westward\"},{\"x\":1030,\"y\":1108,\"diameter\":130,\"type\":\"composite_volcano\",\"score\":36,\"evidence\":\"Isolated dissected cone with radial gullies and gentle apron\"},{\"x\":1185,\"y\":1290,\"diameter\":140,\"type\":\"composite_volcano\",\"score\":34,\"evidence\":\"Isolated central peak on broad, gently sloping radial shield\"},{\"x\":1436,\"y\":1388,\"diameter\":125,\"type\":\"composite_volcano\",\"score\":34,\"evidence\":\"Steep symmetrical cone with smooth concave apron on plateau\"},{\"x\":1502,\"y\":1160,\"diameter\":130,\"type\":\"caldera\",\"score\":22,\"evidence\":\"Steep-walled, scalloped depression in plateau, cut by window edge\"},{\"x\":1420,\"y\":985,\"diameter\":110,\"type\":\"dome_complex\",\"score\":22,\"evidence\":\"Smooth, steep-sided rounded massif with neighbouring bulbous highs\"},{\"x\":1290,\"y\":985,\"diameter\":120,\"type\":\"dome_complex\",\"score\":22,\"evidence\":\"Clustered rounded, steep-sided highs rising above plateau edge\"},{\"x\":1050,\"y\":1480,\"diameter\":110,\"type\":\"composite_volcano\",\"score\":20,\"evidence\":\"Low isolated edifice with small peaks and radiating slopes\"}]}"
+}

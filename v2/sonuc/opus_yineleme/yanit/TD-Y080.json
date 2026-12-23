@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y080",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqMAfXHtRxDK4qufAn",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.082264,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 6945,
+  "output_tokens_details": {
+   "thinking_tokens": 6859
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "North Muya Range (Severo-Muysky) and upper reaches of the Upper Angara, Baikal Rift Zone, Buryatia",
+  "country": "Russia",
+  "latitude": 56.42,
+  "longitude": 113.6,
+  "confidence": 50
+ },
+ "ham": "{\"place\":\"North Muya Range (Severo-Muysky) and upper reaches of the Upper Angara, Baikal Rift Zone, Buryatia\",\"country\":\"Russia\",\"latitude\":56.42,\"longitude\":113.6,\"confidence\":50}"
+}

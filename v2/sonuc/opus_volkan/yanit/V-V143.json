@@ -1,0 +1,55 @@
+{
+ "kol": "V",
+ "kod": "V143",
+ "parti": "msgbatch_012TTKEnQDUpMEH7g2Vxgvrk",
+ "ileti": "msg_011CiH6suyyR8gZyCNvpiyYS",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.018436,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 458,
+  "output_tokens_details": {
+   "thinking_tokens": 266
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1120,
+    "y": 600,
+    "diameter": 190,
+    "type": "lava_dome",
+    "score": 27,
+    "evidence": "Isolated steep peak with radial ridges, no crater visible"
+   },
+   {
+    "x": 500,
+    "y": 860,
+    "diameter": 95,
+    "type": "scoria_cone",
+    "score": 24,
+    "evidence": "Small isolated conical hill with radial gullies, no clear crater"
+   },
+   {
+    "x": 210,
+    "y": 183,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 22,
+    "evidence": "Small isolated steep pointed knob above gentle surface"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1120,\"y\":600,\"diameter\":190,\"type\":\"lava_dome\",\"score\":27,\"evidence\":\"Isolated steep peak with radial ridges, no crater visible\"},{\"x\":500,\"y\":860,\"diameter\":95,\"type\":\"scoria_cone\",\"score\":24,\"evidence\":\"Small isolated conical hill with radial gullies, no clear crater\"},{\"x\":210,\"y\":183,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":22,\"evidence\":\"Small isolated steep pointed knob above gentle surface\"}]}"
+}

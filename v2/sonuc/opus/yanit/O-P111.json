@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P111",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN4bEefkVKaSiq4jkF",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021378,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 725,
+  "output_tokens_details": {
+   "thinking_tokens": 536
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 14,
+  "candidates": [
+   {
+    "x": 625,
+    "y": 1115,
+    "major": 290,
+    "minor": 240,
+    "angle": 15,
+    "score": 12,
+    "form": "partial_ring",
+    "evidence": "A low, dissected basin with small flat-topped mesas is partly enclosed by steep hill blocks on the west and a rugged hill mass on the east, with drainage curving around its southern side.",
+    "against": "The enclosing hills are separate, roughly linear blocks with no continuous arcuate scarp or central dome, so fault-block relief and river erosion explain the pattern better."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":14,\"candidates\":[{\"x\":625,\"y\":1115,\"major\":290,\"minor\":240,\"angle\":15,\"score\":12,\"form\":\"partial_ring\",\"evidence\":\"A low, dissected basin with small flat-topped mesas is partly enclosed by steep hill blocks on the west and a rugged hill mass on the east, with drainage curving around its southern side.\",\"against\":\"The enclosing hills are separate, roughly linear blocks with no continuous arcuate scarp or central dome, so fault-block relief and river erosion explain the pattern better.\"}]}"
+}

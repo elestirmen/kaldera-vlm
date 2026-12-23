@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "P058",
+ "parti": "msgbatch_0168tj2UceMBYpFyS4Khg1YX",
+ "ileti": "msg_011CiGVjii1wH9FZwEtd8bz6",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.027278,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1315,
+  "output_tokens_details": {
+   "thinking_tokens": 854
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 1005,
+    "y": 345,
+    "major": 290,
+    "minor": 225,
+    "angle": 10,
+    "score": 46,
+    "form": "dome_and_moat",
+    "evidence": "A steep, inward-facing arcuate scarp on the west and north wraps around a curved valley and a raised, gently domed interior plateau on the flank of a volcanic highland.",
+    "against": "The southern and eastern margins are not closed by a scarp, so this could be a landslide or erosional amphitheatre partly filled by younger lavas."
+   },
+   {
+    "x": 1155,
+    "y": 850,
+    "major": 370,
+    "minor": 300,
+    "angle": 60,
+    "score": 29,
+    "form": "depression",
+    "evidence": "A broad, deeply dissected basin is cut into the volcanic highland, with high walls to the east and converging drainage leaving through a narrow western gorge.",
+    "against": "The branching valleys and ragged headwalls fit simple headward erosion of a volcanic range, with no smooth ring scarp."
+   },
+   {
+    "x": 645,
+    "y": 430,
+    "major": 255,
+    "minor": 235,
+    "angle": 70,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "A roughly circular group of hills surrounds a low interior, with curved drainage and a lava-like ridge bending around its northwestern side.",
+    "against": "The ring is low, uneven and open to the west, and may be an eroded dome, a fold or older hills surrounded by lava flows."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":1005,\"y\":345,\"major\":290,\"minor\":225,\"angle\":10,\"score\":46,\"form\":\"dome_and_moat\",\"evidence\":\"A steep, inward-facing arcuate scarp on the west and north wraps around a curved valley and a raised, gently domed interior plateau on the flank of a volcanic highland.\",\"against\":\"The southern and eastern margins are not closed by a scarp, so this could be a landslide or erosional amphitheatre partly filled by younger lavas.\"},{\"x\":1155,\"y\":850,\"major\":370,\"minor\":300,\"angle\":60,\"score\":29,\"form\":\"depression\",\"evidence\":\"A broad, deeply dissected basin is cut into the volcanic highland, with high walls to the east and converging drainage leaving through a narrow western gorge.\",\"against\":\"The branching valleys and ragged headwalls fit simple headward erosion of a volcanic range, with no smooth ring scarp.\"},{\"x\":645,\"y\":430,\"major\":255,\"minor\":235,\"angle\":70,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"A roughly circular group of hills surrounds a low interior, with curved drainage and a lava-like ridge bending around its northwestern side.\",\"against\":\"The ring is low, uneven and open to the west, and may be an eroded dome, a fold or older hills surrounded by lava flows.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z013",
+ "parti": "msgbatch_01WWcjywSbLaCGcthRpQZQjp",
+ "ileti": "msg_011CiGa3eYD8Rw8dpfsfVYtp",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024158,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1003,
+  "output_tokens_details": {
+   "thinking_tokens": 672
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 46,
+  "candidates": [
+   {
+    "x": 785,
+    "y": 525,
+    "major": 500,
+    "minor": 390,
+    "angle": 15,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "A dissected volcanic highland holds a high, flat-floored interior near (800,540), partly enclosed by hills to the south, east and north, with radial drainage cut into the outer southern flank.",
+    "against": "The enclosing hills are irregular and cut by northwest-southeast valleys, so the ring could be a cluster of eroded domes and fault-guided erosion."
+   },
+   {
+    "x": 757,
+    "y": 618,
+    "major": 245,
+    "minor": 205,
+    "angle": 10,
+    "score": 38,
+    "form": "dome_and_moat",
+    "evidence": "A rounded, furrowed dome is wrapped on its southwest, south and southeast sides by a narrow curved low, with an arcuate ridge outside it.",
+    "against": "The structure is only about 5 km across at its outer margin and may be a lava dome filling a summit crater or erosional hollow."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":46,\"candidates\":[{\"x\":785,\"y\":525,\"major\":500,\"minor\":390,\"angle\":15,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"A dissected volcanic highland holds a high, flat-floored interior near (800,540), partly enclosed by hills to the south, east and north, with radial drainage cut into the outer southern flank.\",\"against\":\"The enclosing hills are irregular and cut by northwest-southeast valleys, so the ring could be a cluster of eroded domes and fault-guided erosion.\"},{\"x\":757,\"y\":618,\"major\":245,\"minor\":205,\"angle\":10,\"score\":38,\"form\":\"dome_and_moat\",\"evidence\":\"A rounded, furrowed dome is wrapped on its southwest, south and southeast sides by a narrow curved low, with an arcuate ridge outside it.\",\"against\":\"The structure is only about 5 km across at its outer margin and may be a lava dome filling a summit crater or erosional hollow.\"}]}"
+}

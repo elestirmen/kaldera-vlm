@@ -1,0 +1,65 @@
+{
+ "kol": "OA",
+ "kod": "K07",
+ "parti": "msgbatch_0125YN1i6NPKw1JUZsvQ6NRB",
+ "ileti": "msg_011CiGWCoEcpKHCcM3FnZJRh",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026918,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1279,
+  "output_tokens_details": {
+   "thinking_tokens": 822
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 27,
+  "candidates": [
+   {
+    "x": 455,
+    "y": 1355,
+    "major": 255,
+    "minor": 215,
+    "angle": 10,
+    "score": 24,
+    "form": "depression",
+    "evidence": "A dissected upland encloses a roughly oval basin about 9 km across, with high ridges to the north, east and south, curved inner drainage and a narrow outlet to the southwest.",
+    "against": "The rim is irregular and deeply dissected, and branching headwater erosion between ridges could produce the same enclosed shape without collapse."
+   },
+   {
+    "x": 1480,
+    "y": 705,
+    "major": 270,
+    "minor": 240,
+    "angle": 90,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "A flat, elevated basin floor at the right edge is bounded on the west by a curved belt of steep hills and drains through a narrow gap to the southwest.",
+    "against": "The basin is cut off by the window edge and may simply be ground ponded between the large southern volcano and the northern cones."
+   },
+   {
+    "x": 1480,
+    "y": 1090,
+    "major": 190,
+    "minor": 170,
+    "angle": 90,
+    "score": 15,
+    "form": "depression",
+    "evidence": "Steep inward-facing walls east of the large volcano's summit enclose deeply cut valley heads that suggest a breached summit hollow.",
+    "against": "Sharp radial ridges and branching valleys fit erosional amphitheatres on a single stratovolcano, and the eastern side is outside the window."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":27,\"candidates\":[{\"x\":455,\"y\":1355,\"major\":255,\"minor\":215,\"angle\":10,\"score\":24,\"form\":\"depression\",\"evidence\":\"A dissected upland encloses a roughly oval basin about 9 km across, with high ridges to the north, east and south, curved inner drainage and a narrow outlet to the southwest.\",\"against\":\"The rim is irregular and deeply dissected, and branching headwater erosion between ridges could produce the same enclosed shape without collapse.\"},{\"x\":1480,\"y\":705,\"major\":270,\"minor\":240,\"angle\":90,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"A flat, elevated basin floor at the right edge is bounded on the west by a curved belt of steep hills and drains through a narrow gap to the southwest.\",\"against\":\"The basin is cut off by the window edge and may simply be ground ponded between the large southern volcano and the northern cones.\"},{\"x\":1480,\"y\":1090,\"major\":190,\"minor\":170,\"angle\":90,\"score\":15,\"form\":\"depression\",\"evidence\":\"Steep inward-facing walls east of the large volcano's summit enclose deeply cut valley heads that suggest a breached summit hollow.\",\"against\":\"Sharp radial ridges and branching valleys fit erosional amphitheatres on a single stratovolcano, and the eastern side is outside the window.\"}]}"
+}

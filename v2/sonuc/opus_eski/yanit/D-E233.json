@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E233",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWyGKKm6Mrh9UGCkv",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.030174,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1605,
+  "output_tokens_details": {
+   "thinking_tokens": 1276
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 84,
+  "candidates": [
+   {
+    "x": 770,
+    "y": 690,
+    "major": 800,
+    "minor": 650,
+    "angle": 30,
+    "score": 82,
+    "form": "dome_and_moat",
+    "evidence": "A long scalloped inward-facing scarp on the north, with a smooth gullied sheet dipping gently outward, and a west-facing cuesta rim on the east enclose flat moat basins around a raised, faulted and dissected central block.",
+    "against": "The south and southwest margins are buried by younger cones, and the long linear ridges and valleys could partly reflect tectonic faulting."
+   },
+   {
+    "x": 1283,
+    "y": 1147,
+    "major": 90,
+    "minor": 84,
+    "angle": 0,
+    "score": 40,
+    "form": "depression",
+    "evidence": "A nearly complete circular raised rim about 5.5 to 6 km across encloses a flat floor that lies below the surrounding plain.",
+    "against": "It is near the minimum size, isolated and very simple in form, so a large maar, explosion crater or impact crater is also plausible."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":84,\"candidates\":[{\"x\":770,\"y\":690,\"major\":800,\"minor\":650,\"angle\":30,\"score\":82,\"form\":\"dome_and_moat\",\"evidence\":\"A long scalloped inward-facing scarp on the north, with a smooth gullied sheet dipping gently outward, and a west-facing cuesta rim on the east enclose flat moat basins around a raised, faulted and dissected central block.\",\"against\":\"The south and southwest margins are buried by younger cones, and the long linear ridges and valleys could partly reflect tectonic faulting.\"},{\"x\":1283,\"y\":1147,\"major\":90,\"minor\":84,\"angle\":0,\"score\":40,\"form\":\"depression\",\"evidence\":\"A nearly complete circular raised rim about 5.5 to 6 km across encloses a flat floor that lies below the surrounding plain.\",\"against\":\"It is near the minimum size, isolated and very simple in form, so a large maar, explosion crater or impact crater is also plausible.\"}]}"
+}

@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "Y014",
+ "parti": "msgbatch_01VRYt1iY1iBv8CUhU48zMjN",
+ "ileti": "msg_011CiGgqLwmoZ24UU9GGxi7X",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.02082,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6405,
+  "output_tokens": 801,
+  "output_tokens_details": {
+   "thinking_tokens": 707
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Mount Giluwe, Southern Highlands (with Mount Hagen and Mount Ialibu; window appears flipped north-south)",
+  "country": "Papua New Guinea",
+  "latitude": -6.02,
+  "longitude": 143.87,
+  "confidence": 93
+ },
+ "ham": "{\"place\": \"Mount Giluwe, Southern Highlands (with Mount Hagen and Mount Ialibu; window appears flipped north-south)\", \"country\": \"Papua New Guinea\", \"latitude\": -6.02, \"longitude\": 143.87, \"confidence\": 93}"
+}

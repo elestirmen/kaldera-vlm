@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E282",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryfB2V5msxxfbBR15s",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022554,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 843,
+  "output_tokens_details": {
+   "thinking_tokens": 497
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 62,
+  "candidates": [
+   {
+    "x": 692,
+    "y": 922,
+    "major": 165,
+    "minor": 130,
+    "angle": 10,
+    "score": 60,
+    "form": "depression",
+    "evidence": "The broad summit of a large, radially drained volcanic massif holds an uneven basin about 8-10 km wide, bounded by high ground to the north, west and south and drained by a deep gorge through the east-southeast rim.",
+    "against": "The rim is irregular and dissected and the floor is high and rugged, so erosional enlargement of a summit valley or overlapping cones could produce the same form."
+   },
+   {
+    "x": 1027,
+    "y": 1397,
+    "major": 145,
+    "minor": 110,
+    "angle": 65,
+    "score": 38,
+    "form": "partial_ring",
+    "evidence": "A fairly flat, elevated summit floor on a broad volcanic massif is partly enclosed by peaks to the west, north and northeast, with lower ground opening to the south.",
+    "against": "The southern and eastern rim is weak, data gaps obscure the floor, and the peaks may simply be separate cones on a faulted ridge."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":62,\"candidates\":[{\"x\":692,\"y\":922,\"major\":165,\"minor\":130,\"angle\":10,\"score\":60,\"form\":\"depression\",\"evidence\":\"The broad summit of a large, radially drained volcanic massif holds an uneven basin about 8-10 km wide, bounded by high ground to the north, west and south and drained by a deep gorge through the east-southeast rim.\",\"against\":\"The rim is irregular and dissected and the floor is high and rugged, so erosional enlargement of a summit valley or overlapping cones could produce the same form.\"},{\"x\":1027,\"y\":1397,\"major\":145,\"minor\":110,\"angle\":65,\"score\":38,\"form\":\"partial_ring\",\"evidence\":\"A fairly flat, elevated summit floor on a broad volcanic massif is partly enclosed by peaks to the west, north and northeast, with lower ground opening to the south.\",\"against\":\"The southern and eastern rim is weak, data gaps obscure the floor, and the peaks may simply be separate cones on a faulted ridge.\"}]}"
+}

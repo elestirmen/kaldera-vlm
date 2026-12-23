@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P046",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXkLAEqJYM6g6chrWL",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.028108,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 1398,
+  "output_tokens_details": {
+   "thinking_tokens": 1078
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 985,
+    "y": 755,
+    "major": 425,
+    "minor": 330,
+    "angle": 0,
+    "score": 47,
+    "form": "inverted_relief",
+    "evidence": "A compact, high, glacially cut massif sits at the hub of radiating valleys, with curved headwater valleys on its north and west sides, consistent with resistant caldera fill now standing high.",
+    "against": "No continuous rim or closed moat survives, and an uplifted fault-block range with glacial and fluvial dissection could produce the same radial pattern."
+   },
+   {
+    "x": 1055,
+    "y": 1020,
+    "major": 250,
+    "minor": 200,
+    "angle": 120,
+    "score": 22,
+    "form": "depression",
+    "evidence": "A broad, smoother upland bowl lies inside a curved high crest on its north and east sides and drains southwest through a narrow outlet.",
+    "against": "The bowl opens to the southwest and looks much like a glaciated erosional amphitheatre on a tilted volcanic plateau."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":985,\"y\":755,\"major\":425,\"minor\":330,\"angle\":0,\"score\":47,\"form\":\"inverted_relief\",\"evidence\":\"A compact, high, glacially cut massif sits at the hub of radiating valleys, with curved headwater valleys on its north and west sides, consistent with resistant caldera fill now standing high.\",\"against\":\"No continuous rim or closed moat survives, and an uplifted fault-block range with glacial and fluvial dissection could produce the same radial pattern.\"},{\"x\":1055,\"y\":1020,\"major\":250,\"minor\":200,\"angle\":120,\"score\":22,\"form\":\"depression\",\"evidence\":\"A broad, smoother upland bowl lies inside a curved high crest on its north and east sides and drains southwest through a narrow outlet.\",\"against\":\"The bowl opens to the southwest and looks much like a glaciated erosional amphitheatre on a tilted volcanic plateau.\"}]}"
+}

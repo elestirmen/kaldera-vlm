@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E001",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryfVcxsRT7xSdaVSZ3",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023988,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 986,
+  "output_tokens_details": {
+   "thinking_tokens": 661
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 22,
+  "candidates": [
+   {
+    "x": 800,
+    "y": 185,
+    "major": 215,
+    "minor": 190,
+    "angle": 0,
+    "score": 21,
+    "form": "partial_ring",
+    "evidence": "A roughly equant basin about 12 km across holds a low dissected interior, with high ground on its north, a straight-fronted ridge on its west, and drainage curving around the north and east sides.",
+    "against": "The western rim is linear, the south rim is weak and the east is open, so differential erosion of a pluton or fault-controlled headward erosion explains it as well."
+   },
+   {
+    "x": 825,
+    "y": 668,
+    "major": 190,
+    "minor": 160,
+    "angle": 30,
+    "score": 10,
+    "form": "other",
+    "evidence": "A high massif with strongly radial valleys resembles a deeply eroded central volcano whose summit area could hide an old collapse.",
+    "against": "The valleys converge on a sharp central summit with no enclosed basin, ring scarp or annular moat, which fits a single eroded volcano or resistant intrusion."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":22,\"candidates\":[{\"x\":800,\"y\":185,\"major\":215,\"minor\":190,\"angle\":0,\"score\":21,\"form\":\"partial_ring\",\"evidence\":\"A roughly equant basin about 12 km across holds a low dissected interior, with high ground on its north, a straight-fronted ridge on its west, and drainage curving around the north and east sides.\",\"against\":\"The western rim is linear, the south rim is weak and the east is open, so differential erosion of a pluton or fault-controlled headward erosion explains it as well.\"},{\"x\":825,\"y\":668,\"major\":190,\"minor\":160,\"angle\":30,\"score\":10,\"form\":\"other\",\"evidence\":\"A high massif with strongly radial valleys resembles a deeply eroded central volcano whose summit area could hide an old collapse.\",\"against\":\"The valleys converge on a sharp central summit with no enclosed basin, ring scarp or annular moat, which fits a single eroded volcano or resistant intrusion.\"}]}"
+}

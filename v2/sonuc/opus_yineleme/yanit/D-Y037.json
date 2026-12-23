@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "Y037",
+ "parti": "msgbatch_01Em7cUTqxhhB19EJDZE5m2F",
+ "ileti": "msg_011CiGhc6PfszVC4njr2gzvn",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020998,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 687,
+  "output_tokens_details": {
+   "thinking_tokens": 506
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 12,
+  "candidates": [
+   {
+    "x": 915,
+    "y": 235,
+    "major": 500,
+    "minor": 430,
+    "angle": 15,
+    "score": 10,
+    "form": "arcuate_drainage",
+    "evidence": "A broad dissected upland with roughly radial outward valleys is partly encircled by a curved valley on the east and a deep river canyon on the west.",
+    "against": "The southern edge is a straight range front in line with the regional scarp, there is no inward-facing rim or closed moat, and ordinary stream dissection of an uplifted block explains the pattern."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":12,\"candidates\":[{\"x\":915,\"y\":235,\"major\":500,\"minor\":430,\"angle\":15,\"score\":10,\"form\":\"arcuate_drainage\",\"evidence\":\"A broad dissected upland with roughly radial outward valleys is partly encircled by a curved valley on the east and a deep river canyon on the west.\",\"against\":\"The southern edge is a straight range front in line with the regional scarp, there is no inward-facing rim or closed moat, and ordinary stream dissection of an uplifted block explains the pattern.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E027",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryewdZmUXY8ydr9svK",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020844,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 672,
+  "output_tokens_details": {
+   "thinking_tokens": 301
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 862,
+    "y": 868,
+    "major": 370,
+    "minor": 320,
+    "angle": 50,
+    "score": 35,
+    "form": "partial_ring",
+    "evidence": "A roughly circular dissected lowland about 22 km across is enclosed by a curved southern escarpment, a western plateau edge, arcuate northern hills and isolated steep massifs on the east, with curved inner ridges and drainage.",
+    "against": "The rim is discontinuous and uneven in height, and the southern scarp faces outward like a cuesta, so an eroded sedimentary basin with separate intrusions or an impact structure is equally plausible."
+   },
+   {
+    "x": 672,
+    "y": 1010,
+    "major": 210,
+    "minor": 170,
+    "angle": 100,
+    "score": 12,
+    "form": "inverted_relief",
+    "evidence": "A compact high plateau with radiating spurs and outward drainage stands above deeply cut surroundings, as resistant volcanic fill or a shield remnant might.",
+    "against": "The smooth, gently sloping top has no ring fault, moat or inward-facing rim, which fits an erosional lava-capped plateau better than a caldera."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":862,\"y\":868,\"major\":370,\"minor\":320,\"angle\":50,\"score\":35,\"form\":\"partial_ring\",\"evidence\":\"A roughly circular dissected lowland about 22 km across is enclosed by a curved southern escarpment, a western plateau edge, arcuate northern hills and isolated steep massifs on the east, with curved inner ridges and drainage.\",\"against\":\"The rim is discontinuous and uneven in height, and the southern scarp faces outward like a cuesta, so an eroded sedimentary basin with separate intrusions or an impact structure is equally plausible.\"},{\"x\":672,\"y\":1010,\"major\":210,\"minor\":170,\"angle\":100,\"score\":12,\"form\":\"inverted_relief\",\"evidence\":\"A compact high plateau with radiating spurs and outward drainage stands above deeply cut surroundings, as resistant volcanic fill or a shield remnant might.\",\"against\":\"The smooth, gently sloping top has no ring fault, moat or inward-facing rim, which fits an erosional lava-capped plateau better than a caldera.\"}]}"
+}

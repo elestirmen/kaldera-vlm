@@ -1,0 +1,54 @@
+{
+ "kol": "O",
+ "kod": "P093",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN3xY2Sq6q6io5z96i",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020868,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 674,
+  "output_tokens_details": {
+   "thinking_tokens": 333
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 858,
+    "y": 305,
+    "major": 185,
+    "minor": 150,
+    "angle": 70,
+    "score": 23,
+    "form": "partial_ring",
+    "evidence": "A smooth, flat-floored high basin about 4 km wide is bordered on the west and north by an arcuate belt of rugged hills, with drainage radiating outward down the western flank.",
+    "against": "The rim is missing or low to the east and south, and the floor resembles the adjacent alluvial plain, so a tectonic or erosional intermontane basin beside the folded ridges is equally plausible."
+   },
+   {
+    "x": 148,
+    "y": 1115,
+    "major": 190,
+    "minor": 165,
+    "angle": 30,
+    "score": 10,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, roughly circular massif has radial valleys, a curved summit hollow and low river valleys wrapping around much of its margin.",
+    "against": "The encircling lowlands are ordinary meandering river valleys with no outer ring scarp, so an erosional remnant or small pluton fits better."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":858,\"y\":305,\"major\":185,\"minor\":150,\"angle\":70,\"score\":23,\"form\":\"partial_ring\",\"evidence\":\"A smooth, flat-floored high basin about 4 km wide is bordered on the west and north by an arcuate belt of rugged hills, with drainage radiating outward down the western flank.\",\"against\":\"The rim is missing or low to the east and south, and the floor resembles the adjacent alluvial plain, so a tectonic or erosional intermontane basin beside the folded ridges is equally plausible.\"},{\"x\":148,\"y\":1115,\"major\":190,\"minor\":165,\"angle\":30,\"score\":10,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated, roughly circular massif has radial valleys, a curved summit hollow and low river valleys wrapping around much of its margin.\",\"against\":\"The encircling lowlands are ordinary meandering river valleys with no outer ring scarp, so an erosional remnant or small pluton fits better.\"}]}"
+}

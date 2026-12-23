@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E169",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWwXTTcam3R7GpP5T",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021268,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 714,
+  "output_tokens_details": {
+   "thinking_tokens": 390
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 565,
+    "y": 785,
+    "major": 290,
+    "minor": 250,
+    "angle": 10,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "A steep, straight-to-arcuate inward-facing scarp on the west and a ridge on the south partly enclose a lower hummocky basin with converging drainage, beside gentle outward-dipping western slopes.",
+    "against": "The east side is open and cut by a deep gorge, so headward erosion between two volcanic flanks could produce the same basin."
+   },
+   {
+    "x": 645,
+    "y": 480,
+    "major": 270,
+    "minor": 230,
+    "angle": 60,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "High summit ridges form a horseshoe around a low central basin that drains north through a narrow gap, at the centre of a broad radial-drainage volcano.",
+    "against": "The hollow is small, and the radiating valley heads look like glacial or fluvial amphitheatres carved into a single eroded cone."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":565,\"y\":785,\"major\":290,\"minor\":250,\"angle\":10,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"A steep, straight-to-arcuate inward-facing scarp on the west and a ridge on the south partly enclose a lower hummocky basin with converging drainage, beside gentle outward-dipping western slopes.\",\"against\":\"The east side is open and cut by a deep gorge, so headward erosion between two volcanic flanks could produce the same basin.\"},{\"x\":645,\"y\":480,\"major\":270,\"minor\":230,\"angle\":60,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"High summit ridges form a horseshoe around a low central basin that drains north through a narrow gap, at the centre of a broad radial-drainage volcano.\",\"against\":\"The hollow is small, and the radiating valley heads look like glacial or fluvial amphitheatres carved into a single eroded cone.\"}]}"
+}

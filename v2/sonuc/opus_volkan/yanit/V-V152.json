@@ -1,0 +1,103 @@
+{
+ "kol": "V",
+ "kod": "V152",
+ "parti": "msgbatch_017TMbHtT6gg2fSypqJzTpm1",
+ "ileti": "msg_011CiH78iQ8Wqw9oU8WgQgZf",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.024502,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6851,
+  "output_tokens": 1080,
+  "output_tokens_details": {
+   "thinking_tokens": 514
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1425,
+    "y": 1350,
+    "diameter": 360,
+    "type": "composite_volcano",
+    "score": 50,
+    "evidence": "Large high massif, radial valleys, surrounded by young vents"
+   },
+   {
+    "x": 225,
+    "y": 870,
+    "diameter": 330,
+    "type": "composite_volcano",
+    "score": 48,
+    "evidence": "High isolated summit, radial drainage on broad southern apron"
+   },
+   {
+    "x": 455,
+    "y": 1090,
+    "diameter": 300,
+    "type": "composite_volcano",
+    "score": 38,
+    "evidence": "High dissected peak with radiating ridges and smooth aprons"
+   },
+   {
+    "x": 490,
+    "y": 960,
+    "diameter": 220,
+    "type": "composite_volcano",
+    "score": 22,
+    "evidence": "Dissected arcuate summit ridges with radiating spurs"
+   },
+   {
+    "x": 918,
+    "y": 1000,
+    "diameter": 150,
+    "type": "dome_complex",
+    "score": 38,
+    "evidence": "Isolated steep massif with radial spurs beside lobate flows"
+   },
+   {
+    "x": 1050,
+    "y": 945,
+    "diameter": 110,
+    "type": "dome_complex",
+    "score": 45,
+    "evidence": "Lobate, steep-margined thick flows or overlapping domes"
+   },
+   {
+    "x": 1095,
+    "y": 1000,
+    "diameter": 120,
+    "type": "dome_complex",
+    "score": 32,
+    "evidence": "Clustered rounded steep hills adjoining lobate dome flows"
+   },
+   {
+    "x": 1343,
+    "y": 980,
+    "diameter": 130,
+    "type": "dome_complex",
+    "score": 30,
+    "evidence": "Cluster of rough steep-sided domes with craterlike tops"
+   },
+   {
+    "x": 1480,
+    "y": 1135,
+    "diameter": 110,
+    "type": "dome_complex",
+    "score": 28,
+    "evidence": "Steep clustered peaks rising from volcanic plain"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1425,\"y\":1350,\"diameter\":360,\"type\":\"composite_volcano\",\"score\":50,\"evidence\":\"Large high massif, radial valleys, surrounded by young vents\"},{\"x\":225,\"y\":870,\"diameter\":330,\"type\":\"composite_volcano\",\"score\":48,\"evidence\":\"High isolated summit, radial drainage on broad southern apron\"},{\"x\":455,\"y\":1090,\"diameter\":300,\"type\":\"composite_volcano\",\"score\":38,\"evidence\":\"High dissected peak with radiating ridges and smooth aprons\"},{\"x\":490,\"y\":960,\"diameter\":220,\"type\":\"composite_volcano\",\"score\":22,\"evidence\":\"Dissected arcuate summit ridges with radiating spurs\"},{\"x\":918,\"y\":1000,\"diameter\":150,\"type\":\"dome_complex\",\"score\":38,\"evidence\":\"Isolated steep massif with radial spurs beside lobate flows\"},{\"x\":1050,\"y\":945,\"diameter\":110,\"type\":\"dome_complex\",\"score\":45,\"evidence\":\"Lobate, steep-margined thick flows or overlapping domes\"},{\"x\":1095,\"y\":1000,\"diameter\":120,\"type\":\"dome_complex\",\"score\":32,\"evidence\":\"Clustered rounded steep hills adjoining lobate dome flows\"},{\"x\":1343,\"y\":980,\"diameter\":130,\"type\":\"dome_complex\",\"score\":30,\"evidence\":\"Cluster of rough steep-sided domes with craterlike tops\"},{\"x\":1480,\"y\":1135,\"diameter\":110,\"type\":\"dome_complex\",\"score\":28,\"evidence\":\"Steep clustered peaks rising from volcanic plain\"}]}"
+}

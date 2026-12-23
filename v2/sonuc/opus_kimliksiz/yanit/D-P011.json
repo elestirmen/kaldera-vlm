@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "P011",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpmeMjLKHuFF5Z6p1v",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020628,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 650,
+  "output_tokens_details": {
+   "thinking_tokens": 449
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 93,
+  "candidates": [
+   {
+    "x": 745,
+    "y": 475,
+    "major": 780,
+    "minor": 490,
+    "angle": 100,
+    "score": 93,
+    "form": "depression",
+    "evidence": "A large, flat-floored oval basin about 32 by 20 km has a steep, scalloped, curving wall on its upper and left sides, and encloses a central cluster of faulted hills with lobate flow-like margins, surrounded by a low moat with small domes.",
+    "against": "The right side follows a straight, glaciated range front and the upper right margin is low and open, so part of the basin could be a fault-bounded tectonic depression."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":93,\"candidates\":[{\"x\":745,\"y\":475,\"major\":780,\"minor\":490,\"angle\":100,\"score\":93,\"form\":\"depression\",\"evidence\":\"A large, flat-floored oval basin about 32 by 20 km has a steep, scalloped, curving wall on its upper and left sides, and encloses a central cluster of faulted hills with lobate flow-like margins, surrounded by a low moat with small domes.\",\"against\":\"The right side follows a straight, glaciated range front and the upper right margin is low and open, so part of the basin could be a fault-bounded tectonic depression.\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "P069",
+ "parti": "msgbatch_01PrG6x9tUZ8apCTLkvB5kES",
+ "ileti": "msg_011CiGaFuSyu9ts2inHHqigh",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023668,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 954,
+  "output_tokens_details": {
+   "thinking_tokens": 635
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 98,
+  "candidates": [
+   {
+    "x": 600,
+    "y": 915,
+    "major": 725,
+    "minor": 565,
+    "angle": 60,
+    "score": 97,
+    "form": "depression",
+    "evidence": "A steep, continuous arcuate inward-facing scarp on the west and south encloses a broad flat lava-filled floor on top of a large shield with radial gullies and lobate flows.",
+    "against": "The north and east rim is subdued or buried by younger lavas and a post-collapse cone, so the margin there is inferred."
+   },
+   {
+    "x": 643,
+    "y": 880,
+    "major": 342,
+    "minor": 262,
+    "angle": 63,
+    "score": 88,
+    "form": "dome_and_moat",
+    "evidence": "A sharp closed elliptical scarp surrounds a deep annular trench around a raised, tilted central block, nested inside the larger caldera floor.",
+    "against": "It is only about 5.8 by 4.5 km, near the size threshold, and is a nested younger collapse within the larger structure rather than a separate volcano."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":98,\"candidates\":[{\"x\":600,\"y\":915,\"major\":725,\"minor\":565,\"angle\":60,\"score\":97,\"form\":\"depression\",\"evidence\":\"A steep, continuous arcuate inward-facing scarp on the west and south encloses a broad flat lava-filled floor on top of a large shield with radial gullies and lobate flows.\",\"against\":\"The north and east rim is subdued or buried by younger lavas and a post-collapse cone, so the margin there is inferred.\"},{\"x\":643,\"y\":880,\"major\":342,\"minor\":262,\"angle\":63,\"score\":88,\"form\":\"dome_and_moat\",\"evidence\":\"A sharp closed elliptical scarp surrounds a deep annular trench around a raised, tilted central block, nested inside the larger caldera floor.\",\"against\":\"It is only about 5.8 by 4.5 km, near the size threshold, and is a nested younger collapse within the larger structure rather than a separate volcano.\"}]}"
+}

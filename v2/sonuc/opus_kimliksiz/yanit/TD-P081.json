@@ -1,0 +1,34 @@
+{
+ "kol": "TD",
+ "kod": "P081",
+ "parti": "msgbatch_01RHaLg1kfnWJbA3AqtsNnxj",
+ "ileti": "msg_011CiGYpo2xFKzKb4rityuG4",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.130054,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6407,
+  "output_tokens": 11724,
+  "output_tokens_details": {
+   "thinking_tokens": 11641
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "place": "Fault-controlled valley and dissected plateau basins, Eastern Anatolia (Malatya-Ovacik fault region)",
+  "country": "Turkey",
+  "latitude": 39.2,
+  "longitude": 38.6,
+  "confidence": 4
+ },
+ "ham": "{\"place\":\"Fault-controlled valley and dissected plateau basins, Eastern Anatolia (Malatya-Ovacik fault region)\",\"country\":\"Turkey\",\"latitude\":39.2,\"longitude\":38.6,\"confidence\":4}"
+}

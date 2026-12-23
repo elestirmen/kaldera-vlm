@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E245",
+ "parti": "msgbatch_01DbBPLK3GqnJuu8x4BB9NDN",
+ "ileti": "msg_011CiGqoWxGfHzQuYjTWKSs7",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022068,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 794,
+  "output_tokens_details": {
+   "thinking_tokens": 488
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 20,
+  "candidates": [
+   {
+    "x": 1085,
+    "y": 495,
+    "major": 240,
+    "minor": 190,
+    "angle": 15,
+    "score": 16,
+    "form": "depression",
+    "evidence": "A deeply cut basin about 10 km wide is enclosed by high ridges to the west, north and south, with inner streams converging on a single eastern outlet.",
+    "against": "The rim is an irregular set of dissected spurs with branching headwater valleys, which fits an erosional amphitheatre in an uplifted range."
+   },
+   {
+    "x": 565,
+    "y": 790,
+    "major": 270,
+    "minor": 220,
+    "angle": -35,
+    "score": 12,
+    "form": "depression",
+    "evidence": "A curved high crest bounds a low, dissected basin on the west and north, and its drainage converges to one southern outlet near the range front.",
+    "against": "The crest is mostly a straight northeast-trending range divide with a steep southeast flank, suggesting a tilted fault block with headward erosion."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":20,\"candidates\":[{\"x\":1085,\"y\":495,\"major\":240,\"minor\":190,\"angle\":15,\"score\":16,\"form\":\"depression\",\"evidence\":\"A deeply cut basin about 10 km wide is enclosed by high ridges to the west, north and south, with inner streams converging on a single eastern outlet.\",\"against\":\"The rim is an irregular set of dissected spurs with branching headwater valleys, which fits an erosional amphitheatre in an uplifted range.\"},{\"x\":565,\"y\":790,\"major\":270,\"minor\":220,\"angle\":-35,\"score\":12,\"form\":\"depression\",\"evidence\":\"A curved high crest bounds a low, dissected basin on the west and north, and its drainage converges to one southern outlet near the range front.\",\"against\":\"The crest is mostly a straight northeast-trending range divide with a steep southeast flank, suggesting a tilted fault block with headward erosion.\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "O",
+ "kod": "P090",
+ "parti": "msgbatch_01PSpHXKPVvF1bh7tWR5D97A",
+ "ileti": "msg_011CiGVN3vYfuqy41hFtKmJB",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023558,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 943,
+  "output_tokens_details": {
+   "thinking_tokens": 488
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 36,
+  "candidates": [
+   {
+    "x": 774,
+    "y": 848,
+    "major": 305,
+    "minor": 255,
+    "angle": 50,
+    "score": 36,
+    "form": "dome_and_moat",
+    "evidence": "An isolated, near-circular dissected massif about 11 km across has a high core, separated on the north-east and east by a curved low from an outer arc of inward-facing hills.",
+    "against": "The outer arc looks like outward-dipping strata cut by radial drainage, which fits an eroded intrusive dome or laccolith, and there is no clear collapse basin."
+   },
+   {
+    "x": 245,
+    "y": 965,
+    "major": 330,
+    "minor": 260,
+    "angle": 65,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "Separate steep hills form a rough ring around a higher interior flat near (250, 930), with a large massif on the southern side.",
+    "against": "The hills are irregular and scattered with no continuous rim or annular drainage, so they may be a cluster of eroded intrusions or erosional remnants."
+   },
+   {
+    "x": 530,
+    "y": 968,
+    "major": 165,
+    "minor": 145,
+    "angle": 20,
+    "score": 17,
+    "form": "partial_ring",
+    "evidence": "A curved ridge encloses the west, north and north-east sides of a smooth interior about 6 km across that opens to the south.",
+    "against": "It is small, low and open to the south, and could be the eroded nose of a fold or dome or an erosional amphitheatre."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":36,\"candidates\":[{\"x\":774,\"y\":848,\"major\":305,\"minor\":255,\"angle\":50,\"score\":36,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated, near-circular dissected massif about 11 km across has a high core, separated on the north-east and east by a curved low from an outer arc of inward-facing hills.\",\"against\":\"The outer arc looks like outward-dipping strata cut by radial drainage, which fits an eroded intrusive dome or laccolith, and there is no clear collapse basin.\"},{\"x\":245,\"y\":965,\"major\":330,\"minor\":260,\"angle\":65,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"Separate steep hills form a rough ring around a higher interior flat near (250, 930), with a large massif on the southern side.\",\"against\":\"The hills are irregular and scattered with no continuous rim or annular drainage, so they may be a cluster of eroded intrusions or erosional remnants.\"},{\"x\":530,\"y\":968,\"major\":165,\"minor\":145,\"angle\":20,\"score\":17,\"form\":\"partial_ring\",\"evidence\":\"A curved ridge encloses the west, north and north-east sides of a smooth interior about 6 km across that opens to the south.\",\"against\":\"It is small, low and open to the south, and could be the eroded nose of a fold or dome or an erosional amphitheatre.\"}]}"
+}

@@ -1,0 +1,43 @@
+{
+ "kol": "O",
+ "kod": "P050",
+ "parti": "msgbatch_01VG56CpN2APtCVnkxxKQpiN",
+ "ileti": "msg_011CiGVXk8WRfVwarB5VGYvm",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.019548,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 542,
+  "output_tokens_details": {
+   "thinking_tokens": 338
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 93,
+  "candidates": [
+   {
+    "x": 908,
+    "y": 752,
+    "major": 365,
+    "minor": 210,
+    "angle": 10,
+    "score": 93,
+    "form": "depression",
+    "evidence": "A broad shield-like volcanic massif has an elongated, flat-floored summit basin about 14 by 8 km, enclosed by steep arcuate ridges to the north, south and east and a lower hummocky western rim, with cones and lava flows on its flanks.",
+    "against": "The western rim is subdued and the eastern floor and rim are partly hidden by young volcanic constructs and data gaps, so the exact margin is uncertain."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":93,\"candidates\":[{\"x\":908,\"y\":752,\"major\":365,\"minor\":210,\"angle\":10,\"score\":93,\"form\":\"depression\",\"evidence\":\"A broad shield-like volcanic massif has an elongated, flat-floored summit basin about 14 by 8 km, enclosed by steep arcuate ridges to the north, south and east and a lower hummocky western rim, with cones and lava flows on its flanks.\",\"against\":\"The western rim is subdued and the eastern floor and rim are partly hidden by young volcanic constructs and data gaps, so the exact margin is uncertain.\"}]}"
+}

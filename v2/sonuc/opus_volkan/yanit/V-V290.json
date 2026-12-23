@@ -1,0 +1,63 @@
+{
+ "kol": "V",
+ "kod": "V290",
+ "parti": "msgbatch_017pbtTEzVrQxJozoRKdC2Bc",
+ "ileti": "msg_011CiH7Kny2Jhy6gR4JSLfFi",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020116,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 6928,
+  "output_tokens": 626,
+  "output_tokens_details": {
+   "thinking_tokens": 360
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "structures": [
+   {
+    "x": 1000,
+    "y": 865,
+    "diameter": 900,
+    "type": "composite_volcano",
+    "score": 50,
+    "evidence": "Large isolated edifice, radial drainage and ridges, deeply dissected summit"
+   },
+   {
+    "x": 155,
+    "y": 1282,
+    "diameter": 45,
+    "type": "scoria_cone",
+    "score": 30,
+    "evidence": "Small isolated steep rounded mound on gentle upland, paired"
+   },
+   {
+    "x": 98,
+    "y": 1283,
+    "diameter": 42,
+    "type": "scoria_cone",
+    "score": 27,
+    "evidence": "Small isolated mound beside similar neighbour on gentle surface"
+   },
+   {
+    "x": 1225,
+    "y": 752,
+    "diameter": 85,
+    "type": "lava_dome",
+    "score": 20,
+    "evidence": "Rounded bulbous mound on lower flank of large edifice"
+   }
+  ]
+ },
+ "ham": "{\"structures\":[{\"x\":1000,\"y\":865,\"diameter\":900,\"type\":\"composite_volcano\",\"score\":50,\"evidence\":\"Large isolated edifice, radial drainage and ridges, deeply dissected summit\"},{\"x\":155,\"y\":1282,\"diameter\":45,\"type\":\"scoria_cone\",\"score\":30,\"evidence\":\"Small isolated steep rounded mound on gentle upland, paired\"},{\"x\":98,\"y\":1283,\"diameter\":42,\"type\":\"scoria_cone\",\"score\":27,\"evidence\":\"Small isolated mound beside similar neighbour on gentle surface\"},{\"x\":1225,\"y\":752,\"diameter\":85,\"type\":\"lava_dome\",\"score\":20,\"evidence\":\"Rounded bulbous mound on lower flank of large edifice\"}]}"
+}

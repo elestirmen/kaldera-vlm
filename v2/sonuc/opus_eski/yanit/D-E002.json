@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E002",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM3wxVAyZHQisq7yNS",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.026284,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1216,
+  "output_tokens_details": {
+   "thinking_tokens": 880
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 1190,
+    "y": 885,
+    "major": 490,
+    "minor": 410,
+    "angle": 70,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "A smooth, flat basin about 25-30 km wide is bordered by a curved belt of dissected hills on the northeast and east, with lower arcuate hills to the south and short ridges to the northwest.",
+    "against": "The eastern hills look like linear, folded or tilted ridges, the western side is a long straight range front, and there is no clear inward collapse scarp or radial outflow apron, so a tectonic basin is plausible."
+   },
+   {
+    "x": 1250,
+    "y": 1125,
+    "major": 190,
+    "minor": 150,
+    "angle": 10,
+    "score": 14,
+    "form": "dome_and_moat",
+    "evidence": "An isolated central hill is partly encircled by a shallow low and an arcuate outer rim on the west and north.",
+    "against": "The ring is subdued and open to the south and east, and could be an eroded volcanic centre, intrusion or fold dome."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":1190,\"y\":885,\"major\":490,\"minor\":410,\"angle\":70,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"A smooth, flat basin about 25-30 km wide is bordered by a curved belt of dissected hills on the northeast and east, with lower arcuate hills to the south and short ridges to the northwest.\",\"against\":\"The eastern hills look like linear, folded or tilted ridges, the western side is a long straight range front, and there is no clear inward collapse scarp or radial outflow apron, so a tectonic basin is plausible.\"},{\"x\":1250,\"y\":1125,\"major\":190,\"minor\":150,\"angle\":10,\"score\":14,\"form\":\"dome_and_moat\",\"evidence\":\"An isolated central hill is partly encircled by a shallow low and an arcuate outer rim on the west and north.\",\"against\":\"The ring is subdued and open to the south and east, and could be an eroded volcanic centre, intrusion or fold dome.\"}]}"
+}

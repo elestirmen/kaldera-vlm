@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "E122",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryesRKVhNCYWxBY9ri",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.025094,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 1097,
+  "output_tokens_details": {
+   "thinking_tokens": 753
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 30,
+  "candidates": [
+   {
+    "x": 1185,
+    "y": 375,
+    "major": 440,
+    "minor": 350,
+    "angle": 100,
+    "score": 25,
+    "form": "arcuate_drainage",
+    "evidence": "Deep trunk valleys wrap the west, south and east sides of a high, radially dissected massif, with a smooth curved arc on the southeast, resembling a resurgent block inside a moat.",
+    "against": "The valleys look like ordinary glacial troughs joining a trunk river, the north side is open, and a resistant pluton or simple drainage bend would give the same pattern."
+   },
+   {
+    "x": 1130,
+    "y": 820,
+    "major": 480,
+    "minor": 380,
+    "angle": 10,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "A subdued low with converging streams and a single southern outlet lies between smooth, volcanic-looking highlands on the west, north and southeast.",
+    "against": "No continuous inward-facing scarp is visible, the eastern side is open along a linear valley, and the low may simply be an erosional gap between separate volcanic edifices."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":30,\"candidates\":[{\"x\":1185,\"y\":375,\"major\":440,\"minor\":350,\"angle\":100,\"score\":25,\"form\":\"arcuate_drainage\",\"evidence\":\"Deep trunk valleys wrap the west, south and east sides of a high, radially dissected massif, with a smooth curved arc on the southeast, resembling a resurgent block inside a moat.\",\"against\":\"The valleys look like ordinary glacial troughs joining a trunk river, the north side is open, and a resistant pluton or simple drainage bend would give the same pattern.\"},{\"x\":1130,\"y\":820,\"major\":480,\"minor\":380,\"angle\":10,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"A subdued low with converging streams and a single southern outlet lies between smooth, volcanic-looking highlands on the west, north and southeast.\",\"against\":\"No continuous inward-facing scarp is visible, the eastern side is open along a linear valley, and the low may simply be an erosional gap between separate volcanic edifices.\"}]}"
+}

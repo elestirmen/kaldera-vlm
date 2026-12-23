@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z020",
+ "parti": "msgbatch_01AjwpUmV1uJ6VL1wKVMr2gD",
+ "ileti": "msg_011CiGYEXkVmQxsLAfmPuwXf",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.021894,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 777,
+  "output_tokens_details": {
+   "thinking_tokens": 466
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 17,
+  "candidates": [
+   {
+    "x": 1365,
+    "y": 385,
+    "major": 270,
+    "minor": 200,
+    "angle": 10,
+    "score": 15,
+    "form": "depression",
+    "evidence": "An oval upland basin about 7-9 km across is partly enclosed by high ridges to the west, south and north, with curved valleys along its northern and southern margins converging on an eastern outlet.",
+    "against": "The enclosing ridges follow the regional range trend and are cut by ordinary branching valleys, so an erosional or structurally controlled intermontane basin is more likely."
+   },
+   {
+    "x": 1448,
+    "y": 558,
+    "major": 160,
+    "minor": 140,
+    "angle": 40,
+    "score": 13,
+    "form": "partial_ring",
+    "evidence": "A small curved ridge encloses a low annular valley around a central hill, open toward the east.",
+    "against": "The ring is barely 5 km across and incomplete, and it may simply be a headwater amphitheatre or a differentially eroded pluton."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":17,\"candidates\":[{\"x\":1365,\"y\":385,\"major\":270,\"minor\":200,\"angle\":10,\"score\":15,\"form\":\"depression\",\"evidence\":\"An oval upland basin about 7-9 km across is partly enclosed by high ridges to the west, south and north, with curved valleys along its northern and southern margins converging on an eastern outlet.\",\"against\":\"The enclosing ridges follow the regional range trend and are cut by ordinary branching valleys, so an erosional or structurally controlled intermontane basin is more likely.\"},{\"x\":1448,\"y\":558,\"major\":160,\"minor\":140,\"angle\":40,\"score\":13,\"form\":\"partial_ring\",\"evidence\":\"A small curved ridge encloses a low annular valley around a central hill, open toward the east.\",\"against\":\"The ring is barely 5 km across and incomplete, and it may simply be a headwater amphitheatre or a differentially eroded pluton.\"}]}"
+}

@@ -1,0 +1,65 @@
+{
+ "kol": "D",
+ "kod": "Y096",
+ "parti": "msgbatch_01L4xdkqLpJWnrumFbRsQ7N2",
+ "ileti": "msg_011CiGh5tNXSx22vavU3CF1U",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023448,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 932,
+  "output_tokens_details": {
+   "thinking_tokens": 475
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 24,
+  "candidates": [
+   {
+    "x": 765,
+    "y": 610,
+    "major": 300,
+    "minor": 245,
+    "angle": 10,
+    "score": 20,
+    "form": "partial_ring",
+    "evidence": "High crests curve around the north, west and south of an east-draining upland, from about (840,490) through (640,580) to (830,740), forming a horseshoe about 8-10 km across.",
+    "against": "The interior is a high, glacially scoured slope with no basin floor or moat, and the crests look like coalesced cones and eroded lava flows."
+   },
+   {
+    "x": 775,
+    "y": 800,
+    "major": 220,
+    "minor": 165,
+    "angle": 70,
+    "score": 17,
+    "form": "depression",
+    "evidence": "A steep-headed, low-floored embayment is enclosed by a sharp arcuate scarp on its north and east sides and is open to the south.",
+    "against": "It is only marginally 5 km wide, and its open downslope side with hummocky ground beyond fits a flank collapse or erosional amphitheatre better."
+   },
+   {
+    "x": 990,
+    "y": 395,
+    "major": 190,
+    "minor": 140,
+    "angle": -30,
+    "score": 14,
+    "form": "depression",
+    "evidence": "A small flat-floored basin sits between steep ridges on its west, north and south sides, with a sharp inner wall on the west.",
+    "against": "The basin floor is only about 2-3 km wide, and the ridges look like an eroded or breached composite volcano with younger domes on the northeast."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":24,\"candidates\":[{\"x\":765,\"y\":610,\"major\":300,\"minor\":245,\"angle\":10,\"score\":20,\"form\":\"partial_ring\",\"evidence\":\"High crests curve around the north, west and south of an east-draining upland, from about (840,490) through (640,580) to (830,740), forming a horseshoe about 8-10 km across.\",\"against\":\"The interior is a high, glacially scoured slope with no basin floor or moat, and the crests look like coalesced cones and eroded lava flows.\"},{\"x\":775,\"y\":800,\"major\":220,\"minor\":165,\"angle\":70,\"score\":17,\"form\":\"depression\",\"evidence\":\"A steep-headed, low-floored embayment is enclosed by a sharp arcuate scarp on its north and east sides and is open to the south.\",\"against\":\"It is only marginally 5 km wide, and its open downslope side with hummocky ground beyond fits a flank collapse or erosional amphitheatre better.\"},{\"x\":990,\"y\":395,\"major\":190,\"minor\":140,\"angle\":-30,\"score\":14,\"form\":\"depression\",\"evidence\":\"A small flat-floored basin sits between steep ridges on its west, north and south sides, with a sharp inner wall on the west.\",\"against\":\"The basin floor is only about 2-3 km wide, and the ridges look like an eroded or breached composite volcano with younger domes on the northeast.\"}]}"
+}

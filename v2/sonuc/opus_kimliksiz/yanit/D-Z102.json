@@ -1,0 +1,54 @@
+{
+ "kol": "D",
+ "kod": "Z102",
+ "parti": "msgbatch_01T1ZTGGLAdfrGw6xvLmX33B",
+ "ileti": "msg_011CiGXwnrNBhwHvXkbgRPW3",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.022058,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7064,
+  "output_tokens": 793,
+  "output_tokens_details": {
+   "thinking_tokens": 453
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 32,
+  "candidates": [
+   {
+    "x": 1110,
+    "y": 1170,
+    "major": 580,
+    "minor": 450,
+    "angle": 15,
+    "score": 27,
+    "form": "partial_ring",
+    "evidence": "Rugged hills form a discontinuous arc from the western massif through the high northern peaks to the southeast-trending ridge, enclosing a low embayment with an isolated hill in the south.",
+    "against": "The south side is fully open, the hills are irregular and partly linear, and the low ground drains outward like an ordinary pediment between eroded intrusions or fault blocks."
+   },
+   {
+    "x": 470,
+    "y": 640,
+    "major": 430,
+    "minor": 340,
+    "angle": 20,
+    "score": 22,
+    "form": "partial_ring",
+    "evidence": "The high curved ridge on the east and the hills to the north and southwest partly surround a lower, dissected area that opens to the southwest.",
+    "against": "The arc is short and asymmetric, with no continuous inner scarp or annular moat, so an erosional amphitheatre beside a resistant ridge or intrusion explains it well."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":32,\"candidates\":[{\"x\":1110,\"y\":1170,\"major\":580,\"minor\":450,\"angle\":15,\"score\":27,\"form\":\"partial_ring\",\"evidence\":\"Rugged hills form a discontinuous arc from the western massif through the high northern peaks to the southeast-trending ridge, enclosing a low embayment with an isolated hill in the south.\",\"against\":\"The south side is fully open, the hills are irregular and partly linear, and the low ground drains outward like an ordinary pediment between eroded intrusions or fault blocks.\"},{\"x\":470,\"y\":640,\"major\":430,\"minor\":340,\"angle\":20,\"score\":22,\"form\":\"partial_ring\",\"evidence\":\"The high curved ridge on the east and the hills to the north and southwest partly surround a lower, dissected area that opens to the southwest.\",\"against\":\"The arc is short and asymmetric, with no continuous inner scarp or annular moat, so an erosional amphitheatre beside a resistant ridge or intrusion explains it well.\"}]}"
+}

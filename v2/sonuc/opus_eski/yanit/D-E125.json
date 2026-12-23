@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E125",
+ "parti": "msgbatch_01KAaoHcSdYdSEpPLusgpwSk",
+ "ileti": "msg_011CiGrM4FotprFGuU6tq4MQ",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.023194,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 907,
+  "output_tokens_details": {
+   "thinking_tokens": 690
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 42,
+  "candidates": [
+   {
+    "x": 700,
+    "y": 715,
+    "major": 360,
+    "minor": 290,
+    "angle": -20,
+    "score": 42,
+    "form": "partial_ring",
+    "evidence": "An isolated oval upland has a high arcuate ridge on its north-west side and a massif on its south side, enclosing curved inner valleys and a central-eastern block of hills that drain through a single western breach, with smooth aprons fanning out to the west.",
+    "against": "The ring is incomplete to the east, where it merges with dissected mountain front, and the north-east-trending ridges and valleys could reflect faulting, folding or differential erosion of intrusive rocks."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":42,\"candidates\":[{\"x\":700,\"y\":715,\"major\":360,\"minor\":290,\"angle\":-20,\"score\":42,\"form\":\"partial_ring\",\"evidence\":\"An isolated oval upland has a high arcuate ridge on its north-west side and a massif on its south side, enclosing curved inner valleys and a central-eastern block of hills that drain through a single western breach, with smooth aprons fanning out to the west.\",\"against\":\"The ring is incomplete to the east, where it merges with dissected mountain front, and the north-east-trending ridges and valleys could reflect faulting, folding or differential erosion of intrusive rocks.\"}]}"
+}

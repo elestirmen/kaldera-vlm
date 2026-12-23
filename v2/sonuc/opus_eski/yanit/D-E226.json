@@ -1,0 +1,43 @@
+{
+ "kol": "D",
+ "kod": "E226",
+ "parti": "msgbatch_01LEHmsQoKSq9mqjDmeY3APj",
+ "ileti": "msg_011CiGryfMSQY4gLLJsEG3Tk",
+ "model": "claude-opus-5-6",
+ "bitis": "end_turn",
+ "usd": 0.020614,
+ "kullanim": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 7062,
+  "output_tokens": 649,
+  "output_tokens_details": {
+   "thinking_tokens": 451
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "sonuc": {
+  "window_score": 50,
+  "candidates": [
+   {
+    "x": 775,
+    "y": 805,
+    "major": 440,
+    "minor": 270,
+    "angle": 48,
+    "score": 48,
+    "form": "depression",
+    "evidence": "A smooth, flat-floored elongated basin sits in the summit area of a high massif, enclosed by steep inward scarps to the northwest and flanked by ridges and valleys radiating outward to the north, east and southwest.",
+    "against": "The basin is narrow, elongated and open to the southeast, so it could be an erosional amphitheatre or fault-controlled valley cut into an old volcano or uplifted massif."
+   }
+  ]
+ },
+ "ham": "{\"window_score\":50,\"candidates\":[{\"x\":775,\"y\":805,\"major\":440,\"minor\":270,\"angle\":48,\"score\":48,\"form\":\"depression\",\"evidence\":\"A smooth, flat-floored elongated basin sits in the summit area of a high massif, enclosed by steep inward scarps to the northwest and flanked by ridges and valleys radiating outward to the north, east and southwest.\",\"against\":\"The basin is narrow, elongated and open to the southeast, so it could be an erosional amphitheatre or fault-controlled valley cut into an old volcano or uplifted massif.\"}]}"
+}

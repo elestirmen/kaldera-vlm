@@ -1,0 +1,609 @@
+{
+ "kayit": {
+  "ek_tablo": 265,
+  "harita_simge": 451,
+  "harita_tur": {
+   "koni": 245,
+   "dom": 184,
+   "maar": 19,
+   "halka": 3
+  },
+  "ortak": 240,
+  "oturtmada_kullanilan": 215,
+  "tur_ayni_yuzde": 96.7,
+  "kalan_m": {
+   "ortak_ortanca": 80,
+   "ortak_yuzde90": 221,
+   "oturtmaya_katilan_ortanca": 69,
+   "oturtmaya_katilan_yuzde90": 157,
+   "disarida_birakilan_ortanca": 70,
+   "disarida_birakilan_yuzde90": 159
+  },
+  "karsiliksiz_ek_tablo": 25,
+  "karsiliksiz_alanda": 20,
+  "olasi_cift_sayim": [
+   {
+    "ad": "Karamasat1",
+    "tur": "koni",
+    "uzak_m": 760
+   },
+   {
+    "ad": "Tilki",
+    "tur": "koni",
+    "uzak_m": 784
+   },
+   {
+    "ad": "Değirmentaşı1",
+    "tur": "dom",
+    "uzak_m": 719
+   },
+   {
+    "ad": "Almacık",
+    "tur": "dom",
+    "uzak_m": 968
+   }
+  ],
+  "kaynak_tablo1": {
+   "koni": 238,
+   "dom": 166
+  },
+  "kaynak_metni": {
+   "koni": 238,
+   "dom": 195
+  }
+ },
+ "tarama": {
+  "tur_ve_konum": {
+   "koni": {
+    "kayit": 178,
+    "bulunan": 107,
+    "tur_dogru": 100
+   },
+   "dom": {
+    "kayit": 167,
+    "bulunan": 92,
+    "tur_dogru": 24
+   },
+   "maar": {
+    "kayit": 10,
+    "bulunan": 7,
+    "tur_dogru": 7
+   },
+   "halka": {
+    "kayit": 2,
+    "bulunan": 2,
+    "tur_dogru": 2
+   }
+  },
+  "tur_dogru": 133,
+  "tur_dogru_kayit_yuzde": 37.3,
+  "tur_dogru_bulunan_yuzde": 63.9,
+  "F1_tur_ile": 0.383,
+  "tur_kisitli_esleme": {
+   "eslesen": 134,
+   "F1": 0.386
+  },
+  "yalniz_hedef_turler": {
+   "isaret": 313,
+   "eslesen": 206,
+   "bulunan": 57.7,
+   "kayitli": 65.8,
+   "F1": 0.615
+  },
+  "uzaklik": {
+   "300": {
+    "eslesen": 182,
+    "bulunan": 51.0,
+    "kayitli": 54.0,
+    "F1": 0.524
+   },
+   "500": {
+    "eslesen": 208,
+    "bulunan": 58.3,
+    "kayitli": 61.7,
+    "F1": 0.599
+   },
+   "750": {
+    "eslesen": 215,
+    "bulunan": 60.2,
+    "kayitli": 63.8,
+    "F1": 0.62
+   }
+  },
+  "isaret_yaricapi": {
+   "eslesen": 209,
+   "bulunan": 58.5,
+   "kayitli": 62.0,
+   "F1": 0.602,
+   "ortanca_yaricap_m": 451
+  },
+  "cok_komsu": {
+   "kayit": 22,
+   "isaret": 35
+  },
+  "iki_koordinat": {
+   "ortak_baca": 173,
+   "ek_tablo_yeriyle_bulunan": 135,
+   "harita_yeriyle_bulunan": 132,
+   "iki_yer_arasi_ortanca_m": 59,
+   "haritadan_eklenen": {
+    "kayit": 164,
+    "bulunan": 62
+   }
+  },
+  "kapsanan_alan": {
+   "kayit": 353,
+   "model": {
+    "isaret": 266,
+    "eslesen": 204,
+    "bulunan": 57.8,
+    "kayitli": 76.7,
+    "F1": 0.659
+   },
+   "suzgec_kirpilmis": {
+    "isaret": 129,
+    "eslesen": 87,
+    "bulunan": 24.6,
+    "kayitli": 67.4,
+    "F1": 0.361
+   },
+   "suzgec_yeniden_secilmis": {
+    "isaret": 266,
+    "eslesen": 163,
+    "bulunan": 46.2,
+    "kayitli": 61.3,
+    "F1": 0.527
+   },
+   "model_yalniz_hedef_turler": {
+    "isaret": 253,
+    "eslesen": 202,
+    "bulunan": 57.2,
+    "kayitli": 79.8,
+    "F1": 0.667
+   },
+   "suzgec_ayni_sayida": {
+    "isaret": 253,
+    "eslesen": 157,
+    "bulunan": 44.5,
+    "kayitli": 62.1,
+    "F1": 0.518
+   }
+  }
+ },
+ "kubbe": {
+  "kesin (Lava Dome)": {
+   "kayit": 58,
+   "bulunan": 42,
+   "kubbe_denen": 13,
+   "koni_denen": 26,
+   "ortanca_yukseklik_m": 164.0,
+   "ortanca_cap_m": 1001.0
+  },
+  "soru isaretli (Lava Dome?)": {
+   "kayit": 29,
+   "bulunan": 22,
+   "kubbe_denen": 0,
+   "koni_denen": 22,
+   "ortanca_yukseklik_m": 112.0,
+   "ortanca_cap_m": 573.0
+  },
+  "bulunan_kubbelerin_bicimi": {
+   "kubbe_denen": {
+    "n": 13,
+    "yukseklik_m": 184.0,
+    "cap_m": 1420.0,
+    "yukseklik_bolu_cap": 0.124
+   },
+   "koni_denen": {
+    "n": 48,
+    "yukseklik_m": 135.0,
+    "cap_m": 806.0,
+    "yukseklik_bolu_cap": 0.176
+   },
+   "p_yukseklik": 0.1321,
+   "p_cap": 0.0047,
+   "p_oran": 0.0133
+  },
+  "koniler": {
+   "Scoria Cone": {
+    "kayit": 86,
+    "bulunan": 72,
+    "koni_denen": 69
+   },
+   "Scoria Cone Complex": {
+    "kayit": 1,
+    "bulunan": 1,
+    "koni_denen": 1
+   },
+   "Scoria Cone?": {
+    "kayit": 19,
+    "bulunan": 9,
+    "koni_denen": 8
+   }
+  }
+ },
+ "regresyon": {
+  "n": 193,
+  "odds_yukseklik_iki_kat": 3.4,
+  "wald": [
+   1.64,
+   7.04
+  ],
+  "blok": [
+   1.7,
+   7.71
+  ],
+  "blok_sayisi": 45,
+  "gecerli_yineleme": 2000,
+  "odds_kubbe": 0.18,
+  "odds_kubbe_wald": [
+   0.07,
+   0.51
+  ],
+  "p": {
+   "yuk": 0.001,
+   "cap": 0.3443,
+   "kubbe": 0.0011
+  },
+  "p_etkilesim": 0.761,
+  "tahmin_yuzde": {
+   "20 m": {
+    "koni": 34.0,
+    "kubbe": 8.0
+   },
+   "40 m": {
+    "koni": 70.0,
+    "kubbe": 28.0
+   },
+   "80 m": {
+    "koni": 91.0,
+    "kubbe": 63.0
+   },
+   "160 m": {
+    "koni": 98.0,
+    "kubbe": 88.0
+   }
+  }
+ },
+ "kaldera": {
+  "auc_farki_genc_yasli": {
+   "ilk tur, dönüştürülmüş": {
+    "fark": 0.241,
+    "aralik": [
+     0.123,
+     0.358
+    ]
+   },
+   "yineleme": {
+    "fark": 0.253,
+    "aralik": [
+     0.117,
+     0.404
+    ]
+   },
+   "iki tur": {
+    "fark": 0.251,
+    "aralik": [
+     0.162,
+     0.342
+    ]
+   }
+  },
+  "yineleme_hedefle_eslesme": {
+   "genc_C": [
+    0,
+    20
+   ],
+   "genc_P": [
+    15,
+    21
+   ],
+   "genc_V": [
+    1,
+    21
+   ],
+   "yasli_C": [
+    0,
+    18
+   ],
+   "yasli_P": [
+    7,
+    18
+   ],
+   "yasli_V": [
+    2,
+    18
+   ]
+  },
+  "ilk_tur_merkez_siniri": {
+   "Kuvaterner, 04D": {
+    "n": 37,
+    "kaldera": 0.62,
+    "kontrol": 0.05,
+    "fark": 0.57,
+    "aralik": [
+     0.41,
+     0.73
+    ]
+   },
+   "Kuvaterner öncesi, 04D": {
+    "n": 30,
+    "kaldera": 0.47,
+    "kontrol": 0.03,
+    "fark": 0.43,
+    "aralik": [
+     0.23,
+     0.63
+    ]
+   },
+   "Kuvaterner, 9km": {
+    "n": 37,
+    "kaldera": 0.78,
+    "kontrol": 0.14,
+    "fark": 0.65,
+    "aralik": [
+     0.49,
+     0.81
+    ]
+   },
+   "Kuvaterner öncesi, 9km": {
+    "n": 30,
+    "kaldera": 0.53,
+    "kontrol": 0.07,
+    "fark": 0.47,
+    "aralik": [
+     0.23,
+     0.67
+    ]
+   }
+  },
+  "tanima_esigi": {
+   "25 km": {
+    "genc_C": [
+     16,
+     58
+    ],
+    "genc_P": [
+     50,
+     58
+    ],
+    "yasli_C": [
+     11,
+     48
+    ],
+    "yasli_P": [
+     14,
+     48
+    ],
+    "genc_ikisi_de_taninmayan": {
+     "n": 6,
+     "auc": 1.0,
+     "aralik": [
+      1.0,
+      1.0
+     ],
+     "ustun": 6,
+     "esit": 0
+    },
+    "yasli_ikisi_de_taninmayan": {
+     "n": 26,
+     "auc": 0.7,
+     "aralik": [
+      0.589,
+      0.811
+     ],
+     "ustun": 17,
+     "esit": 4
+    }
+   },
+   "50 km": {
+    "genc_C": [
+     17,
+     58
+    ],
+    "genc_P": [
+     50,
+     58
+    ],
+    "yasli_C": [
+     13,
+     48
+    ],
+    "yasli_P": [
+     16,
+     48
+    ],
+    "genc_ikisi_de_taninmayan": {
+     "n": 5,
+     "auc": 1.0,
+     "aralik": [
+      1.0,
+      1.0
+     ],
+     "ustun": 5,
+     "esit": 0
+    },
+    "yasli_ikisi_de_taninmayan": {
+     "n": 24,
+     "auc": 0.688,
+     "aralik": [
+      0.575,
+      0.799
+     ],
+     "ustun": 15,
+     "esit": 4
+    }
+   },
+   "150 km": {
+    "genc_C": [
+     18,
+     58
+    ],
+    "genc_P": [
+     51,
+     58
+    ],
+    "yasli_C": [
+     15,
+     48
+    ],
+    "yasli_P": [
+     17,
+     48
+    ],
+    "genc_ikisi_de_taninmayan": {
+     "n": 4,
+     "auc": 1.0,
+     "aralik": [
+      1.0,
+      1.0
+     ],
+     "ustun": 4,
+     "esit": 0
+    },
+    "yasli_ikisi_de_taninmayan": {
+     "n": 23,
+     "auc": 0.692,
+     "aralik": [
+      0.575,
+      0.808
+     ],
+     "ustun": 14,
+     "esit": 4
+    }
+   }
+  },
+  "yas_grubu_ozeti": {
+   "genc": {
+    "n": 58,
+    "cap_km": 9.9,
+    "pencere_km": 31.0,
+    "yukseklik_ss_m": 300.0,
+    "yerel_kabartma_m": 224.0,
+    "yas_My": 0.15
+   },
+   "yasli": {
+    "n": 48,
+    "cap_km": 20.0,
+    "pencere_km": 62.4,
+    "yukseklik_ss_m": 320.0,
+    "yerel_kabartma_m": 244.0,
+    "yas_My": 26.9
+   }
+  },
+  "yas_regresyonu": {
+   "n": 105,
+   "yas": {
+    "yas": {
+     "katsayi": -13.0,
+     "p": 0.0
+    },
+    "r2": 0.35
+   },
+   "yas_tanima": {
+    "yas": {
+     "katsayi": -8.3,
+     "p": 0.0003
+    },
+    "t": {
+     "katsayi": 24.7,
+     "p": 0.0
+    },
+    "r2": 0.47
+   },
+   "yas_tanima_cap_engebe": {
+    "yas": {
+     "katsayi": -9.8,
+     "p": 0.0002
+    },
+    "t": {
+     "katsayi": 24.8,
+     "p": 0.0
+    },
+    "lD": {
+     "katsayi": 17.3,
+     "p": 0.0834
+    },
+    "le": {
+     "katsayi": -17.1,
+     "p": 0.144
+    },
+    "r2": 0.48
+   }
+  },
+  "yakin_yasli_ciftler": {
+   "yaş oranı en çok 2": {
+    "n": 37,
+    "auc": 0.631,
+    "aralik": [
+     0.505,
+     0.747
+    ],
+    "ustun": 23,
+    "esit": 0,
+    "ortanca_yas_kaldera": 19.0,
+    "ortanca_yas_yanardag": 12.0
+   },
+   "yaş oranı en çok 1,5": {
+    "n": 23,
+    "auc": 0.626,
+    "aralik": [
+     0.463,
+     0.776
+    ],
+    "ustun": 14,
+    "esit": 0,
+    "ortanca_yas_kaldera": 11.5,
+    "ortanca_yas_yanardag": 9.9
+   }
+  },
+  "eski_kiyasta_ortalama_pencere_puani": {
+   "kaldera": 44.1,
+   "yanardag": 37.1
+  }
+ },
+ "kapadokya": {
+  "yedi yer": {
+   "oneri": [
+    5,
+    7
+   ],
+   "rastgele": [
+    1,
+    18
+   ],
+   "p": 0.0022
+  },
+  "iki sayısal aday çıkınca": {
+   "oneri": [
+    3,
+    5
+   ],
+   "rastgele": [
+    1,
+    18
+   ],
+   "p": 0.0209
+  },
+  "Keçikalesi de çıkınca": {
+   "oneri": [
+    2,
+    4
+   ],
+   "rastgele": [
+    1,
+    18
+   ],
+   "p": 0.0727
+  },
+  "pencere_puani": {
+   "Derinkuyu": 44.5,
+   "Çiftlik": 40.5,
+   "Güzelyurt": 43.8,
+   "Misli": 23.0,
+   "Keçikalesi": 25.8,
+   "M001": 33.2,
+   "M002": 35.0
+  }
+ }
+}

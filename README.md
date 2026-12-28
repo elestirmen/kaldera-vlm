@@ -23,6 +23,7 @@ The lock files hold SHA-256 hashes recorded before the first submission of each 
 
 | File | Content |
 |---|---|
+| `supplementary/Supplementary_Tables_S1_S5.xlsx` | Supplementary Tables S1 to S5 of the manuscript |
 | `v2/kod/opus.py`, `opus_kimliksiz.py`, `opus_yineleme.py`, `opus_eski.py`, `opus_volkan.py` | Prompts, response schemas and submission of the calls |
 | `v2/kod/analiz_*.py` | Prespecified analyses (`analiz_sayisal.py`: numerical baselines) |
 | `v2/kod/duyarlilik.py`, `hakem_duzeltme.py`, `hakem2.py`, `volkan_s1.py`, `karo_siniri.py`, `maar_kiyas.py` | Post hoc analyses |

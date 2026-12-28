@@ -2,7 +2,7 @@
 
 The MIT License in `LICENSE` covers the scripts in `v2/kod`.
 
-Everything else (protocols, site and window definitions, model responses and result files in `v2/sonuc`) is released under the [Creative Commons Attribution-NonCommercial 4.0 International licence](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0), © 2026 Ahmet Ertuğrul Arık. The non-commercial condition follows from the collapse caldera database, from which most of the caldera sample was drawn.
+Everything else (protocols, site and window definitions, model responses, result files in `v2/sonuc` and the supplementary tables) is released under the [Creative Commons Attribution-NonCommercial 4.0 International licence](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0), © 2026 Ahmet Ertuğrul Arık. The non-commercial condition follows from the collapse caldera database, from which most of the caldera sample was drawn.
 
 Third-party sources used in these files:
 

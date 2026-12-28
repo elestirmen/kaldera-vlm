@@ -24,14 +24,14 @@ plt.rcParams.update({'font.family': 'Segoe UI', 'font.size': 8.5, 'axes.edgecolo
 TIF = rasterio.open(V2.parent / 'results/GEM15_DTM_UTM36N.tif'); WGS = Transformer.from_crs(32636, 4326, always_xy=True); UTM = Transformer.from_crs(4326, 32636, always_xy=True)
 xy = lambda t: t[['x', 'y']].values.astype(float); tr = lambda v, n=1: f'{v:.{n}f}' if EN else f'{v:.{n}f}'.replace('.', ','); al = lambda f: json.loads(Path(f).read_text('utf8'))
 virgul = FuncFormatter(lambda v, _: f'{v:g}' if EN else f'{v:g}'.replace('.', ',')); HALE = [pe.withStroke(linewidth=2.2, foreground='white')]
-ALAN = dict(EVC='Erciyes', NAVC='Nevşehir–Acıgöl', DVC='Derinkuyu', HKVC='Hasandağ–Keçiboyduran', EMF='Eğrikuyu', KMF='Karapınar')
+ALAN = dict(EVC='Erciyes', NAVC='Nevşehir-Acıgöl', DVC='Derinkuyu', HKVC='Hasandağ-Keçiboyduran', EMF='Eğrikuyu', KMF='Karapınar')
 TUR = dict(scoria_cone='koni', lava_dome='kubbe', maar='maar', composite_volcano='bileşik yanardağ', caldera='kaldera', dome_complex='kubbe kümesi')
 CEV = {'Cüruf konisi': 'Scoria cone', 'Lav kubbesi': 'Lava dome', 'Maar ve tüf halkası': 'Maar and tuff ring', 'Kaydın kapsadığı alan': 'Mapped volcanic field', 'Büyük volkan ({})': 'Large volcano ({})', 'İl merkezi': 'Provincial capital',
        '(a) Modele verilen yükseklik görüntüsü': '(a) Elevation image given to the model', '(b) Modele verilen yerel kabartma görüntüsü': '(b) Local-relief image given to the model', '(c) Modelin bu penceredeki işaretleri': '(c) Model predictions in this window',
        'puan': 'score', 'Tür ve puan': 'Type and score', '(d) Birleştirilmiş işaretlerin kayıtla eşlenmesi': '(d) Matching of merged predictions with the inventory', 'Kayıtla eşleşmeyen işaret ({})': 'Unmatched prediction ({})',
        'Kayıtlı, bulunamadı ({})': 'Inventoried, not detected ({})', 'Kayıtlı, bulundu ({})': 'Inventoried, detected ({})', 'Kaldera yaşı (milyon yıl)': 'Caldera age (Ma)', 'Kaldera': 'Caldera', 'İlk tur ({} çift)': 'First round ({} pairs)',
        'Arazi kontrolü': 'Terrain control', 'Yineleme ({} çift)': 'Replication ({} pairs)', 'rastlantı': 'chance', 'çift': 'pairs', 'AUC (%95 aralığı)': 'AUC (95% CI)', 'İlk tur': 'First round', 'Yineleme': 'Replication',
-       "Kuvaterner'in başlangıcı\n(2,6 milyon yıl)": 'Base of the\nQuaternary (2.6 Ma)', 'Modelin pencere puanı (0–100)': "Model's window score (0–100)", 'Yaş grubuna göre ayırma gücü': 'Discrimination by age group', 'Kaldera yaşı\n(milyon yıl)': 'Caldera age\n(Ma)', 'Kaldera, ortanca': 'Caldera, median', 'Arazi kontrolü, ortanca': 'Terrain control, median',
+       "Kuvaterner'in başlangıcı\n(2,6 milyon yıl)": 'Base of the\nQuaternary (2.6 Ma)', 'Modelin pencere puanı (0-100)': "Model's window score (0-100)", 'Yaş grubuna göre ayırma gücü': 'Discrimination by age group', 'Kaldera yaşı\n(milyon yıl)': 'Caldera age\n(Ma)', 'Kaldera, ortanca': 'Caldera, median', 'Arazi kontrolü, ortanca': 'Terrain control, median',
        'Öteki yanardağlar': 'Other volcanoes', 'Kaynağında aşınma ya da\ngöçme çukuru bildirilenler': 'Erosional or collapse depression\nreported in the source', 'kaldera daha yüksek\n{} çift': 'caldera higher\n{} pairs',
        'yanardağ daha yüksek\n{} çift': 'volcano higher\n{} pairs', 'Yanardağın puanı': 'Score of the volcano', 'Kalderanın puanı': 'Score of the caldera', 'Şili': 'Chile', 'Modelin çizdiği yapı': 'Structure drawn by the model',
        'Yanardağın kayıtlı merkezi': 'Catalogued centre of the volcano', 'Kayıtlı işaret oranı': 'Match rate', 'Bulunma oranı': 'Detection rate', 'kullanılan\neşik': 'threshold\nused', 'Puan eşiği': 'Score threshold', 'Oran': 'Proportion',
@@ -105,7 +105,7 @@ def alan_adlari(a, R):
     """Kaydın alan adları, dikdörtgenlerin boş köşelerine."""
     yer = dict(EVC=(0, 900, 0, 900, 'left', 'bottom'), NAVC=(0, 0, 1, 700, 'left', 'bottom'), DVC=(1, -900, 0, 900, 'right', 'bottom'), HKVC=(0, -1000, 1, -400, 'right', 'top'), EMF=(1, -900, 1, -900, 'right', 'top'))     # köşe (0 = batı / güney), kayma (m), hizalama
     for ad, (u, dx, v, dy, ha, va) in yer.items():
-        c = R[ad]; a.text([c[:, 0].min(), c[:, 0].max()][u] + dx, [c[:, 1].min(), c[:, 1].max()][v] + dy, ALAN[ad].replace('–K', '–\nK'), ha=ha, va=va, fontsize=7.6, fontstyle='italic', fontweight='semibold', linespacing=1.05, path_effects=HALE, zorder=6)
+        c = R[ad]; a.text([c[:, 0].min(), c[:, 0].max()][u] + dx, [c[:, 1].min(), c[:, 1].max()][v] + dy, ALAN[ad].replace('-K', '-\nK'), ha=ha, va=va, fontsize=7.6, fontstyle='italic', fontweight='semibold', linespacing=1.05, path_effects=HALE, zorder=6)
 
 
 SAPMA = {'Acıgöl': (-1500, 2600, 'right'), 'Erdaş': (1700, -300, 'left'), 'Hasandağ': (-1600, 2400, 'right'), 'Keçikalesi': (-1300, 2200, 'right'), 'Keçiboyduran': (0, -2700, 'center'), 'Melendiz': (1700, -1500, 'left'), 'Çınarlı': (1700, 600, 'left'),
@@ -169,7 +169,7 @@ def s3():
     k = pd.read_csv(S / 'opus_kimliksiz/puan.csv'); y = pd.read_csv(S / 'opus_yineleme/puan.csv'); KOYU, LACI, GRI, ACIK = '#3d4650', '#0f4f9e', '#858585', '#8dbbee'
     t = [d[d.tur.isin(['P', 'C'])].pivot(index='saha', columns='tur', values=s).join(d[d.tur == 'P'].set_index('saha').ma).dropna() for d, s in ((k, 'kimliksiz'), (y, 'puan'))]
     o = pd.read_csv(S / 'opus_kimliksiz/ozet.csv'); o = o[(o.kume == 'bütün çiftler') & (o.kol == 'kimliksiz')].set_index('grup'); z = pd.read_csv(S / 'opus_yineleme/ozet.csv'); z = z[(z.kume == 'yeni') & (z.kiyas == 'C')].set_index('grup')
-    GR = [[(o.loc['G1'], '< 0,1', 0, .1), (o.loc['G2'], '0,1–2,6', .1, 2.6), (o.loc['G3'], '2,6–23', 2.6, 23), (o.loc['G4'], '23–70', 23, 70)], [(z.loc['genc'], '< 2,6', 0, 2.6), (z.loc['yasli'], '2,6–70', 2.6, 70)]]
+    GR = [[(o.loc['G1'], '< 0,1', 0, .1), (o.loc['G2'], '0,1-2,6', .1, 2.6), (o.loc['G3'], '2,6-23', 2.6, 23), (o.loc['G4'], '23-70', 23, 70)], [(z.loc['genc'], '< 2,6', 0, 2.6), (z.loc['yasli'], '2,6-70', 2.6, 70)]]
     f = plt.figure(figsize=(7.2, 3.45)); ax = [f.add_axes(r) for r in ((.066, .215, .268, .6), (.36, .215, .268, .6), (.778, .215, .165, .6))]; X0, X1 = 1.6e-4, 88
     for a, q, g, ad, h in zip(ax, t, GR, ('İlk tur ({} çift)', 'Yineleme ({} çift)'), 'ab'):
         a.scatter(q.ma, q.C, s=10, facecolors='none', edgecolors='#a3a3a3', linewidths=.7, zorder=2); a.scatter(q.ma, q.P, s=17, c=ACIK, edgecolors='white', linewidths=.4, zorder=3)
@@ -180,7 +180,7 @@ def s3():
             print('  ortanca', ad.split(' (')[0], e, 'kaldera', m.P.median(), 'arazi', m.C.median(), 'çift', len(m))
         a.axvline(2.6, color=SOLUK, lw=.9, ls=(0, (4, 3)), zorder=0); a.text(2.6, 105.5, T("Kuvaterner'in başlangıcı\n(2,6 milyon yıl)"), ha='center', va='bottom', fontsize=7.2, linespacing=1.05)
         a.set_xscale('log'); a.set(xlim=(X0, X1), ylim=(-2, 104), xlabel=T('Kaldera yaşı (milyon yıl)')); X = ['0,001', '0,01', '0,1', '2,6'] + (['23'] if len(g) == 4 else []) + ['70']; a.set_xticks([float(v.replace(',', '.')) for v in X]); a.set_xticklabels([nk(v) for v in X], fontsize=7.8); a.set_xticks([1, 10], minor=True); a.set_xticklabels([], minor=True); a.set_title(f'({h}) ' + T(ad).format(len(q)), pad=25)
-    ax[0].set_ylabel(T('Modelin pencere puanı (0–100)')); ax[1].set_yticklabels([]); a = ax[2]; R = [(yy, r, e) for yy, (r, e, *_) in zip((0, 1, 2, 3, 4.7, 5.7), GR[0] + GR[1])]
+    ax[0].set_ylabel(T('Modelin pencere puanı (0-100)')); ax[1].set_yticklabels([]); a = ax[2]; R = [(yy, r, e) for yy, (r, e, *_) in zip((0, 1, 2, 3, 4.7, 5.7), GR[0] + GR[1])]
     a.axvline(.5, color='#9a9a9a', lw=.8, zorder=1); a.text(.5, -.72, T('rastlantı'), ha='center', va='bottom', fontsize=7.2, color=SOLUK)
     for i, r, e in R: a.errorbar(r.auc, i, xerr=[[r.auc - r.auc_alt], [r.auc_ust - r.auc]], fmt='o', color=KOYU, ms=4.2, elinewidth=1.3, capsize=3.2, capthick=1.3, clip_on=False, zorder=3); a.text(1.055, i, tr(r.auc, 2), va='center', ha='left', fontsize=7.6)
     a.set_yticks([r[0] for r in R]); a.set_yticklabels([f"{nk(e)}\n{int(r.n)} {T('çift')}" for _, r, e in R], fontsize=7.2, color=INK); a.set(xlim=(.4, 1.03), ylim=(6.35, -.6), xlabel=T('AUC (%95 aralığı)')); a.xaxis.set_major_formatter(virgul); a.set_xticks([.5, .75, 1.]); a.tick_params(axis='y', length=0); a.set_title('(c) ' + T('Yaş grubuna göre ayırma gücü'), pad=25, x=-.66); a.text(-.055, -.72, T('Kaldera yaşı\n(milyon yıl)'), transform=a.get_yaxis_transform(), ha='right', va='bottom', fontsize=7.2, color=SOLUK, linespacing=1.05)
@@ -224,12 +224,12 @@ def s6():
     for s, ls, lw in (('kayitli', (0, (5, 2)), 1.5), ('bulunan', (0, (1.2, 1.6)), 1.7), ('F1', '-', 1.9)): a.plot(E, q[s], color=KOYU if s != 'F1' else INK, lw=lw, ls=ls, zorder=3)
     for yazi, x, yy, ha in (('Kayıtlı işaret oranı', 68, .935, 'right'), ('F1', 73, .49, 'left'), ('Bulunma oranı', 89, .035, 'right')): a.text(x, yy, yazi if yazi == 'F1' else T(yazi), fontsize=7.5, ha=ha, va='center', path_effects=HALE, zorder=4)
     a.axvline(ESIK, color='#9a9a9a', lw=.8, zorder=1); a.text(ESIK + 1.5, .035, T('kullanılan\neşik'), fontsize=7.2, color=SOLUK, va='bottom', ha='left', linespacing=1.05); a.set(xlim=(20, 90), ylim=(0, 1), xlabel=T('Puan eşiği'), ylabel=T('Oran')); a.yaxis.set_major_formatter(virgul); a.set_title('(a)')
-    a = ax[1]; S1 = ((0, 40, '≤ 40'), (40, 80, '40–80'), (80, 1000, '> 80'))
+    a = ax[1]; S1 = ((0, 40, '≤ 40'), (40, 80, '40-80'), (80, 1000, '> 80'))
     for j, (tur, ad, c) in enumerate((('koni', 'Cüruf konisi', MAVI), ('dom', 'Lav kubbesi', TURUNCU))):
         for i, (u, v, _) in enumerate(S1):
             g = K1[(K1.tur == tur) & (K1.yuk > u) & (K1.yuk <= v)]; b, n = int(g.bulundu.sum()), len(g); x = i + (j - .5) * .4; a.bar(x, 100 * b / n, width=.36, color=c, zorder=2, label=T(ad) if i == 0 else None); a.text(x, 100 * b / n + 2, f'{b}/{n}', ha='center', va='bottom', fontsize=6.8)
     a.set_xticks(range(3)); a.set_xticklabels([s[2] for s in S1]); a.set(ylim=(0, 124), xlabel=T('Yükseklik (m)'), ylabel=T('Bulunma oranı (%)')); a.set_yticks([0, 25, 50, 75, 100]); a.set_title('(b)'); a.legend(loc='upper left', bbox_to_anchor=(-.02, 1.03), handlelength=1.1, handletextpad=.4, borderaxespad=.2, fontsize=7.2, labelspacing=.25)
-    a = ax[2]; S2 = ((0, 450, '≤ 450'), (450, 700, '450–700'), (700, 1000, '700–1000'), (1000, 5000, '> 1000'))
+    a = ax[2]; S2 = ((0, 450, '≤ 450'), (450, 700, '450-700'), (700, 1000, '700-1000'), (1000, 5000, '> 1000'))
     for i, (u, v, _) in enumerate(S2): g = K1[(K1.cap > u) & (K1.cap <= v)]; b, n = int(g.bulundu.sum()), len(g); a.bar(i, 100 * b / n, width=.6, color='#7f8a94', zorder=2); a.text(i, 100 * b / n + 2, f'{b}/{n}', ha='center', va='bottom', fontsize=6.8)
     a.set_xticks(range(4)); a.set_xticklabels([s[2] for s in S2], fontsize=7); a.set(ylim=(0, 124), xlabel=T('Taban çapı (m)')); a.set_yticks([0, 25, 50, 75, 100]); a.set_title('(c)')
     for b in ax:
@@ -277,7 +277,7 @@ def s8():
         v = q[(q.ad == ad) & (q.tur == 'öneri')].sort_values(['puan', 'tanindi']).reset_index(drop=True); assert len(v) == 4; b.plot([v.puan.min(), v.puan.max()], [i, i], color='#b9c9dc', lw=1.2, zorder=2); t = v.tanindi.astype(bool).values; yy = i + np.array(kay)
         b.scatter(v.puan[~t], yy[~t], s=17, c=MAVI, edgecolors='white', linewidths=.5, zorder=3); b.scatter(v.puan[t], yy[t], s=15, facecolors='white', edgecolors=MAVI, linewidths=1.1, zorder=3); b.plot([sira[ad]] * 2, [i - .38, i + .38], color=INK, lw=1.5, zorder=4); elmas(hd.hedef_puan[ad], i)
     i = len(sira) + .35; j = i + 1.2; b.scatter(rt, [i - .16] * len(rt), s=15, c='#8a8a8a', edgecolors='white', linewidths=.4, zorder=3); b.scatter(rc, [j - .16] * len(rc), s=15, c=TURUNCU, edgecolors='white', linewidths=.4, zorder=3); elmas(hd.hedef_puan[rt.index], [i + .2] * len(rt)); elmas(hd.hedef_puan[rc.index], [j + .2] * len(rc))
-    b.set_yticks(list(range(len(sira))) + [i, j]); b.set_yticklabels([f'{k}  {yad.get(ad, ad)}' for k, ad in enumerate(sira.index, 1)] + [T('Rastgele, öneri\nçizilmeyen ({} yer)').format(len(rt)), T('Rastgele, bir öneri\nçizilen ({} yer)').format(len(rc))], fontsize=7.5, color=INK); i = j
+    b.set_yticks(list(range(len(sira))) + [i, j]); b.set_yticklabels([f'{k}  {yad.get(ad, ad).replace('–', '-')}' for k, ad in enumerate(sira.index, 1)] + [T('Rastgele, öneri\nçizilmeyen ({} yer)').format(len(rt)), T('Rastgele, bir öneri\nçizilen ({} yer)').format(len(rc))], fontsize=7.5, color=INK); i = j
     b.set(xlim=(-4, 100), ylim=(i + .75, -.7), xlabel=T('Puan')); b.set_xticks([0, 25, 50, 75, 100]); b.set_title('(b)', pad=3, x=-.98); b.tick_params(axis='y', length=0)
     for s in ('top', 'right', 'left'): b.spines[s].set_visible(False)
     b.legend([Line2D([], [], marker='o', color='none', mfc=MAVI, mec='white', ms=5), Line2D([], [], marker='o', color='none', mfc='white', mec=MAVI, mew=1.1, ms=4.6), Line2D([], [], color=INK, lw=1.5), Line2D([], [], marker='D', color='none', mfc='white', mec=INK, mew=.9, ms=4.2), Line2D([], [], marker='o', color='none', mfc='#8a8a8a', mec='white', ms=5), Rectangle((0, 0), 1, 1, fc='#ececec', ec='none')],

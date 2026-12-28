@@ -1,8 +1,8 @@
-# Detecting volcanic vents and calderas in terrain images with a vision–language model
+# Detecting volcanic vents and calderas in terrain images with a vision-language model
 
-Code, prompts, protocols, raw model responses and results for the study "Detecting volcanic vents and calderas in terrain images with a vision–language model: a regional survey of Cappadocia, Türkiye, and a global caldera benchmark" by Ahmet Ertuğrul Arık (Cappadocia University, [ORCID 0000-0002-7952-4311](https://orcid.org/0000-0002-7952-4311)). The manuscript has not been published yet.
+Code, prompts, protocols, raw model responses and results for the study "Detecting volcanic vents and calderas in terrain images with a vision-language model: a regional survey of Cappadocia, Türkiye, and a global caldera benchmark" by Ahmet Ertuğrul Arık (Cappadocia University, [ORCID 0000-0002-7952-4311](https://orcid.org/0000-0002-7952-4311)). The manuscript has not been published yet.
 
-The study asks how reliably a general-purpose vision–language model (Claude Opus 5.6, `claude-opus-5-6`) recognises volcanic landforms in terrain images that carry no place names or coordinates. File names, code comments and protocols are in Turkish; the tables below give their meaning.
+The study asks how reliably a general-purpose vision-language model (Claude Opus 5.6, `claude-opus-5-6`) recognises volcanic landforms in terrain images that carry no place names or coordinates. File names, code comments and protocols are in Turkish; the tables below give their meaning.
 
 ## Experiments
 
@@ -15,7 +15,7 @@ All 2011 calls were made on 22 December 2026. Each folder in `v2/sonuc` holds on
 | Replication | `opus_yineleme` | `PROTOKOL_YINELEME.md` | `kilit_yineleme.json` | 234 |
 | Older calderas versus older volcanoes | `opus_eski` | `PROTOKOL_ESKI.md` | `kilit_eski.json` | 384 |
 | Regional survey of Cappadocia | `opus_volkan` | `PROTOKOL_VOLKAN.md` | `kilit_volkan.json` | 400 |
-| Trial windows outside the survey area | `opus_volkan_deneme` | `PROTOKOL_VOLKAN.md` | – | 10 |
+| Trial windows outside the survey area | `opus_volkan_deneme` | `PROTOKOL_VOLKAN.md` | - | 10 |
 
 The lock files hold SHA-256 hashes recorded before the first submission of each experiment (for the regional survey, after the trial windows). No external preregistration service was used. The first entries for `PROTOKOL.md` in `kilit.json` refer to earlier versions of that text, of which only the hashes were kept; the addendum on transformed views was written later. The hashes of the submitted images cannot be checked here because the images are not included.
 

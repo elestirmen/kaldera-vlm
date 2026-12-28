@@ -132,11 +132,12 @@ def yaprak(k, ad, t, baslik, genis):
 
 if __name__ == '__main__':
     A, B, C3, C4, C5 = s1(), s2(), s3(), s4(), s5(); T = YAYIN; T.mkdir(exist_ok=True)
+    kisa = lambda v: v.replace('–', '-').replace('—', '-') if isinstance(v, str) else v; A, B, C3, C4, C5 = (t.map(kisa).rename(columns=kisa) for t in (A, B, C3, C4, C5))          # uzun ve orta çizgi kullanılmaz (kullanıcı kuralı, 25 Aralık 2026)
     for ad, t in (('S1', A), ('S2', B), ('S3', C3), ('S4', C4), ('S5', C5)): t.to_csv(T / f'ek_tablo_{ad}.csv', index=False, sep=';', encoding='utf-8-sig')
     k = Workbook(); w = k.active; w.title = 'Read me'
-    for s in ('Supplementary Tables S1 to S5', 'Detecting volcanic vents and calderas in terrain images with a vision–language model: a regional survey of Cappadocia, Türkiye, and a global caldera benchmark', '',
-              'Table S1. The 18 calderas older than 2.6 Ma used in the replication, with the sources of their centres, diameters and ages and the window scores (0–100) given by the model.',
-              'Table S2. The 48 pairs of the comparison of older calderas with older volcanoes, with the sources of the volcano centres and ages and the mean scores (0–100) of the three views of each site.', '',
+    for s in ('Supplementary Tables S1 to S5', 'Detecting volcanic vents and calderas in terrain images with a vision-language model: a regional survey of Cappadocia, Türkiye, and a global caldera benchmark', '',
+              'Table S1. The 18 calderas older than 2.6 Ma used in the replication, with the sources of their centres, diameters and ages and the window scores (0-100) given by the model.',
+              'Table S2. The 48 pairs of the comparison of older calderas with older volcanoes, with the sources of the volcano centres and ages and the mean scores (0-100) of the three views of each site.', '',
               'The lists were compiled for this study with the help of generative AI. Selection decisions were made without looking at images of the sites; the lists were not checked by a volcanologist.', '"No caldera mentioned" means that the sources listed do not mention a caldera; it does not show that a caldera is absent.',
               'The mean score of one caldera in Table S2 (Pastos Grandes) is the mean of two views, because one response failed the format check.', 'In the pairing the age of a volcano is the geometric mean of its minimum and maximum ages.', 'Database: worldwide collapse caldera database, version 4.0 (Geyer and Martí, 2008; Geyer et al., 2024). Volcanoes without calderas in Table S1: Global Volcanism Program (2026).', 'Web addresses were consulted in December 2026.', '',
               'Table S3. The 357 vents of the corrected inventory in the survey area, with the matching outcome (predictions scoring at least 35, matched one-to-one within 500 m). Vent data: Uslular et al. (2021).',
